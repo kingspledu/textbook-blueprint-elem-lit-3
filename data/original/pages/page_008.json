@@ -1,0 +1,299 @@
+{
+  "page_id": "PAGE_008",
+  "scan_index": 8,
+  "printed_page_number": null,
+  "unit_id": "FRONT_MATTER",
+  "day_number": null,
+  "page_type": "front_matter",
+  "page_purpose": "English classroom and practice suggestions (items A-H) for students.",
+  "is_blank": false,
+  "running_header": null,
+  "running_footer": null,
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "section_id": "SEC_001",
+      "component_type": "boxed_heading",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "Suggestions",
+      "normalized_text": "Suggestions",
+      "position_pct": {
+        "x": 13,
+        "y": 5,
+        "w": 38,
+        "h": 5
+      },
+      "style_id": "STYLE_BOXED_HEADING",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__BOXED_HEADING_01",
+      "position_mm": {
+        "x": 23.7,
+        "y": 12.9,
+        "width": 69.2,
+        "height": 12.9,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_002",
+      "section_id": "SEC_001",
+      "component_type": "instruction_item",
+      "content_type": "instruction",
+      "speaker": null,
+      "original_text": "A Imitate your teacher as closely as you can.",
+      "normalized_text": "A Imitate your teacher as closely as you can.",
+      "position_pct": {
+        "x": 15,
+        "y": 15,
+        "w": 45,
+        "h": 3
+      },
+      "style_id": "STYLE_INSTRUCTION",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__INSTRUCTION_ITEM_01",
+      "position_mm": {
+        "x": 27.3,
+        "y": 38.5,
+        "width": 81.9,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_003",
+      "section_id": "SEC_001",
+      "component_type": "instruction_item",
+      "content_type": "instruction",
+      "speaker": null,
+      "original_text": "B Do not open your book in class until your teacher asks you to.",
+      "normalized_text": "B Do not open your book in class until your teacher asks you to.",
+      "position_pct": {
+        "x": 15,
+        "y": 21,
+        "w": 62,
+        "h": 3
+      },
+      "style_id": "STYLE_INSTRUCTION",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__INSTRUCTION_ITEM_02",
+      "position_mm": {
+        "x": 27.3,
+        "y": 54.0,
+        "width": 112.8,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_004",
+      "section_id": "SEC_001",
+      "component_type": "instruction_item",
+      "content_type": "instruction",
+      "speaker": null,
+      "original_text": "C Repeat in chorus when the whole class practices.\nRespond silently during individual practice when it is not your turn.",
+      "normalized_text": "C Repeat in chorus when the whole class practices. Respond silently during individual practice when it is not your turn.",
+      "position_pct": {
+        "x": 15,
+        "y": 27,
+        "w": 66,
+        "h": 5
+      },
+      "style_id": "STYLE_INSTRUCTION",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__INSTRUCTION_ITEM_03",
+      "position_mm": {
+        "x": 27.3,
+        "y": 69.4,
+        "width": 120.1,
+        "height": 12.9,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_005",
+      "section_id": "SEC_001",
+      "component_type": "instruction_item",
+      "content_type": "instruction",
+      "speaker": null,
+      "original_text": "D Participate actively and try to speak as much as possible.",
+      "normalized_text": "D Participate actively and try to speak as much as possible.",
+      "position_pct": {
+        "x": 15,
+        "y": 35,
+        "w": 58,
+        "h": 3
+      },
+      "style_id": "STYLE_INSTRUCTION",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__INSTRUCTION_ITEM_04",
+      "position_mm": {
+        "x": 27.3,
+        "y": 89.9,
+        "width": 105.6,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_006",
+      "section_id": "SEC_001",
+      "component_type": "instruction_item",
+      "content_type": "instruction",
+      "speaker": null,
+      "original_text": "E Be sure to preview and review each day's lesson and do your workbook\nassignment. In particular, try to memorize the dialogue at a normal\nspeed with exact pronunciation and tone.",
+      "normalized_text": "E Be sure to preview and review each day's lesson and do your workbook assignment. In particular, try to memorize the dialogue at a normal speed with exact pronunciation and tone.",
+      "position_pct": {
+        "x": 15,
+        "y": 41,
+        "w": 72,
+        "h": 7
+      },
+      "style_id": "STYLE_INSTRUCTION",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__INSTRUCTION_ITEM_05",
+      "position_mm": {
+        "x": 27.3,
+        "y": 105.4,
+        "width": 131.0,
+        "height": 18.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_007",
+      "section_id": "SEC_001",
+      "component_type": "instruction_item",
+      "content_type": "instruction",
+      "speaker": null,
+      "original_text": "F Pay attention in class.",
+      "normalized_text": "F Pay attention in class.",
+      "position_pct": {
+        "x": 15,
+        "y": 51,
+        "w": 26,
+        "h": 3
+      },
+      "style_id": "STYLE_INSTRUCTION",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__INSTRUCTION_ITEM_06",
+      "position_mm": {
+        "x": 27.3,
+        "y": 131.1,
+        "width": 47.3,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_008",
+      "section_id": "SEC_001",
+      "component_type": "instruction_item",
+      "content_type": "instruction",
+      "speaker": null,
+      "original_text": "G Charts & Pictures is separate from the text, but they are often used\ntogether. Practice by looking at the pictures with your textbook closed.",
+      "normalized_text": "G Charts & Pictures is separate from the text, but they are often used together. Practice by looking at the pictures with your textbook closed.",
+      "position_pct": {
+        "x": 15,
+        "y": 56,
+        "w": 73,
+        "h": 6
+      },
+      "style_id": "STYLE_INSTRUCTION",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__INSTRUCTION_ITEM_07",
+      "position_mm": {
+        "x": 27.3,
+        "y": 143.9,
+        "width": 132.9,
+        "height": 15.4,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_009",
+      "section_id": "SEC_001",
+      "component_type": "instruction_item",
+      "content_type": "instruction",
+      "speaker": null,
+      "original_text": "H Practice at least half an hour every day, even on days when you do not\nhave class.",
+      "normalized_text": "H Practice at least half an hour every day, even on days when you do not have class.",
+      "position_pct": {
+        "x": 15,
+        "y": 64,
+        "w": 72,
+        "h": 5
+      },
+      "style_id": "STYLE_INSTRUCTION",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__INSTRUCTION_ITEM_08",
+      "position_mm": {
+        "x": 27.3,
+        "y": 164.5,
+        "width": 131.0,
+        "height": 12.9,
+        "unit": "mm"
+      }
+    }
+  ],
+  "visual_elements": [
+    {
+      "element_id": "VIS_001",
+      "type": "graphic",
+      "description": "Vertical light-teal margin bar on the left and circular teal letter badges A through H.",
+      "position_pct": {
+        "x": 7,
+        "y": 11,
+        "w": 12,
+        "h": 81
+      },
+      "has_embedded_text": true,
+      "embedded_text": "A B C D E F G H",
+      "asset_id": "VIS_P008_01",
+      "position_mm": {
+        "x": 12.7,
+        "y": 28.3,
+        "width": 21.8,
+        "height": 208.2,
+        "unit": "mm"
+      }
+    }
+  ],
+  "handwritten_annotations": [],
+  "layout_notes": "Single-column suggestions page matching page 6 styling, with boxed 'S' in 'Suggestions', vertical teal bar on the left, and circular badges A-H. Two fingers holding the page down appear at the bottom edge.",
+  "extraction_method": "gemini_direct_vision",
+  "raw_page_type": "front_matter",
+  "layout_id": "LAYOUT_FRONT_MATTER",
+  "source_asset": {
+    "asset_id": "ASSET_PAGE_008",
+    "image_path": "assets/original_pages/page_008.png",
+    "scan_width_pt": 637.0,
+    "scan_height_pt": 1000.0,
+    "scan_width_mm": 224.72,
+    "scan_height_mm": 352.78,
+    "rendered_px": [
+      956,
+      1500
+    ],
+    "orientation": "portrait",
+    "canonical_trim_mm": {
+      "width": 182.0,
+      "height": 257.0
+    }
+  },
+  "canonical_reading_order_index": 8,
+  "is_duplicate_scan": false,
+  "duplicate_of_scan_index": null,
+  "is_swapped_scan": false
+}

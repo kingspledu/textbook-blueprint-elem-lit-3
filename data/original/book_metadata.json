@@ -1,0 +1,136 @@
+{
+  "book_id": "SDA_YTCSE_L1_NE",
+  "book_title": "You Too Can Speak English (New Edition) — Level 1",
+  "series_title": "You Too Can Speak English",
+  "edition": "New Edition",
+  "level": 1,
+  "publisher": "SDA BOOKS (SDA 삼육외국어학원)",
+  "original_copyright_basis": "Modern English Series - Cycle One, Seido Foundation, Japan (1985)",
+  "languages": [
+    "en",
+    "ko"
+  ],
+  "source_pdf": {
+    "file_name": "sda1단계001-101.pdf",
+    "file_size_bytes": 17300367,
+    "total_pages": 101,
+    "is_scanned_pdf": true,
+    "producer": "mlkit",
+    "canonical_trim_mm": {
+      "width": 182.0,
+      "height": 257.0,
+      "standard": "JIS B5"
+    }
+  },
+  "coverage": {
+    "scanned_range": "001-101",
+    "units_covered": [
+      "FRONT_MATTER",
+      "CONTENTS",
+      "UNIT_001",
+      "UNIT_002",
+      "UNIT_003 (divider only)"
+    ],
+    "total_units_in_full_book": 7,
+    "days_per_unit": 5,
+    "class_period_minutes": 50,
+    "course_duration": "2-month course (35 class periods + appendix)"
+  },
+  "extraction_stats": {
+    "total_pages_transcribed": 101,
+    "completion_rate_pct": 100.0,
+    "total_text_blocks": 1580,
+    "total_characters": 60745,
+    "total_visual_elements": 170,
+    "extraction_method": "gemini_direct_vision",
+    "generated_at": "2026-12-01T15:10:36.285921",
+    "schema_version": "1.0.0"
+  },
+  "pagination_audit": {
+    "total_scanned_pages": 101,
+    "unique_logical_pages": 99,
+    "swapped_scan_pairs": [
+      {
+        "scan_a": 40,
+        "scan_b": 41,
+        "printed_a": 41,
+        "printed_b": 40
+      },
+      {
+        "scan_a": 50,
+        "scan_b": 51,
+        "printed_a": 51,
+        "printed_b": 50
+      },
+      {
+        "scan_a": 52,
+        "scan_b": 53,
+        "printed_a": 53,
+        "printed_b": 52
+      },
+      {
+        "scan_a": 54,
+        "scan_b": 55,
+        "printed_a": 55,
+        "printed_b": 54
+      },
+      {
+        "scan_a": 60,
+        "scan_b": 61,
+        "printed_a": 61,
+        "printed_b": 60
+      },
+      {
+        "scan_a": 64,
+        "scan_b": 65,
+        "printed_a": 65,
+        "printed_b": 64
+      },
+      {
+        "scan_a": 80,
+        "scan_b": 81,
+        "printed_a": 81,
+        "printed_b": 80
+      },
+      {
+        "scan_a": 94,
+        "scan_b": 95,
+        "printed_a": 95,
+        "printed_b": 94
+      }
+    ],
+    "duplicate_scans": [
+      {
+        "scan_index": 14,
+        "duplicate_of": 13,
+        "printed_page_number": null,
+        "note": "Duplicate scan in source PDF"
+      },
+      {
+        "scan_index": 43,
+        "duplicate_of": 42,
+        "printed_page_number": 43,
+        "note": "Duplicate scan in source PDF"
+      }
+    ],
+    "missing_printed_pages_in_range_19_100": [
+      42,
+      58,
+      59
+    ],
+    "missing_toc_units": [
+      "UNIT 4 (omitted between scan 12 Unit 3 TOC and scan 13 Unit 5 TOC)"
+    ],
+    "landscape_rotated_scans": [
+      59
+    ],
+    "blank_pages": [
+      18,
+      59
+    ],
+    "pages_with_handwritten_annotations": [
+      1,
+      97
+    ]
+  }
+}

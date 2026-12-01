@@ -1,0 +1,36 @@
+{
+  "patterns": [
+    {
+      "type": "INTRODUCTIONS",
+      "structure": "2 cartoon scenes with speech bubbles + partner practice prompt"
+    },
+    {
+      "type": "DIALOGUE",
+      "structure": "Setting + Illustration + 10-14 alternating turns"
+    },
+    {
+      "type": "SUBSTITUTION",
+      "structure": "Model sentence + 6-20 numbered cue words/phrases for oral substitution"
+    },
+    {
+      "type": "REPETITION",
+      "structure": "Chart/Map visual cues + model sentences for choral repetition"
+    },
+    {
+      "type": "Q & A DRILL",
+      "structure": "Teacher/Student paired Q&A transformation cues"
+    },
+    {
+      "type": "RESPONSE DRILL",
+      "structure": "Prompt statement/question requiring patterned affirmative/negative response"
+    },
+    {
+      "type": "CONVERSATION",
+      "structure": "Guided role-play or Functional Questions (1-12) with model Q&A"
+    },
+    {
+      "type": "REVIEW: INTERVIEW & STOPWATCH",
+      "structure": "Open-ended partner interview + timed fluency speed drill"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "root": "TextbookDocument",
+  "hierarchy": [
+    {
+      "layer": 1,
+      "name": "Book Layer",
+      "id_pattern": "SDA_YTCSE_L1_NE",
+      "children": [
+        "Unit"
+      ]
+    },
+    {
+      "layer": 2,
+      "name": "Unit Layer",
+      "id_pattern": "UNIT_001..UNIT_007",
+      "children": [
+        "Day",
+        "Page"
+      ]
+    },
+    {
+      "layer": 3,
+      "name": "Page Layer",
+      "id_pattern": "PAGE_001..PAGE_101",
+      "children": [
+        "RunningHeader",
+        "Section",
+        "RunningFooter"
+      ]
+    },
+    {
+      "layer": 4,
+      "name": "Section Layer",
+      "id_pattern": "SEC_001..SEC_N",
+      "children": [
+        "Component"
+      ]
+    },
+    {
+      "layer": 5,
+      "name": "Component Layer",
+      "id_pattern": "SLOT_ID",
+      "children": [
+        "TextBlock",
+        "VisualElement"
+      ]
+    },
+    {
+      "layer": 6,
+      "name": "Text Layer",
+      "id_pattern": "BLOCK_001..BLOCK_N",
+      "fields": [
+        "original_text",
+        "normalized_text",
+        "speaker"
+      ]
+    },
+    {
+      "layer": 7,
+      "name": "Style Layer",
+      "id_pattern": "STYLE_*",
+      "source": "data/design/styles.json"
+    },
+    {
+      "layer": 8,
+      "name": "Asset Layer",
+      "id_pattern": "ASSET_PAGE_* / VIS_*",
+      "source": "assets/original_pages/"
+    }
+  ]
+}

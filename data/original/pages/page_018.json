@@ -1,0 +1,41 @@
+{
+  "page_id": "PAGE_018",
+  "scan_index": 18,
+  "printed_page_number": null,
+  "unit_id": "BLANK",
+  "day_number": null,
+  "page_type": "blank",
+  "page_purpose": "Blank verso page following the Unit 1 divider page.",
+  "is_blank": true,
+  "running_header": null,
+  "running_footer": null,
+  "reading_order": [],
+  "text_blocks": [],
+  "visual_elements": [],
+  "handwritten_annotations": [],
+  "layout_notes": "Completely blank white page (verso of Unit 1 divider). Scanner's fingers are visible at the bottom edge.",
+  "extraction_method": "gemini_direct_vision",
+  "raw_page_type": "blank",
+  "layout_id": "LAYOUT_BLANK",
+  "source_asset": {
+    "asset_id": "ASSET_PAGE_018",
+    "image_path": "assets/original_pages/page_018.png",
+    "scan_width_pt": 638.0,
+    "scan_height_pt": 1000.0,
+    "scan_width_mm": 225.07,
+    "scan_height_mm": 352.78,
+    "rendered_px": [
+      957,
+      1500
+    ],
+    "orientation": "portrait",
+    "canonical_trim_mm": {
+      "width": 182.0,
+      "height": 257.0
+    }
+  },
+  "canonical_reading_order_index": 17,
+  "is_duplicate_scan": false,
+  "duplicate_of_scan_index": null,
+  "is_swapped_scan": false
+}

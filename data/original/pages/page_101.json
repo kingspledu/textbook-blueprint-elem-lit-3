@@ -1,0 +1,117 @@
+{
+  "page_id": "PAGE_101",
+  "scan_index": 101,
+  "printed_page_number": null,
+  "unit_id": "UNIT_003",
+  "day_number": null,
+  "page_type": "unit_divider",
+  "page_purpose": "Unit 3 section divider cover page introducing the unit.",
+  "is_blank": false,
+  "running_header": null,
+  "running_footer": null,
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "section_id": "SEC_001",
+      "component_type": "series_title",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "You Too Can\nSpeak English",
+      "normalized_text": "You Too Can Speak English",
+      "position_pct": {
+        "x": 22,
+        "y": 33,
+        "w": 35,
+        "h": 6
+      },
+      "style_id": "STYLE_UNIT_DIVIDER",
+      "confidence": "high",
+      "slot_id": "LAYOUT_UNIT_DIVIDER__SERIES_TITLE_01",
+      "position_mm": {
+        "x": 40.0,
+        "y": 84.8,
+        "width": 63.7,
+        "height": 15.4,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_002",
+      "section_id": "SEC_001",
+      "component_type": "unit_label",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "UNIT",
+      "normalized_text": "UNIT",
+      "position_pct": {
+        "x": 59,
+        "y": 34,
+        "w": 23,
+        "h": 6
+      },
+      "style_id": "STYLE_UNIT_DIVIDER",
+      "confidence": "high",
+      "slot_id": "LAYOUT_UNIT_DIVIDER__UNIT_LABEL_01",
+      "position_mm": {
+        "x": 107.4,
+        "y": 87.4,
+        "width": 41.9,
+        "height": 15.4,
+        "unit": "mm"
+      }
+    }
+  ],
+  "visual_elements": [
+    {
+      "element_id": "VIS_001",
+      "type": "decorative_band",
+      "description": "Horizontal white banner strip across a pale teal/mint tinted full-page background with a thin teal spine border on the left edge and a very faint washed-out pink numeral '3' to the right of 'UNIT'.",
+      "position_pct": {
+        "x": 0,
+        "y": 31,
+        "w": 100,
+        "h": 11
+      },
+      "has_embedded_text": true,
+      "embedded_text": "You Too Can Speak English UNIT",
+      "asset_id": "VIS_P101_01",
+      "position_mm": {
+        "x": 0.0,
+        "y": 79.7,
+        "width": 182.0,
+        "height": 28.3,
+        "unit": "mm"
+      }
+    }
+  ],
+  "handwritten_annotations": [],
+  "layout_notes": "Unit 3 divider page (recto, preceding page 102 which begins Day 11 per Unit 3 TOC). Only 'You Too Can Speak English' and 'UNIT' are clearly legible inside the horizontal white band; the numeral '3' to the right of 'UNIT' is almost completely washed out (visible only as two faint pale-pink marks). Faint reverse-side bleed-through of page 102 dialogue is visible.",
+  "extraction_method": "gemini_direct_vision",
+  "raw_page_type": "unit_divider",
+  "layout_id": "LAYOUT_UNIT_DIVIDER",
+  "source_asset": {
+    "asset_id": "ASSET_PAGE_101",
+    "image_path": "assets/original_pages/page_101.png",
+    "scan_width_pt": 690.0,
+    "scan_height_pt": 1000.0,
+    "scan_width_mm": 243.42,
+    "scan_height_mm": 352.78,
+    "rendered_px": [
+      1035,
+      1500
+    ],
+    "orientation": "portrait",
+    "canonical_trim_mm": {
+      "width": 182.0,
+      "height": 257.0
+    }
+  },
+  "canonical_reading_order_index": 99,
+  "is_duplicate_scan": false,
+  "duplicate_of_scan_index": null,
+  "is_swapped_scan": false
+}

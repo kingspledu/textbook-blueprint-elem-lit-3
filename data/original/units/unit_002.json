@@ -1,0 +1,900 @@
+{
+  "unit_id": "UNIT_002",
+  "page_count": 43,
+  "page_ids": [
+    "PAGE_058",
+    "PAGE_059",
+    "PAGE_061",
+    "PAGE_060",
+    "PAGE_062",
+    "PAGE_063",
+    "PAGE_065",
+    "PAGE_064",
+    "PAGE_066",
+    "PAGE_067",
+    "PAGE_068",
+    "PAGE_069",
+    "PAGE_070",
+    "PAGE_071",
+    "PAGE_072",
+    "PAGE_073",
+    "PAGE_074",
+    "PAGE_075",
+    "PAGE_076",
+    "PAGE_077",
+    "PAGE_078",
+    "PAGE_079",
+    "PAGE_081",
+    "PAGE_080",
+    "PAGE_082",
+    "PAGE_083",
+    "PAGE_084",
+    "PAGE_085",
+    "PAGE_086",
+    "PAGE_087",
+    "PAGE_088",
+    "PAGE_089",
+    "PAGE_090",
+    "PAGE_091",
+    "PAGE_092",
+    "PAGE_093",
+    "PAGE_095",
+    "PAGE_094",
+    "PAGE_096",
+    "PAGE_097",
+    "PAGE_098",
+    "PAGE_099",
+    "PAGE_100"
+  ],
+  "printed_page_range": [
+    60,
+    100
+  ],
+  "days": {
+    "UNASSIGNED": [
+      "PAGE_058",
+      "PAGE_059"
+    ],
+    "DAY_06": [
+      "PAGE_061",
+      "PAGE_060",
+      "PAGE_062",
+      "PAGE_063",
+      "PAGE_065",
+      "PAGE_064",
+      "PAGE_066",
+      "PAGE_067",
+      "PAGE_068"
+    ],
+    "DAY_07": [
+      "PAGE_069",
+      "PAGE_070",
+      "PAGE_071",
+      "PAGE_072",
+      "PAGE_073",
+      "PAGE_074",
+      "PAGE_075",
+      "PAGE_076",
+      "PAGE_077",
+      "PAGE_078",
+      "PAGE_079"
+    ],
+    "DAY_08": [
+      "PAGE_081",
+      "PAGE_080",
+      "PAGE_082",
+      "PAGE_083",
+      "PAGE_084",
+      "PAGE_085",
+      "PAGE_086",
+      "PAGE_087"
+    ],
+    "DAY_09": [
+      "PAGE_088",
+      "PAGE_089",
+      "PAGE_090",
+      "PAGE_091",
+      "PAGE_092",
+      "PAGE_093",
+      "PAGE_095",
+      "PAGE_094",
+      "PAGE_096"
+    ],
+    "DAY_10": [
+      "PAGE_097",
+      "PAGE_098",
+      "PAGE_099",
+      "PAGE_100"
+    ]
+  },
+  "vocabulary_set": [
+    {
+      "word": "abroad",
+      "example_sentence": "Have you ever studied abroad?",
+      "day": 6,
+      "page_id": "PAGE_061",
+      "printed_page": 60
+    },
+    {
+      "word": "beautiful",
+      "example_sentence": "It's beautiful today.",
+      "day": 6,
+      "page_id": "PAGE_061",
+      "printed_page": 60
+    },
+    {
+      "word": "chilly",
+      "example_sentence": "It's chilly today.",
+      "day": 6,
+      "page_id": "PAGE_061",
+      "printed_page": 60
+    },
+    {
+      "word": "cloudy",
+      "example_sentence": "It's cloudy today.",
+      "day": 6,
+      "page_id": "PAGE_061",
+      "printed_page": 60
+    },
+    {
+      "word": "humid",
+      "example_sentence": "It's humid today.",
+      "day": 6,
+      "page_id": "PAGE_061",
+      "printed_page": 60
+    },
+    {
+      "word": "nervous",
+      "example_sentence": "How nervous were you on the first day of class?",
+      "day": 6,
+      "page_id": "PAGE_061",
+      "printed_page": 60
+    },
+    {
+      "word": "rainy",
+      "example_sentence": "It's rainy today.",
+      "day": 6,
+      "page_id": "PAGE_061",
+      "printed_page": 60
+    },
+    {
+      "word": "sunny",
+      "example_sentence": "It's sunny today.",
+      "day": 6,
+      "page_id": "PAGE_061",
+      "printed_page": 60
+    },
+    {
+      "word": "terrible",
+      "example_sentence": "It's terrible today.",
+      "day": 6,
+      "page_id": "PAGE_061",
+      "printed_page": 60
+    },
+    {
+      "word": "windy",
+      "example_sentence": "It's windy today.",
+      "day": 6,
+      "page_id": "PAGE_061",
+      "printed_page": 60
+    },
+    {
+      "word": "American",
+      "example_sentence": "He's American.",
+      "day": 7,
+      "page_id": "PAGE_069",
+      "printed_page": 69
+    },
+    {
+      "word": "Australian",
+      "example_sentence": "He's Australian.",
+      "day": 7,
+      "page_id": "PAGE_069",
+      "printed_page": 69
+    },
+    {
+      "word": "British",
+      "example_sentence": "She's British.",
+      "day": 7,
+      "page_id": "PAGE_069",
+      "printed_page": 69
+    },
+    {
+      "word": "Canadian",
+      "example_sentence": "She's Canadian.",
+      "day": 7,
+      "page_id": "PAGE_069",
+      "printed_page": 69
+    },
+    {
+      "word": "Chinese",
+      "example_sentence": "He's Chinese.",
+      "day": 7,
+      "page_id": "PAGE_069",
+      "printed_page": 69
+    },
+    {
+      "word": "energy",
+      "example_sentence": "How much energy do you have today?",
+      "day": 7,
+      "page_id": "PAGE_069",
+      "printed_page": 69
+    },
+    {
+      "word": "French",
+      "example_sentence": "She's French.",
+      "day": 7,
+      "page_id": "PAGE_069",
+      "printed_page": 69
+    },
+    {
+      "word": "German",
+      "example_sentence": "He's German.",
+      "day": 7,
+      "page_id": "PAGE_069",
+      "printed_page": 69
+    },
+    {
+      "word": "Korean",
+      "example_sentence": "He's Korean.",
+      "day": 7,
+      "page_id": "PAGE_069",
+      "printed_page": 69
+    },
+    {
+      "word": "vespers",
+      "example_sentence": "Will you come to vespers this week?",
+      "day": 7,
+      "page_id": "PAGE_069",
+      "printed_page": 69
+    },
+    {
+      "word": "economy",
+      "example_sentence": "What do you think about Korea's economy?",
+      "day": 8,
+      "page_id": "PAGE_081",
+      "printed_page": 80
+    },
+    {
+      "word": "flight attendant",
+      "example_sentence": "Jenny Clark is a flight attendant.",
+      "day": 8,
+      "page_id": "PAGE_081",
+      "printed_page": 80
+    },
+    {
+      "word": "homemaker",
+      "example_sentence": "Is Sarah Jones a homemaker?",
+      "day": 8,
+      "page_id": "PAGE_081",
+      "printed_page": 80
+    },
+    {
+      "word": "important",
+      "example_sentence": "Do you think computers are important?",
+      "day": 8,
+      "page_id": "PAGE_081",
+      "printed_page": 80
+    },
+    {
+      "word": "mechanic",
+      "example_sentence": "Is Dave Jordan a mechanic?",
+      "day": 8,
+      "page_id": "PAGE_081",
+      "printed_page": 80
+    },
+    {
+      "word": "nurse",
+      "example_sentence": "Is Mary McBride a nurse?",
+      "day": 8,
+      "page_id": "PAGE_081",
+      "printed_page": 80
+    },
+    {
+      "word": "photographer",
+      "example_sentence": "Is Bob Smith a photographer?",
+      "day": 8,
+      "page_id": "PAGE_081",
+      "printed_page": 80
+    },
+    {
+      "word": "plan",
+      "example_sentence": "What do you plan to do after you graduate?",
+      "day": 8,
+      "page_id": "PAGE_081",
+      "printed_page": 80
+    },
+    {
+      "word": "professional",
+      "example_sentence": "George Brown is a professional golfer.",
+      "day": 8,
+      "page_id": "PAGE_081",
+      "printed_page": 80
+    },
+    {
+      "word": "salesman",
+      "example_sentence": "James Walton is a salesman.",
+      "day": 8,
+      "page_id": "PAGE_081",
+      "printed_page": 80
+    },
+    {
+      "word": "bright",
+      "example_sentence": "It's a bright room.",
+      "day": 9,
+      "page_id": "PAGE_088",
+      "printed_page": 88
+    },
+    {
+      "word": "careful",
+      "example_sentence": "He's not a very careful doctor.",
+      "day": 9,
+      "page_id": "PAGE_088",
+      "printed_page": 88
+    },
+    {
+      "word": "clever",
+      "example_sentence": "Is Joe Richards a clever engineer?",
+      "day": 9,
+      "page_id": "PAGE_088",
+      "printed_page": 88
+    },
+    {
+      "word": "dark",
+      "example_sentence": "Is this room dark?",
+      "day": 9,
+      "page_id": "PAGE_088",
+      "printed_page": 88
+    },
+    {
+      "word": "easy",
+      "example_sentence": "Is English an easy language?",
+      "day": 9,
+      "page_id": "PAGE_088",
+      "printed_page": 88
+    },
+    {
+      "word": "honest",
+      "example_sentence": "Lance King is an honest reporter.",
+      "day": 9,
+      "page_id": "PAGE_088",
+      "printed_page": 88
+    },
+    {
+      "word": "mean",
+      "example_sentence": "He isn't a mean teacher.",
+      "day": 9,
+      "page_id": "PAGE_088",
+      "printed_page": 88
+    },
+    {
+      "word": "poor",
+      "example_sentence": "I'm not a poor skier.",
+      "day": 9,
+      "page_id": "PAGE_088",
+      "printed_page": 88
+    },
+    {
+      "word": "skillful",
+      "example_sentence": "Is Bob Smith a skillful photographer?",
+      "day": 9,
+      "page_id": "PAGE_088",
+      "printed_page": 88
+    },
+    {
+      "word": "useless",
+      "example_sentence": "Are the CDs useless?",
+      "day": 9,
+      "page_id": "PAGE_088",
+      "printed_page": 88
+    },
+    {
+      "word": "abroad, beautiful, chilly, cloudy, humid, nervous, rainy, sunny, terrible, windy",
+      "example_sentence": "",
+      "day": 10,
+      "page_id": "PAGE_098",
+      "printed_page": 98
+    },
+    {
+      "word": "American, Australian, British, Canadian, Chinese, energy, French, German, Korean, vespers",
+      "example_sentence": "",
+      "day": 10,
+      "page_id": "PAGE_098",
+      "printed_page": 98
+    },
+    {
+      "word": "economy, flight attendant, homemaker, important, mechanic, nurse, photographer, plan, professional, salesman",
+      "example_sentence": "",
+      "day": 10,
+      "page_id": "PAGE_098",
+      "printed_page": 98
+    },
+    {
+      "word": "bright, careful, clever, dark, easy, honest, mean, poor, skillful, useless",
+      "example_sentence": "",
+      "day": 10,
+      "page_id": "PAGE_098",
+      "printed_page": 98
+    }
+  ],
+  "essential_expressions": [
+    {
+      "expression": "A: Are you from Canada?",
+      "day": 6,
+      "page_id": "PAGE_061",
+      "printed_page": 60
+    },
+    {
+      "expression": "B: Yes, I am. I'm from Vancouver.",
+      "day": 6,
+      "page_id": "PAGE_061",
+      "printed_page": 60
+    },
+    {
+      "expression": "A: Are you a tourist?",
+      "day": 6,
+      "page_id": "PAGE_061",
+      "printed_page": 60
+    },
+    {
+      "expression": "B: No, I'm not. I'm an English teacher.",
+      "day": 6,
+      "page_id": "PAGE_061",
+      "printed_page": 60
+    },
+    {
+      "expression": "A: Is George from the United States?",
+      "day": 7,
+      "page_id": "PAGE_069",
+      "printed_page": 69
+    },
+    {
+      "expression": "B: Yes, he's American. He's from Chicago.",
+      "day": 7,
+      "page_id": "PAGE_069",
+      "printed_page": 69
+    },
+    {
+      "expression": "A: How's the weather there?",
+      "day": 7,
+      "page_id": "PAGE_069",
+      "printed_page": 69
+    },
+    {
+      "expression": "B: Terrible. It's hot, humid and cloudy.",
+      "day": 7,
+      "page_id": "PAGE_069",
+      "printed_page": 69
+    },
+    {
+      "expression": "Nicole Gibson is a teacher.",
+      "day": 8,
+      "page_id": "PAGE_081",
+      "printed_page": 80
+    },
+    {
+      "expression": "Is Nicole Gibson a teacher?",
+      "day": 8,
+      "page_id": "PAGE_081",
+      "printed_page": 80
+    },
+    {
+      "expression": "Is John Bishop a doctor?",
+      "day": 8,
+      "page_id": "PAGE_081",
+      "printed_page": 80
+    },
+    {
+      "expression": "He's a good student.",
+      "day": 8,
+      "page_id": "PAGE_081",
+      "printed_page": 80
+    },
+    {
+      "expression": "A: Is Nicole Gibson a good teacher?",
+      "day": 9,
+      "page_id": "PAGE_088",
+      "printed_page": 88
+    },
+    {
+      "expression": "B: Yes, she's a very good teacher.",
+      "day": 9,
+      "page_id": "PAGE_088",
+      "printed_page": 88
+    },
+    {
+      "expression": "A: Is this office expensive to rent?",
+      "day": 9,
+      "page_id": "PAGE_088",
+      "printed_page": 88
+    },
+    {
+      "expression": "B: No, it isn't an expensive office to rent. It's a cheap office.",
+      "day": 9,
+      "page_id": "PAGE_088",
+      "printed_page": 88
+    },
+    {
+      "expression": "A: Are you from Canada?",
+      "day": 10,
+      "page_id": "PAGE_097",
+      "printed_page": 97
+    },
+    {
+      "expression": "B: Yes, I am. I'm from Vancouver.",
+      "day": 10,
+      "page_id": "PAGE_097",
+      "printed_page": 97
+    },
+    {
+      "expression": "A: Are you a tourist?",
+      "day": 10,
+      "page_id": "PAGE_097",
+      "printed_page": 97
+    },
+    {
+      "expression": "B: No, I'm not. I'm an English teacher.",
+      "day": 10,
+      "page_id": "PAGE_097",
+      "printed_page": 97
+    },
+    {
+      "expression": "A: Is George from the United States?",
+      "day": 10,
+      "page_id": "PAGE_097",
+      "printed_page": 97
+    },
+    {
+      "expression": "B: Yes, he's American. He's from Chicago.",
+      "day": 10,
+      "page_id": "PAGE_097",
+      "printed_page": 97
+    },
+    {
+      "expression": "A: How's the weather there?",
+      "day": 10,
+      "page_id": "PAGE_097",
+      "printed_page": 97
+    },
+    {
+      "expression": "B: Terrible. It's hot, humid and cloudy.",
+      "day": 10,
+      "page_id": "PAGE_097",
+      "printed_page": 97
+    },
+    {
+      "expression": "Nicole Gibson is a teacher.",
+      "day": 10,
+      "page_id": "PAGE_097",
+      "printed_page": 97
+    },
+    {
+      "expression": "Is Nicole Gibson a teacher?\nIs John Bishop a doctor?\nHe's a good student.",
+      "day": 10,
+      "page_id": "PAGE_097",
+      "printed_page": 97
+    },
+    {
+      "expression": "A: Is Nicole Gibson a good teacher?",
+      "day": 10,
+      "page_id": "PAGE_098",
+      "printed_page": 98
+    },
+    {
+      "expression": "B: Yes, she's a very good teacher.",
+      "day": 10,
+      "page_id": "PAGE_098",
+      "printed_page": 98
+    },
+    {
+      "expression": "A: Is this office expensive to rent?",
+      "day": 10,
+      "page_id": "PAGE_098",
+      "printed_page": 98
+    },
+    {
+      "expression": "B: No, it isn't an expensive office to rent. It's a cheap office.",
+      "day": 10,
+      "page_id": "PAGE_098",
+      "printed_page": 98
+    }
+  ],
+  "dialogues": [
+    {
+      "page_id": "PAGE_060",
+      "printed_page": 61,
+      "day": 6,
+      "turns": [
+        {
+          "speaker": "Youngmi",
+          "text": "It's a beautiful day, isn't it?"
+        },
+        {
+          "speaker": "Tyson",
+          "text": "It sure is, eh? I love this weather."
+        },
+        {
+          "speaker": "Youngmi",
+          "text": "Me, too. You have a Canadian accent. Are you from Canada?"
+        },
+        {
+          "speaker": "Tyson",
+          "text": "Yes, I am. I'm from Vancouver."
+        },
+        {
+          "speaker": "Youngmi",
+          "text": "I see. Are you a tourist?"
+        },
+        {
+          "speaker": "Tyson",
+          "text": "No, I'm not. I'm an English teacher. You're a student, right?"
+        },
+        {
+          "speaker": "Youngmi",
+          "text": "That's right. I'm a university student. I'm studying English."
+        },
+        {
+          "speaker": "Tyson",
+          "text": "Is it easy?"
+        },
+        {
+          "speaker": "Youngmi",
+          "text": "No, it isn't. It's very difficult."
+        },
+        {
+          "speaker": "Tyson",
+          "text": "I think Korean is hard to learn too."
+        }
+      ]
+    }
+  ],
+  "activities_and_drills": [
+    {
+      "page_id": "PAGE_062",
+      "printed_page": 62,
+      "day": 6,
+      "page_type": "drill",
+      "headers": [
+        "2 SUBSTITUTION",
+        "The Weather"
+      ],
+      "block_count": 26
+    },
+    {
+      "page_id": "PAGE_063",
+      "printed_page": 63,
+      "day": 6,
+      "page_type": "drill",
+      "headers": [
+        "3 SUBSTITUTION",
+        "Personal Qualities"
+      ],
+      "block_count": 26
+    },
+    {
+      "page_id": "PAGE_064",
+      "printed_page": 65,
+      "day": 6,
+      "page_type": "conversation",
+      "headers": [
+        "4 CONVERSATION",
+        "Functional Questions 9-12",
+        "Functional Question 9: Means"
+      ],
+      "block_count": 11
+    },
+    {
+      "page_id": "PAGE_066",
+      "printed_page": 66,
+      "day": 6,
+      "page_type": "functional_questions",
+      "headers": [
+        "Functional Question 10: Condition"
+      ],
+      "block_count": 8
+    },
+    {
+      "page_id": "PAGE_067",
+      "printed_page": 67,
+      "day": 6,
+      "page_type": "functional_questions",
+      "headers": [
+        "Functional Question 11: Degree"
+      ],
+      "block_count": 8
+    },
+    {
+      "page_id": "PAGE_068",
+      "printed_page": 68,
+      "day": 6,
+      "page_type": "functional_questions",
+      "headers": [
+        "Functional Question 12: Previous Experience"
+      ],
+      "block_count": 8
+    },
+    {
+      "page_id": "PAGE_070",
+      "printed_page": 70,
+      "day": 7,
+      "page_type": "drill",
+      "headers": [
+        "1 REPETITION",
+        "Nationalities"
+      ],
+      "block_count": 4
+    },
+    {
+      "page_id": "PAGE_072",
+      "printed_page": 72,
+      "day": 7,
+      "page_type": "drill",
+      "headers": [
+        "2 RESPONSE DRILL",
+        "Nationalities"
+      ],
+      "block_count": 17
+    },
+    {
+      "page_id": "PAGE_074",
+      "printed_page": 74,
+      "day": 7,
+      "page_type": "drill",
+      "headers": [
+        "3 INDIVIDUAL RESPONSE DRILL",
+        "The Weather"
+      ],
+      "block_count": 15
+    },
+    {
+      "page_id": "PAGE_076",
+      "printed_page": 76,
+      "day": 7,
+      "page_type": "conversation",
+      "headers": [
+        "4 CONVERSATION",
+        "Functional Questions 13-16",
+        "Functional Question 13 : Possession-Existence"
+      ],
+      "block_count": 11
+    },
+    {
+      "page_id": "PAGE_077",
+      "printed_page": 77,
+      "day": 7,
+      "page_type": "conversation",
+      "headers": [
+        "Functional Question 14 : Event-Experience"
+      ],
+      "block_count": 8
+    },
+    {
+      "page_id": "PAGE_078",
+      "printed_page": 78,
+      "day": 7,
+      "page_type": "conversation",
+      "headers": [
+        "Functional Question 15 : Frequency"
+      ],
+      "block_count": 8
+    },
+    {
+      "page_id": "PAGE_079",
+      "printed_page": 79,
+      "day": 7,
+      "page_type": "conversation",
+      "headers": [
+        "Functional Question 16 : Quantity"
+      ],
+      "block_count": 8
+    },
+    {
+      "page_id": "PAGE_080",
+      "printed_page": 81,
+      "day": 8,
+      "page_type": "drill",
+      "headers": [
+        "REPETITION",
+        "Introduction to Chart 1, Series A: Occupations"
+      ],
+      "block_count": 17
+    },
+    {
+      "page_id": "PAGE_082",
+      "printed_page": 82,
+      "day": 8,
+      "page_type": "drill",
+      "headers": [
+        "2 CHART DRILL",
+        "Chart 1: Questions"
+      ],
+      "block_count": 17
+    },
+    {
+      "page_id": "PAGE_083",
+      "printed_page": 83,
+      "day": 8,
+      "page_type": "drill",
+      "headers": [
+        "3 SUBSTITUTION",
+        "Adjectives and Nouns"
+      ],
+      "block_count": 40
+    },
+    {
+      "page_id": "PAGE_084",
+      "printed_page": 84,
+      "day": 8,
+      "page_type": "conversation",
+      "headers": [
+        "4 CONVERSATION",
+        "Functional Questions 17-20",
+        "Functional Question 17: Future Plans"
+      ],
+      "block_count": 11
+    },
+    {
+      "page_id": "PAGE_085",
+      "printed_page": 85,
+      "day": 8,
+      "page_type": "functional_questions",
+      "headers": [
+        "Functional Question 18: Opinion"
+      ],
+      "block_count": 8
+    },
+    {
+      "page_id": "PAGE_086",
+      "printed_page": 86,
+      "day": 8,
+      "page_type": "functional_questions",
+      "headers": [
+        "Functional Question 19: Preference"
+      ],
+      "block_count": 8
+    },
+    {
+      "page_id": "PAGE_087",
+      "printed_page": 87,
+      "day": 8,
+      "page_type": "functional_questions",
+      "headers": [
+        "Functional Question 20: Reason"
+      ],
+      "block_count": 8
+    },
+    {
+      "page_id": "PAGE_089",
+      "printed_page": 89,
+      "day": 9,
+      "page_type": "drill",
+      "headers": [
+        "INDIVIDUAL RESPONSE DRILL",
+        "Chart 1: A Good Teacher"
+      ],
+      "block_count": 18
+    },
+    {
+      "page_id": "PAGE_091",
+      "printed_page": 91,
+      "day": 9,
+      "page_type": "drill",
+      "headers": [
+        "2 Q & A DRILL",
+        "Contrary Adjectives"
+      ],
+      "block_count": 15
+    },
+    {
+      "page_id": "PAGE_095",
+      "printed_page": 94,
+      "day": 9,
+      "page_type": "conversation",
+      "headers": [
+        "3 CONVERSATION",
+        "Functional Questions Review - Free Time"
+      ],
+      "block_count": 12
+    }
+  ]
+}

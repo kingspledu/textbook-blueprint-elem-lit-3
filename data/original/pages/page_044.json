@@ -1,0 +1,273 @@
+{
+  "page_id": "PAGE_044",
+  "scan_index": 44,
+  "printed_page_number": 44,
+  "unit_id": "UNIT_001",
+  "day_number": 3,
+  "page_type": "functional_questions",
+  "page_purpose": "Functional Question 4 practice focusing on time questions using 'When' and 'What time' (items 16-20).",
+  "is_blank": false,
+  "running_header": "DAY · 3",
+  "running_footer": "44 UNIT · 1",
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "section_id": "SEC_001",
+      "component_type": "running_header",
+      "content_type": "header",
+      "speaker": null,
+      "original_text": "DAY · 3",
+      "normalized_text": "DAY · 3",
+      "position_pct": {
+        "x": 11,
+        "y": 5,
+        "w": 10,
+        "h": 2
+      },
+      "style_id": "STYLE_RUNNING_HEADER",
+      "confidence": "medium",
+      "slot_id": "LAYOUT_FUNCTIONAL_Q__RUNNING_HEADER_01",
+      "position_mm": {
+        "x": 20.0,
+        "y": 12.9,
+        "width": 18.2,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_002",
+      "section_id": "SEC_001",
+      "component_type": "section_header",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "Functional Question 4 : Time (Specific-Time)",
+      "normalized_text": "Functional Question 4: Time (Specific-Time)",
+      "position_pct": {
+        "x": 18,
+        "y": 14,
+        "w": 71,
+        "h": 5
+      },
+      "style_id": "STYLE_SECTION_HEADER",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FUNCTIONAL_Q__SECTION_HEADER_01",
+      "position_mm": {
+        "x": 32.8,
+        "y": 36.0,
+        "width": 129.2,
+        "height": 12.9,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_003",
+      "section_id": "SEC_001",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_item",
+      "speaker": null,
+      "original_text": "16. When do you get up?\na) I usually get up at 6:30 a.m.\nb) Normally, I get up around seven o'clock in the morning.",
+      "normalized_text": "16. When do you get up?\na) I usually get up at 6:30 a.m.\nb) Normally, I get up around seven o'clock in the morning.",
+      "position_pct": {
+        "x": 19,
+        "y": 20,
+        "w": 66,
+        "h": 8
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FUNCTIONAL_Q__CONVERSATION_PROMPT_01",
+      "position_mm": {
+        "x": 34.6,
+        "y": 51.4,
+        "width": 120.1,
+        "height": 20.6,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_004",
+      "section_id": "SEC_001",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_item",
+      "speaker": null,
+      "original_text": "17. What time is your class?\na) It starts at 8 p.m.\nb) My class begins at 7 a.m.",
+      "normalized_text": "17. What time is your class?\na) It starts at 8 p.m.\nb) My class begins at 7 a.m.",
+      "position_pct": {
+        "x": 19,
+        "y": 32,
+        "w": 39,
+        "h": 8
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FUNCTIONAL_Q__CONVERSATION_PROMPT_02",
+      "position_mm": {
+        "x": 34.6,
+        "y": 82.2,
+        "width": 71.0,
+        "height": 20.6,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_005",
+      "section_id": "SEC_001",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_item",
+      "speaker": null,
+      "original_text": "18. When are you going to go home?\na) I'm going to go home after class is finished.\nb) I'm not sure. Maybe later this afternoon.",
+      "normalized_text": "18. When are you going to go home?\na) I'm going to go home after class is finished.\nb) I'm not sure. Maybe later this afternoon.",
+      "position_pct": {
+        "x": 19,
+        "y": 44,
+        "w": 56,
+        "h": 8
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FUNCTIONAL_Q__CONVERSATION_PROMPT_03",
+      "position_mm": {
+        "x": 34.6,
+        "y": 113.1,
+        "width": 101.9,
+        "height": 20.6,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_006",
+      "section_id": "SEC_001",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_item",
+      "speaker": null,
+      "original_text": "19. What time do you usually go to bed?\na) I usually go to bed at 11 p.m.\nb) I usually go to bed after midnight.",
+      "normalized_text": "19. What time do you usually go to bed?\na) I usually go to bed at 11 p.m.\nb) I usually go to bed after midnight.",
+      "position_pct": {
+        "x": 20,
+        "y": 56,
+        "w": 46,
+        "h": 8
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FUNCTIONAL_Q__CONVERSATION_PROMPT_04",
+      "position_mm": {
+        "x": 36.4,
+        "y": 143.9,
+        "width": 83.7,
+        "height": 20.6,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_007",
+      "section_id": "SEC_001",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_item",
+      "speaker": null,
+      "original_text": "20. When did you meet your best friend?\na) I met my best friend in high school.\nb) We met when we were in elementary school.",
+      "normalized_text": "20. When did you meet your best friend?\na) I met my best friend in high school.\nb) We met when we were in elementary school.",
+      "position_pct": {
+        "x": 20,
+        "y": 68,
+        "w": 55,
+        "h": 8
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FUNCTIONAL_Q__CONVERSATION_PROMPT_05",
+      "position_mm": {
+        "x": 36.4,
+        "y": 174.8,
+        "width": 100.1,
+        "height": 20.6,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_008",
+      "section_id": "SEC_001",
+      "component_type": "footer_page",
+      "content_type": "footer",
+      "speaker": null,
+      "original_text": "44 UNIT · 1",
+      "normalized_text": "44 UNIT · 1",
+      "position_pct": {
+        "x": 10,
+        "y": 89,
+        "w": 16,
+        "h": 3
+      },
+      "style_id": "STYLE_FOOTER_PAGE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FUNCTIONAL_Q__FOOTER_PAGE_01",
+      "position_mm": {
+        "x": 18.2,
+        "y": 228.7,
+        "width": 29.1,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    }
+  ],
+  "visual_elements": [
+    {
+      "element_id": "VIS_001",
+      "type": "icon",
+      "description": "Teal circular arrow bullet icon preceding the Functional Question 4 heading.",
+      "position_pct": {
+        "x": 18,
+        "y": 17,
+        "w": 3,
+        "h": 2
+      },
+      "has_embedded_text": false,
+      "embedded_text": "",
+      "asset_id": "VIS_P044_01",
+      "position_mm": {
+        "x": 32.8,
+        "y": 43.7,
+        "width": 5.5,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    }
+  ],
+  "handwritten_annotations": [],
+  "layout_notes": "Single-column Functional Question layout with items 16-20 and two sample answers (a, b) per question with underlined key time phrases. Slight counter-clockwise scan skew; fingers visible at bottom edge.",
+  "extraction_method": "gemini_direct_vision",
+  "raw_page_type": "functional_questions",
+  "layout_id": "LAYOUT_FUNCTIONAL_Q",
+  "source_asset": {
+    "asset_id": "ASSET_PAGE_044",
+    "image_path": "assets/original_pages/page_044.png",
+    "scan_width_pt": 603.0,
+    "scan_height_pt": 1000.0,
+    "scan_width_mm": 212.72,
+    "scan_height_mm": 352.78,
+    "rendered_px": [
+      905,
+      1500
+    ],
+    "orientation": "portrait",
+    "canonical_trim_mm": {
+      "width": 182.0,
+      "height": 257.0
+    }
+  },
+  "canonical_reading_order_index": 42,
+  "is_duplicate_scan": false,
+  "duplicate_of_scan_index": null,
+  "is_swapped_scan": false
+}

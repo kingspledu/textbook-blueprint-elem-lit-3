@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TEXTBOOK BLUEPRINT — AI 교재 역설계 및 동일 판본 레퍼런스 시스템</title>
+  <link rel="stylesheet" href="templates/styles/portal.css" />
+  <link rel="stylesheet" href="templates/styles/edition.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-badge">SDA Level 1 · Blueprint</div>
+      <h1>TEXTBOOK BLUEPRINT</h1>
+      <p>You Too Can Speak English (101p)</p>
+    </div>
+    <ul class="nav-list" id="nav-list">
+      <li class="nav-item active" data-tab="overview"><span class="nav-num">01</span>Overview</li>
+      <li class="nav-item" data-tab="original"><span class="nav-num">02</span>Original Textbook</li>
+      <li class="nav-item" data-tab="json"><span class="nav-num">03</span>JSON Reference</li>
+      <li class="nav-item" data-tab="architecture"><span class="nav-num">04</span>Book Architecture</li>
+      <li class="nav-item" data-tab="blueprint"><span class="nav-num">05</span>Page Blueprint</li>
+      <li class="nav-item" data-tab="design"><span class="nav-num">06</span>Design System</li>
+      <li class="nav-item" data-tab="components"><span class="nav-num">07</span>Component Library</li>
+      <li class="nav-item" data-tab="learning"><span class="nav-num">08</span>Learning Structure</li>
+      <li class="nav-item" data-tab="rules"><span class="nav-num">09</span>Content Gen Rules</li>
+      <li class="nav-item" data-tab="ai-docs"><span class="nav-num">10</span>AI Instructions</li>
+      <li class="nav-item" data-tab="preview"><span class="nav-num">11</span>Live Preview</li>
+      <li class="nav-item" data-tab="validation"><span class="nav-num">12</span>Validation</li>
+      <li class="nav-item" data-tab="export"><span class="nav-num">13</span>Export</li>
+    </ul>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <h2 id="page-title">01. Overview</h2>
+      <div class="topbar-meta">
+        <span class="pill pass" id="status-pill">Loading datasets…</span>
+        <span id="meta-summary">JIS B5 (182×257mm) · Gemini Direct Vision</span>
+      </div>
+    </header>
+    <main class="content" id="app-content">
+      <div class="card">데이터베이스를 불러오는 중입니다…</div>
+    </main>
+  </div>
+
+  <!-- Hidden print stage for exact JIS B5 PDF printing -->
+  <div id="print-stage" style="display:none;"></div>
+
+  <script type="module" src="engine/app.js"></script>
+</body>
+</html>

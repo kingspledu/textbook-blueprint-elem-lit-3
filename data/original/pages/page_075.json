@@ -1,0 +1,377 @@
+{
+  "page_id": "PAGE_075",
+  "scan_index": 75,
+  "printed_page_number": 75,
+  "unit_id": "UNIT_002",
+  "day_number": 7,
+  "page_type": "drill",
+  "page_purpose": "Continuation of Day 7 Individual Response Drill (The Weather), listing city/season prompts 1-9",
+  "is_blank": false,
+  "running_header": "DAY · 7",
+  "running_footer": "UNIT · 2 | 75",
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "section_id": "SEC_001",
+      "component_type": "running_header",
+      "content_type": "navigation",
+      "speaker": null,
+      "original_text": "DAY · 7",
+      "normalized_text": "DAY · 7",
+      "position_pct": {
+        "x": 81,
+        "y": 5,
+        "w": 9,
+        "h": 2
+      },
+      "style_id": "STYLE_RUNNING_HEADER",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__RUNNING_HEADER_01",
+      "position_mm": {
+        "x": 147.4,
+        "y": 12.9,
+        "width": 16.4,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_002",
+      "section_id": "SEC_002",
+      "component_type": "instruction",
+      "content_type": "instruction",
+      "speaker": null,
+      "original_text": "Continue",
+      "normalized_text": "Continue",
+      "position_pct": {
+        "x": 16,
+        "y": 12,
+        "w": 10,
+        "h": 2
+      },
+      "style_id": "STYLE_INSTRUCTION",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__INSTRUCTION_01",
+      "position_mm": {
+        "x": 29.1,
+        "y": 30.8,
+        "width": 18.2,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_003",
+      "section_id": "SEC_002",
+      "component_type": "drill_cue",
+      "content_type": "cue",
+      "speaker": null,
+      "original_text": "1. Paris, France (spring)",
+      "normalized_text": "1. Paris, France (spring)",
+      "position_pct": {
+        "x": 12,
+        "y": 15,
+        "w": 27,
+        "h": 2
+      },
+      "style_id": "STYLE_DRILL_CUE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_CUE_01",
+      "position_mm": {
+        "x": 21.8,
+        "y": 38.5,
+        "width": 49.1,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_004",
+      "section_id": "SEC_002",
+      "component_type": "drill_cue",
+      "content_type": "cue",
+      "speaker": null,
+      "original_text": "2. Manila, the Philippines (summer)",
+      "normalized_text": "2. Manila, the Philippines (summer)",
+      "position_pct": {
+        "x": 12,
+        "y": 19,
+        "w": 42,
+        "h": 3
+      },
+      "style_id": "STYLE_DRILL_CUE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_CUE_02",
+      "position_mm": {
+        "x": 21.8,
+        "y": 48.8,
+        "width": 76.4,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_005",
+      "section_id": "SEC_002",
+      "component_type": "drill_cue",
+      "content_type": "cue",
+      "speaker": null,
+      "original_text": "3. Sydney, Australia (spring)",
+      "normalized_text": "3. Sydney, Australia (spring)",
+      "position_pct": {
+        "x": 12,
+        "y": 23,
+        "w": 33,
+        "h": 3
+      },
+      "style_id": "STYLE_DRILL_CUE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_CUE_03",
+      "position_mm": {
+        "x": 21.8,
+        "y": 59.1,
+        "width": 60.1,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_006",
+      "section_id": "SEC_002",
+      "component_type": "drill_cue",
+      "content_type": "cue",
+      "speaker": null,
+      "original_text": "4. Moscow, Russia (summer)",
+      "normalized_text": "4. Moscow, Russia (summer)",
+      "position_pct": {
+        "x": 12,
+        "y": 27,
+        "w": 34,
+        "h": 3
+      },
+      "style_id": "STYLE_DRILL_CUE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_CUE_04",
+      "position_mm": {
+        "x": 21.8,
+        "y": 69.4,
+        "width": 61.9,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_007",
+      "section_id": "SEC_002",
+      "component_type": "drill_cue",
+      "content_type": "cue",
+      "speaker": null,
+      "original_text": "5. Jeju Island, Korea (spring)",
+      "normalized_text": "5. Jeju Island, Korea (spring)",
+      "position_pct": {
+        "x": 12,
+        "y": 32,
+        "w": 35,
+        "h": 3
+      },
+      "style_id": "STYLE_DRILL_CUE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_CUE_05",
+      "position_mm": {
+        "x": 21.8,
+        "y": 82.2,
+        "width": 63.7,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_008",
+      "section_id": "SEC_002",
+      "component_type": "drill_cue",
+      "content_type": "cue",
+      "speaker": null,
+      "original_text": "6. London, England (winter)",
+      "normalized_text": "6. London, England (winter)",
+      "position_pct": {
+        "x": 12,
+        "y": 36,
+        "w": 33,
+        "h": 3
+      },
+      "style_id": "STYLE_DRILL_CUE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_CUE_06",
+      "position_mm": {
+        "x": 21.8,
+        "y": 92.5,
+        "width": 60.1,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_009",
+      "section_id": "SEC_002",
+      "component_type": "drill_cue",
+      "content_type": "cue",
+      "speaker": null,
+      "original_text": "7. Cape Town, South Africa (summer)",
+      "normalized_text": "7. Cape Town, South Africa (summer)",
+      "position_pct": {
+        "x": 11,
+        "y": 40,
+        "w": 44,
+        "h": 3
+      },
+      "style_id": "STYLE_DRILL_CUE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_CUE_07",
+      "position_mm": {
+        "x": 20.0,
+        "y": 102.8,
+        "width": 80.1,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_010",
+      "section_id": "SEC_002",
+      "component_type": "drill_cue",
+      "content_type": "cue",
+      "speaker": null,
+      "original_text": "8. New York City, the United States (fall)",
+      "normalized_text": "8. New York City, the United States (fall)",
+      "position_pct": {
+        "x": 11,
+        "y": 44,
+        "w": 49,
+        "h": 3
+      },
+      "style_id": "STYLE_DRILL_CUE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_CUE_08",
+      "position_mm": {
+        "x": 20.0,
+        "y": 113.1,
+        "width": 89.2,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_011",
+      "section_id": "SEC_002",
+      "component_type": "drill_cue",
+      "content_type": "cue",
+      "speaker": null,
+      "original_text": "9. Vancouver, Canada (winter)",
+      "normalized_text": "9. Vancouver, Canada (winter)",
+      "position_pct": {
+        "x": 11,
+        "y": 48,
+        "w": 37,
+        "h": 3
+      },
+      "style_id": "STYLE_DRILL_CUE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_CUE_09",
+      "position_mm": {
+        "x": 20.0,
+        "y": 123.4,
+        "width": 67.3,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_012",
+      "section_id": "SEC_003",
+      "component_type": "footer",
+      "content_type": "navigation",
+      "speaker": null,
+      "original_text": "UNIT · 2  75",
+      "normalized_text": "UNIT · 2 | 75",
+      "position_pct": {
+        "x": 79,
+        "y": 91,
+        "w": 15,
+        "h": 3
+      },
+      "style_id": "STYLE_FOOTER_PAGE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__FOOTER_01",
+      "position_mm": {
+        "x": 143.8,
+        "y": 233.9,
+        "width": 27.3,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    }
+  ],
+  "visual_elements": [
+    {
+      "element_id": "VIS_001",
+      "type": "icon",
+      "description": "Outlined right-pointing arrow icon before 'Continue'",
+      "position_pct": {
+        "x": 12,
+        "y": 12,
+        "w": 3,
+        "h": 2
+      },
+      "has_embedded_text": false,
+      "embedded_text": "",
+      "asset_id": "VIS_P075_01",
+      "position_mm": {
+        "x": 21.8,
+        "y": 30.8,
+        "width": 5.5,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    }
+  ],
+  "handwritten_annotations": [],
+  "layout_notes": "Clean single-column recto page continuing Day 7 Individual Response Drill with city and season cues 1-9; bottom half of page is blank whitespace.",
+  "extraction_method": "gemini_direct_vision",
+  "raw_page_type": "drill",
+  "layout_id": "LAYOUT_DRILL",
+  "source_asset": {
+    "asset_id": "ASSET_PAGE_075",
+    "image_path": "assets/original_pages/page_075.png",
+    "scan_width_pt": 654.0,
+    "scan_height_pt": 1000.0,
+    "scan_width_mm": 230.72,
+    "scan_height_mm": 352.78,
+    "rendered_px": [
+      981,
+      1500
+    ],
+    "orientation": "portrait",
+    "canonical_trim_mm": {
+      "width": 182.0,
+      "height": 257.0
+    }
+  },
+  "canonical_reading_order_index": 73,
+  "is_duplicate_scan": false,
+  "duplicate_of_scan_index": null,
+  "is_swapped_scan": false
+}

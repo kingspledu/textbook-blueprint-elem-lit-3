@@ -1,0 +1,393 @@
+{
+  "page_id": "PAGE_032",
+  "scan_index": 32,
+  "printed_page_number": 32,
+  "unit_id": "UNIT_001",
+  "day_number": 2,
+  "page_type": "conversation",
+  "page_purpose": "Conversation practice questions 1-6 on personal introductions with customizable underlined phrases",
+  "is_blank": false,
+  "running_header": "DAY · 2",
+  "running_footer": "32 | UNIT · 1",
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "section_id": "SEC_001",
+      "component_type": "running_header",
+      "content_type": "navigation",
+      "speaker": null,
+      "original_text": "DAY · 2",
+      "normalized_text": "DAY · 2",
+      "position_pct": {
+        "x": 11,
+        "y": 5,
+        "w": 10,
+        "h": 2
+      },
+      "style_id": "STYLE_RUNNING_HEADER",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__RUNNING_HEADER_01",
+      "position_mm": {
+        "x": 20.0,
+        "y": 12.9,
+        "width": 18.2,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_002",
+      "section_id": "SEC_002",
+      "component_type": "section_header",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "3 CONVERSATION",
+      "normalized_text": "3 CONVERSATION",
+      "position_pct": {
+        "x": 11,
+        "y": 6,
+        "w": 31,
+        "h": 5
+      },
+      "style_id": "STYLE_SECTION_HEADER",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__SECTION_HEADER_01",
+      "position_mm": {
+        "x": 20.0,
+        "y": 15.4,
+        "width": 56.4,
+        "height": 12.9,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_003",
+      "section_id": "SEC_002",
+      "component_type": "section_subtitle",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "Introductions",
+      "normalized_text": "Introductions",
+      "position_pct": {
+        "x": 17,
+        "y": 10,
+        "w": 13,
+        "h": 2
+      },
+      "style_id": "STYLE_SECTION_SUBTITLE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__SECTION_SUBTITLE_01",
+      "position_mm": {
+        "x": 30.9,
+        "y": 25.7,
+        "width": 23.7,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_004",
+      "section_id": "SEC_002",
+      "component_type": "instruction",
+      "content_type": "instruction",
+      "speaker": null,
+      "original_text": "Practice changing the underlined words/phrases to personalize your answers.",
+      "normalized_text": "Practice changing the underlined words/phrases to personalize your answers.",
+      "position_pct": {
+        "x": 19,
+        "y": 10,
+        "w": 75,
+        "h": 4
+      },
+      "style_id": "STYLE_INSTRUCTION",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__INSTRUCTION_01",
+      "position_mm": {
+        "x": 34.6,
+        "y": 25.7,
+        "width": 136.5,
+        "height": 10.3,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_005",
+      "section_id": "SEC_002",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_pair",
+      "speaker": null,
+      "original_text": "1. How are you today?\na) I'm fine, thanks. And you?\nb) Pretty good, but I'm a little nervous.",
+      "normalized_text": "1. How are you today?\na) I'm fine, thanks. And you?\nb) Pretty good, but I'm a little nervous.",
+      "position_pct": {
+        "x": 17,
+        "y": 14,
+        "w": 45,
+        "h": 7
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_01",
+      "position_mm": {
+        "x": 30.9,
+        "y": 36.0,
+        "width": 81.9,
+        "height": 18.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_006",
+      "section_id": "SEC_002",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_pair",
+      "speaker": null,
+      "original_text": "2. What's your name?\na) My name is Jennifer.\nb) My name is Kim Byung-soo, and my English name is Andy.",
+      "normalized_text": "2. What's your name?\na) My name is Jennifer.\nb) My name is Kim Byung-soo, and my English name is Andy.",
+      "position_pct": {
+        "x": 18,
+        "y": 24,
+        "w": 68,
+        "h": 8
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_02",
+      "position_mm": {
+        "x": 32.8,
+        "y": 61.7,
+        "width": 123.8,
+        "height": 20.6,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_007",
+      "section_id": "SEC_002",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_pair",
+      "speaker": null,
+      "original_text": "3. What does your Korean name mean?\na) My Korean name is On-you. It means \"gentle.\"\nb) My name is Mi-young. Mi means \"beauty\" and Young means \"forever.\"",
+      "normalized_text": "3. What does your Korean name mean?\na) My Korean name is On-you. It means \"gentle.\"\nb) My name is Mi-young. Mi means \"beauty\" and Young means \"forever.\"",
+      "position_pct": {
+        "x": 19,
+        "y": 35,
+        "w": 71,
+        "h": 11
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_03",
+      "position_mm": {
+        "x": 34.6,
+        "y": 89.9,
+        "width": 129.2,
+        "height": 28.3,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_008",
+      "section_id": "SEC_002",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_pair",
+      "speaker": null,
+      "original_text": "4. Where were you born?\na) I was born in Daegu.\nb) I was born on Jeju Island.",
+      "normalized_text": "4. Where were you born?\na) I was born in Daegu.\nb) I was born on Jeju Island.",
+      "position_pct": {
+        "x": 19,
+        "y": 50,
+        "w": 36,
+        "h": 8
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_04",
+      "position_mm": {
+        "x": 34.6,
+        "y": 128.5,
+        "width": 65.5,
+        "height": 20.6,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_009",
+      "section_id": "SEC_002",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_pair",
+      "speaker": null,
+      "original_text": "5. Where do you live?\na) I live in Hoegidong.\nb) I live near Kangnam station.",
+      "normalized_text": "5. Where do you live?\na) I live in Hoegidong.\nb) I live near Kangnam station.",
+      "position_pct": {
+        "x": 19,
+        "y": 61,
+        "w": 38,
+        "h": 8
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_05",
+      "position_mm": {
+        "x": 34.6,
+        "y": 156.8,
+        "width": 69.2,
+        "height": 20.6,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_010",
+      "section_id": "SEC_002",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_pair",
+      "speaker": null,
+      "original_text": "6. Do you like your neighborhood?\na) Yes, it's clean and quiet.\nb) No, I don't. I have noisy neighbors.",
+      "normalized_text": "6. Do you like your neighborhood?\na) Yes, it's clean and quiet.\nb) No, I don't. I have noisy neighbors.",
+      "position_pct": {
+        "x": 19,
+        "y": 71,
+        "w": 46,
+        "h": 8
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_06",
+      "position_mm": {
+        "x": 34.6,
+        "y": 182.5,
+        "width": 83.7,
+        "height": 20.6,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_011",
+      "section_id": "SEC_003",
+      "component_type": "footer",
+      "content_type": "navigation",
+      "speaker": null,
+      "original_text": "32  UNIT · 1",
+      "normalized_text": "32 | UNIT · 1",
+      "position_pct": {
+        "x": 10,
+        "y": 90,
+        "w": 16,
+        "h": 3
+      },
+      "style_id": "STYLE_FOOTER_PAGE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__FOOTER_01",
+      "position_mm": {
+        "x": 18.2,
+        "y": 231.3,
+        "width": 29.1,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    }
+  ],
+  "visual_elements": [
+    {
+      "element_id": "VIS_001",
+      "type": "icon",
+      "description": "Small right-pointing arrow icon before instruction text",
+      "position_pct": {
+        "x": 16,
+        "y": 13,
+        "w": 2,
+        "h": 2
+      },
+      "has_embedded_text": false,
+      "embedded_text": "",
+      "asset_id": "VIS_P032_01",
+      "position_mm": {
+        "x": 29.1,
+        "y": 33.4,
+        "width": 3.6,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "element_id": "VIS_002",
+      "type": "divider",
+      "description": "Curved teal horizontal rule under '3 CONVERSATION'",
+      "position_pct": {
+        "x": 17,
+        "y": 6,
+        "w": 78,
+        "h": 4
+      },
+      "has_embedded_text": false,
+      "embedded_text": "",
+      "asset_id": "VIS_P032_02",
+      "position_mm": {
+        "x": 30.9,
+        "y": 15.4,
+        "width": 142.0,
+        "height": 10.3,
+        "unit": "mm"
+      }
+    },
+    {
+      "element_id": "VIS_003",
+      "type": "scan_artifact",
+      "description": "Person's fingertips holding the bottom edge of the page during scanning",
+      "position_pct": {
+        "x": 28,
+        "y": 93,
+        "w": 51,
+        "h": 7
+      },
+      "has_embedded_text": false,
+      "embedded_text": "",
+      "asset_id": "VIS_P032_03",
+      "position_mm": {
+        "x": 51.0,
+        "y": 239.0,
+        "width": 92.8,
+        "height": 18.0,
+        "unit": "mm"
+      }
+    }
+  ],
+  "handwritten_annotations": [],
+  "layout_notes": "Verso page slightly skewed counterclockwise due to book curvature. Underlined customizable phrases in answers: (instruction) 'underlined'; 1b 'nervous'; 2a 'Jennifer'; 2b 'Kim Byung-soo', 'Andy'; 3a 'On-you', 'gentle'; 3b 'Mi-young', 'Mi', 'beauty', 'Young', 'forever'; 4a 'in Daegu'; 4b 'on Jeju Island'; 5a 'Hoegidong'; 5b 'Kangnam station'; 6a 'clean and quiet'; 6b 'noisy neighbors'.",
+  "extraction_method": "gemini_direct_vision",
+  "raw_page_type": "conversation",
+  "layout_id": "LAYOUT_CONVERSATION",
+  "source_asset": {
+    "asset_id": "ASSET_PAGE_032",
+    "image_path": "assets/original_pages/page_032.png",
+    "scan_width_pt": 606.0,
+    "scan_height_pt": 1000.0,
+    "scan_width_mm": 213.78,
+    "scan_height_mm": 352.78,
+    "rendered_px": [
+      909,
+      1500
+    ],
+    "orientation": "portrait",
+    "canonical_trim_mm": {
+      "width": 182.0,
+      "height": 257.0
+    }
+  },
+  "canonical_reading_order_index": 31,
+  "is_duplicate_scan": false,
+  "duplicate_of_scan_index": null,
+  "is_swapped_scan": false
+}

@@ -1,0 +1,20 @@
+{
+  "unit_id": "UNIT_003",
+  "page_count": 1,
+  "page_ids": [
+    "PAGE_101"
+  ],
+  "printed_page_range": [
+    null,
+    null
+  ],
+  "days": {
+    "UNASSIGNED": [
+      "PAGE_101"
+    ]
+  },
+  "vocabulary_set": [],
+  "essential_expressions": [],
+  "dialogues": [],
+  "activities_and_drills": []
+}

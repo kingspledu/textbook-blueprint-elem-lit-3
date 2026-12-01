@@ -1,0 +1,424 @@
+{
+  "page_id": "PAGE_035",
+  "scan_index": 35,
+  "printed_page_number": 35,
+  "unit_id": "UNIT_001",
+  "day_number": 2,
+  "page_type": "conversation",
+  "page_purpose": "Additional vocabulary reference table for Day 2 conversation questions and Role Play: Introductions activity",
+  "is_blank": false,
+  "running_header": "DAY · 2",
+  "running_footer": "UNIT · 1 | 35",
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "section_id": "SEC_001",
+      "component_type": "running_header",
+      "content_type": "navigation",
+      "speaker": null,
+      "original_text": "DAY · 2",
+      "normalized_text": "DAY · 2",
+      "position_pct": {
+        "x": 80,
+        "y": 5,
+        "w": 10,
+        "h": 2
+      },
+      "style_id": "STYLE_RUNNING_HEADER",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__RUNNING_HEADER_01",
+      "position_mm": {
+        "x": 145.6,
+        "y": 12.9,
+        "width": 18.2,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_002",
+      "section_id": "SEC_002",
+      "component_type": "boxed_heading",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "ADDITIONAL VOCABULARY",
+      "normalized_text": "ADDITIONAL VOCABULARY",
+      "position_pct": {
+        "x": 8,
+        "y": 13,
+        "w": 81,
+        "h": 4
+      },
+      "style_id": "STYLE_BOXED_HEADING",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__BOXED_HEADING_01",
+      "position_mm": {
+        "x": 14.6,
+        "y": 33.4,
+        "width": 147.4,
+        "height": 10.3,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_003",
+      "section_id": "SEC_002",
+      "component_type": "vocab_category_header",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "¹Jobs",
+      "normalized_text": "1. Jobs",
+      "position_pct": {
+        "x": 12,
+        "y": 19,
+        "w": 7,
+        "h": 2
+      },
+      "style_id": "STYLE_BODY_BOLD",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__VOCAB_CATEGORY_HEADER_01",
+      "position_mm": {
+        "x": 21.8,
+        "y": 48.8,
+        "width": 12.7,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_004",
+      "section_id": "SEC_002",
+      "component_type": "vocab_list",
+      "content_type": "vocabulary_items",
+      "speaker": null,
+      "original_text": "a hospital\na bakery\na bookstore\na school\nan institute\nan office",
+      "normalized_text": "a hospital\na bakery\na bookstore\na school\nan institute\nan office",
+      "position_pct": {
+        "x": 12,
+        "y": 22,
+        "w": 13,
+        "h": 13
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__VOCAB_LIST_01",
+      "position_mm": {
+        "x": 21.8,
+        "y": 56.5,
+        "width": 23.7,
+        "height": 33.4,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_005",
+      "section_id": "SEC_002",
+      "component_type": "vocab_category_header",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "²Food",
+      "normalized_text": "2. Food",
+      "position_pct": {
+        "x": 38,
+        "y": 19,
+        "w": 8,
+        "h": 2
+      },
+      "style_id": "STYLE_BODY_BOLD",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__VOCAB_CATEGORY_HEADER_02",
+      "position_mm": {
+        "x": 69.2,
+        "y": 48.8,
+        "width": 14.6,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_006",
+      "section_id": "SEC_002",
+      "component_type": "vocab_list",
+      "content_type": "vocabulary_items",
+      "speaker": null,
+      "original_text": "rice\nsteak\nlasagna\nstir fry\nspaghetti\nfree food",
+      "normalized_text": "rice\nsteak\nlasagna\nstir fry\nspaghetti\nfree food",
+      "position_pct": {
+        "x": 38,
+        "y": 22,
+        "w": 10,
+        "h": 13
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__VOCAB_LIST_02",
+      "position_mm": {
+        "x": 69.2,
+        "y": 56.5,
+        "width": 18.2,
+        "height": 33.4,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_007",
+      "section_id": "SEC_002",
+      "component_type": "vocab_category_header",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "³Restaurants",
+      "normalized_text": "3. Restaurants",
+      "position_pct": {
+        "x": 63,
+        "y": 19,
+        "w": 17,
+        "h": 2
+      },
+      "style_id": "STYLE_BODY_BOLD",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__VOCAB_CATEGORY_HEADER_03",
+      "position_mm": {
+        "x": 114.7,
+        "y": 48.8,
+        "width": 30.9,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_008",
+      "section_id": "SEC_002",
+      "component_type": "vocab_list",
+      "content_type": "vocabulary_items",
+      "speaker": null,
+      "original_text": "Pizza Hut\nMcDonald's\nVIPS\nT.G.I. Friday's\nKimbap Nara\nSorrento's",
+      "normalized_text": "Pizza Hut\nMcDonald's\nVIPS\nT.G.I. Friday's\nKimbap Nara\nSorrento's",
+      "position_pct": {
+        "x": 63,
+        "y": 22,
+        "w": 17,
+        "h": 13
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__VOCAB_LIST_03",
+      "position_mm": {
+        "x": 114.7,
+        "y": 56.5,
+        "width": 30.9,
+        "height": 33.4,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_009",
+      "section_id": "SEC_003",
+      "component_type": "section_header",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "Role Play: Introductions",
+      "normalized_text": "Role Play: Introductions",
+      "position_pct": {
+        "x": 8,
+        "y": 46,
+        "w": 36,
+        "h": 3
+      },
+      "style_id": "STYLE_SECTION_HEADER",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__SECTION_HEADER_01",
+      "position_mm": {
+        "x": 14.6,
+        "y": 118.2,
+        "width": 65.5,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_010",
+      "section_id": "SEC_003",
+      "component_type": "conversation_prompt",
+      "content_type": "instruction",
+      "speaker": null,
+      "original_text": "You're interviewing someone for a job. Ask the applicant three or four questions about him/herself.",
+      "normalized_text": "You're interviewing someone for a job. Ask the applicant three or four questions about him/herself.",
+      "position_pct": {
+        "x": 8,
+        "y": 50,
+        "w": 73,
+        "h": 4
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_01",
+      "position_mm": {
+        "x": 14.6,
+        "y": 128.5,
+        "width": 132.9,
+        "height": 10.3,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_011",
+      "section_id": "SEC_003",
+      "component_type": "instruction",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "Examples:",
+      "normalized_text": "Examples:",
+      "position_pct": {
+        "x": 8,
+        "y": 57,
+        "w": 11,
+        "h": 2
+      },
+      "style_id": "STYLE_INSTRUCTION",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__INSTRUCTION_01",
+      "position_mm": {
+        "x": 14.6,
+        "y": 146.5,
+        "width": 20.0,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_012",
+      "section_id": "SEC_003",
+      "component_type": "example_questions",
+      "content_type": "questions",
+      "speaker": null,
+      "original_text": "1. What's your name?\n2. Where do you live?\n3. Which university did you go to?\n4. What was your major?",
+      "normalized_text": "1. What's your name?\n2. Where do you live?\n3. Which university did you go to?\n4. What was your major?",
+      "position_pct": {
+        "x": 8,
+        "y": 59,
+        "w": 36,
+        "h": 9
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__EXAMPLE_QUESTIONS_01",
+      "position_mm": {
+        "x": 14.6,
+        "y": 151.6,
+        "width": 65.5,
+        "height": 23.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_013",
+      "section_id": "SEC_004",
+      "component_type": "footer",
+      "content_type": "navigation",
+      "speaker": null,
+      "original_text": "UNIT · 1  35",
+      "normalized_text": "UNIT · 1 | 35",
+      "position_pct": {
+        "x": 78,
+        "y": 91,
+        "w": 15,
+        "h": 3
+      },
+      "style_id": "STYLE_FOOTER_PAGE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__FOOTER_01",
+      "position_mm": {
+        "x": 142.0,
+        "y": 233.9,
+        "width": 27.3,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    }
+  ],
+  "visual_elements": [
+    {
+      "element_id": "VIS_001",
+      "type": "icon",
+      "description": "White circle-arrow icon inside the teal 'ADDITIONAL VOCABULARY' header banner",
+      "position_pct": {
+        "x": 28,
+        "y": 14,
+        "w": 3,
+        "h": 2
+      },
+      "has_embedded_text": false,
+      "embedded_text": "",
+      "asset_id": "VIS_P035_01",
+      "position_mm": {
+        "x": 51.0,
+        "y": 36.0,
+        "width": 5.5,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "element_id": "VIS_002",
+      "type": "divider",
+      "description": "Two vertical dotted separator lines dividing the three columns inside the Additional Vocabulary box, plus a dashed horizontal rule under 'Role Play: Introductions'",
+      "position_pct": {
+        "x": 8,
+        "y": 18,
+        "w": 81,
+        "h": 31
+      },
+      "has_embedded_text": false,
+      "embedded_text": "",
+      "asset_id": "VIS_P035_02",
+      "position_mm": {
+        "x": 14.6,
+        "y": 46.3,
+        "width": 147.4,
+        "height": 79.7,
+        "unit": "mm"
+      }
+    }
+  ],
+  "handwritten_annotations": [],
+  "layout_notes": "Recto page closing Day 2. Top rounded box with teal banner 'ADDITIONAL VOCABULARY' and 3 columns (1 Jobs, 2 Food, 3 Restaurants; column headings underlined, 'Kimbap Nara' italicized). Lower half contains 'Role Play: Introductions' with dashed underline and 4 numbered example interview questions.",
+  "extraction_method": "gemini_direct_vision",
+  "raw_page_type": "vocabulary_and_role_play",
+  "layout_id": "LAYOUT_CONVERSATION",
+  "source_asset": {
+    "asset_id": "ASSET_PAGE_035",
+    "image_path": "assets/original_pages/page_035.png",
+    "scan_width_pt": 677.0,
+    "scan_height_pt": 1000.0,
+    "scan_width_mm": 238.83,
+    "scan_height_mm": 352.78,
+    "rendered_px": [
+      1016,
+      1500
+    ],
+    "orientation": "portrait",
+    "canonical_trim_mm": {
+      "width": 182.0,
+      "height": 257.0
+    }
+  },
+  "canonical_reading_order_index": 34,
+  "is_duplicate_scan": false,
+  "duplicate_of_scan_index": null,
+  "is_swapped_scan": false
+}

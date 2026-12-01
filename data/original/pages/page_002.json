@@ -1,0 +1,91 @@
+{
+  "page_id": "PAGE_002",
+  "scan_index": 2,
+  "printed_page_number": null,
+  "unit_id": "FRONT_MATTER",
+  "day_number": null,
+  "page_type": "front_matter",
+  "page_purpose": "Inside front cover showing title repeat and teal decorative block.",
+  "is_blank": false,
+  "running_header": null,
+  "running_footer": null,
+  "reading_order": [
+    "BLOCK_001"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "section_id": "SEC_001",
+      "component_type": "cover_title",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "You Too Can\nSpeak English",
+      "normalized_text": "You Too Can Speak English",
+      "position_pct": {
+        "x": 11,
+        "y": 21,
+        "w": 60,
+        "h": 9
+      },
+      "style_id": "STYLE_COVER_TITLE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__COVER_TITLE_01",
+      "position_mm": {
+        "x": 20.0,
+        "y": 54.0,
+        "width": 109.2,
+        "height": 23.1,
+        "unit": "mm"
+      }
+    }
+  ],
+  "visual_elements": [
+    {
+      "element_id": "VIS_001",
+      "type": "graphic",
+      "description": "Large solid light-teal rectangular background block spanning the middle of the inside cover.",
+      "position_pct": {
+        "x": 0,
+        "y": 31,
+        "w": 100,
+        "h": 54
+      },
+      "has_embedded_text": false,
+      "embedded_text": "",
+      "asset_id": "VIS_P002_01",
+      "position_mm": {
+        "x": 0.0,
+        "y": 79.7,
+        "width": 182.0,
+        "height": 138.8,
+        "unit": "mm"
+      }
+    }
+  ],
+  "handwritten_annotations": [],
+  "layout_notes": "Inside front cover (verso of cover). Mirrored bleed-through of page 1's cover text and handwritten notes is faintly visible through the paper. Two fingers holding the page down appear at the bottom edge.",
+  "extraction_method": "gemini_direct_vision",
+  "raw_page_type": "front_matter",
+  "layout_id": "LAYOUT_FRONT_MATTER",
+  "source_asset": {
+    "asset_id": "ASSET_PAGE_002",
+    "image_path": "assets/original_pages/page_002.png",
+    "scan_width_pt": 638.0,
+    "scan_height_pt": 1000.0,
+    "scan_width_mm": 225.07,
+    "scan_height_mm": 352.78,
+    "rendered_px": [
+      957,
+      1500
+    ],
+    "orientation": "portrait",
+    "canonical_trim_mm": {
+      "width": 182.0,
+      "height": 257.0
+    }
+  },
+  "canonical_reading_order_index": 2,
+  "is_duplicate_scan": false,
+  "duplicate_of_scan_index": null,
+  "is_swapped_scan": false
+}

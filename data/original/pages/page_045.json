@@ -1,0 +1,845 @@
+{
+  "page_id": "PAGE_045",
+  "scan_index": 45,
+  "printed_page_number": 45,
+  "unit_id": "UNIT_001",
+  "day_number": 4,
+  "page_type": "day_opener",
+  "page_purpose": "Day 4 opener introducing The Word of Life scripture verse, Today's Essential Expressions, and Today's Key Words.",
+  "is_blank": false,
+  "running_header": null,
+  "running_footer": "UNIT · 1 45",
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "section_id": "SEC_001",
+      "component_type": "day_badge",
+      "content_type": "header",
+      "speaker": null,
+      "original_text": "UNIT · 1\nDay 4",
+      "normalized_text": "UNIT · 1\nDay 4",
+      "position_pct": {
+        "x": 8,
+        "y": 1,
+        "w": 28,
+        "h": 17
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__DAY_BADGE_01",
+      "position_mm": {
+        "x": 14.6,
+        "y": 2.6,
+        "width": 51.0,
+        "height": 43.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_002",
+      "section_id": "SEC_002",
+      "component_type": "section_header",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "The Word of Life:",
+      "normalized_text": "The Word of Life:",
+      "position_pct": {
+        "x": 38,
+        "y": 8,
+        "w": 24,
+        "h": 2
+      },
+      "style_id": "STYLE_SECTION_HEADER",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__SECTION_HEADER_01",
+      "position_mm": {
+        "x": 69.2,
+        "y": 20.6,
+        "width": 43.7,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_003",
+      "section_id": "SEC_002",
+      "component_type": "word_of_life",
+      "content_type": "quote",
+      "speaker": null,
+      "original_text": "\"You have made the heavens and earth by\nyour great power. Nothing is too hard for\nyou!\" Jeremiah 32:17",
+      "normalized_text": "\"You have made the heavens and earth by your great power. Nothing is too hard for you!\" Jeremiah 32:17",
+      "position_pct": {
+        "x": 39,
+        "y": 11,
+        "w": 48,
+        "h": 7
+      },
+      "style_id": "STYLE_WORD_OF_LIFE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__WORD_OF_LIFE_01",
+      "position_mm": {
+        "x": 71.0,
+        "y": 28.3,
+        "width": 87.4,
+        "height": 18.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_004",
+      "section_id": "SEC_003",
+      "component_type": "section_header",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "Today's Essential Expressions",
+      "normalized_text": "Today's Essential Expressions",
+      "position_pct": {
+        "x": 9,
+        "y": 22,
+        "w": 43,
+        "h": 3
+      },
+      "style_id": "STYLE_SECTION_HEADER",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__SECTION_HEADER_02",
+      "position_mm": {
+        "x": 16.4,
+        "y": 56.5,
+        "width": 78.3,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_005",
+      "section_id": "SEC_003",
+      "component_type": "expression_item",
+      "content_type": "dialogue_line",
+      "speaker": "A",
+      "original_text": "A : Is the laptop heavy?",
+      "normalized_text": "A: Is the laptop heavy?",
+      "position_pct": {
+        "x": 11,
+        "y": 25,
+        "w": 28,
+        "h": 2
+      },
+      "style_id": "STYLE_EXPRESSION_ITEM",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__EXPRESSION_ITEM_01",
+      "position_mm": {
+        "x": 20.0,
+        "y": 64.2,
+        "width": 51.0,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_006",
+      "section_id": "SEC_003",
+      "component_type": "expression_item",
+      "content_type": "dialogue_line",
+      "speaker": "B",
+      "original_text": "B : No, it isn't. It's light.",
+      "normalized_text": "B: No, it isn't. It's light.",
+      "position_pct": {
+        "x": 11,
+        "y": 28,
+        "w": 27,
+        "h": 2
+      },
+      "style_id": "STYLE_EXPRESSION_ITEM",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__EXPRESSION_ITEM_02",
+      "position_mm": {
+        "x": 20.0,
+        "y": 72.0,
+        "width": 49.1,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_007",
+      "section_id": "SEC_003",
+      "component_type": "expression_item",
+      "content_type": "dialogue_line",
+      "speaker": "A",
+      "original_text": "A : Are the classes boring?",
+      "normalized_text": "A: Are the classes boring?",
+      "position_pct": {
+        "x": 11,
+        "y": 31,
+        "w": 31,
+        "h": 2
+      },
+      "style_id": "STYLE_EXPRESSION_ITEM",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__EXPRESSION_ITEM_03",
+      "position_mm": {
+        "x": 20.0,
+        "y": 79.7,
+        "width": 56.4,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_008",
+      "section_id": "SEC_003",
+      "component_type": "expression_item",
+      "content_type": "dialogue_line",
+      "speaker": "B",
+      "original_text": "B : No, they aren't. They're interesting.",
+      "normalized_text": "B: No, they aren't. They're interesting.",
+      "position_pct": {
+        "x": 11,
+        "y": 33,
+        "w": 45,
+        "h": 2
+      },
+      "style_id": "STYLE_EXPRESSION_ITEM",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__EXPRESSION_ITEM_04",
+      "position_mm": {
+        "x": 20.0,
+        "y": 84.8,
+        "width": 81.9,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_009",
+      "section_id": "SEC_004",
+      "component_type": "section_header",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "Today's Key Words",
+      "normalized_text": "Today's Key Words",
+      "position_pct": {
+        "x": 9,
+        "y": 40,
+        "w": 28,
+        "h": 3
+      },
+      "style_id": "STYLE_SECTION_HEADER",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__SECTION_HEADER_03",
+      "position_mm": {
+        "x": 16.4,
+        "y": 102.8,
+        "width": 51.0,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_010",
+      "section_id": "SEC_004",
+      "component_type": "vocab_word",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "• boring",
+      "normalized_text": "boring",
+      "position_pct": {
+        "x": 11,
+        "y": 44,
+        "w": 10,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_WORD",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_01",
+      "position_mm": {
+        "x": 20.0,
+        "y": 113.1,
+        "width": 18.2,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_011",
+      "section_id": "SEC_004",
+      "component_type": "vocab_example",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "Are the classes boring?",
+      "normalized_text": "Are the classes boring?",
+      "position_pct": {
+        "x": 38,
+        "y": 44,
+        "w": 26,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_EXAMPLE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_01",
+      "position_mm": {
+        "x": 69.2,
+        "y": 113.1,
+        "width": 47.3,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_012",
+      "section_id": "SEC_004",
+      "component_type": "vocab_word",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "• difficult",
+      "normalized_text": "difficult",
+      "position_pct": {
+        "x": 11,
+        "y": 48,
+        "w": 11,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_WORD",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_02",
+      "position_mm": {
+        "x": 20.0,
+        "y": 123.4,
+        "width": 20.0,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_013",
+      "section_id": "SEC_004",
+      "component_type": "vocab_example",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "The exercises aren't difficult.",
+      "normalized_text": "The exercises aren't difficult.",
+      "position_pct": {
+        "x": 38,
+        "y": 48,
+        "w": 32,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_EXAMPLE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_02",
+      "position_mm": {
+        "x": 69.2,
+        "y": 123.4,
+        "width": 58.2,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_014",
+      "section_id": "SEC_004",
+      "component_type": "vocab_word",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "• employed",
+      "normalized_text": "employed",
+      "position_pct": {
+        "x": 11,
+        "y": 51,
+        "w": 13,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_WORD",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_03",
+      "position_mm": {
+        "x": 20.0,
+        "y": 131.1,
+        "width": 23.7,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_015",
+      "section_id": "SEC_004",
+      "component_type": "vocab_example",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "He isn't employed.",
+      "normalized_text": "He isn't employed.",
+      "position_pct": {
+        "x": 38,
+        "y": 51,
+        "w": 22,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_EXAMPLE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_03",
+      "position_mm": {
+        "x": 69.2,
+        "y": 131.1,
+        "width": 40.0,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_016",
+      "section_id": "SEC_004",
+      "component_type": "vocab_word",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "• engaged",
+      "normalized_text": "engaged",
+      "position_pct": {
+        "x": 11,
+        "y": 55,
+        "w": 12,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_WORD",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_04",
+      "position_mm": {
+        "x": 20.0,
+        "y": 141.4,
+        "width": 21.8,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_017",
+      "section_id": "SEC_004",
+      "component_type": "vocab_example",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "Are they engaged?",
+      "normalized_text": "Are they engaged?",
+      "position_pct": {
+        "x": 38,
+        "y": 55,
+        "w": 22,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_EXAMPLE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_04",
+      "position_mm": {
+        "x": 69.2,
+        "y": 141.4,
+        "width": 40.0,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_018",
+      "section_id": "SEC_004",
+      "component_type": "vocab_word",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "• interesting",
+      "normalized_text": "interesting",
+      "position_pct": {
+        "x": 11,
+        "y": 59,
+        "w": 14,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_WORD",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_05",
+      "position_mm": {
+        "x": 20.0,
+        "y": 151.6,
+        "width": 25.5,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_019",
+      "section_id": "SEC_004",
+      "component_type": "vocab_example",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "The lessons are interesting.",
+      "normalized_text": "The lessons are interesting.",
+      "position_pct": {
+        "x": 38,
+        "y": 59,
+        "w": 31,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_EXAMPLE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_05",
+      "position_mm": {
+        "x": 69.2,
+        "y": 151.6,
+        "width": 56.4,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_020",
+      "section_id": "SEC_004",
+      "component_type": "vocab_word",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "• married",
+      "normalized_text": "married",
+      "position_pct": {
+        "x": 11,
+        "y": 62,
+        "w": 11,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_WORD",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_06",
+      "position_mm": {
+        "x": 20.0,
+        "y": 159.3,
+        "width": 20.0,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_021",
+      "section_id": "SEC_004",
+      "component_type": "vocab_example",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "Are they married?",
+      "normalized_text": "Are they married?",
+      "position_pct": {
+        "x": 38,
+        "y": 62,
+        "w": 20,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_EXAMPLE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_06",
+      "position_mm": {
+        "x": 69.2,
+        "y": 159.3,
+        "width": 36.4,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_022",
+      "section_id": "SEC_004",
+      "component_type": "vocab_word",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "• necessary",
+      "normalized_text": "necessary",
+      "position_pct": {
+        "x": 11,
+        "y": 66,
+        "w": 14,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_WORD",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_07",
+      "position_mm": {
+        "x": 20.0,
+        "y": 169.6,
+        "width": 25.5,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_023",
+      "section_id": "SEC_004",
+      "component_type": "vocab_example",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "The class is necessary.",
+      "normalized_text": "The class is necessary.",
+      "position_pct": {
+        "x": 38,
+        "y": 66,
+        "w": 26,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_EXAMPLE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_07",
+      "position_mm": {
+        "x": 69.2,
+        "y": 169.6,
+        "width": 47.3,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_024",
+      "section_id": "SEC_004",
+      "component_type": "vocab_word",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "• online",
+      "normalized_text": "online",
+      "position_pct": {
+        "x": 11,
+        "y": 70,
+        "w": 9,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_WORD",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_08",
+      "position_mm": {
+        "x": 20.0,
+        "y": 179.9,
+        "width": 16.4,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_025",
+      "section_id": "SEC_004",
+      "component_type": "vocab_example",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "Do you like shopping online?",
+      "normalized_text": "Do you like shopping online?",
+      "position_pct": {
+        "x": 38,
+        "y": 70,
+        "w": 32,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_EXAMPLE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_08",
+      "position_mm": {
+        "x": 69.2,
+        "y": 179.9,
+        "width": 58.2,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_026",
+      "section_id": "SEC_004",
+      "component_type": "vocab_word",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "• unemployed",
+      "normalized_text": "unemployed",
+      "position_pct": {
+        "x": 11,
+        "y": 74,
+        "w": 15,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_WORD",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_09",
+      "position_mm": {
+        "x": 20.0,
+        "y": 190.2,
+        "width": 27.3,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_027",
+      "section_id": "SEC_004",
+      "component_type": "vocab_example",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "I'm unemployed.",
+      "normalized_text": "I'm unemployed.",
+      "position_pct": {
+        "x": 38,
+        "y": 74,
+        "w": 20,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_EXAMPLE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_09",
+      "position_mm": {
+        "x": 69.2,
+        "y": 190.2,
+        "width": 36.4,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_028",
+      "section_id": "SEC_004",
+      "component_type": "vocab_word",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "• useful",
+      "normalized_text": "useful",
+      "position_pct": {
+        "x": 11,
+        "y": 77,
+        "w": 9,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_WORD",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_10",
+      "position_mm": {
+        "x": 20.0,
+        "y": 197.9,
+        "width": 16.4,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_029",
+      "section_id": "SEC_004",
+      "component_type": "vocab_example",
+      "content_type": "vocabulary",
+      "speaker": null,
+      "original_text": "The books are useful.",
+      "normalized_text": "The books are useful.",
+      "position_pct": {
+        "x": 38,
+        "y": 77,
+        "w": 25,
+        "h": 2
+      },
+      "style_id": "STYLE_VOCAB_EXAMPLE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_10",
+      "position_mm": {
+        "x": 69.2,
+        "y": 197.9,
+        "width": 45.5,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_030",
+      "section_id": "SEC_004",
+      "component_type": "footer_page",
+      "content_type": "footer",
+      "speaker": null,
+      "original_text": "UNIT · 1 45",
+      "normalized_text": "UNIT · 1 45",
+      "position_pct": {
+        "x": 78,
+        "y": 91,
+        "w": 15,
+        "h": 3
+      },
+      "style_id": "STYLE_FOOTER_PAGE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DAY_OPENER__FOOTER_PAGE_01",
+      "position_mm": {
+        "x": 142.0,
+        "y": 233.9,
+        "width": 27.3,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    }
+  ],
+  "visual_elements": [
+    {
+      "element_id": "VIS_001",
+      "type": "badge",
+      "description": "Teal textured rectangular header badge in top-left corner displaying 'UNIT · 1' above a horizontal line and 'Day 4' in white.",
+      "position_pct": {
+        "x": 8,
+        "y": 1,
+        "w": 28,
+        "h": 17
+      },
+      "has_embedded_text": true,
+      "embedded_text": "UNIT · 1\nDay 4",
+      "asset_id": "VIS_P045_01",
+      "position_mm": {
+        "x": 14.6,
+        "y": 2.6,
+        "width": 51.0,
+        "height": 43.7,
+        "unit": "mm"
+      }
+    }
+  ],
+  "handwritten_annotations": [],
+  "layout_notes": "Day 4 opener page with top-left teal UNIT·1 / Day 4 badge, top-right Word of Life quote, Today's Essential Expressions A/B exchanges, and two-column Today's Key Words vocabulary table.",
+  "extraction_method": "gemini_direct_vision",
+  "raw_page_type": "day_opener",
+  "layout_id": "LAYOUT_DAY_OPENER",
+  "source_asset": {
+    "asset_id": "ASSET_PAGE_045",
+    "image_path": "assets/original_pages/page_045.png",
+    "scan_width_pt": 681.0,
+    "scan_height_pt": 1000.0,
+    "scan_width_mm": 240.24,
+    "scan_height_mm": 352.78,
+    "rendered_px": [
+      1022,
+      1500
+    ],
+    "orientation": "portrait",
+    "canonical_trim_mm": {
+      "width": 182.0,
+      "height": 257.0
+    }
+  },
+  "canonical_reading_order_index": 43,
+  "is_duplicate_scan": false,
+  "duplicate_of_scan_index": null,
+  "is_swapped_scan": false
+}

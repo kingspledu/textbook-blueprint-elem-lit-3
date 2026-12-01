@@ -1,0 +1,9 @@
+{
+  "words_per_day": 10,
+  "instructional_days_per_unit": 4,
+  "words_per_unit": 40,
+  "ordering": "Strict alphabetical A-Z within each Day",
+  "example_sentence_rule": "Each word MUST have exactly 1 short natural sentence (4-10 words) using the day's target grammar pattern.",
+  "review_sync_rule": "Day 5/10 'This Week's Key Words' MUST list the exact 40 words grouped by Day 1..4 in identical alphabetical order.",
+  "pos_balance": "Mix of high-frequency concrete nouns, everyday adjectives, and basic action verbs appropriate to CEFR A1."
+}

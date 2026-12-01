@@ -1,0 +1,171 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OriginalTextbookMaster",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "book_id",
+    "book_title",
+    "source",
+    "canonical_reading_order_scan_indices",
+    "pages"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "book_id": {
+      "type": "string"
+    },
+    "book_title": {
+      "type": "string"
+    },
+    "pages": {
+      "type": "array",
+      "minItems": 101,
+      "maxItems": 101,
+      "items": {
+        "$schema": "http://json-schema.org/draft-07/schema#",
+        "title": "TextbookBlueprintPage",
+        "type": "object",
+        "required": [
+          "page_id",
+          "scan_index",
+          "unit_id",
+          "page_type",
+          "layout_id",
+          "is_blank",
+          "reading_order",
+          "text_blocks",
+          "source_asset",
+          "extraction_method"
+        ],
+        "properties": {
+          "page_id": {
+            "type": "string",
+            "pattern": "^PAGE_[0-9]{3}$"
+          },
+          "scan_index": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 101
+          },
+          "printed_page_number": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "canonical_reading_order_index": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "unit_id": {
+            "type": "string",
+            "enum": [
+              "FRONT_MATTER",
+              "CONTENTS",
+              "UNIT_001",
+              "UNIT_002",
+              "UNIT_003",
+              "BLANK"
+            ]
+          },
+          "day_number": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "page_type": {
+            "type": "string"
+          },
+          "layout_id": {
+            "type": "string"
+          },
+          "is_blank": {
+            "type": "boolean"
+          },
+          "reading_order": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "text_blocks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "block_id",
+                "component_type",
+                "content_type",
+                "original_text",
+                "normalized_text",
+                "style_id",
+                "position_mm",
+                "slot_id"
+              ],
+              "properties": {
+                "block_id": {
+                  "type": "string"
+                },
+                "slot_id": {
+                  "type": "string"
+                },
+                "component_type": {
+                  "type": "string"
+                },
+                "content_type": {
+                  "type": "string"
+                },
+                "original_text": {
+                  "type": "string"
+                },
+                "normalized_text": {
+                  "type": "string"
+                },
+                "style_id": {
+                  "type": "string"
+                },
+                "position_mm": {
+                  "type": "object",
+                  "required": [
+                    "x",
+                    "y",
+                    "width",
+                    "height",
+                    "unit"
+                  ],
+                  "properties": {
+                    "x": {
+                      "type": "number"
+                    },
+                    "y": {
+                      "type": "number"
+                    },
+                    "width": {
+                      "type": "number"
+                    },
+                    "height": {
+                      "type": "number"
+                    },
+                    "unit": {
+                      "type": "string",
+                      "const": "mm"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "extraction_method": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

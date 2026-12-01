@@ -1,0 +1,531 @@
+{
+  "schema_version": "1.0.0",
+  "canonical_page_mm": {
+    "width": 182.0,
+    "height": 257.0
+  },
+  "templates": [
+    {
+      "layout_id": "LAYOUT_COVER",
+      "page_type": "cover",
+      "count_in_source": 1,
+      "zones": [
+        {
+          "zone": "title_block",
+          "y_mm": [
+            52,
+            82
+          ],
+          "slots": [
+            "book_title_line1",
+            "book_title_line2"
+          ]
+        },
+        {
+          "zone": "teal_ribbon",
+          "y_mm": [
+            84,
+            98
+          ],
+          "slots": [
+            "edition_badge"
+          ]
+        },
+        {
+          "zone": "level_subtitle",
+          "y_mm": [
+            104,
+            120
+          ],
+          "slots": [
+            "level_indicator",
+            "tagline"
+          ]
+        },
+        {
+          "zone": "publisher_footer",
+          "y_mm": [
+            224,
+            244
+          ],
+          "slots": [
+            "publisher_logo"
+          ]
+        }
+      ]
+    },
+    {
+      "layout_id": "LAYOUT_UNIT_DIVIDER",
+      "page_type": "unit_divider",
+      "count_in_source": 3,
+      "zones": [
+        {
+          "zone": "center_band",
+          "y_mm": [
+            82,
+            110
+          ],
+          "slots": [
+            "series_title",
+            "unit_label",
+            "unit_number_accent"
+          ]
+        }
+      ],
+      "rules": [
+        "Always followed by a blank verso page (LAYOUT_BLANK) before Day 1/6/11 begins on a recto or next spread."
+      ]
+    },
+    {
+      "layout_id": "LAYOUT_DAY_OPENER",
+      "page_type": "day_opener",
+      "count_in_source": 8,
+      "zones": [
+        {
+          "zone": "top_badge_and_quote",
+          "y_mm": [
+            12,
+            48
+          ],
+          "slots": [
+            "unit_day_teal_badge",
+            "word_of_life_header",
+            "word_of_life_quote"
+          ]
+        },
+        {
+          "zone": "essential_expressions",
+          "y_mm": [
+            56,
+            92
+          ],
+          "slots": [
+            "expressions_heading",
+            "expression_item (2-5 bullets)"
+          ]
+        },
+        {
+          "zone": "key_words_table",
+          "y_mm": [
+            98,
+            224
+          ],
+          "slots": [
+            "keywords_heading",
+            "vocab_word (exactly 10 alphabetical) + vocab_example (10 sentences)"
+          ]
+        },
+        {
+          "zone": "page_footer",
+          "y_mm": [
+            236,
+            248
+          ],
+          "slots": [
+            "page_number_circle",
+            "unit_label"
+          ]
+        }
+      ],
+      "fixed_counts": {
+        "key_words": 10,
+        "essential_expressions_min": 2,
+        "essential_expressions_max": 5
+      }
+    },
+    {
+      "layout_id": "LAYOUT_DIALOGUE",
+      "page_type": "dialogue",
+      "count_in_source": 2,
+      "zones": [
+        {
+          "zone": "running_header",
+          "y_mm": [
+            10,
+            18
+          ],
+          "slots": [
+            "day_running_header"
+          ]
+        },
+        {
+          "zone": "section_header",
+          "y_mm": [
+            18,
+            36
+          ],
+          "slots": [
+            "vertical_teal_bar",
+            "section_title_DIALOGUE",
+            "italic_subtitle",
+            "setting_line"
+          ]
+        },
+        {
+          "zone": "illustration_box",
+          "y_mm": [
+            38,
+            102
+          ],
+          "slots": [
+            "dialogue_scene_illustration (grayscale)"
+          ]
+        },
+        {
+          "zone": "dialogue_card",
+          "y_mm": [
+            106,
+            228
+          ],
+          "slots": [
+            "teal_arrow_icon",
+            "dialogue_turns (10-14 speaker:utterance pairs)"
+          ]
+        },
+        {
+          "zone": "page_footer",
+          "y_mm": [
+            236,
+            248
+          ],
+          "slots": [
+            "unit_label",
+            "page_number_circle"
+          ]
+        }
+      ],
+      "fixed_counts": {
+        "dialogue_turns_min": 10,
+        "dialogue_turns_max": 14
+      }
+    },
+    {
+      "layout_id": "LAYOUT_DRILL",
+      "page_type": "drill",
+      "count_in_source": 33,
+      "zones": [
+        {
+          "zone": "running_header",
+          "y_mm": [
+            10,
+            18
+          ],
+          "slots": [
+            "day_running_header"
+          ]
+        },
+        {
+          "zone": "section_header",
+          "y_mm": [
+            18,
+            36
+          ],
+          "slots": [
+            "section_number_teal",
+            "section_title",
+            "italic_subtitle"
+          ]
+        },
+        {
+          "zone": "model_box",
+          "y_mm": [
+            38,
+            72
+          ],
+          "slots": [
+            "instruction_arrow",
+            "drill_model_examples"
+          ]
+        },
+        {
+          "zone": "cue_list",
+          "y_mm": [
+            76,
+            226
+          ],
+          "slots": [
+            "numbered_drill_cues (6-20 items, 1 or 2 columns)"
+          ]
+        },
+        {
+          "zone": "page_footer",
+          "y_mm": [
+            236,
+            248
+          ],
+          "slots": [
+            "page_number_circle",
+            "unit_label"
+          ]
+        }
+      ]
+    },
+    {
+      "layout_id": "LAYOUT_CONVERSATION",
+      "page_type": "conversation",
+      "count_in_source": 16,
+      "zones": [
+        {
+          "zone": "running_header",
+          "y_mm": [
+            10,
+            18
+          ],
+          "slots": [
+            "day_running_header"
+          ]
+        },
+        {
+          "zone": "section_header",
+          "y_mm": [
+            18,
+            36
+          ],
+          "slots": [
+            "section_number_teal",
+            "section_title_CONVERSATION",
+            "italic_subtitle"
+          ]
+        },
+        {
+          "zone": "activity_body",
+          "y_mm": [
+            40,
+            226
+          ],
+          "slots": [
+            "role_play_instruction",
+            "prompt_cards_or_numbered_questions",
+            "optional_illustration"
+          ]
+        },
+        {
+          "zone": "page_footer",
+          "y_mm": [
+            236,
+            248
+          ],
+          "slots": [
+            "page_number_circle",
+            "unit_label"
+          ]
+        }
+      ]
+    },
+    {
+      "layout_id": "LAYOUT_FUNCTIONAL_Q",
+      "page_type": "functional_questions",
+      "count_in_source": 13,
+      "zones": [
+        {
+          "zone": "running_header",
+          "y_mm": [
+            10,
+            18
+          ],
+          "slots": [
+            "day_running_header"
+          ]
+        },
+        {
+          "zone": "fq_header",
+          "y_mm": [
+            20,
+            38
+          ],
+          "slots": [
+            "functional_question_badge",
+            "topic_title"
+          ]
+        },
+        {
+          "zone": "qa_pattern_box",
+          "y_mm": [
+            42,
+            110
+          ],
+          "slots": [
+            "question_model",
+            "answer_variations"
+          ]
+        },
+        {
+          "zone": "practice_prompts",
+          "y_mm": [
+            116,
+            226
+          ],
+          "slots": [
+            "guided_conversation_items"
+          ]
+        },
+        {
+          "zone": "page_footer",
+          "y_mm": [
+            236,
+            248
+          ],
+          "slots": [
+            "page_number_circle",
+            "unit_label"
+          ]
+        }
+      ]
+    },
+    {
+      "layout_id": "LAYOUT_REVIEW_DAY",
+      "page_type": "review_day",
+      "count_in_source": 3,
+      "zones": [
+        {
+          "zone": "review_header",
+          "y_mm": [
+            14,
+            42
+          ],
+          "slots": [
+            "unit_day_badge",
+            "REVIEW_DAY_banner",
+            "section_1_essential_expressions"
+          ]
+        },
+        {
+          "zone": "day_groups",
+          "y_mm": [
+            48,
+            226
+          ],
+          "slots": [
+            "Day_N_group (4 day groups summarizing unit expressions)"
+          ]
+        },
+        {
+          "zone": "page_footer",
+          "y_mm": [
+            236,
+            248
+          ],
+          "slots": [
+            "page_number_circle",
+            "unit_label"
+          ]
+        }
+      ]
+    },
+    {
+      "layout_id": "LAYOUT_REVIEW_KEYWORDS",
+      "page_type": "review_keywords",
+      "count_in_source": 1,
+      "zones": [
+        {
+          "zone": "section_header",
+          "y_mm": [
+            18,
+            36
+          ],
+          "slots": [
+            "section_2_THIS_WEEKS_KEY_WORDS"
+          ]
+        },
+        {
+          "zone": "day_keyword_lists",
+          "y_mm": [
+            44,
+            210
+          ],
+          "slots": [
+            "4_day_groups_x_10_words_comma_separated"
+          ]
+        },
+        {
+          "zone": "page_footer",
+          "y_mm": [
+            236,
+            248
+          ],
+          "slots": [
+            "unit_label",
+            "page_number_circle"
+          ]
+        }
+      ]
+    },
+    {
+      "layout_id": "LAYOUT_REVIEW_INTERVIEW",
+      "page_type": "review_interview",
+      "count_in_source": 2,
+      "zones": [
+        {
+          "zone": "section_header",
+          "y_mm": [
+            18,
+            36
+          ],
+          "slots": [
+            "section_3_QA_INTERVIEW"
+          ]
+        },
+        {
+          "zone": "interview_questions",
+          "y_mm": [
+            42,
+            226
+          ],
+          "slots": [
+            "numbered_interview_questions_with_answer_lines"
+          ]
+        },
+        {
+          "zone": "page_footer",
+          "y_mm": [
+            236,
+            248
+          ],
+          "slots": [
+            "page_number_circle",
+            "unit_label"
+          ]
+        }
+      ]
+    },
+    {
+      "layout_id": "LAYOUT_STOPWATCH",
+      "page_type": "stopwatch",
+      "count_in_source": 2,
+      "zones": [
+        {
+          "zone": "section_header",
+          "y_mm": [
+            18,
+            36
+          ],
+          "slots": [
+            "section_4_STOPWATCH"
+          ]
+        },
+        {
+          "zone": "timed_speaking_grid",
+          "y_mm": [
+            44,
+            226
+          ],
+          "slots": [
+            "stopwatch_instructions",
+            "timed_cue_grid_or_score_box"
+          ]
+        },
+        {
+          "zone": "page_footer",
+          "y_mm": [
+            236,
+            248
+          ],
+          "slots": [
+            "unit_label",
+            "page_number_circle"
+          ]
+        }
+      ]
+    }
+  ]
+}

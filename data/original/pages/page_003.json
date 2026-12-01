@@ -1,0 +1,242 @@
+{
+  "page_id": "PAGE_003",
+  "scan_index": 3,
+  "printed_page_number": null,
+  "unit_id": "FRONT_MATTER",
+  "day_number": null,
+  "page_type": "front_matter",
+  "page_purpose": "Korean greeting/foreword (인사말) from the Director of SDA Language School.",
+  "is_blank": false,
+  "running_header": null,
+  "running_footer": null,
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "section_id": "SEC_001",
+      "component_type": "boxed_heading",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "인 사 말",
+      "normalized_text": "인사말",
+      "position_pct": {
+        "x": 13,
+        "y": 25,
+        "w": 18,
+        "h": 5
+      },
+      "style_id": "STYLE_BOXED_HEADING",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__BOXED_HEADING_01",
+      "position_mm": {
+        "x": 23.7,
+        "y": 64.2,
+        "width": 32.8,
+        "height": 12.9,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_002",
+      "section_id": "SEC_001",
+      "component_type": "korean_body",
+      "content_type": "body",
+      "speaker": null,
+      "original_text": "SDA 삼육외국어학원은 1969년 개원 이래 대한민국 최고의 외국어 교\n육기관으로 인정을 받아오고 있습니다. 본 학원의 모든 교사들과 임직원\n들은 오늘도 글로벌 리더의 꿈을 안고 새로운 미래를 향한 힘찬 도전을 쉬\n지 않고 있습니다.",
+      "normalized_text": "SDA 삼육외국어학원은 1969년 개원 이래 대한민국 최고의 외국어 교육기관으로 인정을 받아오고 있습니다. 본 학원의 모든 교사들과 임직원들은 오늘도 글로벌 리더의 꿈을 안고 새로운 미래를 향한 힘찬 도전을 쉬지 않고 있습니다.",
+      "position_pct": {
+        "x": 15,
+        "y": 33,
+        "w": 71,
+        "h": 9
+      },
+      "style_id": "STYLE_KOREAN_BODY",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__KOREAN_BODY_01",
+      "position_mm": {
+        "x": 27.3,
+        "y": 84.8,
+        "width": 129.2,
+        "height": 23.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_003",
+      "section_id": "SEC_001",
+      "component_type": "korean_body",
+      "content_type": "body",
+      "speaker": null,
+      "original_text": "지금은 온 세계가 하나가 된 글로벌 시대가 되었습니다. 세계 모든 나라\n의 문화와 통상이 하나로 융합되어 힘차게 발전하고 확산되어 가고 있습\n니다. 이러한 시대에 영어는 세계적인 문화 커뮤니케이션의 가장 기초적\n인 자산이요 국제교류의 초석입니다. 글로벌 시대에 있어서 영어는 이제\n더 이상 '외국어'가 아닌 '필수 공용어'가 되었습니다.",
+      "normalized_text": "지금은 온 세계가 하나가 된 글로벌 시대가 되었습니다. 세계 모든 나라의 문화와 통상이 하나로 융합되어 힘차게 발전하고 확산되어 가고 있습니다. 이러한 시대에 영어는 세계적인 문화 커뮤니케이션의 가장 기초적인 자산이요 국제교류의 초석입니다. 글로벌 시대에 있어서 영어는 이제 더 이상 '외국어'가 아닌 '필수 공용어'가 되었습니다.",
+      "position_pct": {
+        "x": 15,
+        "y": 44,
+        "w": 71,
+        "h": 11
+      },
+      "style_id": "STYLE_KOREAN_BODY",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__KOREAN_BODY_02",
+      "position_mm": {
+        "x": 27.3,
+        "y": 113.1,
+        "width": 129.2,
+        "height": 28.3,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_004",
+      "section_id": "SEC_001",
+      "component_type": "korean_body",
+      "content_type": "body",
+      "speaker": null,
+      "original_text": "본 교재는 원어민들의 일상생활에서 사용하는 대화들(Dialogues)과 영어\n회화의 줄기가 되는 핵심 패턴들(Patterns)을 엄선하여 제작 하였습니다.\n본 교재에서 소개하는 간결한 일상 대화들과 핵심패턴들을 공부하시면 쉽\n게 입이 열리고 귀가 열리는 살아있는 영어회화를 익히게 될 것입니다.\n본 교재가 세계를 향하여 나아가는 여러분들의 좋은 길잡이가 되기를 바\n랍니다.",
+      "normalized_text": "본 교재는 원어민들의 일상생활에서 사용하는 대화들(Dialogues)과 영어회화의 줄기가 되는 핵심 패턴들(Patterns)을 엄선하여 제작 하였습니다. 본 교재에서 소개하는 간결한 일상 대화들과 핵심패턴들을 공부하시면 쉽게 입이 열리고 귀가 열리는 살아있는 영어회화를 익히게 될 것입니다. 본 교재가 세계를 향하여 나아가는 여러분들의 좋은 길잡이가 되기를 바랍니다.",
+      "position_pct": {
+        "x": 15,
+        "y": 57,
+        "w": 71,
+        "h": 13
+      },
+      "style_id": "STYLE_KOREAN_BODY",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__KOREAN_BODY_03",
+      "position_mm": {
+        "x": 27.3,
+        "y": 146.5,
+        "width": 129.2,
+        "height": 33.4,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_005",
+      "section_id": "SEC_001",
+      "component_type": "korean_body",
+      "content_type": "body",
+      "speaker": null,
+      "original_text": "SDA 삼육외국어학원에 오신 여러분 모두에게 크고 넓은 세계를 향한 글\n로벌리더의 원대한 꿈이 아름답게 이루어지기를 기도합니다.",
+      "normalized_text": "SDA 삼육외국어학원에 오신 여러분 모두에게 크고 넓은 세계를 향한 글로벌리더의 원대한 꿈이 아름답게 이루어지기를 기도합니다.",
+      "position_pct": {
+        "x": 15,
+        "y": 73,
+        "w": 71,
+        "h": 4
+      },
+      "style_id": "STYLE_KOREAN_BODY",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__KOREAN_BODY_04",
+      "position_mm": {
+        "x": 27.3,
+        "y": 187.6,
+        "width": 129.2,
+        "height": 10.3,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_006",
+      "section_id": "SEC_001",
+      "component_type": "signature_caption",
+      "content_type": "body",
+      "speaker": null,
+      "original_text": "SDA 삼육외국어학원장  김 시 영",
+      "normalized_text": "SDA 삼육외국어학원장 김 시 영",
+      "position_pct": {
+        "x": 32,
+        "y": 82,
+        "w": 36,
+        "h": 2
+      },
+      "style_id": "STYLE_KOREAN_BODY",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__SIGNATURE_CAPTION_01",
+      "position_mm": {
+        "x": 58.2,
+        "y": 210.7,
+        "width": 65.5,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    }
+  ],
+  "visual_elements": [
+    {
+      "element_id": "VIS_001",
+      "type": "signature",
+      "description": "Printed cursive English signature (Kim Si Young) beneath the director's Korean name.",
+      "position_pct": {
+        "x": 55,
+        "y": 83,
+        "w": 33,
+        "h": 5
+      },
+      "has_embedded_text": true,
+      "embedded_text": "Kim Si Young",
+      "asset_id": "VIS_P003_01",
+      "position_mm": {
+        "x": 100.1,
+        "y": 213.3,
+        "width": 60.1,
+        "height": 12.9,
+        "unit": "mm"
+      }
+    },
+    {
+      "element_id": "VIS_002",
+      "type": "graphic",
+      "description": "Faint vertical light-teal decorative margin strip along the right edge.",
+      "position_pct": {
+        "x": 88,
+        "y": 24,
+        "w": 11,
+        "h": 62
+      },
+      "has_embedded_text": false,
+      "embedded_text": "",
+      "asset_id": "VIS_P003_02",
+      "position_mm": {
+        "x": 160.2,
+        "y": 61.7,
+        "width": 20.0,
+        "height": 159.3,
+        "unit": "mm"
+      }
+    }
+  ],
+  "handwritten_annotations": [],
+  "layout_notes": "Single-column Korean foreword with boxed initial syllable '인' in teal, four body paragraphs, and director title, name, and printed signature at the bottom.",
+  "extraction_method": "gemini_direct_vision",
+  "raw_page_type": "front_matter",
+  "layout_id": "LAYOUT_FRONT_MATTER",
+  "source_asset": {
+    "asset_id": "ASSET_PAGE_003",
+    "image_path": "assets/original_pages/page_003.png",
+    "scan_width_pt": 687.0,
+    "scan_height_pt": 1000.0,
+    "scan_width_mm": 242.36,
+    "scan_height_mm": 352.78,
+    "rendered_px": [
+      1031,
+      1500
+    ],
+    "orientation": "portrait",
+    "canonical_trim_mm": {
+      "width": 182.0,
+      "height": 257.0
+    }
+  },
+  "canonical_reading_order_index": 3,
+  "is_duplicate_scan": false,
+  "duplicate_of_scan_index": null,
+  "is_swapped_scan": false
+}

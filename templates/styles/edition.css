@@ -1,0 +1,346 @@
+/* SDA Level 1 Exact Edition Print & Preview Stylesheet (JIS B5: 182mm x 257mm) */
+:root {
+  --sda-teal-dark: #539892;
+  --sda-teal-primary: #59A9A2;
+  --sda-teal-cover: #6FB0AE;
+  --sda-teal-badge: #84BFBE;
+  --sda-teal-tint: #CFE9E8;
+  --sda-teal-soft: #EFF8F7;
+  --sda-ink: #1E2426;
+  --sda-charcoal: #343D40;
+  --sda-slate: #5A6569;
+  --sda-footer-circle: #7A8285;
+  --sda-border: #8FB8B4;
+}
+
+.b5-page {
+  width: 182mm;
+  height: 257mm;
+  background: #ffffff;
+  color: var(--sda-ink);
+  font-family: "Helvetica Neue", "Inter", "Segoe UI", Arial, "Noto Sans KR", sans-serif;
+  position: relative;
+  box-sizing: border-box;
+  padding: 16mm 16mm 18mm 18mm;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+  border: 1px solid #e2e8f0;
+  transform-origin: top left;
+}
+
+.b5-running-header {
+  position: absolute;
+  top: 10mm;
+  right: 16mm;
+  font-family: "Century Gothic", "Poppins", sans-serif;
+  font-size: 10pt;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--sda-teal-dark);
+}
+
+.b5-footer {
+  position: absolute;
+  bottom: 10mm;
+  left: 18mm;
+  right: 16mm;
+  display: flex;
+  align-items: center;
+  gap: 3mm;
+  font-family: "Century Gothic", "Poppins", sans-serif;
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: var(--sda-footer-circle);
+}
+
+.b5-footer.recto {
+  justify-content: flex-end;
+}
+
+.b5-footer.verso {
+  justify-content: flex-start;
+  flex-direction: row-reverse;
+}
+
+.b5-folio-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 7.5mm;
+  height: 7.5mm;
+  border-radius: 50%;
+  background: var(--sda-footer-circle);
+  color: #ffffff;
+  font-size: 9.5pt;
+  font-weight: 700;
+}
+
+/* Day Opener Components */
+.b5-day-top {
+  display: grid;
+  grid-template-columns: 44mm 1fr;
+  gap: 6mm;
+  align-items: start;
+  margin-bottom: 8mm;
+}
+
+.b5-day-badge {
+  background: var(--sda-teal-badge);
+  color: #ffffff;
+  padding: 5mm 4mm 6mm;
+  border-radius: 1mm;
+  text-align: center;
+  font-family: "Century Gothic", "Poppins", sans-serif;
+}
+
+.b5-day-badge .unit-lbl {
+  font-size: 11pt;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  border-bottom: 1.5px solid rgba(255,255,255,0.65);
+  padding-bottom: 2mm;
+  margin-bottom: 2.5mm;
+}
+
+.b5-day-badge .day-lbl {
+  font-size: 24pt;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.b5-word-of-life {
+  padding-top: 1mm;
+}
+
+.b5-word-of-life .wol-title {
+  color: var(--sda-teal-primary);
+  font-family: "Century Gothic", "Poppins", sans-serif;
+  font-size: 11pt;
+  font-weight: 700;
+  margin-bottom: 2mm;
+}
+
+.b5-word-of-life .wol-quote {
+  font-size: 9.8pt;
+  line-height: 1.48;
+  color: var(--sda-ink);
+}
+
+.b5-sub-heading {
+  color: var(--sda-teal-primary);
+  font-family: "Century Gothic", "Poppins", sans-serif;
+  font-size: 12pt;
+  font-weight: 700;
+  margin: 6mm 0 3mm;
+}
+
+.b5-expressions-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 6mm 2mm;
+}
+
+.b5-expressions-list li {
+  font-size: 10.5pt;
+  line-height: 1.65;
+  color: var(--sda-ink);
+}
+
+.b5-expressions-list li::before {
+  content: "• ";
+  color: var(--sda-teal-dark);
+  font-weight: 700;
+}
+
+.b5-keywords-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.b5-keywords-table td {
+  padding: 2.3mm 0;
+  vertical-align: top;
+  font-size: 10.2pt;
+  line-height: 1.45;
+}
+
+.b5-keywords-table td.kw-word {
+  width: 34%;
+  font-weight: 700;
+  padding-left: 2mm;
+}
+
+.b5-keywords-table td.kw-word::before {
+  content: "• ";
+  color: var(--sda-charcoal);
+}
+
+/* Dialogue Components */
+.b5-sec-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 3mm;
+  margin-top: 3mm;
+  margin-bottom: 3mm;
+}
+
+.b5-sec-bar {
+  width: 2.2mm;
+  height: 11mm;
+  background: var(--sda-teal-dark);
+  flex-shrink: 0;
+  margin-top: 0.5mm;
+}
+
+.b5-sec-num {
+  font-family: "Century Gothic", "Poppins", sans-serif;
+  font-size: 24pt;
+  font-weight: 800;
+  color: var(--sda-teal-primary);
+  line-height: 0.9;
+  margin-right: 1mm;
+}
+
+.b5-sec-titles {
+  flex: 1;
+}
+
+.b5-sec-title {
+  font-family: "Century Gothic", "Poppins", sans-serif;
+  font-size: 14pt;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--sda-charcoal);
+  border-bottom: 1px solid var(--sda-border);
+  padding-bottom: 1.5mm;
+}
+
+.b5-sec-subtitle {
+  font-size: 10.5pt;
+  font-style: italic;
+  color: var(--sda-slate);
+  margin-top: 1.5mm;
+}
+
+.b5-setting {
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--sda-slate);
+  margin: 2.5mm 0 4mm;
+}
+
+.b5-illustration-placeholder {
+  width: 100%;
+  height: 54mm;
+  border: 1.5px dashed #b9d3d0;
+  background: linear-gradient(135deg, #f8fbfb 0%, #eef5f4 100%);
+  border-radius: 2mm;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 4mm;
+  margin-bottom: 5mm;
+  color: var(--sda-slate);
+  box-sizing: border-box;
+}
+
+.b5-dialogue-card {
+  border: 1.3px solid var(--sda-border);
+  border-radius: 4mm;
+  padding: 5mm 6mm;
+  position: relative;
+}
+
+.b5-arrow-badge {
+  position: absolute;
+  top: 4.5mm;
+  left: 4.5mm;
+  width: 6.5mm;
+  height: 6.5mm;
+  border-radius: 50%;
+  background: var(--sda-teal-dark);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9pt;
+  font-weight: 700;
+}
+
+.b5-dialogue-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-left: 8mm;
+  width: calc(100% - 8mm);
+}
+
+.b5-dialogue-table td {
+  padding: 1.5mm 0;
+  vertical-align: top;
+  font-size: 10pt;
+  line-height: 1.52;
+}
+
+.b5-dialogue-table td.spk {
+  width: 22mm;
+  font-weight: 700;
+  color: var(--sda-charcoal);
+  padding-right: 2mm;
+}
+
+/* Drill Components */
+.b5-model-box {
+  background: var(--sda-teal-soft);
+  border-left: 3px solid var(--sda-teal-dark);
+  padding: 3.5mm 4.5mm;
+  margin: 4mm 0 6mm;
+  font-size: 10.2pt;
+  line-height: 1.55;
+}
+
+.b5-cue-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.8mm 8mm;
+  font-size: 10.2pt;
+  line-height: 1.5;
+}
+
+.b5-cue-item {
+  display: flex;
+  gap: 2mm;
+}
+
+.b5-cue-num {
+  font-weight: 700;
+  color: var(--sda-teal-dark);
+  min-width: 6mm;
+}
+
+@media print {
+  @page {
+    size: 182mm 257mm;
+    margin: 0;
+  }
+  body * {
+    visibility: hidden;
+  }
+  #print-stage, #print-stage * {
+    visibility: visible;
+  }
+  #print-stage {
+    position: fixed;
+    left: 0;
+    top: 0;
+    margin: 0;
+    padding: 0;
+  }
+  .b5-page {
+    box-shadow: none;
+    border: none;
+    transform: none !important;
+    page-break-after: always;
+  }
+}

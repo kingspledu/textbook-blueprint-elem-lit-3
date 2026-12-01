@@ -1,0 +1,273 @@
+{
+  "page_id": "PAGE_079",
+  "scan_index": 79,
+  "printed_page_number": 79,
+  "unit_id": "UNIT_002",
+  "day_number": 7,
+  "page_type": "conversation",
+  "page_purpose": "Day 7 Conversation practice for Functional Question 16 (Quantity, items 16-20)",
+  "is_blank": false,
+  "running_header": "DAY · 7",
+  "running_footer": "UNIT · 2 | 79",
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "section_id": "SEC_001",
+      "component_type": "running_header",
+      "content_type": "navigation",
+      "speaker": null,
+      "original_text": "DAY · 7",
+      "normalized_text": "DAY · 7",
+      "position_pct": {
+        "x": 80,
+        "y": 4,
+        "w": 9,
+        "h": 2
+      },
+      "style_id": "STYLE_RUNNING_HEADER",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__RUNNING_HEADER_01",
+      "position_mm": {
+        "x": 145.6,
+        "y": 10.3,
+        "width": 16.4,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_002",
+      "section_id": "SEC_002",
+      "component_type": "section_subtitle",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "Functional Question 16 : Quantity",
+      "normalized_text": "Functional Question 16 : Quantity",
+      "position_pct": {
+        "x": 17,
+        "y": 14,
+        "w": 51,
+        "h": 4
+      },
+      "style_id": "STYLE_SECTION_SUBTITLE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__SECTION_SUBTITLE_01",
+      "position_mm": {
+        "x": 30.9,
+        "y": 36.0,
+        "width": 92.8,
+        "height": 10.3,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_003",
+      "section_id": "SEC_002",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_pair",
+      "speaker": null,
+      "original_text": "16. How many brothers and sisters do you have?\na) I have one brother and one sister.\nb) I have a sister, but I don't have any brothers.",
+      "normalized_text": "16. How many brothers and sisters do you have?\na) I have one brother and one sister.\nb) I have a sister, but I don't have any brothers.",
+      "position_pct": {
+        "x": 13,
+        "y": 19,
+        "w": 55,
+        "h": 8
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_01",
+      "position_mm": {
+        "x": 23.7,
+        "y": 48.8,
+        "width": 100.1,
+        "height": 20.6,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_004",
+      "section_id": "SEC_002",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_pair",
+      "speaker": null,
+      "original_text": "17. How many languages can you speak?\na) I can speak two languages: Korean and English.\nb) I can speak three languages. My hobby is learning\nforeign languages.",
+      "normalized_text": "17. How many languages can you speak?\na) I can speak two languages: Korean and English.\nb) I can speak three languages. My hobby is learning foreign languages.",
+      "position_pct": {
+        "x": 13,
+        "y": 31,
+        "w": 62,
+        "h": 10
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_02",
+      "position_mm": {
+        "x": 23.7,
+        "y": 79.7,
+        "width": 112.8,
+        "height": 25.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_005",
+      "section_id": "SEC_002",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_pair",
+      "speaker": null,
+      "original_text": "18. How many countries have you visited?\na) I've been to three countries: Japan, France and Germany.\nb) I've never traveled abroad.",
+      "normalized_text": "18. How many countries have you visited?\na) I've been to three countries: Japan, France and Germany.\nb) I've never traveled abroad.",
+      "position_pct": {
+        "x": 13,
+        "y": 45,
+        "w": 70,
+        "h": 8
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_03",
+      "position_mm": {
+        "x": 23.7,
+        "y": 115.7,
+        "width": 127.4,
+        "height": 20.6,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_006",
+      "section_id": "SEC_002",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_pair",
+      "speaker": null,
+      "original_text": "19. How much energy do you have today?\na) I have a lot of energy. I feel really good.\nb) Not very much. I'm really tired today.",
+      "normalized_text": "19. How much energy do you have today?\na) I have a lot of energy. I feel really good.\nb) Not very much. I'm really tired today.",
+      "position_pct": {
+        "x": 13,
+        "y": 57,
+        "w": 52,
+        "h": 8
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_04",
+      "position_mm": {
+        "x": 23.7,
+        "y": 146.5,
+        "width": 94.6,
+        "height": 20.6,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_007",
+      "section_id": "SEC_002",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_pair",
+      "speaker": null,
+      "original_text": "20. How much time do you spend studying?\na) I spend about three hours a day studying.\nb) I study for at least four hours every day.",
+      "normalized_text": "20. How much time do you spend studying?\na) I spend about three hours a day studying.\nb) I study for at least four hours every day.",
+      "position_pct": {
+        "x": 12,
+        "y": 68,
+        "w": 53,
+        "h": 8
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_05",
+      "position_mm": {
+        "x": 21.8,
+        "y": 174.8,
+        "width": 96.5,
+        "height": 20.6,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_008",
+      "section_id": "SEC_003",
+      "component_type": "footer",
+      "content_type": "navigation",
+      "speaker": null,
+      "original_text": "UNIT · 2  79",
+      "normalized_text": "UNIT · 2 | 79",
+      "position_pct": {
+        "x": 78,
+        "y": 91,
+        "w": 15,
+        "h": 3
+      },
+      "style_id": "STYLE_FOOTER_PAGE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__FOOTER_01",
+      "position_mm": {
+        "x": 142.0,
+        "y": 233.9,
+        "width": 27.3,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    }
+  ],
+  "visual_elements": [
+    {
+      "element_id": "VIS_001",
+      "type": "icon",
+      "description": "Teal circle icon containing a right-pointing arrow before 'Functional Question 16 : Quantity'",
+      "position_pct": {
+        "x": 13,
+        "y": 15,
+        "w": 3,
+        "h": 2
+      },
+      "has_embedded_text": false,
+      "embedded_text": "",
+      "asset_id": "VIS_P079_01",
+      "position_mm": {
+        "x": 23.7,
+        "y": 38.5,
+        "width": 5.5,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    }
+  ],
+  "handwritten_annotations": [],
+  "layout_notes": "Clean recto page continuing Day 7 Conversation with Functional Question 16 (items 16-20). Underlined customizable phrases: 16a 'one brother', 'one sister'; 16b 'a sister, but I don't have any brothers'; 17a 'two', 'Korean', 'English'; 17b 'three'; 18a 'three', 'Japan', 'France', 'Germany'; 19a 'a lot of'; 20a 'about three'; 20b 'at least four'. Bold phrases in questions: 16 'How many'; 17 'How many'; 18 'How many'; 19 'How much'; 20 'How much'.",
+  "extraction_method": "gemini_direct_vision",
+  "raw_page_type": "conversation",
+  "layout_id": "LAYOUT_CONVERSATION",
+  "source_asset": {
+    "asset_id": "ASSET_PAGE_079",
+    "image_path": "assets/original_pages/page_079.png",
+    "scan_width_pt": 633.0,
+    "scan_height_pt": 1000.0,
+    "scan_width_mm": 223.31,
+    "scan_height_mm": 352.78,
+    "rendered_px": [
+      950,
+      1500
+    ],
+    "orientation": "portrait",
+    "canonical_trim_mm": {
+      "width": 182.0,
+      "height": 257.0
+    }
+  },
+  "canonical_reading_order_index": 77,
+  "is_duplicate_scan": false,
+  "duplicate_of_scan_index": null,
+  "is_swapped_scan": false
+}

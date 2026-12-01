@@ -1,0 +1,286 @@
+{
+  "page_id": "PAGE_001",
+  "scan_index": 1,
+  "printed_page_number": null,
+  "unit_id": "FRONT_MATTER",
+  "day_number": null,
+  "page_type": "cover",
+  "page_purpose": "Front cover of You Too Can Speak English (New Edition, Level 1) by SDA Books.",
+  "is_blank": false,
+  "running_header": null,
+  "running_footer": null,
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "section_id": "SEC_001",
+      "component_type": "cover_title",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "YOU TOO CAN SPEAK\nENGLISH",
+      "normalized_text": "YOU TOO CAN SPEAK ENGLISH",
+      "position_pct": {
+        "x": 10,
+        "y": 21,
+        "w": 72,
+        "h": 9
+      },
+      "style_id": "STYLE_COVER_TITLE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_COVER__COVER_TITLE_01",
+      "position_mm": {
+        "x": 18.2,
+        "y": 54.0,
+        "width": 131.0,
+        "height": 23.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_002",
+      "section_id": "SEC_001",
+      "component_type": "edition_label",
+      "content_type": "label",
+      "speaker": null,
+      "original_text": "NEW EDITION",
+      "normalized_text": "NEW EDITION",
+      "position_pct": {
+        "x": 10,
+        "y": 34,
+        "w": 18,
+        "h": 2
+      },
+      "style_id": "STYLE_BODY_BOLD",
+      "confidence": "high",
+      "slot_id": "LAYOUT_COVER__EDITION_LABEL_01",
+      "position_mm": {
+        "x": 18.2,
+        "y": 87.4,
+        "width": 32.8,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_003",
+      "section_id": "SEC_001",
+      "component_type": "level_badge",
+      "content_type": "label",
+      "speaker": null,
+      "original_text": "Level 1",
+      "normalized_text": "Level 1",
+      "position_pct": {
+        "x": 56,
+        "y": 40,
+        "w": 7,
+        "h": 5
+      },
+      "style_id": "STYLE_BODY_BOLD",
+      "confidence": "high",
+      "slot_id": "LAYOUT_COVER__LEVEL_BADGE_01",
+      "position_mm": {
+        "x": 101.9,
+        "y": 102.8,
+        "width": 12.7,
+        "height": 12.9,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_004",
+      "section_id": "SEC_001",
+      "component_type": "cover_blurb",
+      "content_type": "body",
+      "speaker": null,
+      "original_text": "A wealth of exercises,\nexpressions and vocabulary for\ndeveloping conversational fluency.",
+      "normalized_text": "A wealth of exercises, expressions and vocabulary for developing conversational fluency.",
+      "position_pct": {
+        "x": 64,
+        "y": 41,
+        "w": 27,
+        "h": 4
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_COVER__COVER_BLURB_01",
+      "position_mm": {
+        "x": 116.5,
+        "y": 105.4,
+        "width": 49.1,
+        "height": 10.3,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_005",
+      "section_id": "SEC_001",
+      "component_type": "publisher_logo_text",
+      "content_type": "label",
+      "speaker": null,
+      "original_text": "SDA\nBOOKS",
+      "normalized_text": "SDA BOOKS",
+      "position_pct": {
+        "x": 82,
+        "y": 90,
+        "w": 9,
+        "h": 3
+      },
+      "style_id": "STYLE_BODY_BOLD",
+      "confidence": "high",
+      "slot_id": "LAYOUT_COVER__PUBLISHER_LOGO_TEXT_01",
+      "position_mm": {
+        "x": 149.2,
+        "y": 231.3,
+        "width": 16.4,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    }
+  ],
+  "visual_elements": [
+    {
+      "element_id": "VIS_001",
+      "type": "graphic",
+      "description": "Horizontal teal-green curved ribbon banner across the upper-middle cover containing 'NEW EDITION'.",
+      "position_pct": {
+        "x": 0,
+        "y": 31,
+        "w": 100,
+        "h": 8
+      },
+      "has_embedded_text": true,
+      "embedded_text": "NEW EDITION",
+      "asset_id": "VIS_P001_01",
+      "position_mm": {
+        "x": 0.0,
+        "y": 79.7,
+        "width": 182.0,
+        "height": 20.6,
+        "unit": "mm"
+      }
+    },
+    {
+      "element_id": "VIS_002",
+      "type": "graphic",
+      "description": "Thick vertical black bar representing the numeral '1' next to the word 'Level'.",
+      "position_pct": {
+        "x": 60,
+        "y": 40,
+        "w": 2,
+        "h": 5
+      },
+      "has_embedded_text": false,
+      "embedded_text": "",
+      "asset_id": "VIS_P001_02",
+      "position_mm": {
+        "x": 109.2,
+        "y": 102.8,
+        "width": 3.6,
+        "height": 12.9,
+        "unit": "mm"
+      }
+    },
+    {
+      "element_id": "VIS_003",
+      "type": "logo",
+      "description": "SDA BOOKS publisher mark with a curved gray swoosh above 'SDA BOOKS'.",
+      "position_pct": {
+        "x": 82,
+        "y": 88,
+        "w": 9,
+        "h": 5
+      },
+      "has_embedded_text": true,
+      "embedded_text": "SDA BOOKS",
+      "asset_id": "VIS_P001_03",
+      "position_mm": {
+        "x": 149.2,
+        "y": 226.2,
+        "width": 16.4,
+        "height": 12.9,
+        "unit": "mm"
+      }
+    }
+  ],
+  "handwritten_annotations": [
+    {
+      "annotation_id": "HAND_001",
+      "type": "study_note",
+      "text": "the [ a week before last / a week after next. (with square brackets and curved arrow pointing to 'the')",
+      "position_pct": {
+        "x": 32,
+        "y": 54,
+        "w": 45,
+        "h": 22
+      },
+      "notes": "Written diagonally in black ink across the center of the cover."
+    },
+    {
+      "annotation_id": "HAND_002",
+      "type": "personal_note",
+      "text": "16-7 30 (underlined)",
+      "position_pct": {
+        "x": 52,
+        "y": 82,
+        "w": 10,
+        "h": 13
+      },
+      "notes": "Written diagonally in black ink near the bottom center."
+    },
+    {
+      "annotation_id": "HAND_003",
+      "type": "personal_note",
+      "text": "010-2074-4205",
+      "position_pct": {
+        "x": 65,
+        "y": 70,
+        "w": 24,
+        "h": 25
+      },
+      "notes": "Phone number written diagonally in black ink near bottom right."
+    },
+    {
+      "annotation_id": "HAND_004",
+      "type": "personal_note",
+      "text": "서지은 (uncertain Korean name reading, circled/underlined flourish)",
+      "position_pct": {
+        "x": 82,
+        "y": 76,
+        "w": 15,
+        "h": 12
+      },
+      "notes": "Handwritten Korean name tilted diagonally above the SDA BOOKS logo."
+    }
+  ],
+  "layout_notes": "Clean white front cover with teal display title, horizontal teal banner, stylized vertical black bar for numeral '1' next to 'Level', and extensive black-ink handwritten notes across the lower half.",
+  "extraction_method": "gemini_direct_vision",
+  "raw_page_type": "cover",
+  "layout_id": "LAYOUT_COVER",
+  "source_asset": {
+    "asset_id": "ASSET_PAGE_001",
+    "image_path": "assets/original_pages/page_001.png",
+    "scan_width_pt": 690.0,
+    "scan_height_pt": 1000.0,
+    "scan_width_mm": 243.42,
+    "scan_height_mm": 352.78,
+    "rendered_px": [
+      1035,
+      1500
+    ],
+    "orientation": "portrait",
+    "canonical_trim_mm": {
+      "width": 182.0,
+      "height": 257.0
+    }
+  },
+  "canonical_reading_order_index": 1,
+  "is_duplicate_scan": false,
+  "duplicate_of_scan_index": null,
+  "is_swapped_scan": false
+}

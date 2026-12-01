@@ -1,0 +1,414 @@
+{
+  "page_id": "PAGE_024",
+  "scan_index": 24,
+  "printed_page_number": 24,
+  "unit_id": "UNIT_001",
+  "day_number": 1,
+  "page_type": "conversation",
+  "page_purpose": "Guided conversation practice with Institute Questions 1-5 and personalized sample answers.",
+  "is_blank": false,
+  "running_header": "DAY · 1",
+  "running_footer": "24 | UNIT · 1",
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "section_id": "SEC_000",
+      "component_type": "running_header",
+      "content_type": "metadata",
+      "speaker": null,
+      "original_text": "DAY · 1",
+      "normalized_text": "DAY · 1",
+      "position_pct": {
+        "x": 10,
+        "y": 5,
+        "w": 8,
+        "h": 2
+      },
+      "style_id": "STYLE_RUNNING_HEADER",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__RUNNING_HEADER_01",
+      "position_mm": {
+        "x": 18.2,
+        "y": 12.9,
+        "width": 14.6,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_002",
+      "section_id": "SEC_001",
+      "component_type": "section_number",
+      "content_type": "label",
+      "speaker": null,
+      "original_text": "3",
+      "normalized_text": "3",
+      "position_pct": {
+        "x": 10,
+        "y": 8,
+        "w": 5,
+        "h": 5
+      },
+      "style_id": "STYLE_SECTION_HEADER",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__SECTION_NUMBER_01",
+      "position_mm": {
+        "x": 18.2,
+        "y": 20.6,
+        "width": 9.1,
+        "height": 12.9,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_003",
+      "section_id": "SEC_001",
+      "component_type": "section_header",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "CONVERSATION",
+      "normalized_text": "CONVERSATION",
+      "position_pct": {
+        "x": 17,
+        "y": 7,
+        "w": 24,
+        "h": 3
+      },
+      "style_id": "STYLE_SECTION_HEADER",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__SECTION_HEADER_01",
+      "position_mm": {
+        "x": 30.9,
+        "y": 18.0,
+        "width": 43.7,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_004",
+      "section_id": "SEC_001",
+      "component_type": "section_subtitle",
+      "content_type": "subheading",
+      "speaker": null,
+      "original_text": "Institute Questions",
+      "normalized_text": "Institute Questions",
+      "position_pct": {
+        "x": 17,
+        "y": 11,
+        "w": 17,
+        "h": 2
+      },
+      "style_id": "STYLE_SECTION_SUBTITLE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__SECTION_SUBTITLE_01",
+      "position_mm": {
+        "x": 30.9,
+        "y": 28.3,
+        "width": 30.9,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_005",
+      "section_id": "SEC_001",
+      "component_type": "instruction",
+      "content_type": "instruction",
+      "speaker": null,
+      "original_text": "Practice these questions by changing the answers to describe yourself.",
+      "normalized_text": "Practice these questions by changing the answers to describe yourself.",
+      "position_pct": {
+        "x": 19,
+        "y": 12,
+        "w": 68,
+        "h": 4
+      },
+      "style_id": "STYLE_INSTRUCTION",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__INSTRUCTION_01",
+      "position_mm": {
+        "x": 34.6,
+        "y": 30.8,
+        "width": 123.8,
+        "height": 10.3,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_006",
+      "section_id": "SEC_001",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_item",
+      "speaker": null,
+      "original_text": "1. Good morning (afternoon/evening). How are you?\na) I’m fine. How are you?\nb) I’m great! Thanks.",
+      "normalized_text": "1. Good morning (afternoon/evening). How are you?\na) I'm fine. How are you?\nb) I'm great! Thanks.",
+      "position_pct": {
+        "x": 17,
+        "y": 17,
+        "w": 55,
+        "h": 9
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_01",
+      "position_mm": {
+        "x": 30.9,
+        "y": 43.7,
+        "width": 100.1,
+        "height": 23.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_007",
+      "section_id": "SEC_001",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_item",
+      "speaker": null,
+      "original_text": "2. What`s your name?\na) My name is Lori.\nb) I’m Bret. It’s nice to meet you.",
+      "normalized_text": "2. What's your name?\na) My name is Lori.\nb) I'm Bret. It's nice to meet you.",
+      "position_pct": {
+        "x": 18,
+        "y": 29,
+        "w": 41,
+        "h": 9
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_02",
+      "position_mm": {
+        "x": 32.8,
+        "y": 74.5,
+        "width": 74.6,
+        "height": 23.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_008",
+      "section_id": "SEC_001",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_item",
+      "speaker": null,
+      "original_text": "3. How many terms have you studied at SDA?\na) This is my first term here.\nb) This is my second term at SDA. I repeated last term.",
+      "normalized_text": "3. How many terms have you studied at SDA?\na) This is my first term here.\nb) This is my second term at SDA. I repeated last term.",
+      "position_pct": {
+        "x": 19,
+        "y": 41,
+        "w": 63,
+        "h": 9
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_03",
+      "position_mm": {
+        "x": 34.6,
+        "y": 105.4,
+        "width": 114.7,
+        "height": 23.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_009",
+      "section_id": "SEC_001",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_item",
+      "speaker": null,
+      "original_text": "4. Do you like studying at SDA?\na) Yes, of course.\nb) I don’t know yet. I just started.",
+      "normalized_text": "4. Do you like studying at SDA?\na) Yes, of course.\nb) I don't know yet. I just started.",
+      "position_pct": {
+        "x": 19,
+        "y": 53,
+        "w": 42,
+        "h": 9
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_04",
+      "position_mm": {
+        "x": 34.6,
+        "y": 136.2,
+        "width": 76.4,
+        "height": 23.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_010",
+      "section_id": "SEC_001",
+      "component_type": "conversation_prompt",
+      "content_type": "qa_item",
+      "speaker": null,
+      "original_text": "5. Why do you want to learn English?\na) I want to get a good job.\nb) I think learning English is really fun.",
+      "normalized_text": "5. Why do you want to learn English?\na) I want to get a good job.\nb) I think learning English is really fun.",
+      "position_pct": {
+        "x": 20,
+        "y": 64,
+        "w": 46,
+        "h": 9
+      },
+      "style_id": "STYLE_CONVERSATION_PROMPT",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_05",
+      "position_mm": {
+        "x": 36.4,
+        "y": 164.5,
+        "width": 83.7,
+        "height": 23.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_011",
+      "section_id": "SEC_999",
+      "component_type": "running_footer",
+      "content_type": "metadata",
+      "speaker": null,
+      "original_text": "24  UNIT · 1",
+      "normalized_text": "24 | UNIT · 1",
+      "position_pct": {
+        "x": 9,
+        "y": 90,
+        "w": 15,
+        "h": 3
+      },
+      "style_id": "STYLE_FOOTER_PAGE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_CONVERSATION__RUNNING_FOOTER_01",
+      "position_mm": {
+        "x": 16.4,
+        "y": 231.3,
+        "width": 27.3,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    }
+  ],
+  "visual_elements": [
+    {
+      "element_id": "VIS_001",
+      "type": "rule_line",
+      "description": "Horizontal divider line under section heading CONVERSATION",
+      "position_pct": {
+        "x": 17,
+        "y": 7,
+        "w": 75,
+        "h": 3
+      },
+      "has_embedded_text": false,
+      "embedded_text": "",
+      "asset_id": "VIS_P024_01",
+      "position_mm": {
+        "x": 30.9,
+        "y": 18.0,
+        "width": 136.5,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "element_id": "VIS_002",
+      "type": "icon",
+      "description": "Small right-pointing arrow bullet before the practice instruction",
+      "position_pct": {
+        "x": 17,
+        "y": 14,
+        "w": 2,
+        "h": 2
+      },
+      "has_embedded_text": false,
+      "embedded_text": "",
+      "asset_id": "VIS_P024_02",
+      "position_mm": {
+        "x": 30.9,
+        "y": 36.0,
+        "width": 3.6,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "element_id": "VIS_003",
+      "type": "badge",
+      "description": "Gray circular page number badge containing '24'",
+      "position_pct": {
+        "x": 9,
+        "y": 90,
+        "w": 5,
+        "h": 3
+      },
+      "has_embedded_text": true,
+      "embedded_text": "24",
+      "asset_id": "VIS_P024_03",
+      "position_mm": {
+        "x": 16.4,
+        "y": 231.3,
+        "width": 9.1,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "element_id": "VIS_004",
+      "type": "scan_artifact",
+      "description": "Fingers holding the bottom edge of the page during scanning",
+      "position_pct": {
+        "x": 47,
+        "y": 93,
+        "w": 40,
+        "h": 7
+      },
+      "has_embedded_text": false,
+      "embedded_text": "",
+      "asset_id": "VIS_P024_04",
+      "position_mm": {
+        "x": 85.5,
+        "y": 239.0,
+        "width": 72.8,
+        "height": 18.0,
+        "unit": "mm"
+      }
+    }
+  ],
+  "handwritten_annotations": [],
+  "layout_notes": "Verso page introducing Section 3 CONVERSATION (Institute Questions) with items 1-5 and lettered sample answers a/b. Underlined replaceable words in answers (fine, great, Lori, Bret, first, second) and italicized follow-up sentence in 3b ('I repeated last term.'). Note printed grave accent in item 2 ('What`s').",
+  "extraction_method": "gemini_direct_vision",
+  "raw_page_type": "conversation",
+  "layout_id": "LAYOUT_CONVERSATION",
+  "source_asset": {
+    "asset_id": "ASSET_PAGE_024",
+    "image_path": "assets/original_pages/page_024.png",
+    "scan_width_pt": 610.0,
+    "scan_height_pt": 1000.0,
+    "scan_width_mm": 215.19,
+    "scan_height_mm": 352.78,
+    "rendered_px": [
+      915,
+      1500
+    ],
+    "orientation": "portrait",
+    "canonical_trim_mm": {
+      "width": 182.0,
+      "height": 257.0
+    }
+  },
+  "canonical_reading_order_index": 23,
+  "is_duplicate_scan": false,
+  "duplicate_of_scan_index": null,
+  "is_swapped_scan": false
+}

@@ -1,0 +1,41 @@
+{
+  "page_id": "PAGE_059",
+  "scan_index": 59,
+  "printed_page_number": null,
+  "unit_id": "BLANK",
+  "day_number": null,
+  "page_type": "blank",
+  "page_purpose": "Blank verso page following the Unit 2 divider page.",
+  "is_blank": true,
+  "running_header": null,
+  "running_footer": null,
+  "reading_order": [],
+  "text_blocks": [],
+  "visual_elements": [],
+  "handwritten_annotations": [],
+  "layout_notes": "Completely blank white page (verso of Unit 2 divider). Scanner's fingertip is barely visible at the top-left corner. Note: printed page 60 (Day 6 opener) is skipped/missing between this blank page and scan index 60 (printed page 61).",
+  "extraction_method": "gemini_direct_vision",
+  "raw_page_type": "blank",
+  "layout_id": "LAYOUT_BLANK",
+  "source_asset": {
+    "asset_id": "ASSET_PAGE_059",
+    "image_path": "assets/original_pages/page_059.png",
+    "scan_width_pt": 1000.0,
+    "scan_height_pt": 654.0,
+    "scan_width_mm": 352.78,
+    "scan_height_mm": 230.72,
+    "rendered_px": [
+      1500,
+      981
+    ],
+    "orientation": "landscape",
+    "canonical_trim_mm": {
+      "width": 182.0,
+      "height": 257.0
+    }
+  },
+  "canonical_reading_order_index": 57,
+  "is_duplicate_scan": false,
+  "duplicate_of_scan_index": null,
+  "is_swapped_scan": false
+}

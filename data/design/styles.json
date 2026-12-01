@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0.0",
+  "styles": {
+    "STYLE_COVER_TITLE": {
+      "font": "display_en",
+      "size_pt": 28,
+      "weight": 700,
+      "color": "#59A9A2",
+      "transform": "uppercase"
+    },
+    "STYLE_BOXED_HEADING": {
+      "font": "display_en",
+      "size_pt": 20,
+      "weight": 700,
+      "color": "#539892",
+      "decoration": "first-letter-teal-box"
+    },
+    "STYLE_UNIT_DIVIDER": {
+      "font": "display_en",
+      "size_pt": 32,
+      "weight": 700,
+      "color": "#539892"
+    },
+    "STYLE_DAY_BADGE": {
+      "font": "display_en",
+      "size_pt": 22,
+      "weight": 800,
+      "color": "#FFFFFF",
+      "background": "#84BFBE"
+    },
+    "STYLE_SECTION_HEADER": {
+      "font": "display_en",
+      "size_pt": 14,
+      "weight": 700,
+      "color": "#343D40",
+      "transform": "uppercase",
+      "border_left": "3px solid #539892"
+    },
+    "STYLE_SECTION_SUBTITLE": {
+      "font": "body_en",
+      "size_pt": 10.5,
+      "weight": 400,
+      "style": "italic",
+      "color": "#5A6569"
+    },
+    "STYLE_RUNNING_HEADER": {
+      "font": "display_en",
+      "size_pt": 10,
+      "weight": 700,
+      "color": "#539892",
+      "align": "outer-top"
+    },
+    "STYLE_FOOTER_PAGE": {
+      "font": "display_en",
+      "size_pt": 9.5,
+      "weight": 700,
+      "color": "#7A8285",
+      "badge_bg": "#7A8285",
+      "badge_fg": "#FFFFFF"
+    },
+    "STYLE_WORD_OF_LIFE": {
+      "font": "body_en",
+      "size_pt": 10,
+      "weight": 400,
+      "color": "#1E2426",
+      "label_color": "#59A9A2"
+    },
+    "STYLE_EXPRESSION_ITEM": {
+      "font": "body_en",
+      "size_pt": 10.5,
+      "weight": 500,
+      "color": "#1E2426",
+      "bullet": "•"
+    },
+    "STYLE_VOCAB_WORD": {
+      "font": "body_en",
+      "size_pt": 10.5,
+      "weight": 700,
+      "color": "#1E2426",
+      "bullet": "•"
+    },
+    "STYLE_VOCAB_EXAMPLE": {
+      "font": "body_en",
+      "size_pt": 10.5,
+      "weight": 400,
+      "color": "#1E2426"
+    },
+    "STYLE_DIALOGUE_SETTING": {
+      "font": "body_en",
+      "size_pt": 9.5,
+      "weight": 400,
+      "style": "italic",
+      "color": "#5A6569",
+      "icon": "arrow"
+    },
+    "STYLE_DIALOGUE_SPEAKER": {
+      "font": "body_en",
+      "size_pt": 10.5,
+      "weight": 700,
+      "color": "#1E2426"
+    },
+    "STYLE_DIALOGUE_TEXT": {
+      "font": "body_en",
+      "size_pt": 10.5,
+      "weight": 400,
+      "color": "#1E2426",
+      "line_height": 1.65
+    },
+    "STYLE_INSTRUCTION": {
+      "font": "body_en",
+      "size_pt": 9.5,
+      "weight": 400,
+      "style": "italic",
+      "color": "#343D40",
+      "icon": "arrow"
+    },
+    "STYLE_DRILL_MODEL": {
+      "font": "body_en",
+      "size_pt": 10.5,
+      "weight": 600,
+      "color": "#1E2426",
+      "background": "#EFF8F7"
+    },
+    "STYLE_DRILL_CUE": {
+      "font": "body_en",
+      "size_pt": 10.5,
+      "weight": 400,
+      "color": "#1E2426"
+    },
+    "STYLE_CONVERSATION_PROMPT": {
+      "font": "body_en",
+      "size_pt": 10.5,
+      "weight": 400,
+      "color": "#1E2426"
+    },
+    "STYLE_BODY_REGULAR": {
+      "font": "body_en",
+      "size_pt": 10.5,
+      "weight": 400,
+      "color": "#1E2426"
+    },
+    "STYLE_BODY_BOLD": {
+      "font": "body_en",
+      "size_pt": 10.5,
+      "weight": 700,
+      "color": "#1E2426"
+    },
+    "STYLE_KOREAN_BODY": {
+      "font": "body_ko",
+      "size_pt": 10,
+      "weight": 400,
+      "color": "#1E2426",
+      "line_height": 1.7
+    },
+    "STYLE_TOC_ENTRY": {
+      "font": "body_en",
+      "size_pt": 10,
+      "weight": 400,
+      "color": "#1E2426"
+    },
+    "STYLE_SPEECH_BUBBLE": {
+      "font": "body_en",
+      "size_pt": 9.5,
+      "weight": 400,
+      "color": "#1E2426"
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "NewTextbookContentPackage",
+  "type": "object",
+  "required": [
+    "theme",
+    "unit_number",
+    "day_opener",
+    "dialogue",
+    "drill"
+  ],
+  "properties": {
+    "theme": {
+      "type": "string"
+    },
+    "unit_number": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "day_opener": {
+      "type": "object",
+      "required": [
+        "day_number",
+        "word_of_life",
+        "essential_expressions",
+        "key_words"
+      ],
+      "properties": {
+        "day_number": {
+          "type": "integer"
+        },
+        "word_of_life": {
+          "type": "object",
+          "required": [
+            "quote",
+            "source"
+          ]
+        },
+        "essential_expressions": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 5,
+          "items": {
+            "type": "string"
+          }
+        },
+        "key_words": {
+          "type": "array",
+          "minItems": 10,
+          "maxItems": 10,
+          "items": {
+            "type": "object",
+            "required": [
+              "word",
+              "example"
+            ]
+          }
+        }
+      }
+    },
+    "dialogue": {
+      "type": "object",
+      "required": [
+        "title",
+        "setting",
+        "turns"
+      ],
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "setting": {
+          "type": "string"
+        },
+        "turns": {
+          "type": "array",
+          "minItems": 10,
+          "maxItems": 14,
+          "items": {
+            "type": "object",
+            "required": [
+              "speaker",
+              "text"
+            ]
+          }
+        }
+      }
+    },
+    "drill": {
+      "type": "object",
+      "required": [
+        "title",
+        "subtitle",
+        "instruction",
+        "model",
+        "cues"
+      ],
+      "properties": {
+        "cues": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 20,
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

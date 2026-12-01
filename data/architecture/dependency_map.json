@@ -1,0 +1,40 @@
+{
+  "cross_page_dependencies": [
+    {
+      "rule_id": "DEP_001",
+      "name": "Day Key Words -> Review Day Key Words Rollup",
+      "description": "Every unit's Day 5/10 Review Key Words page MUST exactly aggregate the 40 Key Words (10/day × 4 days) introduced on that unit's four Day Opener pages.",
+      "unit_1_sources": [
+        "PAGE_019",
+        "PAGE_026",
+        "PAGE_036",
+        "PAGE_045"
+      ],
+      "unit_1_target": "PAGE_054",
+      "unit_2_sources": [
+        "PAGE_061",
+        "PAGE_069",
+        "PAGE_081",
+        "PAGE_089"
+      ],
+      "unit_2_target": "PAGE_098"
+    },
+    {
+      "rule_id": "DEP_002",
+      "name": "Day Essential Expressions -> Review Day Essential Expressions Rollup",
+      "description": "Review Day Section 1 ('This Week's Essential Expressions') consolidates the core grammatical patterns from Days 1-4 of the same unit.",
+      "unit_1_target": "PAGE_055",
+      "unit_2_target": "PAGE_097"
+    },
+    {
+      "rule_id": "DEP_003",
+      "name": "Dialogue -> Controlled Substitution Drills -> Guided Conversation",
+      "description": "Structures introduced in each unit's Dialogue (e.g., PAGE_027 Getting to Know You, PAGE_060 A Beautiful Day) directly feed the immediately following Substitution Drills and Conversation role-plays."
+    },
+    {
+      "rule_id": "DEP_004",
+      "name": "Unit Divider -> Blank Verso -> Day Opener",
+      "description": "Each Unit Divider page (PAGE_017, PAGE_058, PAGE_101) is followed by an intentional blank verso page (PAGE_018, PAGE_059) before the unit's first Day Opener."
+    }
+  ]
+}

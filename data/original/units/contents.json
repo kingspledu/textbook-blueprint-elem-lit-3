@@ -1,0 +1,31 @@
+{
+  "unit_id": "CONTENTS",
+  "page_count": 7,
+  "page_ids": [
+    "PAGE_010",
+    "PAGE_011",
+    "PAGE_012",
+    "PAGE_013",
+    "PAGE_015",
+    "PAGE_016",
+    "PAGE_014"
+  ],
+  "printed_page_range": [
+    null,
+    null
+  ],
+  "days": {
+    "UNASSIGNED": [
+      "PAGE_010",
+      "PAGE_011",
+      "PAGE_012",
+      "PAGE_013",
+      "PAGE_015",
+      "PAGE_016"
+    ]
+  },
+  "vocabulary_set": [],
+  "essential_expressions": [],
+  "dialogues": [],
+  "activities_and_drills": []
+}

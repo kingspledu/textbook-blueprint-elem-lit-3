@@ -1,0 +1,16 @@
+{
+  "essential_expressions_per_day": {
+    "min": 2,
+    "max": 5
+  },
+  "dialogue_utterance_length_words": {
+    "min": 3,
+    "max": 18,
+    "avg": 8
+  },
+  "dialogue_speakers": {
+    "count": 2,
+    "naming": "Culturally diverse everyday first names (e.g., Jinho & Jamal, Youngmi & Tyson)"
+  },
+  "overflow_prevention": "If a newly generated sentence exceeds the original slot character budget by >15%, regenerate a shorter sentence rather than altering font size or box height."
+}

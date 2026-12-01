@@ -1,0 +1,570 @@
+{
+  "page_id": "PAGE_082",
+  "scan_index": 82,
+  "printed_page_number": 82,
+  "unit_id": "UNIT_002",
+  "day_number": 8,
+  "page_type": "drill",
+  "page_purpose": "Day 8 Section 2 Chart Drill (Chart 1: Questions) practicing yes/no questions about occupations.",
+  "is_blank": false,
+  "running_header": "DAY · 8",
+  "running_footer": "82 | UNIT · 2",
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "section_id": "SEC_001",
+      "component_type": "running_header",
+      "content_type": "navigation",
+      "speaker": null,
+      "original_text": "DAY · 8",
+      "normalized_text": "DAY · 8",
+      "position_pct": {
+        "x": 10,
+        "y": 5,
+        "w": 9,
+        "h": 2
+      },
+      "style_id": "STYLE_RUNNING_HEADER",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__RUNNING_HEADER_01",
+      "position_mm": {
+        "x": 18.2,
+        "y": 12.9,
+        "width": 16.4,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_002",
+      "section_id": "SEC_002",
+      "component_type": "section_header",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "2 CHART DRILL",
+      "normalized_text": "2 CHART DRILL",
+      "position_pct": {
+        "x": 10,
+        "y": 7,
+        "w": 26,
+        "h": 6
+      },
+      "style_id": "STYLE_SECTION_HEADER",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__SECTION_HEADER_01",
+      "position_mm": {
+        "x": 18.2,
+        "y": 18.0,
+        "width": 47.3,
+        "height": 15.4,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_003",
+      "section_id": "SEC_002",
+      "component_type": "section_subtitle",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "Chart 1: Questions",
+      "normalized_text": "Chart 1: Questions",
+      "position_pct": {
+        "x": 17,
+        "y": 10,
+        "w": 18,
+        "h": 2
+      },
+      "style_id": "STYLE_SECTION_SUBTITLE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__SECTION_SUBTITLE_01",
+      "position_mm": {
+        "x": 30.9,
+        "y": 25.7,
+        "width": 32.8,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_004",
+      "section_id": "SEC_002",
+      "component_type": "drill_model",
+      "content_type": "example_sentences",
+      "speaker": null,
+      "original_text": "1. Teacher  :  Picture 1\n      S.1  :  Is Nicole Gibson a teacher?",
+      "normalized_text": "1. Teacher : Picture 1\nS.1 : Is Nicole Gibson a teacher?",
+      "position_pct": {
+        "x": 11,
+        "y": 11,
+        "w": 84,
+        "h": 10
+      },
+      "style_id": "STYLE_DRILL_MODEL",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_01",
+      "position_mm": {
+        "x": 20.0,
+        "y": 28.3,
+        "width": 152.9,
+        "height": 25.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_005",
+      "section_id": "SEC_002",
+      "component_type": "drill_model",
+      "content_type": "example_sentences",
+      "speaker": null,
+      "original_text": "2. Teacher  :  Picture 2\n      S.2  :  Is John Bishop a doctor?",
+      "normalized_text": "2. Teacher : Picture 2\nS.2 : Is John Bishop a doctor?",
+      "position_pct": {
+        "x": 11,
+        "y": 19,
+        "w": 84,
+        "h": 9
+      },
+      "style_id": "STYLE_DRILL_MODEL",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_02",
+      "position_mm": {
+        "x": 20.0,
+        "y": 48.8,
+        "width": 152.9,
+        "height": 23.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_006",
+      "section_id": "SEC_002",
+      "component_type": "instruction",
+      "content_type": "instruction",
+      "speaker": null,
+      "original_text": "Continue",
+      "normalized_text": "Continue",
+      "position_pct": {
+        "x": 18,
+        "y": 30,
+        "w": 10,
+        "h": 2
+      },
+      "style_id": "STYLE_INSTRUCTION",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__INSTRUCTION_01",
+      "position_mm": {
+        "x": 32.8,
+        "y": 77.1,
+        "width": 18.2,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_007",
+      "section_id": "SEC_002",
+      "component_type": "drill_response",
+      "content_type": "sentence",
+      "speaker": null,
+      "original_text": "3. Is Joe Richards an engineer?",
+      "normalized_text": "3. Is Joe Richards an engineer?",
+      "position_pct": {
+        "x": 17,
+        "y": 33,
+        "w": 36,
+        "h": 2
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_01",
+      "position_mm": {
+        "x": 30.9,
+        "y": 84.8,
+        "width": 65.5,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_008",
+      "section_id": "SEC_002",
+      "component_type": "drill_response",
+      "content_type": "sentence",
+      "speaker": null,
+      "original_text": "4. Is Sarah Jones a homemaker?",
+      "normalized_text": "4. Is Sarah Jones a homemaker?",
+      "position_pct": {
+        "x": 17,
+        "y": 38,
+        "w": 36,
+        "h": 2
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_02",
+      "position_mm": {
+        "x": 30.9,
+        "y": 97.7,
+        "width": 65.5,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_009",
+      "section_id": "SEC_002",
+      "component_type": "drill_response",
+      "content_type": "sentence",
+      "speaker": null,
+      "original_text": "5. Is Bob Smith a photographer?",
+      "normalized_text": "5. Is Bob Smith a photographer?",
+      "position_pct": {
+        "x": 17,
+        "y": 43,
+        "w": 36,
+        "h": 2
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_03",
+      "position_mm": {
+        "x": 30.9,
+        "y": 110.5,
+        "width": 65.5,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_010",
+      "section_id": "SEC_002",
+      "component_type": "drill_response",
+      "content_type": "sentence",
+      "speaker": null,
+      "original_text": "6. Is George Brown a professional golfer?",
+      "normalized_text": "6. Is George Brown a professional golfer?",
+      "position_pct": {
+        "x": 17,
+        "y": 47,
+        "w": 47,
+        "h": 2
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_04",
+      "position_mm": {
+        "x": 30.9,
+        "y": 120.8,
+        "width": 85.5,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_011",
+      "section_id": "SEC_002",
+      "component_type": "drill_response",
+      "content_type": "sentence",
+      "speaker": null,
+      "original_text": "7. Is Mary McBride a nurse?",
+      "normalized_text": "7. Is Mary McBride a nurse?",
+      "position_pct": {
+        "x": 17,
+        "y": 52,
+        "w": 32,
+        "h": 2
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_05",
+      "position_mm": {
+        "x": 30.9,
+        "y": 133.6,
+        "width": 58.2,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_012",
+      "section_id": "SEC_002",
+      "component_type": "drill_response",
+      "content_type": "sentence",
+      "speaker": null,
+      "original_text": "8. Is Lance King a reporter?",
+      "normalized_text": "8. Is Lance King a reporter?",
+      "position_pct": {
+        "x": 17,
+        "y": 57,
+        "w": 32,
+        "h": 2
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_06",
+      "position_mm": {
+        "x": 30.9,
+        "y": 146.5,
+        "width": 58.2,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_013",
+      "section_id": "SEC_002",
+      "component_type": "drill_response",
+      "content_type": "sentence",
+      "speaker": null,
+      "original_text": "9. Is Dave Jordan a mechanic?",
+      "normalized_text": "9. Is Dave Jordan a mechanic?",
+      "position_pct": {
+        "x": 17,
+        "y": 61,
+        "w": 34,
+        "h": 2
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_07",
+      "position_mm": {
+        "x": 30.9,
+        "y": 156.8,
+        "width": 61.9,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_014",
+      "section_id": "SEC_002",
+      "component_type": "drill_response",
+      "content_type": "sentence",
+      "speaker": null,
+      "original_text": "10. Is Jenny Clark a flight attendant?",
+      "normalized_text": "10. Is Jenny Clark a flight attendant?",
+      "position_pct": {
+        "x": 17,
+        "y": 66,
+        "w": 40,
+        "h": 2
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_08",
+      "position_mm": {
+        "x": 30.9,
+        "y": 169.6,
+        "width": 72.8,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_015",
+      "section_id": "SEC_002",
+      "component_type": "drill_response",
+      "content_type": "sentence",
+      "speaker": null,
+      "original_text": "11. Is Susan Green a graphic designer?",
+      "normalized_text": "11. Is Susan Green a graphic designer?",
+      "position_pct": {
+        "x": 17,
+        "y": 70,
+        "w": 43,
+        "h": 2
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_09",
+      "position_mm": {
+        "x": 30.9,
+        "y": 179.9,
+        "width": 78.3,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_016",
+      "section_id": "SEC_002",
+      "component_type": "drill_response",
+      "content_type": "sentence",
+      "speaker": null,
+      "original_text": "12. Is James Walton a salesman?",
+      "normalized_text": "12. Is James Walton a salesman?",
+      "position_pct": {
+        "x": 17,
+        "y": 75,
+        "w": 36,
+        "h": 2
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_10",
+      "position_mm": {
+        "x": 30.9,
+        "y": 192.8,
+        "width": 65.5,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_017",
+      "section_id": "SEC_003",
+      "component_type": "footer",
+      "content_type": "navigation",
+      "speaker": null,
+      "original_text": "82  UNIT · 2",
+      "normalized_text": "82 | UNIT · 2",
+      "position_pct": {
+        "x": 9,
+        "y": 92,
+        "w": 14,
+        "h": 3
+      },
+      "style_id": "STYLE_FOOTER_PAGE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_DRILL__FOOTER_01",
+      "position_mm": {
+        "x": 16.4,
+        "y": 236.4,
+        "width": 25.5,
+        "height": 7.7,
+        "unit": "mm"
+      }
+    }
+  ],
+  "visual_elements": [
+    {
+      "element_id": "VIS_001",
+      "type": "divider",
+      "description": "Horizontal teal rule extending across the page beneath '2 CHART DRILL'",
+      "position_pct": {
+        "x": 17,
+        "y": 7,
+        "w": 78,
+        "h": 2
+      },
+      "has_embedded_text": false,
+      "embedded_text": "",
+      "asset_id": "VIS_P082_01",
+      "position_mm": {
+        "x": 30.9,
+        "y": 18.0,
+        "width": 142.0,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "element_id": "VIS_002",
+      "type": "box",
+      "description": "Two stacked rounded-rectangle border boxes enclosing drill model items 1 and 2",
+      "position_pct": {
+        "x": 11,
+        "y": 11,
+        "w": 84,
+        "h": 17
+      },
+      "has_embedded_text": false,
+      "embedded_text": "",
+      "asset_id": "VIS_P082_02",
+      "position_mm": {
+        "x": 20.0,
+        "y": 28.3,
+        "width": 152.9,
+        "height": 43.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "element_id": "VIS_003",
+      "type": "icon",
+      "description": "Outlined right-pointing arrow icon preceding 'Continue'",
+      "position_pct": {
+        "x": 15,
+        "y": 30,
+        "w": 2,
+        "h": 2
+      },
+      "has_embedded_text": false,
+      "embedded_text": "",
+      "asset_id": "VIS_P082_03",
+      "position_mm": {
+        "x": 27.3,
+        "y": 77.1,
+        "width": 3.6,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "element_id": "VIS_004",
+      "type": "scan_artifact",
+      "description": "Person's fingertips holding the bottom-right corner of the page during scanning",
+      "position_pct": {
+        "x": 55,
+        "y": 89,
+        "w": 45,
+        "h": 11
+      },
+      "has_embedded_text": false,
+      "embedded_text": "",
+      "asset_id": "VIS_P082_04",
+      "position_mm": {
+        "x": 100.1,
+        "y": 228.7,
+        "width": 81.9,
+        "height": 28.3,
+        "unit": "mm"
+      }
+    }
+  ],
+  "handwritten_annotations": [],
+  "layout_notes": "Verso page (printed p. 82; printed p. 81 was skipped between scan 81 and scan 82). Section 2 Chart Drill (Chart 1: Questions) with two boxed Teacher/Student dialogue models and numbered items 3-12 below 'Continue'.",
+  "extraction_method": "gemini_direct_vision",
+  "raw_page_type": "drill",
+  "layout_id": "LAYOUT_DRILL",
+  "source_asset": {
+    "asset_id": "ASSET_PAGE_082",
+    "image_path": "assets/original_pages/page_082.png",
+    "scan_width_pt": 634.0,
+    "scan_height_pt": 1000.0,
+    "scan_width_mm": 223.66,
+    "scan_height_mm": 352.78,
+    "rendered_px": [
+      951,
+      1500
+    ],
+    "orientation": "portrait",
+    "canonical_trim_mm": {
+      "width": 182.0,
+      "height": 257.0
+    }
+  },
+  "canonical_reading_order_index": 80,
+  "is_duplicate_scan": false,
+  "duplicate_of_scan_index": null,
+  "is_swapped_scan": false
+}

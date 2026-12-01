@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "slot_constraints": {
+    "CMP_KEYWORDS_GRID": {
+      "min_items": 10,
+      "max_items": 10,
+      "alphabetical": true,
+      "max_example_chars": 75
+    },
+    "CMP_ESSENTIAL_EXPRESSIONS": {
+      "min_items": 2,
+      "max_items": 5,
+      "max_item_chars": 85
+    },
+    "CMP_DIALOGUE_BOX": {
+      "min_turns": 10,
+      "max_turns": 14,
+      "max_turn_chars": 110
+    },
+    "CMP_DRILL_SUBSTITUTION": {
+      "min_cues": 6,
+      "max_cues": 20,
+      "max_cue_chars": 90
+    },
+    "CMP_REVIEW_KEYWORDS": {
+      "days_count": 4,
+      "words_per_day": 10,
+      "must_match_day_openers": true
+    }
+  }
+}

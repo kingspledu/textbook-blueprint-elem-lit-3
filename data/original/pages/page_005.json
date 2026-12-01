@@ -1,0 +1,221 @@
+{
+  "page_id": "PAGE_005",
+  "scan_index": 5,
+  "printed_page_number": null,
+  "unit_id": "FRONT_MATTER",
+  "day_number": null,
+  "page_type": "front_matter",
+  "page_purpose": "English Greetings message from Academic Dean Randy F. Barlow.",
+  "is_blank": false,
+  "running_header": null,
+  "running_footer": null,
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "section_id": "SEC_001",
+      "component_type": "boxed_heading",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "Greetings",
+      "normalized_text": "Greetings",
+      "position_pct": {
+        "x": 19,
+        "y": 26,
+        "w": 31,
+        "h": 5
+      },
+      "style_id": "STYLE_BOXED_HEADING",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__BOXED_HEADING_01",
+      "position_mm": {
+        "x": 34.6,
+        "y": 66.8,
+        "width": 56.4,
+        "height": 12.9,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_002",
+      "section_id": "SEC_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "speaker": null,
+      "original_text": "Welcome to the You Too Can Speak English series. First published\nby Seido in 1985, it has gone through a complete revision and\nadaptation to become current with modern vocabulary usage and\nlanguage acquisition styles. Both drill and conversation portions have\nbeen updated to reflect current events and technological advances\nas well as modern conversation style.",
+      "normalized_text": "Welcome to the You Too Can Speak English series. First published by Seido in 1985, it has gone through a complete revision and adaptation to become current with modern vocabulary usage and language acquisition styles. Both drill and conversation portions have been updated to reflect current events and technological advances as well as modern conversation style.",
+      "position_pct": {
+        "x": 20,
+        "y": 32,
+        "w": 70,
+        "h": 13
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__BODY_TEXT_01",
+      "position_mm": {
+        "x": 36.4,
+        "y": 82.2,
+        "width": 127.4,
+        "height": 33.4,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_003",
+      "section_id": "SEC_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "speaker": null,
+      "original_text": "I strongly believe that both students and teachers alike will find this\nseries to be an effective tool for English study. Students will find drills\nthat enable them to quickly acquire natural English speech patterns\nand conversations that are relevant to every day life. Teachers will\nenjoy the user-friendly system and the clear method of grammatical\npresentation.",
+      "normalized_text": "I strongly believe that both students and teachers alike will find this series to be an effective tool for English study. Students will find drills that enable them to quickly acquire natural English speech patterns and conversations that are relevant to every day life. Teachers will enjoy the user-friendly system and the clear method of grammatical presentation.",
+      "position_pct": {
+        "x": 20,
+        "y": 47,
+        "w": 70,
+        "h": 13
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__BODY_TEXT_02",
+      "position_mm": {
+        "x": 36.4,
+        "y": 120.8,
+        "width": 127.4,
+        "height": 33.4,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_004",
+      "section_id": "SEC_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "speaker": null,
+      "original_text": "It takes a great deal of effort to become fluent in a foreign language,\nand I applaud students for their dedicated study. I am confident that\nas you memorize dialogues, practice drills and use the guided\nconversations in this book, you will not only gain English skills, but\nthe confidence to converse in English.",
+      "normalized_text": "It takes a great deal of effort to become fluent in a foreign language, and I applaud students for their dedicated study. I am confident that as you memorize dialogues, practice drills and use the guided conversations in this book, you will not only gain English skills, but the confidence to converse in English.",
+      "position_pct": {
+        "x": 20,
+        "y": 62,
+        "w": 70,
+        "h": 10
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__BODY_TEXT_03",
+      "position_mm": {
+        "x": 36.4,
+        "y": 159.3,
+        "width": 127.4,
+        "height": 25.7,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_005",
+      "section_id": "SEC_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "speaker": null,
+      "original_text": "Learning a new language is never easy, but it is my hope that You\nToo Can Speak English will make for a memorable and enjoyable\njourney with your teacher and classmates.",
+      "normalized_text": "Learning a new language is never easy, but it is my hope that You Too Can Speak English will make for a memorable and enjoyable journey with your teacher and classmates.",
+      "position_pct": {
+        "x": 20,
+        "y": 73,
+        "w": 69,
+        "h": 7
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__BODY_TEXT_04",
+      "position_mm": {
+        "x": 36.4,
+        "y": 187.6,
+        "width": 125.6,
+        "height": 18.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_006",
+      "section_id": "SEC_001",
+      "component_type": "signature_caption",
+      "content_type": "body",
+      "speaker": null,
+      "original_text": "Randy F. Barlow\nAcademic Dean, SDA Language School",
+      "normalized_text": "Randy F. Barlow Academic Dean, SDA Language School",
+      "position_pct": {
+        "x": 23,
+        "y": 82,
+        "w": 44,
+        "h": 5
+      },
+      "style_id": "STYLE_BODY_REGULAR",
+      "confidence": "high",
+      "slot_id": "LAYOUT_FRONT_MATTER__SIGNATURE_CAPTION_01",
+      "position_mm": {
+        "x": 41.9,
+        "y": 210.7,
+        "width": 80.1,
+        "height": 12.9,
+        "unit": "mm"
+      }
+    }
+  ],
+  "visual_elements": [
+    {
+      "element_id": "VIS_001",
+      "type": "signature",
+      "description": "Printed cursive signature of Randy F. Barlow beside his printed name.",
+      "position_pct": {
+        "x": 42,
+        "y": 81,
+        "w": 27,
+        "h": 4
+      },
+      "has_embedded_text": true,
+      "embedded_text": "Randy F. Barlow",
+      "asset_id": "VIS_P005_01",
+      "position_mm": {
+        "x": 76.4,
+        "y": 208.2,
+        "width": 49.1,
+        "height": 10.3,
+        "unit": "mm"
+      }
+    }
+  ],
+  "handwritten_annotations": [],
+  "layout_notes": "Single-column English Greetings page with boxed 'G' in 'Greetings', four paragraphs, and printed name/title/signature at the bottom. Two fingers holding the page down appear at the bottom edge.",
+  "extraction_method": "gemini_direct_vision",
+  "raw_page_type": "front_matter",
+  "layout_id": "LAYOUT_FRONT_MATTER",
+  "source_asset": {
+    "asset_id": "ASSET_PAGE_005",
+    "image_path": "assets/original_pages/page_005.png",
+    "scan_width_pt": 634.0,
+    "scan_height_pt": 1000.0,
+    "scan_width_mm": 223.66,
+    "scan_height_mm": 352.78,
+    "rendered_px": [
+      951,
+      1500
+    ],
+    "orientation": "portrait",
+    "canonical_trim_mm": {
+      "width": 182.0,
+      "height": 257.0
+    }
+  },
+  "canonical_reading_order_index": 5,
+  "is_duplicate_scan": false,
+  "duplicate_of_scan_index": null,
+  "is_swapped_scan": false
+}

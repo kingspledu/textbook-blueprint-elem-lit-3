@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "components": [
+    {
+      "component_id": "CMP_UNIT_HEADER",
+      "name": "Unit Divider Banner",
+      "fixed": [
+        "Centered horizontal band",
+        "Series title + UNIT label + muted numeral"
+      ],
+      "variable": [
+        "unit_number"
+      ]
+    },
+    {
+      "component_id": "CMP_DAY_BADGE",
+      "name": "Day Opener Teal Badge",
+      "fixed": [
+        "Top-left teal square (#84BFBE)",
+        "UNIT · N header + white Day M"
+      ],
+      "variable": [
+        "unit_number",
+        "day_number"
+      ]
+    },
+    {
+      "component_id": "CMP_WORD_OF_LIFE",
+      "name": "The Word of Life Quote Block",
+      "fixed": [
+        "Positioned right of Day Badge",
+        "Teal label + 2-3 line quote + reference"
+      ],
+      "variable": [
+        "quote_text",
+        "quote_source"
+      ]
+    },
+    {
+      "component_id": "CMP_ESSENTIAL_EXPRESSIONS",
+      "name": "Today's Essential Expressions",
+      "fixed": [
+        "Teal section title",
+        "2 to 5 bulleted target patterns"
+      ],
+      "variable": [
+        "expressions[]"
+      ]
+    },
+    {
+      "component_id": "CMP_KEYWORDS_GRID",
+      "name": "Today's Key Words (10-Item Grid)",
+      "fixed": [
+        "Teal section title",
+        "2-column layout (32% bold bulleted word / 68% example sentence)",
+        "EXACTLY 10 alphabetical words"
+      ],
+      "variable": [
+        "items[10]{word, example_sentence}"
+      ]
+    },
+    {
+      "component_id": "CMP_SECTION_HEADER",
+      "name": "Section Header & Subtitle",
+      "fixed": [
+        "Teal vertical bar or teal large numeral + ALL CAPS title + horizontal rule + italic subtitle"
+      ],
+      "variable": [
+        "section_number",
+        "section_title",
+        "subtitle"
+      ]
+    },
+    {
+      "component_id": "CMP_DIALOGUE_BOX",
+      "name": "Dialogue Card",
+      "fixed": [
+        "Setting line with arrow icon",
+        "Top grayscale scene illustration (w:80%, h:24%)",
+        "Rounded teal-bordered card with circular arrow badge",
+        "2-column Speaker: Utterance layout (10-14 turns)"
+      ],
+      "variable": [
+        "setting",
+        "illustration_brief",
+        "turns[10..14]{speaker, utterance}"
+      ]
+    },
+    {
+      "component_id": "CMP_DRILL_SUBSTITUTION",
+      "name": "Substitution / Repetition / Response Drill",
+      "fixed": [
+        "Instruction arrow line",
+        "Model pattern (T/S or example sentence)",
+        "Numbered cues 1..N (6-20 items)"
+      ],
+      "variable": [
+        "instruction",
+        "model",
+        "cues[]"
+      ]
+    },
+    {
+      "component_id": "CMP_FUNCTIONAL_QUESTION",
+      "name": "Functional Question Module",
+      "fixed": [
+        "Functional Question number & topic title",
+        "Question + 3-5 answer structures",
+        "Practice prompts"
+      ],
+      "variable": [
+        "fq_number",
+        "topic",
+        "question",
+        "answers[]",
+        "prompts[]"
+      ]
+    },
+    {
+      "component_id": "CMP_CONVERSATION_ACTIVITY",
+      "name": "Guided Conversation / Role-Play",
+      "fixed": [
+        "Section header + italicized role-play prompt + numbered cues or pairs"
+      ],
+      "variable": [
+        "scenario",
+        "prompts[]"
+      ]
+    },
+    {
+      "component_id": "CMP_REVIEW_KEYWORDS",
+      "name": "This Week's Key Words Rollup",
+      "fixed": [
+        "4 Day sub-headers with circular arrow icon",
+        "10 comma-separated alphabetical words per Day"
+      ],
+      "variable": [
+        "days[4]{day_number, words[10]}"
+      ]
+    },
+    {
+      "component_id": "CMP_REVIEW_INTERVIEW",
+      "name": "Q & A: Interview",
+      "fixed": [
+        "Numbered personal questions synthesizing unit grammar"
+      ],
+      "variable": [
+        "questions[]"
+      ]
+    },
+    {
+      "component_id": "CMP_STOPWATCH",
+      "name": "Stopwatch Fluency Activity",
+      "fixed": [
+        "Timed speaking challenge instructions + cue prompts + time record slots"
+      ],
+      "variable": [
+        "instructions",
+        "cues[]"
+      ]
+    },
+    {
+      "component_id": "CMP_PAGE_FOOTER",
+      "name": "Running Footer & Folio Badge",
+      "fixed": [
+        "Gray circular badge with white page number + 'UNIT · N'",
+        "Alternates outer-left (even) / outer-right (odd)"
+      ],
+      "variable": [
+        "page_number",
+        "unit_number"
+      ]
+    }
+  ]
+}

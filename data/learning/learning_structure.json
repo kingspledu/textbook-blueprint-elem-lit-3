@@ -1,0 +1,15 @@
+{
+  "methodology": "Audio-Lingual Communicative Progression (Drill-to-Conversation)",
+  "unit_cycle_days": 5,
+  "daily_progression": [
+    "1. Preview: Day Opener (Essential Expressions + 10 Key Words in context)",
+    "2. Presentation: Situational Dialogue or Core Pattern Model",
+    "3. Controlled Practice: Repetition -> Substitution -> Response / Chart / Q&A Drills",
+    "4. Free Production: Guided Conversation, Role-Play & Functional Questions",
+    "5. Consolidation (Day 5): Weekly Expressions -> Weekly 40 Key Words -> Q&A Interview -> Timed Stopwatch Fluency"
+  ],
+  "difficulty_progression": {
+    "UNIT_001": "CEFR A1 (Early): Greetings, introductions, classroom commands, be-verb statements/negatives/yes-no questions, basic adjectives, singular/plural nouns, Functional Questions 1-8",
+    "UNIT_002": "CEFR A1 (Core): Weather/small talk, nationalities & countries, occupations (Chart 1), be-verb wh-questions & contractions, Functional Questions 9-12, fluency stopwatch"
+  }
+}

@@ -1,0 +1,507 @@
+{
+  "page_id": "PAGE_010",
+  "scan_index": 10,
+  "printed_page_number": null,
+  "unit_id": "CONTENTS",
+  "day_number": null,
+  "page_type": "table_of_contents",
+  "page_purpose": "Table of Contents for UNIT 1 (DAY 1 through DAY 5).",
+  "is_blank": false,
+  "running_header": null,
+  "running_footer": null,
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "section_id": "SEC_001",
+      "component_type": "boxed_heading",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "Contents",
+      "normalized_text": "Contents",
+      "position_pct": {
+        "x": 15,
+        "y": 6,
+        "w": 28,
+        "h": 5
+      },
+      "style_id": "STYLE_BOXED_HEADING",
+      "confidence": "high",
+      "slot_id": "LAYOUT_TOC__BOXED_HEADING_01",
+      "position_mm": {
+        "x": 27.3,
+        "y": 15.4,
+        "width": 51.0,
+        "height": 12.9,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_002",
+      "section_id": "SEC_001",
+      "component_type": "unit_heading",
+      "content_type": "heading",
+      "speaker": null,
+      "original_text": "UNIT · 1",
+      "normalized_text": "UNIT · 1",
+      "position_pct": {
+        "x": 21,
+        "y": 13,
+        "w": 11,
+        "h": 2
+      },
+      "style_id": "STYLE_SECTION_HEADER",
+      "confidence": "high",
+      "slot_id": "LAYOUT_TOC__UNIT_HEADING_01",
+      "position_mm": {
+        "x": 38.2,
+        "y": 33.4,
+        "width": 20.0,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_003",
+      "section_id": "SEC_002",
+      "component_type": "day_badge",
+      "content_type": "label",
+      "speaker": null,
+      "original_text": "DAY · 1",
+      "normalized_text": "DAY · 1",
+      "position_pct": {
+        "x": 21,
+        "y": 16,
+        "w": 11,
+        "h": 2
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_TOC__DAY_BADGE_01",
+      "position_mm": {
+        "x": 38.2,
+        "y": 41.1,
+        "width": 20.0,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_004",
+      "section_id": "SEC_002",
+      "component_type": "toc_page_number",
+      "content_type": "label",
+      "speaker": null,
+      "original_text": "19",
+      "normalized_text": "19",
+      "position_pct": {
+        "x": 83,
+        "y": 14,
+        "w": 3,
+        "h": 2
+      },
+      "style_id": "STYLE_TOC_ENTRY",
+      "confidence": "high",
+      "slot_id": "LAYOUT_TOC__TOC_PAGE_NUMBER_01",
+      "position_mm": {
+        "x": 151.1,
+        "y": 36.0,
+        "width": 5.5,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_005",
+      "section_id": "SEC_002",
+      "component_type": "toc_entries",
+      "content_type": "list",
+      "speaker": null,
+      "original_text": "1. INTRODUCTIONS. Getting Acquainted\n2. SUBSTITUTION. Classroom English\n3. CONVERSATION. Institute Questions",
+      "normalized_text": "1. INTRODUCTIONS. Getting Acquainted\n2. SUBSTITUTION. Classroom English\n3. CONVERSATION. Institute Questions",
+      "position_pct": {
+        "x": 24,
+        "y": 18,
+        "w": 42,
+        "h": 7
+      },
+      "style_id": "STYLE_TOC_ENTRY",
+      "confidence": "high",
+      "slot_id": "LAYOUT_TOC__TOC_ENTRIES_01",
+      "position_mm": {
+        "x": 43.7,
+        "y": 46.3,
+        "width": 76.4,
+        "height": 18.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_006",
+      "section_id": "SEC_003",
+      "component_type": "day_badge",
+      "content_type": "label",
+      "speaker": null,
+      "original_text": "DAY · 2",
+      "normalized_text": "DAY · 2",
+      "position_pct": {
+        "x": 21,
+        "y": 29,
+        "w": 12,
+        "h": 2
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_TOC__DAY_BADGE_02",
+      "position_mm": {
+        "x": 38.2,
+        "y": 74.5,
+        "width": 21.8,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_007",
+      "section_id": "SEC_003",
+      "component_type": "toc_page_number",
+      "content_type": "label",
+      "speaker": null,
+      "original_text": "26",
+      "normalized_text": "26",
+      "position_pct": {
+        "x": 83,
+        "y": 27,
+        "w": 3,
+        "h": 2
+      },
+      "style_id": "STYLE_TOC_ENTRY",
+      "confidence": "high",
+      "slot_id": "LAYOUT_TOC__TOC_PAGE_NUMBER_02",
+      "position_mm": {
+        "x": 151.1,
+        "y": 69.4,
+        "width": 5.5,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_008",
+      "section_id": "SEC_003",
+      "component_type": "toc_entries",
+      "content_type": "list",
+      "speaker": null,
+      "original_text": "1. DIALOGUE. Getting to Know You\n2. SUBSTITUTION. Self-Introductions\n3. CONVERSATION. Introductions",
+      "normalized_text": "1. DIALOGUE. Getting to Know You\n2. SUBSTITUTION. Self-Introductions\n3. CONVERSATION. Introductions",
+      "position_pct": {
+        "x": 24,
+        "y": 32,
+        "w": 38,
+        "h": 6
+      },
+      "style_id": "STYLE_TOC_ENTRY",
+      "confidence": "high",
+      "slot_id": "LAYOUT_TOC__TOC_ENTRIES_02",
+      "position_mm": {
+        "x": 43.7,
+        "y": 82.2,
+        "width": 69.2,
+        "height": 15.4,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_009",
+      "section_id": "SEC_004",
+      "component_type": "day_badge",
+      "content_type": "label",
+      "speaker": null,
+      "original_text": "DAY · 3",
+      "normalized_text": "DAY · 3",
+      "position_pct": {
+        "x": 22,
+        "y": 42,
+        "w": 12,
+        "h": 2
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_TOC__DAY_BADGE_03",
+      "position_mm": {
+        "x": 40.0,
+        "y": 107.9,
+        "width": 21.8,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_010",
+      "section_id": "SEC_004",
+      "component_type": "toc_page_number",
+      "content_type": "label",
+      "speaker": null,
+      "original_text": "36",
+      "normalized_text": "36",
+      "position_pct": {
+        "x": 83,
+        "y": 40,
+        "w": 3,
+        "h": 2
+      },
+      "style_id": "STYLE_TOC_ENTRY",
+      "confidence": "high",
+      "slot_id": "LAYOUT_TOC__TOC_PAGE_NUMBER_03",
+      "position_mm": {
+        "x": 151.1,
+        "y": 102.8,
+        "width": 5.5,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_011",
+      "section_id": "SEC_004",
+      "component_type": "toc_entries",
+      "content_type": "list",
+      "speaker": null,
+      "original_text": "1. SUBSTITUTION. Drill Cues\n2. SUBSTITUTION. Adjectives\n3. CONVERSATION. Functional Questions 1-4",
+      "normalized_text": "1. SUBSTITUTION. Drill Cues\n2. SUBSTITUTION. Adjectives\n3. CONVERSATION. Functional Questions 1-4",
+      "position_pct": {
+        "x": 24,
+        "y": 45,
+        "w": 47,
+        "h": 6
+      },
+      "style_id": "STYLE_TOC_ENTRY",
+      "confidence": "high",
+      "slot_id": "LAYOUT_TOC__TOC_ENTRIES_03",
+      "position_mm": {
+        "x": 43.7,
+        "y": 115.7,
+        "width": 85.5,
+        "height": 15.4,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_012",
+      "section_id": "SEC_005",
+      "component_type": "day_badge",
+      "content_type": "label",
+      "speaker": null,
+      "original_text": "DAY · 4",
+      "normalized_text": "DAY · 4",
+      "position_pct": {
+        "x": 22,
+        "y": 55,
+        "w": 12,
+        "h": 2
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_TOC__DAY_BADGE_04",
+      "position_mm": {
+        "x": 40.0,
+        "y": 141.4,
+        "width": 21.8,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_013",
+      "section_id": "SEC_005",
+      "component_type": "toc_page_number",
+      "content_type": "label",
+      "speaker": null,
+      "original_text": "45",
+      "normalized_text": "45",
+      "position_pct": {
+        "x": 84,
+        "y": 54,
+        "w": 3,
+        "h": 2
+      },
+      "style_id": "STYLE_TOC_ENTRY",
+      "confidence": "high",
+      "slot_id": "LAYOUT_TOC__TOC_PAGE_NUMBER_04",
+      "position_mm": {
+        "x": 152.9,
+        "y": 138.8,
+        "width": 5.5,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_014",
+      "section_id": "SEC_005",
+      "component_type": "toc_entries",
+      "content_type": "list",
+      "speaker": null,
+      "original_text": "1. SUBSTITUTION. Adjectives\n2. SUBSTITUTION. Singular and Plural\n3. Q & A DRILL. Contrary Adjectives\n4. CONVERSATION. Functional Questions 5-8",
+      "normalized_text": "1. SUBSTITUTION. Adjectives\n2. SUBSTITUTION. Singular and Plural\n3. Q & A DRILL. Contrary Adjectives\n4. CONVERSATION. Functional Questions 5-8",
+      "position_pct": {
+        "x": 25,
+        "y": 58,
+        "w": 47,
+        "h": 8
+      },
+      "style_id": "STYLE_TOC_ENTRY",
+      "confidence": "high",
+      "slot_id": "LAYOUT_TOC__TOC_ENTRIES_04",
+      "position_mm": {
+        "x": 45.5,
+        "y": 149.1,
+        "width": 85.5,
+        "height": 20.6,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_015",
+      "section_id": "SEC_006",
+      "component_type": "day_badge",
+      "content_type": "label",
+      "speaker": null,
+      "original_text": "DAY · 5",
+      "normalized_text": "DAY · 5",
+      "position_pct": {
+        "x": 22,
+        "y": 69,
+        "w": 12,
+        "h": 2
+      },
+      "style_id": "STYLE_DAY_BADGE",
+      "confidence": "high",
+      "slot_id": "LAYOUT_TOC__DAY_BADGE_05",
+      "position_mm": {
+        "x": 40.0,
+        "y": 177.3,
+        "width": 21.8,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_016",
+      "section_id": "SEC_006",
+      "component_type": "toc_page_number",
+      "content_type": "label",
+      "speaker": null,
+      "original_text": "54",
+      "normalized_text": "54",
+      "position_pct": {
+        "x": 84,
+        "y": 69,
+        "w": 3,
+        "h": 2
+      },
+      "style_id": "STYLE_TOC_ENTRY",
+      "confidence": "high",
+      "slot_id": "LAYOUT_TOC__TOC_PAGE_NUMBER_05",
+      "position_mm": {
+        "x": 152.9,
+        "y": 177.3,
+        "width": 5.5,
+        "height": 5.1,
+        "unit": "mm"
+      }
+    },
+    {
+      "block_id": "BLOCK_017",
+      "section_id": "SEC_006",
+      "component_type": "toc_entries",
+      "content_type": "list",
+      "speaker": null,
+      "original_text": "● REVIEW DAY\n1. THIS WEEK'S ESSENTIAL EXPRESSIONS\n2. THIS WEEK'S KEY WORDS\n3. Q & A: INTERVIEW\n4. STOPWATCH",
+      "normalized_text": "REVIEW DAY\n1. THIS WEEK'S ESSENTIAL EXPRESSIONS\n2. THIS WEEK'S KEY WORDS\n3. Q & A: INTERVIEW\n4. STOPWATCH",
+      "position_pct": {
+        "x": 25,
+        "y": 72,
+        "w": 44,
+        "h": 11
+      },
+      "style_id": "STYLE_TOC_ENTRY",
+      "confidence": "high",
+      "slot_id": "LAYOUT_TOC__TOC_ENTRIES_05",
+      "position_mm": {
+        "x": 45.5,
+        "y": 185.0,
+        "width": 80.1,
+        "height": 28.3,
+        "unit": "mm"
+      }
+    }
+  ],
+  "visual_elements": [
+    {
+      "element_id": "VIS_001",
+      "type": "graphic",
+      "description": "Horizontal light-teal header bars extending across from each DAY badge to the right-aligned page number.",
+      "position_pct": {
+        "x": 21,
+        "y": 14,
+        "w": 67,
+        "h": 57
+      },
+      "has_embedded_text": false,
+      "embedded_text": "",
+      "asset_id": "VIS_P010_01",
+      "position_mm": {
+        "x": 38.2,
+        "y": 36.0,
+        "width": 121.9,
+        "height": 146.5,
+        "unit": "mm"
+      }
+    }
+  ],
+  "handwritten_annotations": [],
+  "layout_notes": "Table of Contents page 1 covering UNIT 1 (DAY 1 to DAY 5). Each day uses a dark-teal 'DAY · N' badge paired with a light-teal horizontal bar carrying the right-aligned starting page number (19, 26, 36, 45, 54). Two fingers holding the page down appear at the bottom edge.",
+  "extraction_method": "gemini_direct_vision",
+  "raw_page_type": "contents",
+  "layout_id": "LAYOUT_TOC",
+  "source_asset": {
+    "asset_id": "ASSET_PAGE_010",
+    "image_path": "assets/original_pages/page_010.png",
+    "scan_width_pt": 653.0,
+    "scan_height_pt": 1000.0,
+    "scan_width_mm": 230.36,
+    "scan_height_mm": 352.78,
+    "rendered_px": [
+      980,
+      1500
+    ],
+    "orientation": "portrait",
+    "canonical_trim_mm": {
+      "width": 182.0,
+      "height": 257.0
+    }
+  },
+  "canonical_reading_order_index": 10,
+  "is_duplicate_scan": false,
+  "duplicate_of_scan_index": null,
+  "is_swapped_scan": false
+}

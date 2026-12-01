@@ -1,0 +1,789 @@
+{
+  "unit_id": "UNIT_001",
+  "page_count": 41,
+  "page_ids": [
+    "PAGE_017",
+    "PAGE_018",
+    "PAGE_019",
+    "PAGE_020",
+    "PAGE_021",
+    "PAGE_022",
+    "PAGE_023",
+    "PAGE_024",
+    "PAGE_025",
+    "PAGE_026",
+    "PAGE_027",
+    "PAGE_028",
+    "PAGE_029",
+    "PAGE_030",
+    "PAGE_031",
+    "PAGE_032",
+    "PAGE_033",
+    "PAGE_034",
+    "PAGE_035",
+    "PAGE_036",
+    "PAGE_037",
+    "PAGE_038",
+    "PAGE_039",
+    "PAGE_041",
+    "PAGE_040",
+    "PAGE_042",
+    "PAGE_044",
+    "PAGE_045",
+    "PAGE_046",
+    "PAGE_047",
+    "PAGE_048",
+    "PAGE_049",
+    "PAGE_051",
+    "PAGE_050",
+    "PAGE_053",
+    "PAGE_052",
+    "PAGE_055",
+    "PAGE_054",
+    "PAGE_056",
+    "PAGE_057",
+    "PAGE_043"
+  ],
+  "printed_page_range": [
+    19,
+    57
+  ],
+  "days": {
+    "UNASSIGNED": [
+      "PAGE_017",
+      "PAGE_018"
+    ],
+    "DAY_01": [
+      "PAGE_019",
+      "PAGE_020",
+      "PAGE_021",
+      "PAGE_022",
+      "PAGE_023",
+      "PAGE_024",
+      "PAGE_025"
+    ],
+    "DAY_02": [
+      "PAGE_026",
+      "PAGE_027",
+      "PAGE_028",
+      "PAGE_029",
+      "PAGE_030",
+      "PAGE_031",
+      "PAGE_032",
+      "PAGE_033",
+      "PAGE_034",
+      "PAGE_035"
+    ],
+    "DAY_03": [
+      "PAGE_036",
+      "PAGE_037",
+      "PAGE_038",
+      "PAGE_039",
+      "PAGE_041",
+      "PAGE_040",
+      "PAGE_042",
+      "PAGE_044"
+    ],
+    "DAY_04": [
+      "PAGE_045",
+      "PAGE_046",
+      "PAGE_047",
+      "PAGE_048",
+      "PAGE_049",
+      "PAGE_051",
+      "PAGE_050",
+      "PAGE_053",
+      "PAGE_052"
+    ],
+    "DAY_05": [
+      "PAGE_055",
+      "PAGE_054",
+      "PAGE_056",
+      "PAGE_057"
+    ]
+  },
+  "vocabulary_set": [
+    {
+      "word": "chew",
+      "example_sentence": "Please don't chew gum in class.",
+      "day": 1,
+      "page_id": "PAGE_019",
+      "printed_page": 19
+    },
+    {
+      "word": "copy",
+      "example_sentence": "Copy this, please.",
+      "day": 1,
+      "page_id": "PAGE_019",
+      "printed_page": 19
+    },
+    {
+      "word": "disturb",
+      "example_sentence": "Please don't disturb others.",
+      "day": 1,
+      "page_id": "PAGE_019",
+      "printed_page": 19
+    },
+    {
+      "word": "level",
+      "example_sentence": "What level are you studying?",
+      "day": 1,
+      "page_id": "PAGE_019",
+      "printed_page": 19
+    },
+    {
+      "word": "pass",
+      "example_sentence": "Please pass them around.",
+      "day": 1,
+      "page_id": "PAGE_019",
+      "printed_page": 19
+    },
+    {
+      "word": "practice",
+      "example_sentence": "Please practice with your partner.",
+      "day": 1,
+      "page_id": "PAGE_019",
+      "printed_page": 19
+    },
+    {
+      "word": "raise",
+      "example_sentence": "Please raise your hand.",
+      "day": 1,
+      "page_id": "PAGE_019",
+      "printed_page": 19
+    },
+    {
+      "word": "repeat",
+      "example_sentence": "Repeat after me, please.",
+      "day": 1,
+      "page_id": "PAGE_019",
+      "printed_page": 19
+    },
+    {
+      "word": "term",
+      "example_sentence": "How many terms have you studied at SDA?",
+      "day": 1,
+      "page_id": "PAGE_019",
+      "printed_page": 19
+    },
+    {
+      "word": "weekend",
+      "example_sentence": "Do you plan to attend any weekend clubs?",
+      "day": 1,
+      "page_id": "PAGE_019",
+      "printed_page": 19
+    },
+    {
+      "word": "chemistry",
+      "example_sentence": "I'm a chemistry major.",
+      "day": 2,
+      "page_id": "PAGE_026",
+      "printed_page": 26
+    },
+    {
+      "word": "designer",
+      "example_sentence": "I'm a graphic designer.",
+      "day": 2,
+      "page_id": "PAGE_026",
+      "printed_page": 26
+    },
+    {
+      "word": "exercise",
+      "example_sentence": "Do you ever exercise?",
+      "day": 2,
+      "page_id": "PAGE_026",
+      "printed_page": 26
+    },
+    {
+      "word": "firm",
+      "example_sentence": "I work for a trading firm.",
+      "day": 2,
+      "page_id": "PAGE_026",
+      "printed_page": 26
+    },
+    {
+      "word": "kind",
+      "example_sentence": "What kinds of things do you like to do?",
+      "day": 2,
+      "page_id": "PAGE_026",
+      "printed_page": 26
+    },
+    {
+      "word": "live",
+      "example_sentence": "Do you live near here?",
+      "day": 2,
+      "page_id": "PAGE_026",
+      "printed_page": 26
+    },
+    {
+      "word": "manufacturer",
+      "example_sentence": "I work for a manufacturer.",
+      "day": 2,
+      "page_id": "PAGE_026",
+      "printed_page": 26
+    },
+    {
+      "word": "neighborhood",
+      "example_sentence": "Do you like your neighborhood?",
+      "day": 2,
+      "page_id": "PAGE_026",
+      "printed_page": 26
+    },
+    {
+      "word": "program",
+      "example_sentence": "What's your favorite TV program?",
+      "day": 2,
+      "page_id": "PAGE_026",
+      "printed_page": 26
+    },
+    {
+      "word": "undergraduate",
+      "example_sentence": "I'm an undergraduate student.",
+      "day": 2,
+      "page_id": "PAGE_026",
+      "printed_page": 26
+    },
+    {
+      "word": "architect",
+      "example_sentence": "I'm an architect.",
+      "day": 3,
+      "page_id": "PAGE_036",
+      "printed_page": 36
+    },
+    {
+      "word": "bored",
+      "example_sentence": "I'm not bored.",
+      "day": 3,
+      "page_id": "PAGE_036",
+      "printed_page": 36
+    },
+    {
+      "word": "busy",
+      "example_sentence": "You're not busy.",
+      "day": 3,
+      "page_id": "PAGE_036",
+      "printed_page": 36
+    },
+    {
+      "word": "engineer",
+      "example_sentence": "Is she an engineer?",
+      "day": 3,
+      "page_id": "PAGE_036",
+      "printed_page": 36
+    },
+    {
+      "word": "hungry",
+      "example_sentence": "Are they hungry?",
+      "day": 3,
+      "page_id": "PAGE_036",
+      "printed_page": 36
+    },
+    {
+      "word": "journalist",
+      "example_sentence": "She's a journalist.",
+      "day": 3,
+      "page_id": "PAGE_036",
+      "printed_page": 36
+    },
+    {
+      "word": "lazy",
+      "example_sentence": "I'm not lazy.",
+      "day": 3,
+      "page_id": "PAGE_036",
+      "printed_page": 36
+    },
+    {
+      "word": "photographer",
+      "example_sentence": "He's a photographer.",
+      "day": 3,
+      "page_id": "PAGE_036",
+      "printed_page": 36
+    },
+    {
+      "word": "president",
+      "example_sentence": "Who is the president of South Korea?",
+      "day": 3,
+      "page_id": "PAGE_036",
+      "printed_page": 36
+    },
+    {
+      "word": "tired",
+      "example_sentence": "Aren't you tired?",
+      "day": 3,
+      "page_id": "PAGE_036",
+      "printed_page": 36
+    },
+    {
+      "word": "boring",
+      "example_sentence": "Are the classes boring?",
+      "day": 4,
+      "page_id": "PAGE_045",
+      "printed_page": 45
+    },
+    {
+      "word": "difficult",
+      "example_sentence": "The exercises aren't difficult.",
+      "day": 4,
+      "page_id": "PAGE_045",
+      "printed_page": 45
+    },
+    {
+      "word": "employed",
+      "example_sentence": "He isn't employed.",
+      "day": 4,
+      "page_id": "PAGE_045",
+      "printed_page": 45
+    },
+    {
+      "word": "engaged",
+      "example_sentence": "Are they engaged?",
+      "day": 4,
+      "page_id": "PAGE_045",
+      "printed_page": 45
+    },
+    {
+      "word": "interesting",
+      "example_sentence": "The lessons are interesting.",
+      "day": 4,
+      "page_id": "PAGE_045",
+      "printed_page": 45
+    },
+    {
+      "word": "married",
+      "example_sentence": "Are they married?",
+      "day": 4,
+      "page_id": "PAGE_045",
+      "printed_page": 45
+    },
+    {
+      "word": "necessary",
+      "example_sentence": "The class is necessary.",
+      "day": 4,
+      "page_id": "PAGE_045",
+      "printed_page": 45
+    },
+    {
+      "word": "online",
+      "example_sentence": "Do you like shopping online?",
+      "day": 4,
+      "page_id": "PAGE_045",
+      "printed_page": 45
+    },
+    {
+      "word": "unemployed",
+      "example_sentence": "I'm unemployed.",
+      "day": 4,
+      "page_id": "PAGE_045",
+      "printed_page": 45
+    },
+    {
+      "word": "useful",
+      "example_sentence": "The books are useful.",
+      "day": 4,
+      "page_id": "PAGE_045",
+      "printed_page": 45
+    },
+    {
+      "word": "chew, copy, disturb, level, pass, practice, raise, repeat, term, weekend",
+      "example_sentence": "",
+      "day": 5,
+      "page_id": "PAGE_054",
+      "printed_page": 55
+    },
+    {
+      "word": "chemistry, designer, exercise, firm, kind, live, manufacturer, neighborhood, program, undergraduate",
+      "example_sentence": "",
+      "day": 5,
+      "page_id": "PAGE_054",
+      "printed_page": 55
+    },
+    {
+      "word": "architect, bored, busy, engineer, hungry, journalist, lazy, photographer, president, tired",
+      "example_sentence": "",
+      "day": 5,
+      "page_id": "PAGE_054",
+      "printed_page": 55
+    },
+    {
+      "word": "boring, difficult, employed, engaged, interesting, married, necessary, online, unemployed, useful",
+      "example_sentence": "",
+      "day": 5,
+      "page_id": "PAGE_054",
+      "printed_page": 55
+    }
+  ],
+  "essential_expressions": [
+    {
+      "expression": "A: My name is Patrick Smith.",
+      "day": 1,
+      "page_id": "PAGE_019",
+      "printed_page": 19
+    },
+    {
+      "expression": "B: Hello, Mr. Smith. I'm Judy.",
+      "day": 1,
+      "page_id": "PAGE_019",
+      "printed_page": 19
+    },
+    {
+      "expression": "I live in Seoul.",
+      "day": 2,
+      "page_id": "PAGE_026",
+      "printed_page": 26
+    },
+    {
+      "expression": "I'm a university student.",
+      "day": 2,
+      "page_id": "PAGE_026",
+      "printed_page": 26
+    },
+    {
+      "expression": "I work for myself.",
+      "day": 2,
+      "page_id": "PAGE_026",
+      "printed_page": 26
+    },
+    {
+      "expression": "I like sports.",
+      "day": 2,
+      "page_id": "PAGE_026",
+      "printed_page": 26
+    },
+    {
+      "expression": "Is he a student?",
+      "day": 3,
+      "page_id": "PAGE_036",
+      "printed_page": 36
+    },
+    {
+      "expression": "He's a student.",
+      "day": 3,
+      "page_id": "PAGE_036",
+      "printed_page": 36
+    },
+    {
+      "expression": "He isn't a student.",
+      "day": 3,
+      "page_id": "PAGE_036",
+      "printed_page": 36
+    },
+    {
+      "expression": "A: Is the laptop heavy?",
+      "day": 4,
+      "page_id": "PAGE_045",
+      "printed_page": 45
+    },
+    {
+      "expression": "B: No, it isn't. It's light.",
+      "day": 4,
+      "page_id": "PAGE_045",
+      "printed_page": 45
+    },
+    {
+      "expression": "A: Are the classes boring?",
+      "day": 4,
+      "page_id": "PAGE_045",
+      "printed_page": 45
+    },
+    {
+      "expression": "B: No, they aren't. They're interesting.",
+      "day": 4,
+      "page_id": "PAGE_045",
+      "printed_page": 45
+    },
+    {
+      "expression": "A: My name is Patrick Smith.\nB: Hello, Mr. Smith. I'm Judy.",
+      "day": 5,
+      "page_id": "PAGE_055",
+      "printed_page": 54
+    },
+    {
+      "expression": "I live in Seoul.\n• I'm a university student.\n• I work for myself.\n• I like sports.",
+      "day": 5,
+      "page_id": "PAGE_055",
+      "printed_page": 54
+    },
+    {
+      "expression": "Is he a student?\n• He's a student.\n• He isn't a student.",
+      "day": 5,
+      "page_id": "PAGE_055",
+      "printed_page": 54
+    },
+    {
+      "expression": "A: Is the laptop heavy?\nB: No, it isn't. It's light.\nA: Are the classes boring?\nB: No, they aren't. They're interesting.",
+      "day": 5,
+      "page_id": "PAGE_055",
+      "printed_page": 54
+    }
+  ],
+  "dialogues": [
+    {
+      "page_id": "PAGE_027",
+      "printed_page": 27,
+      "day": 2,
+      "turns": [
+        {
+          "speaker": "Jamal",
+          "text": "Hello. What's your name?"
+        },
+        {
+          "speaker": "Jinho",
+          "text": "I'm Jinho."
+        },
+        {
+          "speaker": "Jamal",
+          "text": "It's nice to meet you, Jinho.\nI'm Jamal."
+        },
+        {
+          "speaker": "Jinho",
+          "text": "It's nice to meet you too, Jamal."
+        },
+        {
+          "speaker": "Jamal",
+          "text": "Do you live near here?"
+        },
+        {
+          "speaker": "Jinho",
+          "text": "Yes, I live here in Seoul. Where do you live?"
+        },
+        {
+          "speaker": "Jamal",
+          "text": "I live in New York City."
+        },
+        {
+          "speaker": "Jinho",
+          "text": "What do you do?"
+        },
+        {
+          "speaker": "Jamal",
+          "text": "I'm a graphic designer. And you?"
+        },
+        {
+          "speaker": "Jinho",
+          "text": "I'm a nurse."
+        },
+        {
+          "speaker": "Jamal",
+          "text": "What kinds of things do you like to do?"
+        },
+        {
+          "speaker": "Jinho",
+          "text": "I like reading and playing basketball with my friends. What about you?"
+        },
+        {
+          "speaker": "Jamal",
+          "text": "I enjoy going to concerts with my wife."
+        }
+      ]
+    }
+  ],
+  "activities_and_drills": [
+    {
+      "page_id": "PAGE_020",
+      "printed_page": 20,
+      "day": 1,
+      "page_type": "drill",
+      "headers": [
+        "INTRODUCTIONS",
+        "Getting Acquainted"
+      ],
+      "block_count": 12
+    },
+    {
+      "page_id": "PAGE_021",
+      "printed_page": 21,
+      "day": 1,
+      "page_type": "drill",
+      "headers": [
+        "2",
+        "SUBSTITUTION",
+        "Classroom English"
+      ],
+      "block_count": 27
+    },
+    {
+      "page_id": "PAGE_024",
+      "printed_page": 24,
+      "day": 1,
+      "page_type": "conversation",
+      "headers": [
+        "3",
+        "CONVERSATION",
+        "Institute Questions"
+      ],
+      "block_count": 11
+    },
+    {
+      "page_id": "PAGE_028",
+      "printed_page": 28,
+      "day": 2,
+      "page_type": "drill",
+      "headers": [
+        "2",
+        "SUBSTITUTION",
+        "Self-Introductions"
+      ],
+      "block_count": 27
+    },
+    {
+      "page_id": "PAGE_032",
+      "printed_page": 32,
+      "day": 2,
+      "page_type": "conversation",
+      "headers": [
+        "3 CONVERSATION",
+        "Introductions"
+      ],
+      "block_count": 11
+    },
+    {
+      "page_id": "PAGE_034",
+      "printed_page": 34,
+      "day": 2,
+      "page_type": "conversation",
+      "headers": [
+        "Discussion Questions:"
+      ],
+      "block_count": 8
+    },
+    {
+      "page_id": "PAGE_035",
+      "printed_page": 35,
+      "day": 2,
+      "page_type": "conversation",
+      "headers": [
+        "Role Play: Introductions"
+      ],
+      "block_count": 13
+    },
+    {
+      "page_id": "PAGE_037",
+      "printed_page": 37,
+      "day": 3,
+      "page_type": "drill",
+      "headers": [
+        "SUBSTITUTION",
+        "Drill Cues"
+      ],
+      "block_count": 29
+    },
+    {
+      "page_id": "PAGE_039",
+      "printed_page": 39,
+      "day": 3,
+      "page_type": "drill",
+      "headers": [
+        "2 SUBSTITUTION",
+        "Adjectives"
+      ],
+      "block_count": 32
+    },
+    {
+      "page_id": "PAGE_040",
+      "printed_page": 41,
+      "day": 3,
+      "page_type": "conversation",
+      "headers": [
+        "3 CONVERSATION",
+        "Functional Questions 1-4",
+        "Functional Question 1: Person-Ownership"
+      ],
+      "block_count": 11
+    },
+    {
+      "page_id": "PAGE_042",
+      "printed_page": 43,
+      "day": 3,
+      "page_type": "functional_questions",
+      "headers": [
+        "Functional Question 3: Specific (Thing or Action)"
+      ],
+      "block_count": 8
+    },
+    {
+      "page_id": "PAGE_044",
+      "printed_page": 44,
+      "day": 3,
+      "page_type": "functional_questions",
+      "headers": [
+        "Functional Question 4: Time (Specific-Time)"
+      ],
+      "block_count": 8
+    },
+    {
+      "page_id": "PAGE_046",
+      "printed_page": 46,
+      "day": 4,
+      "page_type": "drill",
+      "headers": [
+        "SUBSTITUTION",
+        "Adjectives"
+      ],
+      "block_count": 36
+    },
+    {
+      "page_id": "PAGE_047",
+      "printed_page": 47,
+      "day": 4,
+      "page_type": "drill",
+      "headers": [
+        "2 SUBSTITUTION",
+        "Singular and Plural"
+      ],
+      "block_count": 36
+    },
+    {
+      "page_id": "PAGE_048",
+      "printed_page": 48,
+      "day": 4,
+      "page_type": "drill",
+      "headers": [
+        "3 Q & A DRILL",
+        "Contrary Adjectives"
+      ],
+      "block_count": 19
+    },
+    {
+      "page_id": "PAGE_051",
+      "printed_page": 50,
+      "day": 4,
+      "page_type": "functional_questions",
+      "headers": [
+        "4 CONVERSATION",
+        "Functional Questions 5-8",
+        "Functional Question 5: Favorite"
+      ],
+      "block_count": 11
+    },
+    {
+      "page_id": "PAGE_050",
+      "printed_page": 51,
+      "day": 4,
+      "page_type": "functional_questions",
+      "headers": [
+        "Functional Question 6: Kind"
+      ],
+      "block_count": 8
+    },
+    {
+      "page_id": "PAGE_053",
+      "printed_page": 52,
+      "day": 4,
+      "page_type": "functional_questions",
+      "headers": [
+        "Functional Question 7: Enjoyment"
+      ],
+      "block_count": 8
+    },
+    {
+      "page_id": "PAGE_052",
+      "printed_page": 53,
+      "day": 4,
+      "page_type": "functional_questions",
+      "headers": [
+        "Functional Question 8: Desire"
+      ],
+      "block_count": 8
+    }
+  ]
+}
