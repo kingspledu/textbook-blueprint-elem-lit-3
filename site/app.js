@@ -55,6 +55,14 @@ async function init() {
     document.querySelectorAll('.nav-item').forEach(btn => {
       btn.addEventListener('click', () => switchView(btn.dataset.view));
     });
+    const oneshotBtn = document.getElementById('btnCopyOneshot');
+    if (oneshotBtn) {
+      oneshotBtn.addEventListener('click', async () => {
+        const txt = await fetch('AI_ONESHOT_PROMPT.md').then(r => r.text());
+        await navigator.clipboard.writeText(txt);
+        alert('외부 AI 에이전트용 원샷 재현 프롬프트(AI_ONESHOT_PROMPT.md)가 복사되었습니다!');
+      });
+    }
     switchView('overview');
   } catch (err) {
     document.getElementById('contentArea').innerHTML =
@@ -501,7 +509,8 @@ function renderPreview(el) {
       </select>
       <a class="btn btn-sm" href="reports/compare_p046.png" target="_blank">46쪽 정밀 비교 PNG</a>
       <a class="btn btn-sm" href="reports/compare_p047.png" target="_blank">47쪽 정밀 비교 PNG</a>
-      <a class="btn btn-sm btn-primary" href="reports/repro_week01_sample.pdf" target="_blank">1주차 13p 재현 PDF</a>
+      <a class="btn btn-sm btn-primary" href="reports/repro_complete_showcase.pdf" target="_blank">전 9종 템플릿 쇼케이스 PDF (14p)</a>
+      <a class="btn btn-sm" href="reports/repro_week01_sample.pdf" target="_blank">1주차 13p 재현 PDF</a>
     </div>
     <div id="prevStage" class="preview-split"></div>
   `;
@@ -590,9 +599,12 @@ function renderExport(el) {
     ['스캔 주석 레이어 JSON', 'annotations/scan_annotations.json'],
     ['전수 검증 보고서 JSON', 'reports/validation_report.json'],
     ['AI 마스터 레퍼런스 문서', 'AI_MASTER_REFERENCE.md'],
+    ['외부 AI 원샷 재현 프롬프트', 'AI_ONESHOT_PROMPT.md'],
+    ['전 9종 페이지·도식별 SVG 통합 쇼케이스 PDF (14p)', 'reports/repro_complete_showcase.pdf'],
     ['46~47쪽 원본 재현 PDF', 'reports/repro_W01D01.pdf'],
     ['1주차 13페이지 통합 재현 PDF', 'reports/repro_week01_sample.pdf'],
     ['신규 콘텐츠 교체 테스트 PDF (사막 동물)', 'generated/pages/GEN_W01D01_desert.pdf'],
+    ['28장면-슬롯 1:1 매니페스트 JSON', 'assets/illustrations_manifest.json'],
     ['JSON Schema — Lesson', 'schemas/lesson.schema.json'],
     ['JSON Schema — Page', 'schemas/page.schema.json'],
     ['JSON Schema — Answer', 'schemas/answer.schema.json'],
