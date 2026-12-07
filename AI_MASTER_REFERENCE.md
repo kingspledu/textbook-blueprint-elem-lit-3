@@ -19,3 +19,12 @@
 4. **교육 정합성**: 문단 수 = 중심 내용 찾기 표의 문단 행 수(마지막 `전체` 행 필수), 음절 칸 수 = 정답 글자 수(공백 제외).
 5. **저작권 분리**: 원본 표지·캐릭터·사진(`assets/photographs/SRC_*`)은 참조 전용이며 신규 교재 출판 시 신규 제작 또는 라이선스 에셋으로 교체한다.
 6. **누락 페이지 처리**: 책 9~44쪽 본문은 원본 PDF에 없으므로 임의로 복원하지 않는다.
+
+## 3. 실사 고정 이미지·캐릭터 생성 파이프라인
+신규 교재용 삽화·인물 이미지는 아래 2개 메타 규격을 표준으로 사용한다.
+- **캐릭터 일관성 메타 (실사 고정)**: https://kingspledu.github.io/character-consistency-meta/
+  - 본 교재 전용 페이지: `character-consistency.html` / 바이블 데이터: `design/characters.json` (8인 실사 캐스트, 16:9 단독 턴어라운드 시트 + cm 키 비교 라인업)
+- **삽화 생성 파이프라인 메타 (2×2 · 우측 14% 워터마크 여백)**: https://kingspledu.github.io/reading-illustration-pipeline-meta/
+  - 본 교재 28장면(7시트) 배치 명세: `design/illustration_pipeline.json`
+  - Pillow 4분할 자동 크롭 스크립트: `engine/crop_2x2_sheets.py`
+

@@ -1,0 +1,118 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "meta_references": {
+    "character_consistency_meta": "https://kingspledu.github.io/character-consistency-meta/",
+    "reading_illustration_pipeline_meta": "https://kingspledu.github.io/reading-illustration-pipeline-meta/"
+  },
+  "style_lock": {
+    "mode": "photorealistic_35mm_fixed",
+    "base_style_prompt": "Photorealistic 35mm Kodak film studio photography, natural soft even studio lighting, neutral light gray seamless background (#D9DCE0), sharp focus, authentic modern South Korean educational textbook live-action casting, no text, no labels, no expression grid, no color swatches, no decorative frames, no watermarks.",
+    "sheet_layout": "16:9 horizontal turnaround sheet — left 40% large chest-up front 3/4 portrait, top-middle clean side-profile bust, right side full-body front view and full-body back view head-to-toe including shoes on flat studio floor."
+  },
+  "characters": [
+    {
+      "character_id": "CHAR_STAFF",
+      "name_ko": "강민수 (매장 직원 · 전문가)",
+      "name_en": "Minsu Kang",
+      "group": "성인 · 사회",
+      "age": "29세",
+      "height_cm": 178,
+      "role": "키즈·실버 마케팅 매장 안내 직원 및 인터뷰 전문가",
+      "source_pages": ["48쪽 (W01D02)", "54쪽 (W01D05)", "88쪽 (W04D04)"],
+      "appearance_ko": "단정한 짧은 검은 머리, 친절한 미소, 깔끔한 인상, 건장한 표준 체형",
+      "outfit_ko": "하늘색 셔츠, 남색 조끼, 짙은 회색 면바지, 깔끔한 검정 단화",
+      "prompt_token": "29-year-old South Korean man (178cm, neat short black hair, warm polite smile, medium build) wearing a crisp light-blue button-down shirt under a navy vest, dark gray chinos, and clean black derby shoes"
+    },
+    {
+      "character_id": "CHAR_DAD",
+      "name_ko": "김현우 (민준 아빠)",
+      "name_en": "Hyunwoo Kim",
+      "group": "가족",
+      "age": "43세",
+      "height_cm": 177,
+      "role": "가정 내 생활문·저녁 식탁 대화 보호자",
+      "source_pages": ["66쪽 (W02D05)", "56쪽 (W01 쉬어가기 장면3)"],
+      "appearance_ko": "자연스러운 검은 짧은 머리, 부드러운 눈매, 따뜻한 40대 아버지 인상",
+      "outfit_ko": "차분한 하늘빛 긴팔 니트, 베이지 면바지, 실내 회색 양말 또는 갈색 로퍼",
+      "prompt_token": "43-year-old South Korean father (177cm, neat natural short black hair, gentle warm eyes, average build) wearing a soft slate-blue knit sweater, beige cotton trousers, and casual brown loafers"
+    },
+    {
+      "character_id": "CHAR_TEACHER",
+      "name_ko": "한수진 (담임 선생님 · 진행자)",
+      "name_en": "Soojin Han",
+      "group": "학교 · 사회",
+      "age": "33세",
+      "height_cm": 166,
+      "role": "교실 수업 담임 선생님 및 토론·대담 진행자",
+      "source_pages": ["8쪽 (학습 안내)", "54쪽 (W01D05)", "88쪽 (W04D04)"],
+      "appearance_ko": "어깨 길이 단발 검은 머리, 밝고 신뢰감 있는 표정, 단정한 자세",
+      "outfit_ko": "아이보리 블라우스, 연한 코랄 가디건, 남색 롱스커트, 낮은 베이지 플랫슈즈",
+      "prompt_token": "33-year-old South Korean female elementary school teacher (166cm, neat shoulder-length dark hair, bright reassuring smile, slender build) wearing an ivory blouse under a soft coral cardigan, navy midi skirt, and low beige flats"
+    },
+    {
+      "character_id": "CHAR_MOM",
+      "name_ko": "김지은 (민준 엄마)",
+      "name_en": "Jieun Kim",
+      "group": "가족",
+      "age": "41세",
+      "height_cm": 163,
+      "role": "장난감 매장 보호자 및 가정 주방 생활 장면 엄마",
+      "source_pages": ["48쪽 (W01D02)", "56쪽 (W01 쉬어가기 장면2)"],
+      "appearance_ko": "단정하게 묶은 중간 길이 짙은 갈색 머리, 다정한 미소, 편안한 인상",
+      "outfit_ko": "차분한 올리브 그린 가디건, 크림색 티셔츠, 짙은 남색 바지, 편안한 베이지 단화",
+      "prompt_token": "41-year-old South Korean mother (163cm, shoulder-length dark brown hair neatly tied back, warm gentle smile) wearing an olive-green knit cardigan over a cream tee, dark navy trousers, and comfortable beige flats"
+    },
+    {
+      "character_id": "CHAR_GRANDMA",
+      "name_ko": "최순자 (할머니)",
+      "name_en": "Sunja Choi",
+      "group": "가족",
+      "age": "71세",
+      "height_cm": 156,
+      "role": "실버 마케팅 안마 의자 체험 어르신",
+      "source_pages": ["48쪽 (W01D02)"],
+      "appearance_ko": "단정한 짧은 은발 파마 머리, 온화한 주름과 환한 미소, 아담한 체형",
+      "outfit_ko": "따뜻한 연보라색 니트 가디건, 연회색 편안한 바지, 부드러운 검정 워킹화",
+      "prompt_token": "71-year-old South Korean grandmother (156cm, neat short silver-gray permed hair, kind gentle wrinkles and warm smile, petite build) wearing a soft lavender knit cardigan, light gray comfortable slacks, and soft black walking shoes"
+    },
+    {
+      "character_id": "CHAR_MINJUN",
+      "name_ko": "김민준 (대표 학습자 · 남)",
+      "name_en": "Minjun Kim",
+      "group": "초등 학습자",
+      "age": "11세 (초등 4~5학년)",
+      "height_cm": 144,
+      "role": "교재 대표 학습자 — 학습 안내·생활문·쉬어가기 주연",
+      "source_pages": ["8쪽 (학습 안내)", "56쪽 (W01 쉬어가기 1·2)", "66쪽 (W02D05)", "70쪽 (W03D01)"],
+      "appearance_ko": "단정한 검은 바가지/댄디컷, 호기심 가득한 또렷한 눈매, 마른 초등학생 체형",
+      "outfit_ko": "산뜻한 연두색 맨투맨, 남색 면바지, 흰색 운동화",
+      "prompt_token": "11-year-old South Korean elementary school boy (144cm, neat short black hair with natural bangs, bright curious dark eyes, slender build) wearing a fresh sage-green crewneck sweatshirt, navy cotton pants, and clean white sneakers"
+    },
+    {
+      "character_id": "CHAR_SEOYEON",
+      "name_ko": "이서연 (또래 친구 · 여)",
+      "name_en": "Seoyeon Lee",
+      "group": "초등 학습자",
+      "age": "11세 (초등 4~5학년)",
+      "height_cm": 142,
+      "role": "등굣길·식탁·독서 감상문 또래 학습자",
+      "source_pages": ["50쪽 (W01D03)", "56쪽 (W01 쉬어가기 1·3)", "76쪽 (W03D04)"],
+      "appearance_ko": "깔끔한 단발 또는 낮은 포니테일 검은 머리, 똑 부러지고 밝은 표정",
+      "outfit_ko": "따뜻한 머스터드 노란색 니트, 청바지, 연분홍 백팩, 흰색 운동화",
+      "prompt_token": "11-year-old South Korean elementary school girl (142cm, neat black hair in a low ponytail with light bangs, bright expressive eyes, slender build) wearing a warm mustard-yellow knit sweater, classic blue jeans, and clean white sneakers"
+    },
+    {
+      "character_id": "CHAR_JIHO",
+      "name_ko": "박지호 (어린 체험 아동)",
+      "name_en": "Jiho Park",
+      "group": "초등 학습자",
+      "age": "9세 (초등 저학년)",
+      "height_cm": 132,
+      "role": "키즈 마케팅 블록놀이 어린이 및 쉬어가기 일상 장면",
+      "source_pages": ["48쪽 (W01D02)", "68쪽 (W02 쉬어가기)", "80쪽 (W03 쉬어가기)"],
+      "appearance_ko": "동그란 얼굴, 짧은 검은 머리, 장난기 있고 천진난만한 미소, 아담한 체형",
+      "outfit_ko": "주황색 반팔/긴팔 티셔츠, 연청 반바지 또는 면바지, 남색 운동화",
+      "prompt_token": "9-year-old South Korean boy (132cm, round cheerful face, short black hair, innocent playful smile, small child build) wearing a bright tangerine-orange cotton top, light blue casual pants, and navy sneakers"
+    }
+  ]
+}

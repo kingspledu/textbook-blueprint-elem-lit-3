@@ -1,0 +1,86 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "pipeline_reference": "https://kingspledu.github.io/reading-illustration-pipeline-meta/",
+  "character_reference": "https://kingspledu.github.io/character-consistency-meta/",
+  "canvas_spec": {
+    "aspect_ratio": "16:9",
+    "resolution_px": "1376x768",
+    "active_grid_width_pct": 86,
+    "right_watermark_margin_pct": 14,
+    "margin_color": "#FFFFFF",
+    "panels_per_sheet": 4,
+    "style_lock": "Photorealistic 35mm Kodak film documentary / live-action movie still, natural lighting, clean Korean elementary educational quality, zero text/captions/watermarks inside panels."
+  },
+  "sheets": [
+    {
+      "sheet_id": "SHEET_01",
+      "category": "학습 안내 4컷 (8쪽)",
+      "panels": [
+        { "panel": 1, "scene_id": "S001", "source_ref": "p.8 Panel 1", "characters": ["CHAR_TEACHER", "CHAR_MINJUN"], "prompt": "Bright Korean elementary classroom, CHAR_TEACHER explaining at chalkboard while CHAR_MINJUN sits at wooden desk looking puzzled trying to recall the lesson." },
+        { "panel": 2, "scene_id": "S002", "source_ref": "p.8 Panel 2", "characters": [], "prompt": "Photorealistic 35mm documentary still of a clean classroom whiteboard showing a minimalist forgetting curve graph line without unreadable clutter, warm daylight." },
+        { "panel": 3, "scene_id": "S003", "source_ref": "p.8 Panel 3", "characters": ["CHAR_MINJUN"], "prompt": "CHAR_MINJUN sitting at a tidy study desk at home researching study methods on a desktop monitor, notebook and pencil beside him, warm afternoon sunlight." },
+        { "panel": 4, "scene_id": "S004", "source_ref": "p.8 Panel 4", "characters": ["CHAR_MINJUN"], "prompt": "CHAR_MINJUN smiling enthusiastically holding an open neatly organized study notebook at his desk, inspired expression, warm cinematic 35mm lighting." }
+      ]
+    },
+    {
+      "sheet_id": "SHEET_02",
+      "category": "1주 지문 삽화 (46~52쪽)",
+      "panels": [
+        { "panel": 1, "scene_id": "S005", "source_ref": "W01D01 p.46", "characters": [], "prompt": "Photorealistic underwater documentary close-up of a chambered nautilus with brown-and-cream striped spiral shell resting on pale ocean pebbles, crystal clear turquoise water." },
+        { "panel": 2, "scene_id": "S006", "source_ref": "W01D02 p.48 (Left)", "characters": ["CHAR_JIHO", "CHAR_MOM", "CHAR_STAFF"], "prompt": "Bright modern Korean toy store, CHAR_JIHO happily building colorful wooden blocks at a play table while CHAR_STAFF explains a toy box to CHAR_MOM." },
+        { "panel": 3, "scene_id": "S007", "source_ref": "W01D02 p.48 (Right)", "characters": ["CHAR_GRANDMA", "CHAR_STAFF"], "prompt": "Warm sunlit wellness showroom, CHAR_GRANDMA relaxing comfortably in a modern brown massage chair while CHAR_STAFF politely guides her with a brochure." },
+        { "panel": 4, "scene_id": "S008", "source_ref": "W01D03 p.50", "characters": [], "prompt": "Photorealistic cinematic live-action film still of a gleaming gold-leaf prince statue standing on a quiet snow-dusted European town square pedestal at dusk, a tiny swallow perched gently on its shoulder." }
+      ]
+    },
+    {
+      "sheet_id": "SHEET_03",
+      "category": "1주 화산 + 2주 지문 삽화 (52~62쪽)",
+      "panels": [
+        { "panel": 1, "scene_id": "S009", "source_ref": "W01D04 p.52", "characters": [], "prompt": "Dramatic photorealistic National Geographic style wide shot of an active volcano erupting with glowing molten lava, volcanic ash plume, and dramatic twilight sky." },
+        { "panel": 2, "scene_id": "S010", "source_ref": "W02D01 p.58", "characters": [], "prompt": "Museum-grade photorealistic still of the historic Korean Hunminjeongeum Haeryebon woodblock-printed book open on a dark display cloth under soft archival lighting." },
+        { "panel": 3, "scene_id": "S011", "source_ref": "W02D02 p.60 (Left)", "characters": [], "prompt": "Clean medical documentary photograph of a human hand X-ray radiograph displayed on a bright illuminated lightbox in a modern clinic." },
+        { "panel": 4, "scene_id": "S012", "source_ref": "W02D02 p.60 (Right)", "characters": [], "prompt": "Photorealistic documentary photo of an airport security X-ray baggage scanner monitor showing false-color outlines of luggage contents in a bright terminal." }
+      ]
+    },
+    {
+      "sheet_id": "SHEET_04",
+      "category": "2주~3주 지문 삽화 (62~72쪽)",
+      "panels": [
+        { "panel": 1, "scene_id": "S013", "source_ref": "W02D03 p.62", "characters": [], "prompt": "Photorealistic architectural photograph of Sungnyemun Gate (Namdaemun) in Seoul under a crisp blue sky with green grass foreground, golden afternoon light." },
+        { "panel": 2, "scene_id": "S014", "source_ref": "W02D05 p.66", "characters": ["CHAR_DAD", "CHAR_MINJUN"], "prompt": "Cozy Korean living room evening, CHAR_DAD and CHAR_MINJUN sitting together on a beige sofa watching breaking TV news showing an ocean oil spill cleanup, concerned expressions." },
+        { "panel": 3, "scene_id": "S015", "source_ref": "W03D01 p.70", "characters": [], "prompt": "Photorealistic travel photograph of Cheomseongdae ancient stone astronomical observatory in Gyeongju surrounded by autumn grass and clear blue sky." },
+        { "panel": 4, "scene_id": "S016", "source_ref": "W03D02 p.72", "characters": [], "prompt": "Photorealistic aerial landscape photograph of Mount Hallasan in Jeju Island featuring the emerald Baengnokdam crater lake and lush alpine ridges under clear sky." }
+      ]
+    },
+    {
+      "sheet_id": "SHEET_05",
+      "category": "3주~4주 지문 삽화 (74~90쪽)",
+      "panels": [
+        { "panel": 1, "scene_id": "S017", "source_ref": "W03D03 p.74", "characters": [], "prompt": "Photorealistic astrophotography of a crystal-clear night sky over dark mountain silhouettes, sparkling stars and a bright golden planet visible in deep indigo cosmos." },
+        { "panel": 2, "scene_id": "S018", "source_ref": "W03D04 p.76", "characters": [], "prompt": "Photorealistic daytime documentary photograph of a dignified bronze statue of Dr. Yu Il-han standing in a serene green Korean memorial park, soft natural light." },
+        { "panel": 3, "scene_id": "S019", "source_ref": "W04D01 p.82", "characters": [], "prompt": "Macro nature documentary photograph of a dark brown field cricket perched on a dewy green leaf in soft morning bokeh sunlight." },
+        { "panel": 4, "scene_id": "S020", "source_ref": "W04D03 p.86", "characters": [], "prompt": "Photorealistic macro science photograph of a fresh orange tangerine resting on a clean white lab dish showing blue-green Penicillium mold patches on one side." }
+      ]
+    },
+    {
+      "sheet_id": "SHEET_06",
+      "category": "4주 독도 + 1주 쉬어가기 3장면 (56쪽, 90쪽)",
+      "panels": [
+        { "panel": 1, "scene_id": "S021", "source_ref": "W04D05 p.90", "characters": [], "prompt": "Photorealistic aerial photograph of Dokdo islets (Dongdo and Seodo) rising majestically from deep sapphire East Sea water under bright summer sky with white seagulls." },
+        { "panel": 2, "scene_id": "S022", "source_ref": "W01 Break p.56 Scene 1", "characters": ["CHAR_SEOYEON", "CHAR_MINJUN"], "prompt": "Sunny Korean neighborhood sidewalk along a low brick wall on the way to school, CHAR_SEOYEON pointing with surprise at CHAR_MINJUN who looks sleepy with slightly messy hair." },
+        { "panel": 3, "scene_id": "S023", "source_ref": "W01 Break p.56 Scene 2", "characters": ["CHAR_MINJUN", "CHAR_MOM"], "prompt": "Bright Korean home kitchen, CHAR_MINJUN handing a new dish sponge to CHAR_MOM who is wearing pink rubber dishwashing gloves in front of the sink, smiling warmly." },
+        { "panel": 4, "scene_id": "S024", "source_ref": "W01 Break p.56 Scene 3", "characters": ["CHAR_SEOYEON", "CHAR_DAD"], "prompt": "Warm Korean family dinner table with homemade tteokbokki, doenjang-jjigae, and side dishes, CHAR_SEOYEON and CHAR_DAD smiling happily holding spoons and chopsticks." }
+      ]
+    },
+    {
+      "sheet_id": "SHEET_07",
+      "category": "어휘·다의어·신규 교체 테스트 (64쪽, GEN_W01D01)",
+      "panels": [
+        { "panel": 1, "scene_id": "S025", "source_ref": "W02D04 p.64", "characters": [], "prompt": "Clean overhead photorealistic studio flat-lay on warm cream paper showing three homonym objects: a ripe Korean pear, a wooden miniature sailboat, and a small magnifying glass over an open Korean dictionary." },
+        { "panel": 2, "scene_id": "S026", "source_ref": "GEN_W01D01 Desert", "characters": [], "prompt": "Photorealistic wildlife documentary close-up of a cute fennec fox with large ears sitting alertly on golden Sahara sand dunes in warm late-afternoon light." },
+        { "panel": 3, "scene_id": "S027", "source_ref": "GEN_W01D01 Camel", "characters": [], "prompt": "Photorealistic National Geographic style shot of a dromedary camel walking calmly across sunlit desert sand dunes under clear azure sky." },
+        { "panel": 4, "scene_id": "S028", "source_ref": "GEN_W01D01 Lizard", "characters": [], "prompt": "Macro wildlife documentary photo of a sand-colored desert lizard peeking out from a cool sandy burrow entrance in soft desert sunlight." }
+      ]
+    }
+  ]
+}

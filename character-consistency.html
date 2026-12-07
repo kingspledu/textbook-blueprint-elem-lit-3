@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Character Consistency Page — 초등 문해력 한 문장 정리의 힘 기본편 3권 (실사 고정)</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%232563eb'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>캐</text></svg>" />
+  <style>
+    :root { --bg:#f8fafc; --surface:#fff; --border:#e2e8f0; --text:#0f172a; --muted:#64748b; --accent:#2563eb; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Malgun Gothic','Noto Sans KR',system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    header { background:#0f172a; color:#fff; padding:28px 24px; }
+    .wrap { max-width:1180px; margin:0 auto; padding:0 16px; }
+    .badge { display:inline-block; background:#2563eb; color:#fff; font-size:11px; font-weight:800; padding:3px 10px; border-radius:999px; letter-spacing:.05em; }
+    header h1 { font-size:24px; font-weight:900; margin:10px 0 6px; }
+    header p { color:#cbd5e1; font-size:13.5px; max-width:820px; }
+    .top-links { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+    .btn { display:inline-flex; align-items:center; gap:6px; padding:7px 13px; border-radius:7px; font-size:12.5px; font-weight:700; text-decoration:none; cursor:pointer; border:1px solid var(--border); background:#fff; color:var(--text); font-family:inherit; }
+    .btn-dark { background:#1e293b; border-color:#334155; color:#fff; }
+    .btn-primary { background:#2563eb; border-color:#2563eb; color:#fff; }
+    main { padding:26px 0 60px; }
+    .section-title { font-size:18px; font-weight:800; margin:24px 0 12px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+    .steps-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; margin-bottom:20px; }
+    .step-card { background:#fff; border:1px solid var(--border); border-radius:10px; padding:14px; }
+    .step-num { font-size:11px; font-weight:800; color:#2563eb; }
+    .step-card h3 { font-size:14px; margin:4px 0; }
+    .step-card p { font-size:12px; color:var(--muted); }
+    .filter-bar { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px; }
+    .chip { padding:6px 13px; border-radius:999px; border:1px solid var(--border); background:#fff; font-size:12.5px; font-weight:700; cursor:pointer; }
+    .chip.active { background:#2563eb; border-color:#2563eb; color:#fff; }
+    .char-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(340px,1fr)); gap:16px; }
+    .char-card { background:#fff; border:1px solid var(--border); border-radius:12px; padding:18px; display:flex; flex-direction:column; gap:10px; }
+    .char-head { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }
+    .char-name { font-size:16px; font-weight:800; }
+    .char-sub { font-size:12px; color:var(--muted); }
+    .pill { background:#eff6ff; color:#1d4ed8; font-size:11.5px; font-weight:800; padding:2px 9px; border-radius:999px; white-space:nowrap; }
+    .char-meta { font-size:12.5px; display:flex; flex-direction:column; gap:4px; }
+    .token-box { background:#0f172a; color:#e2e8f0; padding:10px 12px; border-radius:8px; font-family:Consolas,monospace; font-size:11.5px; line-height:1.45; }
+    .lineup-card { background:#fff; border:1px solid var(--border); border-radius:12px; padding:20px; }
+    .bar-chart { display:flex; align-items:flex-end; gap:14px; height:240px; padding:20px 10px 10px; border-bottom:2px solid #94a3b8; overflow-x:auto; }
+    .bar-col { flex:1; min-width:84px; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; height:100%; }
+    .bar-val { font-size:11.5px; font-weight:800; color:#1e40af; margin-bottom:4px; }
+    .bar-fill { width:44px; background:linear-gradient(180deg,#3b82f6,#1d4ed8); border-radius:6px 6px 0 0; }
+    .bar-name { font-size:11.5px; font-weight:700; margin-top:6px; text-align:center; }
+    .bar-age { font-size:10.5px; color:var(--muted); }
+    .rules-box { background:#fffbeb; border:1px solid #fcd34d; border-radius:10px; padding:14px 18px; font-size:12.5px; color:#92400e; margin-top:14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <span class="badge">CHARACTER CONSISTENCY PAGE · 실사 35mm 고정</span>
+      <h1>초등 문해력 한 문장 정리의 힘 기본편 3권 — 캐릭터 일관성 메타페이지</h1>
+      <p>
+        본 페이지는 <b>Character Consistency Meta (실사 고정)</b> 및 <b>Reading Illustration Pipeline Meta (2×2 · 14% 여백)</b> 규격을 준수하여,
+        신규 교재 재현 시 등장하는 8명의 고정 실사 캐스트(얼굴·헤어·의상·상대 신장 cm)와 16:9 단독 턴어라운드 시트·키 비교 라인업 프롬프트를 관리합니다.
+      </p>
+      <div class="top-links">
+        <a class="btn btn-primary" href="index.html">← 메인 AI 레퍼런스 사이트로 돌아가기</a>
+        <a class="btn btn-dark" href="https://kingspledu.github.io/character-consistency-meta/" target="_blank">상위 메타: Character Consistency Meta ↗</a>
+        <a class="btn btn-dark" href="https://kingspledu.github.io/reading-illustration-pipeline-meta/" target="_blank">상위 메타: Reading Illustration Pipeline ↗</a>
+        <a class="btn btn-dark" href="design/characters.json" download>characters.json 다운로드</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="section-title">1. 5단계 실사 캐릭터 일관성 제작 파이프라인</div>
+    <div class="steps-grid">
+      <div class="step-card"><div class="step-num">STEP 01</div><h3>원문 등장인물 추출</h3><p>8쪽 학습 안내·20개 지문·쉬어가기 4종에서 반복 등장 역할 8인을 전수 추출</p></div>
+      <div class="step-card"><div class="step-num">STEP 02</div><h3>캐릭터 바이블 고정</h3><p>외형·의상·신장(cm)을 영문 고정 토큰(<code>prompt_token</code>)으로 <code>characters.json</code> 저장</p></div>
+      <div class="step-card"><div class="step-num">STEP 03</div><h3>16:9 단독 시트 생성</h3><p>좌측 정면 초상(40%) + 측면 상반신 + 전신 앞/뒤 · 중성 회색 스튜디오 · 텍스트 금지</p></div>
+      <div class="step-card"><div class="step-num">STEP 04</div><h3>키 비교 라인업 고정</h3><p>178cm→132cm 내림차순 동일 바닥선 직립 라인업 시트 + cm 스케일 바 차트</p></div>
+      <div class="step-card"><div class="step-num">STEP 05</div><h3>2×2 삽화 파이프라인 연동</h3><p>장면별 등장인물 토큰을 2×2 + 우측 14% 워터마크 여백 시트에 자동 주입</p></div>
+    </div>
+
+    <div class="section-title">
+      <span>2. 전체 키 비교 라인업 (Height Lineup · 178cm → 132cm 내림차순)</span>
+      <button class="btn btn-primary" id="btnCopyLineup">16:9 전체 키 비교 라인업 프롬프트 복사</button>
+    </div>
+    <div class="lineup-card">
+      <div class="bar-chart" id="heightChart"></div>
+      <div class="rules-box">
+        <b>시트 금지 요소 (일관성 붕괴 방지):</b> 배경은 반드시 중성 회색 스튜디오(#D9DCE0) + 균일한 조명 고정. 텍스트·이름 라벨·표정 그리드·색상표·장식 프레임·워터마크 삽입 금지.
+      </div>
+    </div>
+
+    <div class="section-title">
+      <span>3. 고정 실사 캐스트 8인 — 16:9 단독 턴어라운드 시트 프롬프트</span>
+    </div>
+    <div class="filter-bar" id="groupFilter"></div>
+    <div class="char-grid" id="charGrid"></div>
+  </main>
+
+  <script>
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+    let DATA = null;
+
+    function buildTurnaroundPrompt(ch, style) {
+      return `16:9 horizontal character turnaround reference sheet of ${ch.name_en} (${ch.prompt_token}). Layout: left 40% large sharp chest-up front three-quarter portrait, upper-center clean side-profile bust, right side full-body front view and full-body back view standing straight from head to shoes on a flat studio floor. Strict consistency of face, hair, body proportions, outfit, and shoes across all views. ${style.base_style_prompt}`;
+    }
+
+    function buildLineupPrompt(chars, style) {
+      const sorted = [...chars].sort((a,b) => b.height_cm - a.height_cm);
+      const list = sorted.map((c, i) => `${i+1}) ${c.name_en} (${c.height_cm}cm): ${c.prompt_token}`).join('; ');
+      return `16:9 wide horizontal full-body height comparison lineup sheet on a single flat studio floor, arranged strictly from tallest on the left to shortest on the right: ${list}. All characters standing straight facing forward, head to shoes fully visible, subtle faint horizontal height reference lines in neutral gray studio background (#D9DCE0) with NO numbers and NO text labels. ${style.base_style_prompt}`;
+    }
+
+    async function init() {
+      DATA = await fetch('design/characters.json').then(r => r.json());
+      const chars = [...DATA.characters].sort((a,b) => b.height_cm - a.height_cm);
+
+      // Height chart
+      document.getElementById('heightChart').innerHTML = chars.map(c => {
+        const pct = Math.round((c.height_cm / 190) * 100);
+        return `
+          <div class="bar-col">
+            <div class="bar-val">${c.height_cm}cm</div>
+            <div class="bar-fill" style="height:${pct}%;"></div>
+            <div class="bar-name">${esc(c.name_ko.split(' ')[0])}</div>
+            <div class="bar-age">${esc(c.age)}</div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('btnCopyLineup').onclick = () => {
+        navigator.clipboard.writeText(buildLineupPrompt(chars, DATA.style_lock));
+        alert('8인 전체 키 비교 라인업(16:9) 영문 프롬프트가 복사되었습니다.');
+      };
+
+      const groups = ['전체', ...new Set(chars.map(c => c.group))];
+      let activeGroup = '전체';
+
+      const renderFilters = () => {
+        document.getElementById('groupFilter').innerHTML = groups.map(g =>
+          `<button class="chip ${g===activeGroup?'active':''}" onclick="window._setGroup('${esc(g)}')">${esc(g)}</button>`
+        ).join('');
+      };
+
+      const renderCards = () => {
+        const list = activeGroup === '전체' ? chars : chars.filter(c => c.group === activeGroup);
+        document.getElementById('charGrid').innerHTML = list.map(c => {
+          const p = buildTurnaroundPrompt(c, DATA.style_lock);
+          return `
+            <div class="char-card">
+              <div class="char-head">
+                <div>
+                  <div class="char-name">${esc(c.name_ko)}</div>
+                  <div class="char-sub">${esc(c.name_en)} · ${esc(c.age)} · ${esc(c.group)}</div>
+                </div>
+                <span class="pill">${c.height_cm} cm</span>
+              </div>
+              <div class="char-meta">
+                <div><b>역할:</b> ${esc(c.role)}</div>
+                <div><b>외형:</b> ${esc(c.appearance_ko)}</div>
+                <div><b>의상:</b> ${esc(c.outfit_ko)}</div>
+                <div><b>등장 구간:</b> ${esc(c.source_pages.join(', '))}</div>
+              </div>
+              <div class="token-box">${esc(p)}</div>
+              <div style="display:flex;gap:8px;">
+                <button class="btn btn-primary" onclick="window._copyPrompt('${c.character_id}')">16:9 단독 시트 프롬프트 복사</button>
+                <button class="btn" onclick="window._copyToken('${c.character_id}')">토큰만 복사</button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      };
+
+      window._setGroup = (g) => { activeGroup = g; renderFilters(); renderCards(); };
+      window._copyPrompt = (id) => {
+        const c = chars.find(x => x.character_id === id);
+        navigator.clipboard.writeText(buildTurnaroundPrompt(c, DATA.style_lock));
+        alert(`${c.name_ko}의 16:9 단독 턴어라운드 시트 프롬프트가 복사되었습니다.`);
+      };
+      window._copyToken = (id) => {
+        const c = chars.find(x => x.character_id === id);
+        navigator.clipboard.writeText(c.prompt_token);
+        alert(`${c.name_ko}의 영문 고정 토큰이 복사되었습니다.`);
+      };
+
+      renderFilters();
+      renderCards();
+    }
+    init();
+  </script>
+</body>
+</html>

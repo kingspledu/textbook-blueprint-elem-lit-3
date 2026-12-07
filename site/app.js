@@ -4,6 +4,8 @@ const STATE = {
   genLesson: null,
   page006: null,
   page007: null,
+  characters: null,
+  pipeline: null,
   currentView: 'overview',
   selectedLessonId: 'W01D01',
   selectedPageIdx: 6,
@@ -23,24 +25,29 @@ const TITLES = {
   preview: '11. Live Preview — 원본 대비 재현·신규 콘텐츠 미리보기',
   validation: '12. Validation — 71페이지·20레슨 자동 검증 보고서',
   export: '13. Export & AI Links — 전체 리소스 다운로드 및 AI 참조 경로',
+  'visual-pipeline': '14. Character & Illustration — 실사 고정 캐릭터 일관성 & 2×2 삽화 파이프라인',
 };
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
 
 async function init() {
   try {
-    const [master, validation, genLesson, p6, p7] = await Promise.all([
+    const [master, validation, genLesson, p6, p7, characters, pipeline] = await Promise.all([
       fetch('source/original_textbook_master.json').then(r => r.json()),
       fetch('reports/validation_report.json').then(r => r.json()),
       fetch('generated/lessons/GEN_W01D01_desert.json').then(r => r.json()),
       fetch('source/pages/page_pdf_006.json').then(r => r.json()),
       fetch('source/pages/page_pdf_007.json').then(r => r.json()),
+      fetch('design/characters.json').then(r => r.json()),
+      fetch('design/illustration_pipeline.json').then(r => r.json()),
     ]);
     STATE.master = master;
     STATE.validation = validation;
     STATE.genLesson = genLesson;
     STATE.page006 = p6;
     STATE.page007 = p7;
+    STATE.characters = characters;
+    STATE.pipeline = pipeline;
 
     document.getElementById('navStatus').textContent =
       `${validation.schema_pass}/${validation.schema_pass + validation.schema_fail} PASS`;
@@ -74,6 +81,7 @@ function switchView(view) {
     preview: renderPreview,
     validation: renderValidation,
     export: renderExport,
+    'visual-pipeline': renderVisualPipeline,
   };
   el.innerHTML = '';
   (renderers[view] || renderOverview)(el);
@@ -589,6 +597,10 @@ function renderExport(el) {
     ['JSON Schema — Page', 'schemas/page.schema.json'],
     ['JSON Schema — Answer', 'schemas/answer.schema.json'],
     ['렌더링 엔진 (Python)', 'engine/full_book_renderer.py'],
+    ['캐릭터 일관성 메타페이지 (본 교재 전용 HTML)', 'character-consistency.html'],
+    ['실사 고정 8인 캐릭터 바이블 JSON', 'design/characters.json'],
+    ['2×2 삽화 생성 파이프라인(7시트·28장면) JSON', 'design/illustration_pipeline.json'],
+    ['2×2 + 14% 워터마크 여백 Pillow 자동 크롭 스크립트', 'engine/crop_2x2_sheets.py'],
   ];
   el.innerHTML = `
     <div class="card">
@@ -611,6 +623,81 @@ function renderExport(el) {
           `).join('')}
         </tbody>
       </table>
+    </div>
+  `;
+}
+
+function build2x2SheetPrompt(sheet) {
+  const charMap = Object.fromEntries(STATE.characters.characters.map(c => [c.character_id, `${c.name_en} (${c.prompt_token})`]));
+  const expand = (txt) => txt.replace(/CHAR_[A-Z]+/g, m => charMap[m] || m);
+  const spec = STATE.pipeline.canvas_spec;
+  const pText = sheet.panels.map(p => `Panel ${p.panel} (${p.scene_id}, ${p.source_ref}): ${expand(p.prompt)}`).join('\n');
+  return `16:9 widescreen image (${spec.resolution_px}). Place a clean 2x2 grid of 4 distinct scenes strictly inside the LEFT ${spec.active_grid_width_pct}% of the canvas separated by thin crisp pure white (#FFFFFF) gutters, and leave the RIGHT ${spec.right_watermark_margin_pct}% of the canvas as a completely blank pure white (#FFFFFF) vertical margin for watermark isolation.\nStyle Lock: ${spec.style_lock}\n${pText}`;
+}
+
+function renderVisualPipeline(el) {
+  const chars = STATE.characters.characters;
+  const pipe = STATE.pipeline;
+  window._copySheetPrompt = (sid) => {
+    const sh = pipe.sheets.find(s => s.sheet_id === sid);
+    navigator.clipboard.writeText(build2x2SheetPrompt(sh));
+    alert(`${sid} (2×2 + 우측 14% 여백) 영문 프롬프트가 복사되었습니다.`);
+  };
+  el.innerHTML = `
+    <div class="grid grid-3" style="margin-bottom:16px;">
+      <div class="card" style="border-color:#2563eb;background:#eff6ff;">
+        <h3>본 교재 캐릭터 일관성 메타페이지</h3>
+        <p style="font-size:12.5px;color:#334155;margin-bottom:10px;">실사 35mm 고정 8인 캐스트 · 16:9 단독 턴어라운드 시트 · cm 키 비교 라인업</p>
+        <a class="btn btn-sm btn-primary" href="character-consistency.html">캐릭터 일관성 페이지 열기 ↗</a>
+      </div>
+      <div class="card">
+        <h3>상위 메타: 캐릭터 일관성 (실사 고정)</h3>
+        <p style="font-size:12.5px;color:var(--muted);margin-bottom:10px;">5단계 제작 파이프라인 · 단독 16:9 시트 · 키 비교 라인업 기준 규격</p>
+        <a class="btn btn-sm" href="https://kingspledu.github.io/character-consistency-meta/" target="_blank">character-consistency-meta ↗</a>
+      </div>
+      <div class="card">
+        <h3>상위 메타: 삽화 생성 파이프라인</h3>
+        <p style="font-size:12.5px;color:var(--muted);margin-bottom:10px;">2×2 시트 + 우측 14% 순백 워터마크 여백 · Pillow 4분할 자동 크롭</p>
+        <a class="btn btn-sm" href="https://kingspledu.github.io/reading-illustration-pipeline-meta/" target="_blank">reading-illustration-pipeline-meta ↗</a>
+      </div>
+    </div>
+
+    <div class="card" style="margin-bottom:16px;">
+      <h2>고정 실사 캐스트 8인 요약 (design/characters.json)</h2>
+      <table class="data-table">
+        <thead><tr><th>ID</th><th>이름 / 역할</th><th>연령</th><th>신장</th><th>등장 구간</th></tr></thead>
+        <tbody>
+          ${chars.map(c => `
+            <tr>
+              <td><code>${esc(c.character_id)}</code></td>
+              <td><b>${esc(c.name_ko)}</b><div style="font-size:11.5px;color:var(--muted);">${esc(c.role)}</div></td>
+              <td>${esc(c.age)}</td>
+              <td><span class="pill pill-blue">${c.height_cm}cm</span></td>
+              <td style="font-size:11.5px;">${esc(c.source_pages.join(', '))}</td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>2×2 + 우측 14% 워터마크 격리 삽화 시트 배치 (총 ${pipe.sheets.length}시트 · 28장면)</h2>
+      <p style="font-size:12.5px;color:var(--muted);margin-bottom:12px;">
+        각 시트의 프롬프트 복사 버튼을 누르면 <code>CHAR_*</code> 토큰이 실사 고정 영문 외형·의상·신장 토큰으로 자동 치환되어 16:9 2×2(좌 86% + 우 14% 순백 여백) 프롬프트로 복사됩니다. 생성 후 <code>engine/crop_2x2_sheets.py</code>로 4분할 크롭합니다.
+      </p>
+      <div class="grid grid-2">
+        ${pipe.sheets.map(sh => `
+          <div style="border:1px solid var(--border);border-radius:8px;padding:14px;background:#f8fafc;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+              <div><b>${esc(sh.sheet_id)}</b> · ${esc(sh.category)}</div>
+              <button class="btn btn-sm btn-primary" onclick="window._copySheetPrompt('${sh.sheet_id}')">2×2 프롬프트 복사</button>
+            </div>
+            <ul style="padding-left:18px;font-size:12px;color:#334155;">
+              ${sh.panels.map(p => `<li style="margin-bottom:4px;"><b>P${p.panel} [${p.scene_id}]</b> (${esc(p.source_ref)}): ${esc(p.prompt)}</li>`).join('')}
+            </ul>
+          </div>
+        `).join('')}
+      </div>
     </div>
   `;
 }
