@@ -1,0 +1,5 @@
+# Exclude 61MB uncompressed 150-DPI raw PNGs (web-optimized 71-page JPEG previews are tracked in assets/web_page_previews/)
+assets/original_page_images/
+__pycache__/
+*.pyc
+.DS_Store

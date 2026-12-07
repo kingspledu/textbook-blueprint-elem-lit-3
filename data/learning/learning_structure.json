@@ -1,15 +1,53 @@
 {
-  "methodology": "Audio-Lingual Communicative Progression (Drill-to-Conversation)",
-  "unit_cycle_days": 5,
-  "daily_progression": [
-    "1. Preview: Day Opener (Essential Expressions + 10 Key Words in context)",
-    "2. Presentation: Situational Dialogue or Core Pattern Model",
-    "3. Controlled Practice: Repetition -> Substitution -> Response / Chart / Q&A Drills",
-    "4. Free Production: Guided Conversation, Role-Play & Functional Questions",
-    "5. Consolidation (Day 5): Weekly Expressions -> Weekly 40 Key Words -> Q&A Interview -> Timed Stopwatch Fluency"
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_001",
+  "target_level": {
+    "cefr": "A1-A2 (Beginner / High-Beginner)",
+    "audience": "Beginning academic English writing learners",
+    "pedagogical_model": "Scaffolded Grammar-to-Vocabulary-to-Sentence-to-Paragraph Progression"
+  },
+  "unit_pedagogical_cycle": [
+    {
+      "stage": 1,
+      "section_id": "SEC_OPENER",
+      "name": "Unit Opener & Freewrite",
+      "pages_per_unit": 2,
+      "purpose": "Activate schema with a high-impact National Geographic two-page photograph, state 3 measurable learning objectives (grammar, spelling/phonics, writing topic), and elicit diagnostic 5-sentence freewriting."
+    },
+    {
+      "stage": 2,
+      "section_id": "SEC_GRAMMAR",
+      "name": "Grammar for Writing",
+      "pages_per_unit": "4-7",
+      "purpose": "Introduce core sentence-level grammar rules via concise explanations, structured reference tables, and controlled-to-guided activities (identifying, circling, filling in, sentence completion)."
+    },
+    {
+      "stage": 3,
+      "section_id": "SEC_VOCAB",
+      "name": "Building Better Vocabulary and Spelling",
+      "pages_per_unit": "3-4",
+      "purpose": "Teach one high-frequency English vowel sound per unit (14 vowel sounds across 14 units) using a 3-column 'Words to Know' checklist (with AW Academic Word badges), followed by spelling pattern drills, word-picture matching, and dictation/completion."
+    },
+    {
+      "stage": 4,
+      "section_id": "SEC_SENTENCES",
+      "name": "Building Better Sentences with Vocabulary",
+      "pages_per_unit": "2-3",
+      "purpose": "Synthesize the unit's grammar + target vocabulary through scrambled sentences, error-correction with error counts, and guided sentence writing."
+    },
+    {
+      "stage": 5,
+      "section_id": "SEC_WRITING",
+      "name": "Writing, Peer Editing & Test Prep",
+      "pages_per_unit": "2",
+      "purpose": "Transition from sentences to cohesive short paragraphs via word-bank cloze paragraph completion, original paragraph writing on unit theme, peer editing checklist, additional topics, and timed test-prep prompt."
+    }
   ],
   "difficulty_progression": {
-    "UNIT_001": "CEFR A1 (Early): Greetings, introductions, classroom commands, be-verb statements/negatives/yes-no questions, basic adjectives, singular/plural nouns, Functional Questions 1-8",
-    "UNIT_002": "CEFR A1 (Core): Weather/small talk, nationalities & countries, occupations (Chart 1), be-verb wh-questions & contractions, Functional Questions 9-12, fluency stopwatch"
+    "units_1_to_3": "Foundational clause structure: Sentences, Simple Present of Be, Simple Present",
+    "units_4_to_6": "Nominal and modifier phrases: Nouns, Pronouns, Adjectives",
+    "units_7_to_9": "Connectors and determiners: Conjunction And, Articles, Prepositions",
+    "units_10_to_12": "Sentence variety and past narration: Compound Sentences, Simple Past, Complex Sentences",
+    "units_13_to_14": "Precision and aspect: Adverbs, Present Progressive"
   }
 }

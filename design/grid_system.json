@@ -1,0 +1,6 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "reading_passage_grid": { "columns": 1, "left_rail_width_ratio": 0.125, "main_column_ratio": 0.778, "bottom_glossary_top_ratio": 0.855 },
+  "note_worksheet_grid": { "columns": 1, "notebook_frame_ratio": [0.080, 0.090, 0.789, 0.832], "right_week_tab_ratio": [0.922, 0.155, 0.078, 0.053] },
+  "answer_explanation_grid": { "columns": 2, "column_gap_pt": 18, "margin_x_pt": 42, "margin_y_pt": 46 }
+}

@@ -1,0 +1,33 @@
+{
+  "answer_id": "ANSWER_W04D02",
+  "lesson_id": "W04D02",
+  "source_answer_pdf_page": 69,
+  "source_answer_printed_page": 109,
+  "passage_title": "기행문과 견문록",
+  "passage_printed_pages": [84, 85],
+  "core_content_answers": [
+    { "row": "1", "keyword_answer": "기행문과 견문록", "main_sentence_blank_answers": ["여행지", "차이점"] },
+    { "row": "2", "keyword_answer": "기행문", "main_sentence_blank_answers": ["자유롭게"] },
+    { "row": "3", "keyword_answer": "견문록", "main_sentence_blank_answers": ["지식을 기록한 글이에요."] },
+    { "row": "4", "keyword_answer": "차이점", "main_sentence_blank_answers": ["목적에도 차이가 있어요."] },
+    { "row": "전체", "keyword_answer": "기행문과 견문록", "main_sentence_blank_answers": ["여행지에서 보고 들은 것을 쓴 글로"] }
+  ],
+  "summary_organizer_answers": [
+    { "slot": "left_header", "answer": "기행문", "syllables": 3 },
+    { "slot": "left_bullet_3", "answer": "기록", "syllables": 2 },
+    { "slot": "right_header", "answer": "견문록", "syllables": 3 },
+    { "slot": "right_bullet_3", "answer": "정보", "syllables": 2 }
+  ],
+  "one_sentence_answer": {
+    "blanks": [
+      { "order": 1, "answer": "여행지에서 보고, 듣고, 느끼고, 겪은 것을 기록하기 위해 쓴 글이고, 견문록은 여행지에서 얻은 정보와 지식을 전달하기 위해 쓴 글이다." }
+    ],
+    "full_sentence": "기행문은 여행지에서 보고, 듣고, 느끼고, 겪은 것을 기록하기 위해 쓴 글이고, 견문록은 여행지에서 얻은 정보와 지식을 전달하기 위해 쓴 글이다."
+  },
+  "help_text": {
+    "전체 핵심": "이 글은 기행문과 견문록을 비교한 설명문입니다. 따라서 전체 핵심은 ‘기행문과 견문록’입니다.",
+    "전체 중심 문장": "이 글의 중심 내용은 기행문과 견문록의 공통점과 차이점을 다루는 것이므로 1문단의 마지막 문장이 전체 중심 문장입니다.",
+    "내용 간추리기": "비교하는 대상인 기행문과 견문록의 공통점과 차이점으로 이 글의 내용을 간추릴 수 있습니다. 기행문은 기록을 남기기 위해 쓰고, 견문록은 정보를 알리기 위해 쓴다는 두 글의 차이점이 4문단에 드러나 있습니다.",
+    "한 문장 정리하기": "빈 곳에는 기행문과 견문록이 어떤 글인지 한 문장으로 정리하여 두 글의 차이점을 드러낼 수 있습니다. 예시 정답 외에 내용 간추리기에서 제시된 기행문과 견문록의 특징을 포함해 차이점과 공통점을 함께 정리했을 경우에도 정답으로 인정합니다."
+  }
+}

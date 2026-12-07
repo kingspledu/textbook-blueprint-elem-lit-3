@@ -1,0 +1,33 @@
+{
+  "answer_id": "ANSWER_W01D05",
+  "lesson_id": "W01D05",
+  "source_answer_pdf_page": 62,
+  "source_answer_printed_page": 102,
+  "passage_title": "세계화, 빛과 그림자",
+  "passage_printed_pages": [54, 55],
+  "core_content_answers": [
+    { "row": "1", "keyword_answer": "세계화", "main_sentence_blank_answers": ["영향"] },
+    { "row": "2", "keyword_answer": "세계화의 장점", "main_sentence_blank_answers": ["장점"] },
+    { "row": "3", "keyword_answer": "세계화의 단점", "main_sentence_blank_answers": ["고유", "문화"] },
+    { "row": "전체", "keyword_answer": "세계화의 장점과 단점", "main_sentence_blank_answers": ["세계화에도 장점과 단점이 있군요."] }
+  ],
+  "summary_organizer_answers": [
+    { "slot": "branch_1_장점_1", "answer": "물건", "syllables": 2 },
+    { "slot": "branch_2_라벨", "answer": "단점", "syllables": 2 },
+    { "slot": "branch_2_내용", "answer": "사라진다", "syllables": 4 }
+  ],
+  "one_sentence_answer": {
+    "blanks": [
+      { "order": 1, "answer": "세계화", "syllables": 3 },
+      { "order": 2, "answer": "장점", "syllables": 2 },
+      { "order": 3, "answer": "문화", "syllables": 2 }
+    ],
+    "full_sentence": "세계화를 통해 다른 나라의 물건이나 문화를 쉽게 접하고 여러 나라가 함께 다양한 분야의 문제를 해결하려 한다는 장점이 있지만, 각 나라의 고유한 문화가 사라질 수 있다는 단점도 있다."
+  },
+  "help_text": {
+    "전체 핵심": "이 글은 대화문으로 세계화의 장점과 단점에 대해 이야기하고 있습니다. 따라서 전체 핵심은 ‘세계화의 장점과 단점’입니다.",
+    "전체 중심 문장": "2문단에서는 세계화의 장점에 대해, 3문단에서는 세계화의 단점에 대해 이야기하고 있습니다. 이를 통해 빛과 그림자가 존재하듯이 세계화에도 장점과 단점이 있다는 내용을 중심 내용으로 드러내고 있습니다. 따라서 전체 중심 문장은 3문단의 다섯 번째 문장입니다.",
+    "내용 간추리기": "세계화의 장점과 단점으로 내용을 간추릴 수 있습니다. 다른 나라의 물건을 쉽게 접할 수 있다는 장점은 2문단에, 각 나라 고유의 문화가 사라진다는 단점은 3문단에 제시되어 있습니다.",
+    "한 문장 정리하기": "사회자와 교수의 대화를 통해 세계화의 장점과 단점에 대해 알 수 있는 글입니다. ‘내용 간추리기’의 내용을 바탕으로 세계화의 장점과 단점을 한 문장으로 요약할 수 있습니다. 따라서 빈칸에는 각각 ‘세계화’, ‘장점’, ‘문화’가 들어가야 합니다."
+  }
+}

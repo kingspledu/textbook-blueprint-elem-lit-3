@@ -1,0 +1,667 @@
+{
+  "page_id": "PAGE_236",
+  "page_number": 236,
+  "printed_page": 224,
+  "unit_id": "UNIT_014",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_cloze",
+  "pedagogical_purpose": "Scaffolded word-bank paragraph completion and model photo for Unit 14.",
+  "layout_id": "TPL_WRITING_CLOZE",
+  "source_image": "assets/original_pages/page_236.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.031
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 15 Writing sentences With vocabulary in context",
+      "normalized_text": "ACTIVITY 15 Writing sentences With vocabulary in context",
+      "position": {
+        "x": 28.27,
+        "y": 22.85,
+        "width": 135.25,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Complete each sentence with the correct word from the box. Then copy the sentences with the",
+      "normalized_text": "Complete each sentence with the correct word from the box. Then copy the sentences with the",
+      "position": {
+        "x": 28.27,
+        "y": 30.97,
+        "width": 153.7,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "correct capital letters and punctuation.",
+      "normalized_text": "correct capital letters and punctuation.",
+      "position": {
+        "x": 28.27,
+        "y": 35.71,
+        "width": 63.14,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "boil",
+      "normalized_text": "boil",
+      "position": {
+        "x": 32.33,
+        "y": 44.68,
+        "width": 4.74,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "COln",
+      "normalized_text": "COln",
+      "position": {
+        "x": 67.2,
+        "y": 45.53,
+        "width": 5.59,
+        "height": 1.69,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "employer",
+      "normalized_text": "employer",
+      "position": {
+        "x": 102.92,
+        "y": 44.85,
+        "width": 12.53,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "」대n",
+      "normalized_text": "」대n",
+      "position": {
+        "x": 141.01,
+        "y": 45.7,
+        "width": 4.91,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "points",
+      "normalized_text": "points",
+      "position": {
+        "x": 171.81,
+        "y": 45.36,
+        "width": 8.29,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "choice",
+      "normalized_text": "choice",
+      "position": {
+        "x": 32.33,
+        "y": 49.93,
+        "width": 8.97,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "destroy",
+      "normalized_text": "destroy",
+      "position": {
+        "x": 67.2,
+        "y": 49.93,
+        "width": 10.16,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "en」에",
+      "normalized_text": "en」에",
+      "position": {
+        "x": 102.92,
+        "y": 50.78,
+        "width": 7.11,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "VOlCe",
+      "normalized_text": "VOlCe",
+      "position": {
+        "x": 171.64,
+        "y": 51.11,
+        "width": 7.28,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. apennyisa",
+      "normalized_text": "1. apennyisa",
+      "position": {
+        "x": 29.96,
+        "y": 57.55,
+        "width": 24.38,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "worth $0.01",
+      "normalized_text": "worth $0.01",
+      "position": {
+        "x": 88.87,
+        "y": 57.55,
+        "width": 19.47,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. my company is a really big",
+      "normalized_text": "2. my company is a really big",
+      "position": {
+        "x": 29.79,
+        "y": 72.95,
+        "width": 48.41,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in our town",
+      "normalized_text": "in our town",
+      "position": {
+        "x": 112.74,
+        "y": 73.29,
+        "width": 18.96,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. a strong storm can",
+      "normalized_text": "3. a strong storm can",
+      "position": {
+        "x": 29.79,
+        "y": 88.35,
+        "width": 35.38,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "houses and buildings",
+      "normalized_text": "houses and buildings",
+      "position": {
+        "x": 100.04,
+        "y": 88.35,
+        "width": 33.69,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. it takes about four or five minutes tO",
+      "normalized_text": "4. it takes about four or five minutes tO",
+      "position": {
+        "x": 29.62,
+        "y": 103.58,
+        "width": 64.49,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. the arrow",
+      "normalized_text": "5. the arrow",
+      "position": {
+        "x": 29.62,
+        "y": 118.99,
+        "width": 20.99,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO the location Of the exit",
+      "normalized_text": "tO the location Of the exit",
+      "position": {
+        "x": 85.48,
+        "y": 119.15,
+        "width": 40.8,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. for the main course ofyour dinner you have a",
+      "normalized_text": "6. for the main course ofyour dinner you have a",
+      "position": {
+        "x": 29.62,
+        "y": 134.39,
+        "width": 79.05,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "of chicken fish or beef",
+      "normalized_text": "of chicken fish or beef",
+      "position": {
+        "x": 143.54,
+        "y": 134.73,
+        "width": 36.39,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. most 한ople do 1叡)t",
+      "normalized_text": "7. most 한ople do 1叡)t",
+      "position": {
+        "x": 29.45,
+        "y": 149.79,
+        "width": 36.9,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "movies with sad endings",
+      "normalized_text": "movies with sad endings",
+      "position": {
+        "x": 101.23,
+        "y": 149.96,
+        "width": 39.44,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. people want to listen to her songs because she has an incredible",
+      "normalized_text": "8. people want to listen to her songs because she has an incredible",
+      "position": {
+        "x": 29.45,
+        "y": 165.19,
+        "width": 108.0,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. i really want tO",
+      "normalized_text": "9. i really want tO",
+      "position": {
+        "x": 29.45,
+        "y": 180.42,
+        "width": 29.45,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the basketball team",
+      "normalized_text": "the basketball team",
+      "position": {
+        "x": 93.95,
+        "y": 180.59,
+        "width": 31.32,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. many people like",
+      "normalized_text": "10. many people like",
+      "position": {
+        "x": 27.93,
+        "y": 195.83,
+        "width": 34.19,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and vinegar their salads",
+      "normalized_text": "and vinegar their salads",
+      "position": {
+        "x": 97.33,
+        "y": 196.0,
+        "width": 43.0,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "224",
+      "normalized_text": "224",
+      "position": {
+        "x": 7.11,
+        "y": 274.7,
+        "width": 5.42,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 14 • The Present Progressive",
+      "normalized_text": "UNIT 14 • The Present Progressive",
+      "position": {
+        "x": 16.59,
+        "y": 274.53,
+        "width": 48.41,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

@@ -1,0 +1,2357 @@
+{
+  "page_id": "PAGE_148",
+  "page_number": 148,
+  "printed_page": 136,
+  "unit_id": "UNIT_009",
+  "section_id": "SEC_VOCAB",
+  "page_type": "vocabulary_grid",
+  "pedagogical_purpose": "Introduce Unit 9 phonics focus (o in hello) with 3-column Words to Know grid.",
+  "layout_id": "TPL_VOCAB_GRID",
+  "source_image": "assets/original_pages/page_148.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.058
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039",
+    "BLOCK_040",
+    "BLOCK_041",
+    "BLOCK_042",
+    "BLOCK_043",
+    "BLOCK_044",
+    "BLOCK_045",
+    "BLOCK_046",
+    "BLOCK_047",
+    "BLOCK_048",
+    "BLOCK_049",
+    "BLOCK_050",
+    "BLOCK_051",
+    "BLOCK_052",
+    "BLOCK_053",
+    "BLOCK_054",
+    "BLOCK_055",
+    "BLOCK_056",
+    "BLOCK_057",
+    "BLOCK_058",
+    "BLOCK_059",
+    "BLOCK_060",
+    "BLOCK_061",
+    "BLOCK_062",
+    "BLOCK_063",
+    "BLOCK_064",
+    "BLOCK_065",
+    "BLOCK_066",
+    "BLOCK_067",
+    "BLOCK_068",
+    "BLOCK_069",
+    "BLOCK_070",
+    "BLOCK_071",
+    "BLOCK_072",
+    "BLOCK_073",
+    "BLOCK_074",
+    "BLOCK_075",
+    "BLOCK_076",
+    "BLOCK_077",
+    "BLOCK_078",
+    "BLOCK_079",
+    "BLOCK_080",
+    "BLOCK_081",
+    "BLOCK_082",
+    "BLOCK_083",
+    "BLOCK_084",
+    "BLOCK_085",
+    "BLOCK_086",
+    "BLOCK_087",
+    "BLOCK_088",
+    "BLOCK_089",
+    "BLOCK_090",
+    "BLOCK_091",
+    "BLOCK_092",
+    "BLOCK_093",
+    "BLOCK_094",
+    "BLOCK_095",
+    "BLOCK_096",
+    "BLOCK_097",
+    "BLOCK_098",
+    "BLOCK_099",
+    "BLOCK_100",
+    "BLOCK_101",
+    "BLOCK_102",
+    "BLOCK_103",
+    "BLOCK_104",
+    "BLOCK_105",
+    "BLOCK_106",
+    "BLOCK_107",
+    "BLOCK_108",
+    "BLOCK_109",
+    "BLOCK_110",
+    "BLOCK_111",
+    "BLOCK_112",
+    "BLOCK_113",
+    "BLOCK_114",
+    "BLOCK_115",
+    "BLOCK_116"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "BUILDING BETTER VOCABULARY",
+      "normalized_text": "BUILDING BETTER VOCABULARY",
+      "position": {
+        "x": 28.95,
+        "y": 22.51,
+        "width": 119.0,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "AND SPELLING",
+      "normalized_text": "AND SPELLING",
+      "position": {
+        "x": 28.44,
+        "y": 29.62,
+        "width": 54.34,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Words with the Sound of 0 in He〃o*",
+      "normalized_text": "Words with the Sound of 0 in He〃o*",
+      "position": {
+        "x": 28.44,
+        "y": 42.82,
+        "width": 94.96,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 11 1 Which words d0 you know?",
+      "normalized_text": "ACTIVITY 11 1 Which words d0 you know?",
+      "position": {
+        "x": 28.44,
+        "y": 53.99,
+        "width": 96.15,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read the words with the sound of in hello. F0110`8., the directions.",
+      "normalized_text": "Read the words with the sound of in hello. F0110`8., the directions.",
+      "position": {
+        "x": 28.61,
+        "y": 62.79,
+        "width": 106.98,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Notice the spelling patterns.",
+      "normalized_text": "1. Notice the spelling patterns.",
+      "position": {
+        "x": 28.61,
+        "y": 72.78,
+        "width": 50.78,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Check (7) the words you know.",
+      "normalized_text": "2. Check (7) the words you know.",
+      "position": {
+        "x": 28.44,
+        "y": 79.55,
+        "width": 56.88,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1",
+      "normalized_text": "1",
+      "position": {
+        "x": 182.14,
+        "y": 86.32,
+        "width": 2.88,
+        "height": 6.94,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Look up new words in a dictionary.",
+      "normalized_text": "3. Look up new words in a dictionary.",
+      "position": {
+        "x": 28.44,
+        "y": 86.66,
+        "width": 62.46,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Write the meanings ln your notebook.",
+      "normalized_text": "4. Write the meanings ln your notebook.",
+      "position": {
+        "x": 28.44,
+        "y": 93.6,
+        "width": 67.2,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "hello",
+      "normalized_text": "hello",
+      "position": {
+        "x": 168.77,
+        "y": 94.78,
+        "width": 8.29,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "vocab_box_header",
+      "content_type": "label",
+      "original_text": "WORDS TO KNOW",
+      "normalized_text": "WORDS TO KNOW",
+      "position": {
+        "x": 32.67,
+        "y": 105.28,
+        "width": 32.5,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.41,
+        "y": 111.88,
+        "width": 3.22,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "hope",
+      "normalized_text": "hope",
+      "position": {
+        "x": 86.67,
+        "y": 112.05,
+        "width": 7.45,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "GROUP 1:",
+      "normalized_text": "GROUP 1:",
+      "position": {
+        "x": 32.5,
+        "y": 113.23,
+        "width": 16.59,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "GROUP 4:",
+      "normalized_text": "GROUP 4:",
+      "position": {
+        "x": 128.48,
+        "y": 116.78,
+        "width": 16.25,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Words spelled with 0",
+      "normalized_text": "Words spelled with 0",
+      "position": {
+        "x": 32.5,
+        "y": 117.46,
+        "width": 30.47,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.41,
+        "y": 118.14,
+        "width": 3.22,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "jOke",
+      "normalized_text": "jOke",
+      "position": {
+        "x": 86.16,
+        "y": 118.48,
+        "width": 6.77,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Words spelled with oa",
+      "normalized_text": "Words spelled with oa",
+      "position": {
+        "x": 128.31,
+        "y": 121.02,
+        "width": 32.33,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 ago",
+      "normalized_text": "口 ago",
+      "position": {
+        "x": 32.33,
+        "y": 124.57,
+        "width": 11.85,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.41,
+        "y": 124.57,
+        "width": 3.22,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "nose",
+      "normalized_text": "nose",
+      "position": {
+        "x": 86.67,
+        "y": 125.42,
+        "width": 7.28,
+        "height": 2.03,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(in the middle)",
+      "normalized_text": "(in the middle)",
+      "position": {
+        "x": 128.48,
+        "y": 124.91,
+        "width": 20.82,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 32.33,
+        "y": 130.83,
+        "width": 3.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "alSO",
+      "normalized_text": "alSO",
+      "position": {
+        "x": 38.59,
+        "y": 131.0,
+        "width": 5.92,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.41,
+        "y": 130.83,
+        "width": 3.22,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "nOte",
+      "normalized_text": "nOte",
+      "position": {
+        "x": 86.67,
+        "y": 131.17,
+        "width": 6.6,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 128.31,
+        "y": 130.83,
+        "width": 3.22,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "boat",
+      "normalized_text": "boat",
+      "position": {
+        "x": 134.57,
+        "y": 131.0,
+        "width": 6.6,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 32.33,
+        "y": 137.1,
+        "width": 3.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "both",
+      "normalized_text": "both",
+      "position": {
+        "x": 38.59,
+        "y": 137.26,
+        "width": 6.43,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.41,
+        "y": 137.1,
+        "width": 3.22,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "phone",
+      "normalized_text": "phone",
+      "position": {
+        "x": 86.67,
+        "y": 137.26,
+        "width": 9.31,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 128.31,
+        "y": 137.26,
+        "width": 3.22,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "coach",
+      "normalized_text": "coach",
+      "position": {
+        "x": 134.4,
+        "y": 137.43,
+        "width": 8.8,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.41,
+        "y": 143.53,
+        "width": 3.22,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_037",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "smoke",
+      "normalized_text": "smoke",
+      "position": {
+        "x": 86.5,
+        "y": 143.7,
+        "width": 10.16,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_038",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 128.31,
+        "y": 143.53,
+        "width": 3.22,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_039",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_040",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "coast",
+      "normalized_text": "coast",
+      "position": {
+        "x": 134.4,
+        "y": 143.87,
+        "width": 8.29,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_040",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_041",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 32.33,
+        "y": 149.79,
+        "width": 3.22,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_041",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_042",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "hello",
+      "normalized_text": "hello",
+      "position": {
+        "x": 38.59,
+        "y": 149.96,
+        "width": 6.94,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_042",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_043",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.41,
+        "y": 149.79,
+        "width": 3.22,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_043",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_044",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "stove",
+      "normalized_text": "stove",
+      "position": {
+        "x": 86.5,
+        "y": 150.13,
+        "width": 8.13,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_044",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_045",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 coat",
+      "normalized_text": "口 coat",
+      "position": {
+        "x": 128.31,
+        "y": 149.96,
+        "width": 12.86,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_045",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_046",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 32.16,
+        "y": 156.05,
+        "width": 3.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_046",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_047",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "hotel",
+      "normalized_text": "hotel",
+      "position": {
+        "x": 38.59,
+        "y": 156.22,
+        "width": 7.11,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_047",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_048",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.24,
+        "y": 156.05,
+        "width": 3.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_048",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_049",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "telephone",
+      "normalized_text": "telephone",
+      "position": {
+        "x": 86.33,
+        "y": 156.56,
+        "width": 15.07,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_049",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_050",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 128.31,
+        "y": 156.22,
+        "width": 3.39,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_050",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_051",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "goal",
+      "normalized_text": "goal",
+      "position": {
+        "x": 134.57,
+        "y": 156.39,
+        "width": 6.26,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_051",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_052",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 32.33,
+        "y": 162.48,
+        "width": 3.22,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_052",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_053",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "mOSt",
+      "normalized_text": "mOSt",
+      "position": {
+        "x": 38.59,
+        "y": 162.65,
+        "width": 7.28,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_053",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_054",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 128.31,
+        "y": 162.48,
+        "width": 3.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_054",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_055",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "road",
+      "normalized_text": "road",
+      "position": {
+        "x": 134.57,
+        "y": 162.65,
+        "width": 6.6,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_055",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_056",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "GROUP 3:",
+      "normalized_text": "GROUP 3:",
+      "position": {
+        "x": 80.57,
+        "y": 165.02,
+        "width": 16.42,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_056",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_057",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 32.16,
+        "y": 168.75,
+        "width": 3.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_057",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_058",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "nobody",
+      "normalized_text": "nobody",
+      "position": {
+        "x": 38.59,
+        "y": 168.92,
+        "width": 10.83,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_058",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_059",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 soap",
+      "normalized_text": "口 soap",
+      "position": {
+        "x": 128.31,
+        "y": 168.75,
+        "width": 13.54,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_059",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_060",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Words that end in ow",
+      "normalized_text": "Words that end in ow",
+      "position": {
+        "x": 80.41,
+        "y": 169.42,
+        "width": 31.48,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_060",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_061",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 32.16,
+        "y": 175.01,
+        "width": 3.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_061",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_062",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "November",
+      "normalized_text": "November",
+      "position": {
+        "x": 38.59,
+        "y": 175.18,
+        "width": 15.23,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_062",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_063",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.24,
+        "y": 175.01,
+        "width": 3.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_063",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_064",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "below",
+      "normalized_text": "below",
+      "position": {
+        "x": 86.67,
+        "y": 175.18,
+        "width": 8.97,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_064",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_065",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "GROUP 5:",
+      "normalized_text": "GROUP 5:",
+      "position": {
+        "x": 128.65,
+        "y": 177.72,
+        "width": 16.25,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_065",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_066",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.24,
+        "y": 181.27,
+        "width": 3.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_066",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_067",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 32.16,
+        "y": 181.44,
+        "width": 3.39,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_067",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_068",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ocean",
+      "normalized_text": "ocean",
+      "position": {
+        "x": 38.43,
+        "y": 182.12,
+        "width": 8.97,
+        "height": 2.03,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_068",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_069",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "follow",
+      "normalized_text": "follow",
+      "position": {
+        "x": 86.33,
+        "y": 181.44,
+        "width": 9.31,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_069",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_070",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "0 in old",
+      "normalized_text": "0 in old",
+      "position": {
+        "x": 128.48,
+        "y": 182.12,
+        "width": 10.83,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_070",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_071",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 32.16,
+        "y": 187.7,
+        "width": 3.39,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_071",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_072",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "October",
+      "normalized_text": "October",
+      "position": {
+        "x": 38.43,
+        "y": 187.7,
+        "width": 12.02,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_072",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_073",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.24,
+        "y": 187.7,
+        "width": 3.39,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_073",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_074",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 cold",
+      "normalized_text": "口 cold",
+      "position": {
+        "x": 128.31,
+        "y": 187.7,
+        "width": 12.36,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_074",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_075",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "grOW",
+      "normalized_text": "grOW",
+      "position": {
+        "x": 86.5,
+        "y": 188.55,
+        "width": 7.62,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_075",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_076",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.24,
+        "y": 193.96,
+        "width": 3.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_076",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_077",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "know",
+      "normalized_text": "know",
+      "position": {
+        "x": 86.5,
+        "y": 194.13,
+        "width": 8.29,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_077",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_078",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 gold",
+      "normalized_text": "口 gold",
+      "position": {
+        "x": 128.31,
+        "y": 193.96,
+        "width": 12.53,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_078",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_079",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.24,
+        "y": 200.23,
+        "width": 3.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_079",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_080",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 32.16,
+        "y": 200.4,
+        "width": 3.39,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_080",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_081",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Open",
+      "normalized_text": "Open",
+      "position": {
+        "x": 38.26,
+        "y": 201.07,
+        "width": 7.45,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_081",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_082",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "low",
+      "normalized_text": "low",
+      "position": {
+        "x": 86.5,
+        "y": 200.4,
+        "width": 5.42,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_082",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_083",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 Old",
+      "normalized_text": "口 Old",
+      "position": {
+        "x": 128.31,
+        "y": 200.4,
+        "width": 10.66,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_083",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_084",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 SO",
+      "normalized_text": "口 SO",
+      "position": {
+        "x": 32.16,
+        "y": 206.66,
+        "width": 9.82,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_084",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_085",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.24,
+        "y": 206.49,
+        "width": 3.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_085",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_086",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 told",
+      "normalized_text": "口 told",
+      "position": {
+        "x": 128.48,
+        "y": 206.66,
+        "width": 11.51,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_086",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_087",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Wn",
+      "normalized_text": "Wn",
+      "position": {
+        "x": 88.53,
+        "y": 207.5,
+        "width": 4.23,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_087",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_088",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.24,
+        "y": 212.92,
+        "width": 3.39,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_088",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_089",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ShOW",
+      "normalized_text": "ShOW",
+      "position": {
+        "x": 86.5,
+        "y": 213.09,
+        "width": 8.13,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_089",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_090",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "GROUP 6:",
+      "normalized_text": "GROUP 6:",
+      "position": {
+        "x": 128.65,
+        "y": 214.44,
+        "width": 16.42,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_090",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_091",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "GROUP 2:",
+      "normalized_text": "GROUP 2:",
+      "position": {
+        "x": 32.33,
+        "y": 217.66,
+        "width": 16.42,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_091",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_092",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.24,
+        "y": 219.18,
+        "width": 3.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_092",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_093",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Words spelled with oe",
+      "normalized_text": "Words spelled with oe",
+      "position": {
+        "x": 128.65,
+        "y": 218.68,
+        "width": 32.5,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_093",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_094",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SIOW",
+      "normalized_text": "SIOW",
+      "position": {
+        "x": 86.5,
+        "y": 219.35,
+        "width": 6.94,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_094",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_095",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Words spelled with 0 +",
+      "normalized_text": "Words spelled with 0 +",
+      "position": {
+        "x": 32.33,
+        "y": 221.89,
+        "width": 33.85,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_095",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_096",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "consonant 十 final",
+      "normalized_text": "consonant 十 final",
+      "position": {
+        "x": 32.33,
+        "y": 226.12,
+        "width": 25.56,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_096",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_097",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.24,
+        "y": 225.45,
+        "width": 3.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_097",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_098",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 goes",
+      "normalized_text": "口 goes",
+      "position": {
+        "x": 128.48,
+        "y": 225.61,
+        "width": 13.54,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_098",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_099",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "snow",
+      "normalized_text": "snow",
+      "position": {
+        "x": 86.33,
+        "y": 226.29,
+        "width": 8.29,
+        "height": 2.03,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_099",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_100",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 alone",
+      "normalized_text": "口 alone",
+      "position": {
+        "x": 32.16,
+        "y": 231.88,
+        "width": 14.39,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_100",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_101",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.24,
+        "y": 231.88,
+        "width": 3.39,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_101",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_102",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tomorrow",
+      "normalized_text": "tomorrow",
+      "position": {
+        "x": 86.33,
+        "y": 232.05,
+        "width": 14.39,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_102",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_103",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 toe",
+      "normalized_text": "口 toe",
+      "position": {
+        "x": 128.48,
+        "y": 231.88,
+        "width": 11.17,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_103",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_104",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 close",
+      "normalized_text": "口 close",
+      "position": {
+        "x": 32.16,
+        "y": 238.14,
+        "width": 14.05,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_104",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_105",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.24,
+        "y": 238.14,
+        "width": 3.39,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_105",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_106",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "window",
+      "normalized_text": "window",
+      "position": {
+        "x": 86.33,
+        "y": 238.31,
+        "width": 11.68,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_106",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_107",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "GROUP 7:",
+      "normalized_text": "GROUP 7:",
+      "position": {
+        "x": 128.65,
+        "y": 240.85,
+        "width": 16.42,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_107",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_108",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 clothes",
+      "normalized_text": "口 clothes",
+      "position": {
+        "x": 32.16,
+        "y": 244.4,
+        "width": 16.76,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_108",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_109",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口",
+      "normalized_text": "口",
+      "position": {
+        "x": 80.24,
+        "y": 244.4,
+        "width": 3.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_109",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_110",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "yellow",
+      "normalized_text": "yellow",
+      "position": {
+        "x": 86.33,
+        "y": 244.57,
+        "width": 9.65,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_110",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_111",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Other spellings",
+      "normalized_text": "Other spellings",
+      "position": {
+        "x": 128.65,
+        "y": 245.08,
+        "width": 22.01,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_111",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_112",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 home",
+      "normalized_text": "口 home",
+      "position": {
+        "x": 31.99,
+        "y": 250.66,
+        "width": 14.73,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_112",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_113",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 although",
+      "normalized_text": "口 although",
+      "position": {
+        "x": 128.48,
+        "y": 250.83,
+        "width": 19.64,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_113",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_114",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "*List is from: Spelling Vocabulary List ㉢ 2013 Keith FOlse",
+      "normalized_text": "*List is from: Spelling Vocabulary List ㉢ 2013 Keith FOlse",
+      "position": {
+        "x": 28.27,
+        "y": 258.62,
+        "width": 77.53,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_114",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_115",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "136",
+      "normalized_text": "136",
+      "position": {
+        "x": 8.13,
+        "y": 274.87,
+        "width": 5.25,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_116",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 9 • Prepositions",
+      "normalized_text": "UNIT 9 • Prepositions",
+      "position": {
+        "x": 17.44,
+        "y": 274.53,
+        "width": 30.13,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_148_01",
+      "type": "photo_or_illustration",
+      "x_mm": 28.27,
+      "y_mm": 102.91,
+      "width_mm": 36.73,
+      "height_mm": 152.5,
+      "coverage_ratio": 0.09
+    }
+  ]
+}

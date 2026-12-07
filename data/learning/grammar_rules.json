@@ -1,15 +1,26 @@
 {
-  "presentation_style": "Inductive through controlled oral drills (no dense Korean grammar lectures on main pages).",
-  "unit_1_targets": [
-    "Be-verb (am/is/are) affirmative, negative, interrogative",
-    "Imperatives (Classroom English)",
-    "Predicate adjectives & contrary pairs",
-    "Singular vs. Plural nouns"
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_001",
+  "grammar_scope_and_sequence": [
+    { "unit": 1, "topic": "Sentences", "subtopics": ["What Is a Sentence?", "Subjects and Verbs", "Capital Letters and Punctuation"] },
+    { "unit": 2, "topic": "The Simple Present of Be", "subtopics": ["The Verb Be: Affirmative", "The Verb Be: Negative", "Sentence Patterns with Be"] },
+    { "unit": 3, "topic": "The Simple Present", "subtopics": ["The Simple Present Affirmative", "Spelling the -s Form", "Irregular Verbs in the Simple Present", "The Simple Present Negative"] },
+    { "unit": 4, "topic": "Nouns", "subtopics": ["What Is a Noun?", "Singular and Plural Nouns", "Proper Nouns"] },
+    { "unit": 5, "topic": "Pronouns", "subtopics": ["What Is a Pronoun?", "Subject and Object Pronouns"] },
+    { "unit": 6, "topic": "Adjectives", "subtopics": ["What Is an Adjective?", "Descriptive Adjectives", "Possessive Adjectives", "Demonstrative Adjectives", "Nouns Working as Adjectives"] },
+    { "unit": 7, "topic": "The Conjunction And", "subtopics": ["The Conjunction And", "Using And in a List"] },
+    { "unit": 8, "topic": "Articles", "subtopics": ["What Is an Article?", "Articles with Count and Non-Count Nouns", "Using A and An", "Using The", "Using The or Ø with Places"] },
+    { "unit": 9, "topic": "Prepositions", "subtopics": ["What Is a Preposition?", "Prepositional Phrases of Time", "Prepositional Phrases of Place", "Using Prepositional Phrases of Place and Time Together", "Beginning a Sentence with a Prepositional Phrase", "Preposition Combinations after Verbs and Adjectives"] },
+    { "unit": 10, "topic": "Simple and Compound Sentences", "subtopics": ["Simple and Compound Sentences", "Using Commas with And"] },
+    { "unit": 11, "topic": "The Simple Past", "subtopics": ["The Simple Past Affirmative", "Past Time Phrases", "Irregular Simple Past Verbs", "The Simple Past Negative"] },
+    { "unit": 12, "topic": "Complex Sentences", "subtopics": ["Complex Sentences", "Word Order in Complex Sentences", "Using Because for Reason", "Using After, Before, and When for Time", "Using If for Condition"] },
+    { "unit": 13, "topic": "Adverbs", "subtopics": ["What Is an Adverb?", "Adverbs of Place and Time", "Adverbs of Manner", "Adverbs of Frequency", "Adverbs of Degree"] },
+    { "unit": 14, "topic": "The Present Progressive", "subtopics": ["The Present Progressive", "Spelling the -ing Form", "Present Time Phrases"] }
   ],
-  "unit_2_targets": [
-    "Tag questions (isn't it?)",
-    "Origin & Nationalities (Where are you from? / I'm from...)",
-    "Occupations with a/an (Chart 1)",
-    "Wh-questions & Functional Questions (Means, Purpose, etc.)"
-  ]
+  "presentation_rules": {
+    "rule_explanation_max_words": 70,
+    "always_pair_rule_with_table": true,
+    "bold_target_forms_in_examples": true,
+    "avoid_unintroduced_metalanguage": true
+  }
 }

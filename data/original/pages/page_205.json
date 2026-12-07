@@ -1,0 +1,297 @@
+{
+  "page_id": "PAGE_205",
+  "page_number": 205,
+  "printed_page": 193,
+  "unit_id": "UNIT_012",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_activity",
+  "pedagogical_purpose": "Guided sentence writing using Unit 12 vocabulary.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_205.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.393
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 18 Finding and correcting mistakes",
+      "normalized_text": "ACTIVITY 18 Finding and correcting mistakes",
+      "position": {
+        "x": 28.44,
+        "y": 23.53,
+        "width": 105.63,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Circle the mistake(s) in each sentence. The number in parentheses ( ) is the number of mistakes",
+      "normalized_text": "Circle the mistake(s) in each sentence. The number in parentheses ( ) is the number of mistakes",
+      "position": {
+        "x": 28.61,
+        "y": 31.48,
+        "width": 155.06,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in that sentence. Then write the sentences correctly.",
+      "normalized_text": "in that sentence. Then write the sentences correctly.",
+      "position": {
+        "x": 28.44,
+        "y": 36.39,
+        "width": 84.3,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. One ofmy favorite things t0 eat is the cheese, and there are hundreds ofdifferent types of",
+      "normalized_text": "1. One ofmy favorite things t0 eat is the cheese, and there are hundreds ofdifferent types of",
+      "position": {
+        "x": 30.13,
+        "y": 47.39,
+        "width": 150.82,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "cheese. (1)",
+      "normalized_text": "cheese. (1)",
+      "position": {
+        "x": 35.38,
+        "y": 52.64,
+        "width": 16.76,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. When 1 was in the Saudi Arabia, ate labneh almost every day. (2)",
+      "normalized_text": "2. When 1 was in the Saudi Arabia, ate labneh almost every day. (2)",
+      "position": {
+        "x": 29.79,
+        "y": 68.04,
+        "width": 110.2,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. 1 like this creamy cheese, because it is has a good flavor and is 1(가,,, in calories (3)",
+      "normalized_text": "3. 1 like this creamy cheese, because it is has a good flavor and is 1(가,,, in calories (3)",
+      "position": {
+        "x": 29.62,
+        "y": 83.44,
+        "width": 134.4,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. When were my family and I in Argentina, we ordered provoleta for dinner twice a week. (1)",
+      "normalized_text": "4. When were my family and I in Argentina, we ordered provoleta for dinner twice a week. (1)",
+      "position": {
+        "x": 29.28,
+        "y": 98.84,
+        "width": 153.7,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Argentineans grill this thick cheese, and they use a fork and a knife to cut them just like a",
+      "normalized_text": "5. Argentineans grill this thick cheese, and they use a fork and a knife to cut them just like a",
+      "position": {
+        "x": 29.28,
+        "y": 114.25,
+        "width": 150.15,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "steak.(l)",
+      "normalized_text": "steak.(l)",
+      "position": {
+        "x": 34.7,
+        "y": 119.32,
+        "width": 14.39,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. like to eat a11 kinds of cheese, but labneh from Saudi Arabia and provoleta from Argentina",
+      "normalized_text": "6. like to eat a11 kinds of cheese, but labneh from Saudi Arabia and provoleta from Argentina",
+      "position": {
+        "x": 29.12,
+        "y": 134.9,
+        "width": 153.7,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "are my two favorites types ofcheese. (1)",
+      "normalized_text": "are my two favorites types ofcheese. (1)",
+      "position": {
+        "x": 34.36,
+        "y": 140.14,
+        "width": 64.32,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Traditional Middle Eastern Labneh",
+      "normalized_text": "Traditional Middle Eastern Labneh",
+      "position": {
+        "x": 9.82,
+        "y": 171.96,
+        "width": 58.06,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_205_01",
+      "type": "photo_or_illustration",
+      "x_mm": 21.84,
+      "y_mm": 170.61,
+      "width_mm": 188.06,
+      "height_mm": 117.29,
+      "coverage_ratio": 0.354
+    }
+  ]
+}

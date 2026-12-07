@@ -1,0 +1,537 @@
+{
+  "page_id": "PAGE_107",
+  "page_number": 107,
+  "printed_page": 95,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 7.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_107.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.053
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 2 | Combining sentences With and",
+      "normalized_text": "ACTIVITY 2 | Combining sentences With and",
+      "position": {
+        "x": 25.73,
+        "y": 23.19,
+        "width": 101.56,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Combine the two sentences with and. You will need to change the form of some nouns and",
+      "normalized_text": "Combine the two sentences with and. You will need to change the form of some nouns and",
+      "position": {
+        "x": 25.9,
+        "y": 31.99,
+        "width": 147.27,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. I like apples. 1 like lemons.",
+      "normalized_text": "1. I like apples. 1 like lemons.",
+      "position": {
+        "x": 27.59,
+        "y": 47.9,
+        "width": 48.41,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I like apples and 1에1예5.",
+      "normalized_text": "I like apples and 1에1예5.",
+      "position": {
+        "x": 35.04,
+        "y": 53.99,
+        "width": 38.26,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. lt is a ye110새v snake. lt is a red snake.",
+      "normalized_text": "2. lt is a ye110새v snake. lt is a red snake.",
+      "position": {
+        "x": 27.42,
+        "y": 65.67,
+        "width": 63.82,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. I am afraid of dogs. 1 am afraid ofspiders.",
+      "normalized_text": "3. I am afraid of dogs. 1 am afraid ofspiders.",
+      "position": {
+        "x": 27.25,
+        "y": 83.61,
+        "width": 73.3,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Lunch in Central America usually has rice. Lunch in CentraI America usually has beans.",
+      "normalized_text": "4. Lunch in Central America usually has rice. Lunch in CentraI America usually has beans.",
+      "position": {
+        "x": 27.25,
+        "y": 101.55,
+        "width": 148.79,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. She has English class today. She has math class today.",
+      "normalized_text": "5. She has English class today. She has math class today.",
+      "position": {
+        "x": 27.25,
+        "y": 119.32,
+        "width": 92.42,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. Make is a verb. Take is a verb.",
+      "normalized_text": "6. Make is a verb. Take is a verb.",
+      "position": {
+        "x": 27.25,
+        "y": 137.26,
+        "width": 52.48,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. Snake has five letters. Spain has five letters.",
+      "normalized_text": "7. Snake has five letters. Spain has five letters.",
+      "position": {
+        "x": 27.08,
+        "y": 155.04,
+        "width": 74.48,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. We eat eggs in the morning. We drink coffee in the morning•",
+      "normalized_text": "8. We eat eggs in the morning. We drink coffee in the morning•",
+      "position": {
+        "x": 27.08,
+        "y": 172.98,
+        "width": 104.95,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. January has 31 days. October has 31 days.",
+      "normalized_text": "9. January has 31 days. October has 31 days.",
+      "position": {
+        "x": 27.08,
+        "y": 191.26,
+        "width": 73.13,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Using And in a List",
+      "normalized_text": "Using And in a List",
+      "position": {
+        "x": 25.73,
+        "y": 213.43,
+        "width": 49.09,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "VVe also use the conjunction and tO connect three or more words or phrases in a list. use",
+      "normalized_text": "VVe also use the conjunction and tO connect three or more words or phrases in a list. use",
+      "position": {
+        "x": 25.05,
+        "y": 221.38,
+        "width": 148.79,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "comma (0 after each item except the last 이le. The word and comes before the last item in",
+      "normalized_text": "comma (0 after each item except the last 이le. The word and comes before the last item in",
+      "position": {
+        "x": 28.1,
+        "y": 226.46,
+        "width": 145.24,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the list.",
+      "normalized_text": "the list.",
+      "position": {
+        "x": 25.22,
+        "y": 231.71,
+        "width": 11.85,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "THREE SENTENCES",
+      "normalized_text": "THREE SENTENCES",
+      "position": {
+        "x": 28.44,
+        "y": 243.05,
+        "width": 32.33,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "| ONE SENTENCE WITH AND",
+      "normalized_text": "| ONE SENTENCE WITH AND",
+      "position": {
+        "x": 103.77,
+        "y": 243.05,
+        "width": 46.55,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The flag Of Mexico is green. The flag Of Mexico is",
+      "normalized_text": "The flag Of Mexico is green. The flag Of Mexico is",
+      "position": {
+        "x": 28.44,
+        "y": 248.63,
+        "width": 68.39,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The flag Of Mexico is green, white and [豊旦.",
+      "normalized_text": "The flag Of Mexico is green, white and [豊旦.",
+      "position": {
+        "x": 107.15,
+        "y": 248.97,
+        "width": 59.58,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The flag 하 MexiCO is red.",
+      "normalized_text": "The flag 하 MexiCO is red.",
+      "position": {
+        "x": 37.24,
+        "y": 253.2,
+        "width": 35.04,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Thailand is in Asia. Yietnam is in Asia. Singapore is",
+      "normalized_text": "Thailand is in Asia. Yietnam is in Asia. Singapore is",
+      "position": {
+        "x": 28.44,
+        "y": 259.3,
+        "width": 70.08,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Thailand, Vjetnam, and Singapore are in Asia.",
+      "normalized_text": "Thailand, Vjetnam, and Singapore are in Asia.",
+      "position": {
+        "x": 106.98,
+        "y": 259.63,
+        "width": 62.8,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ASia.",
+      "normalized_text": "ASia.",
+      "position": {
+        "x": 31.65,
+        "y": 264.04,
+        "width": 6.43,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "95",
+      "normalized_text": "95",
+      "position": {
+        "x": 198.9,
+        "y": 276.39,
+        "width": 3.55,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_107_01",
+      "type": "photo_or_illustration",
+      "x_mm": 25.22,
+      "y_mm": 241.02,
+      "width_mm": 157.09,
+      "height_mm": 27.08,
+      "coverage_ratio": 0.068
+    }
+  ]
+}

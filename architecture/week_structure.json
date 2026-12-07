@@ -1,0 +1,85 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "practice_section": {
+    "week_count": 4,
+    "days_per_week": 5,
+    "pages_per_week": 12,
+    "total_practice_pages": 48,
+    "printed_page_range": [45, 92],
+    "page_formula": "WEEK_DIVIDER(1) + (READING_PASSAGE(1) + NOTE_SUMMARY_WORKSHEET(1)) * 5 + WEEKLY_BREAK_ACTIVITY(1) = 12"
+  },
+  "weeks": [
+    {
+      "week_id": "W01",
+      "week_number": 1,
+      "divider_page": { "pdf_page_index": 5, "printed_page_number": 45 },
+      "break_page": {
+        "pdf_page_index": 16,
+        "printed_page_number": 56,
+        "activity_title": "틀린 말을 찾아라!",
+        "activity_type": "spelling_correction_scenes"
+      },
+      "lessons": [
+        { "lesson_id": "W01D01", "day": 1, "passage_printed": 46, "worksheet_printed": 47, "passage_pdf": 6, "worksheet_pdf": 7, "body_title": "바닷속의 살아 있는 화석들", "toc_title": "바닷속의 살아 있는 화석들", "title_mismatch": false, "genre": "설명문", "subject": "과학", "grade_term": "4-1" },
+        { "lesson_id": "W01D02", "day": 2, "passage_printed": 48, "worksheet_printed": 49, "passage_pdf": 8, "worksheet_pdf": 9, "body_title": "키즈 마케팅과 실버 마케팅", "toc_title": "키즈 마케팅과 실버 마케팅", "title_mismatch": false, "genre": "설명문", "subject": "사회", "grade_term": "4-2" },
+        { "lesson_id": "W01D03", "day": 3, "passage_printed": 50, "worksheet_printed": 51, "passage_pdf": 10, "worksheet_pdf": 11, "body_title": "동화 「행복한 왕자」를 읽고", "toc_title": "동화 「행복한 왕자」를 읽고", "title_mismatch": false, "genre": "감상문", "subject": "국어", "grade_term": "5-1" },
+        { "lesson_id": "W01D04", "day": 4, "passage_printed": 52, "worksheet_printed": 53, "passage_pdf": 12, "worksheet_pdf": 13, "body_title": "화산이 폭발할 때 무엇이 나올까?", "toc_title": "화산이 폭발할 때 무엇이 나올까?", "title_mismatch": false, "genre": "설명문", "subject": "과학", "grade_term": "4-1" },
+        { "lesson_id": "W01D05", "day": 5, "passage_printed": 54, "worksheet_printed": 55, "passage_pdf": 14, "worksheet_pdf": 15, "body_title": "세계화, 빛과 그림자", "toc_title": "세계화, 빛과 그림자", "title_mismatch": false, "genre": "대화문", "subject": "사회", "grade_term": "4-1" }
+      ]
+    },
+    {
+      "week_id": "W02",
+      "week_number": 2,
+      "divider_page": { "pdf_page_index": 17, "printed_page_number": 57 },
+      "break_page": {
+        "pdf_page_index": 28,
+        "printed_page_number": 68,
+        "activity_title": "뜻이 다양해, 다의어 퀴즈!",
+        "activity_type": "polysemy_common_word_quiz"
+      },
+      "lessons": [
+        { "lesson_id": "W02D01", "day": 1, "passage_printed": 58, "worksheet_printed": 59, "passage_pdf": 18, "worksheet_pdf": 19, "body_title": "세계가 인정한 한글의 우수성", "toc_title": "세계가 인정한 한글의 우수성", "title_mismatch": false, "genre": "기사문", "subject": "국어", "grade_term": "5-2" },
+        { "lesson_id": "W02D02", "day": 2, "passage_printed": 60, "worksheet_printed": 61, "passage_pdf": 20, "worksheet_pdf": 21, "body_title": "신기한 빛, 엑스선의 사용", "toc_title": "신기한 빛, 엑스선의 사용", "title_mismatch": false, "genre": "설명문", "subject": "과학", "grade_term": "5-1" },
+        { "lesson_id": "W02D03", "day": 3, "passage_printed": 62, "worksheet_printed": 63, "passage_pdf": 22, "worksheet_pdf": 23, "body_title": "소중한 문화유산, 보물과 국보", "toc_title": "소중한 국가유산, 보물과 국보", "title_mismatch": true, "review_note": "차례와 본문 제목 표기가 다름", "genre": "설명문", "subject": "사회", "grade_term": "4-1" },
+        { "lesson_id": "W02D04", "day": 4, "passage_printed": 64, "worksheet_printed": 65, "passage_pdf": 24, "worksheet_pdf": 25, "body_title": "같은 낱말인데 뜻이 다르다고?", "toc_title": "같은 낱말인데 뜻이 다르다고?", "title_mismatch": false, "genre": "설명문", "subject": "국어", "grade_term": "5-1" },
+        { "lesson_id": "W02D05", "day": 5, "passage_printed": 66, "worksheet_printed": 67, "passage_pdf": 26, "worksheet_pdf": 27, "body_title": "바다를 살려야 해!", "toc_title": "바다를 살려야 해!", "title_mismatch": false, "genre": "생활문", "subject": "과학", "grade_term": "5-2" }
+      ]
+    },
+    {
+      "week_id": "W03",
+      "week_number": 3,
+      "divider_page": { "pdf_page_index": 29, "printed_page_number": 69 },
+      "break_page": {
+        "pdf_page_index": 40,
+        "printed_page_number": 80,
+        "activity_title": "떠오르는 낱말을 찾아라!",
+        "activity_type": "image_association_word_choice"
+      },
+      "lessons": [
+        { "lesson_id": "W03D01", "day": 1, "passage_printed": 70, "worksheet_printed": 71, "passage_pdf": 30, "worksheet_pdf": 31, "body_title": "문화유산의 도시, 경주를 다녀와서", "toc_title": "문화유산의 도시, 경주를 다녀와서", "title_mismatch": false, "genre": "기행문", "subject": "사회", "grade_term": "4-1" },
+        { "lesson_id": "W03D02", "day": 2, "passage_printed": 72, "worksheet_printed": 73, "passage_pdf": 32, "worksheet_pdf": 33, "body_title": "대한민국에서 가장 높은 산은?", "toc_title": "대한민국에서 가장 높은 산은?", "title_mismatch": false, "genre": "설명문", "subject": "사회", "grade_term": "5-1" },
+        { "lesson_id": "W03D03", "day": 3, "passage_printed": 74, "worksheet_printed": 75, "passage_pdf": 34, "worksheet_pdf": 35, "body_title": "반짝반짝, 별과 행성의 구별", "toc_title": "반짝반짝, 별과 행성의 구별", "title_mismatch": false, "genre": "설명문", "subject": "과학", "grade_term": "4-2" },
+        { "lesson_id": "W03D04", "day": 4, "passage_printed": 76, "worksheet_printed": 77, "passage_pdf": 36, "worksheet_pdf": 37, "body_title": "위인전 「유일한」을 읽고", "toc_title": "위인전 「유일한」을 읽고", "title_mismatch": false, "genre": "감상문", "subject": "국어", "grade_term": "4-2" },
+        { "lesson_id": "W03D05", "day": 5, "passage_printed": 78, "worksheet_printed": 79, "passage_pdf": 38, "worksheet_pdf": 39, "body_title": "역사 왜곡, 더 이상은 안 됩니다!", "toc_title": "역사 왜곡, 더 이상은 안 됩니다!", "title_mismatch": false, "genre": "논설문", "subject": "국어", "grade_term": "5-1" }
+      ]
+    },
+    {
+      "week_id": "W04",
+      "week_number": 4,
+      "divider_page": { "pdf_page_index": 41, "printed_page_number": 81 },
+      "break_page": {
+        "pdf_page_index": 52,
+        "printed_page_number": 92,
+        "activity_title": "가로세로 낱말 퍼즐",
+        "activity_type": "crossword_with_initial_consonant_hints"
+      },
+      "lessons": [
+        { "lesson_id": "W04D01", "day": 1, "passage_printed": 82, "worksheet_printed": 83, "passage_pdf": 42, "worksheet_pdf": 43, "body_title": "인디언의 온도계, 귀뚜라미", "toc_title": "인디언의 온도계, 귀뚜라미", "title_mismatch": false, "genre": "설명문", "subject": "과학", "grade_term": "4-2" },
+        { "lesson_id": "W04D02", "day": 2, "passage_printed": 84, "worksheet_printed": 85, "passage_pdf": 44, "worksheet_pdf": 45, "body_title": "기행문과 견문록", "toc_title": "기행문과 견문록", "title_mismatch": false, "genre": "설명문", "subject": "국어", "grade_term": "5-2" },
+        { "lesson_id": "W04D03", "day": 3, "passage_printed": 86, "worksheet_printed": 87, "passage_pdf": 46, "worksheet_pdf": 47, "body_title": "독일까, 약일까? 곰팡이의 두 얼굴", "toc_title": "독일까, 약일까? 곰팡이의 두 얼굴", "title_mismatch": false, "genre": "설명문", "subject": "과학", "grade_term": "4-1" },
+        { "lesson_id": "W04D04", "day": 4, "passage_printed": 88, "worksheet_printed": 89, "passage_pdf": 48, "worksheet_pdf": 49, "body_title": "평등한 권리를 주장한 넬슨 만델라", "toc_title": "평등한 권리를 주장한 넬슨 만델라", "title_mismatch": false, "genre": "대화문", "subject": "사회", "grade_term": "5-1" },
+        { "lesson_id": "W04D05", "day": 5, "passage_printed": 90, "worksheet_printed": 91, "passage_pdf": 50, "worksheet_pdf": 51, "body_title": "다가오는 독도의 날", "toc_title": "다가오는 독도의 날", "title_mismatch": false, "genre": "기사문", "subject": "사회", "grade_term": "5-2" }
+      ]
+    }
+  ]
+}

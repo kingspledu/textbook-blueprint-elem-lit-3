@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<style>
+  @page {
+    size: 566.4pt 835.4pt;
+    margin: 0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+    color: #2E2E2E;
+    background: #fff;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    position: relative;
+    width: 566.4pt;
+    height: 835.4pt;
+    overflow: hidden;
+    page-break-after: always;
+    background: #fff;
+  }
+
+  /* === READING PASSAGE (p.46) === */
+  .day-ribbon-wrap {
+    position: absolute;
+    left: 4pt;
+    top: 52pt;
+    width: 66pt;
+    z-index: 3;
+  }
+  .day-ribbon {
+    background: #6E9CD0;
+    color: #fff;
+    padding: 8pt 6pt 10pt 8pt;
+    clip-path: polygon(0 0, 100% 0, 86% 24%, 100% 48%, 100% 100%, 0 100%);
+    text-align: center;
+  }
+  .day-num-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 2pt;
+  }
+  .day-num { font-size: 23pt; font-weight: 800; line-height: 1; }
+  .day-unit { font-size: 9.5pt; font-weight: 700; }
+  .day-mode { font-size: 19pt; font-weight: 800; margin-top: 4pt; letter-spacing: 1pt; }
+  .guide-badge {
+    margin-top: 2pt;
+    background: #F6DB7D;
+    color: #7D5317;
+    font-size: 8.5pt;
+    font-weight: 700;
+    text-align: center;
+    padding: 3.5pt 2pt;
+  }
+
+  .passage-frame {
+    position: absolute;
+    left: 76pt;
+    top: 52pt;
+    width: 435pt;
+    height: 572pt;
+    padding: 12pt 22pt 16pt 22pt;
+  }
+  .guide-frame {
+    background: #F2FAFF;
+    border: 1.8pt solid #6E9CD0;
+  }
+  .standard-frame {
+    background: #fff;
+    border: none;
+  }
+  .meta-row {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 6pt;
+  }
+  .meta-pill {
+    background: #8EB2E5;
+    color: #fff;
+    font-size: 8.2pt;
+    font-weight: 700;
+    padding: 2.5pt 9pt;
+    border-radius: 999pt;
+    display: inline-flex;
+    align-items: center;
+    gap: 4pt;
+  }
+  .meta-sep { opacity: 0.7; }
+  .meta-subj { color: #1E3A63; }
+
+  .passage-title {
+    text-align: center;
+    font-size: 16.5pt;
+    font-weight: 800;
+    color: #444;
+    margin-bottom: 14pt;
+    letter-spacing: -0.3pt;
+  }
+  .paragraphs {
+    font-size: 11.4pt;
+    line-height: 2.02;
+    letter-spacing: -0.2pt;
+    text-align: justify;
+    word-break: keep-all;
+  }
+  .para {
+    margin-bottom: 9pt;
+  }
+  .para-pill {
+    display: inline-block;
+    background: #87AFE0;
+    color: #fff;
+    font-size: 8.2pt;
+    font-weight: 700;
+    padding: 1.5pt 7pt;
+    border-radius: 999pt;
+    vertical-align: 1pt;
+    margin-right: 3pt;
+    line-height: 1.3;
+  }
+
+  .image-slot {
+    margin-top: 16pt;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .passage-img {
+    width: 180pt;
+    height: 115pt;
+    object-fit: cover;
+    border: 0.5pt solid #d8e2ec;
+  }
+  .passage-img-placeholder {
+    width: 180pt;
+    height: 115pt;
+    background: #E8F1FA;
+    border: 1.2pt dashed #7FA9E0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #4A6C94;
+    font-size: 9pt;
+    text-align: center;
+    padding: 8pt;
+  }
+  .image-caption {
+    width: 180pt;
+    margin-top: 4pt;
+    font-size: 8.5pt;
+    color: #555;
+    text-align: left;
+  }
+
+  .glossary-wrap {
+    position: absolute;
+    left: 74pt;
+    top: 714pt;
+    width: 437pt;
+  }
+  .glossary-badge {
+    display: inline-block;
+    background: #C2AE87;
+    color: #fff;
+    font-size: 8pt;
+    font-weight: 700;
+    padding: 2pt 10pt;
+    border-radius: 999pt;
+    margin-bottom: 4pt;
+  }
+  .glossary-box {
+    background: #FCFBF2;
+    padding: 6pt 10pt;
+    font-size: 8.2pt;
+    line-height: 1.62;
+    color: #444;
+  }
+  .gloss-term {
+    color: #B34B3B;
+    font-weight: 700;
+    margin-right: 4pt;
+  }
+
+  .folio {
+    position: absolute;
+    bottom: 24pt;
+    font-size: 10pt;
+    font-weight: 700;
+    color: #555;
+  }
+  .folio-left { left: 58pt; }
+  .folio-right { right: 56pt; }
+
+  /* === NOTE SUMMARY WORKSHEET (p.47) === */
+  .ws-top-bar {
+    position: absolute;
+    left: 44pt;
+    top: 38pt;
+    width: 448pt;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .ws-header-left {
+    display: flex;
+    align-items: center;
+    gap: 8pt;
+  }
+  .mascot-badge {
+    width: 24pt;
+    height: 24pt;
+    border-radius: 50%;
+    background: #FFF1B8;
+    border: 1.2pt solid #8C6D3F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13pt;
+  }
+  .ws-prompt {
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: #555;
+    border-bottom: 1pt solid #bbb;
+    padding-bottom: 2pt;
+  }
+  .ws-date-pill {
+    background: #F4EC9F;
+    border-radius: 999pt;
+    padding: 5pt 11pt;
+    display: flex;
+    align-items: center;
+    gap: 5pt;
+    font-size: 8.5pt;
+    font-weight: 700;
+    color: #6B5D27;
+  }
+  .date-input {
+    display: inline-block;
+    width: 34pt;
+    height: 18pt;
+    background: #fff;
+    border-radius: 999pt;
+  }
+
+  .week-edge-tab {
+    position: absolute;
+    right: 0;
+    top: 130pt;
+    width: 40pt;
+    height: 44pt;
+    background: #C9CCF4;
+    color: #4E5494;
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    padding-top: 8pt;
+    font-weight: 800;
+  }
+  .wk-num { font-size: 20pt; }
+  .wk-unit { font-size: 10pt; margin-left: 1pt; }
+
+  .notebook-frame {
+    position: absolute;
+    left: 46pt;
+    top: 76pt;
+    width: 446pt;
+    height: 695pt;
+    border: 1.2pt solid #DCDCDC;
+    padding: 0 18pt 14pt 22pt;
+    background: #fff;
+  }
+  .notebook-rings {
+    position: absolute;
+    left: -10pt;
+    top: 18pt;
+    height: 655pt;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .nb-ring {
+    width: 18pt;
+    height: 7pt;
+    border-radius: 999pt;
+    border: 1.4pt solid #D2D2D2;
+    background: #F6F6F6;
+  }
+
+  .sec-tab-row {
+    margin-left: -25pt;
+    margin-top: -1pt;
+  }
+  .sec-gap {
+    margin-top: 22pt;
+  }
+  .sec-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 6pt;
+    background: #BDE4F7;
+    color: #2B5E86;
+    font-size: 9.8pt;
+    font-weight: 800;
+    padding: 4pt 14pt 4pt 0;
+    clip-path: polygon(0 0, 100% 0, 92% 100%, 0 100%);
+  }
+  .sec-tab-bar {
+    display: inline-block;
+    width: 5pt;
+    height: 18pt;
+    background: #74B4DF;
+  }
+
+  .ws-table-title {
+    text-align: center;
+    font-size: 12pt;
+    font-weight: 800;
+    color: #444;
+    margin: 6pt 0 8pt 0;
+  }
+  .core-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9.5pt;
+    line-height: 1.6;
+  }
+  .core-table th {
+    background: #ECF8CE;
+    color: #4B6B2A;
+    font-weight: 700;
+    padding: 5pt 6pt;
+    border-bottom: 1.2pt solid #B6D888;
+    border-right: 0.8pt dashed #CDE0B1;
+  }
+  .core-table th:last-child, .core-table td:last-child { border-right: none; }
+  .core-table td {
+    padding: 7pt 7pt;
+    border-bottom: 0.8pt dashed #D5E2C4;
+    border-right: 0.8pt dashed #D5E2C4;
+    vertical-align: middle;
+  }
+  .core-table tr.row-overall td {
+    border-bottom: 1.2pt solid #B6D888;
+    padding-top: 8pt;
+    padding-bottom: 9pt;
+  }
+  .col-pnum { width: 9%; text-align: center; font-weight: 700; color: #555; }
+  .col-kw { width: 30%; text-align: center; }
+  .col-ms { width: 61%; text-align: left; word-break: keep-all; }
+  .paren-blank, .paren-blank-inline { color: #666; }
+  .write-line-inline {
+    display: inline-block;
+    width: 115pt;
+    border-bottom: 0.9pt solid #999;
+    vertical-align: -2pt;
+  }
+  .write-line-full {
+    height: 18pt;
+    border-bottom: 0.9pt solid #999;
+    margin-top: 4pt;
+  }
+
+  /* Organizer */
+  .organizer-tree {
+    display: flex;
+    align-items: center;
+    margin-top: 10pt;
+  }
+  .org-root-node {
+    width: 86pt;
+    background: #DCF0BE;
+    border-radius: 6pt;
+    padding: 10pt 8pt;
+    text-align: center;
+  }
+  .org-root-text {
+    font-size: 9.8pt;
+    font-weight: 700;
+    color: #38521E;
+    line-height: 1.45;
+    margin-bottom: 6pt;
+  }
+  .org-stem-h {
+    width: 14pt;
+    height: 1.2pt;
+    background: #9BB386;
+  }
+  .org-branches-col {
+    flex: 1;
+    border-left: 1.2pt solid #9BB386;
+    display: flex;
+    flex-direction: column;
+    gap: 10pt;
+    padding: 2pt 0;
+  }
+  .org-branch-row {
+    display: flex;
+    align-items: center;
+  }
+  .org-connector-h {
+    width: 14pt;
+    height: 1.2pt;
+    background: #9BB386;
+  }
+  .org-sub-node {
+    width: 72pt;
+    background: #DCF0BE;
+    border-radius: 5pt;
+    padding: 11pt 6pt;
+    text-align: center;
+    font-size: 9.8pt;
+    font-weight: 700;
+    color: #38521E;
+    flex-shrink: 0;
+  }
+  .org-connector-h2 {
+    width: 14pt;
+    height: 1.2pt;
+    background: #9BB386;
+  }
+  .org-desc-box {
+    flex: 1;
+    background: #F7FBE9;
+    border-radius: 5pt;
+    padding: 8pt 10pt;
+    font-size: 9.6pt;
+    line-height: 1.7;
+    color: #333;
+  }
+
+  /* Syllable boxes */
+  .syl-group {
+    display: inline-flex;
+    vertical-align: middle;
+    margin: 0 2pt;
+  }
+  .syl-box {
+    display: inline-block;
+    width: 24pt;
+    height: 24pt;
+    background: #fff;
+    border: 0.9pt solid #888;
+    margin-left: -0.9pt;
+  }
+  .syl-box:first-child { margin-left: 0; }
+
+  /* One sentence summary */
+  .one-sentence-box {
+    margin-top: 10pt;
+    background: #FDF1CE;
+    border-radius: 7pt;
+    padding: 12pt 14pt;
+  }
+  .one-sentence-text {
+    font-size: 9.8pt;
+    line-height: 2.35;
+    color: #333;
+    word-break: keep-all;
+  }
+</style>
+</head>
+<body>
+
+    <div class="page page-passage">
+      <div class="day-ribbon-wrap">
+        <div class="day-ribbon">
+          <div class="day-num-row"><span class="day-num">1</span><span class="day-unit">일차</span></div>
+          <div class="day-mode">실전</div>
+        </div>
+        
+      </div>
+
+      <div class="passage-frame standard-frame">
+        <div class="meta-row">
+          <div class="meta-pill"><span class="meta-genre">설명문</span><span class="meta-sep">|</span><span class="meta-subj">과학 4-1</span></div>
+        </div>
+        <h1 class="passage-title">사막에서 살아남는 동물들</h1>
+        <div class="paragraphs">
+          <p class="para"><span class="para-pill">1문단</span> 비가 거의 내리지 않는 뜨거운 사막에도 여러 동물이 살고 있다는 사실, 알고 있나요? 사막은 낮에는 매우 덥고 물이 부족해 생물이 살아가기 어려운 환경이에요. 하지만 몸의 구조와 생활 방식을 사막에 알맞게 바꾼 동물들을 ‘사막 적응 동물’이라고 해요.</p><p class="para"><span class="para-pill">2문단</span> 사막의 배라고 불리는 낙타는 뜨거운 모래 위를 오래 걸을 수 있어요. 등에 있는 *혹에 지방을 저장해 두고 필요할 때 에너지로 쓰며, 긴 속눈썹으로 모래바람을 막아 주지요.</p><p class="para"><span class="para-pill">3문단</span> 또 다른 사막 동물은 큰 귀를 가진 사막여우예요. 넓고 얇은 귀를 통해 몸속의 *체열을 밖으로 내보내어 더위를 식히지요. 발바닥에 난 두꺼운 털은 뜨거운 모래로부터 발을 보호해 주어요.</p><p class="para"><span class="para-pill">4문단</span> 모래 속에 숨어 지내는 사막도마뱀도 사막에 잘 적응한 동물이에요. 낮에는 *모래굴 속에 들어가 더위를 피하고, 선선한 밤에 나와 먹이를 구한답니다.</p>
+        </div>
+        
+        <div class="image-slot">
+          <div class="passage-img-placeholder">[신규 삽화 슬롯: 큰 귀를 가진 사막여우 사진/삽화 (비율 1.56:1)]</div>
+          <div class="image-caption">▲ 사막여우</div>
+        </div>
+        
+      </div>
+
+      <div class="glossary-wrap">
+        <div class="glossary-badge">낱말 풀이</div>
+        <div class="glossary-box">
+          <div class="gloss-row"><span class="gloss-term">혹</span> 낙타의 등에 불룩하게 솟아올라 지방을 저장하는 부분.</div><div class="gloss-row"><span class="gloss-term">체열</span> 사람이나 동물의 몸에서 생겨나는 열.</div><div class="gloss-row"><span class="gloss-term">모래굴</span> 동물이 더위나 적을 피해 모래를 파고 만든 굴.</div>
+        </div>
+      </div>
+
+      <div class="folio folio-left">46</div>
+    </div>
+    
+
+    <div class="page page-worksheet">
+      <div class="ws-top-bar">
+        <div class="ws-header-left">
+          <div class="mascot-badge">🐱</div>
+          <div class="ws-prompt">노트에 글의 내용을 정리하고 한 문장으로 요약해 봐!</div>
+        </div>
+        <div class="ws-date-pill">
+          <span class="date-label">공부한 날</span>
+          <span class="date-input"></span><span class="date-unit">월</span>
+          <span class="date-input"></span><span class="date-unit">일</span>
+        </div>
+      </div>
+
+      <div class="week-edge-tab"><span class="wk-num">1</span><span class="wk-unit">주</span></div>
+
+      <div class="notebook-frame">
+        <div class="notebook-rings"><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div></div>
+
+        <!-- Section 1 -->
+        <div class="sec-tab-row">
+          <div class="sec-tab"><span class="sec-tab-bar"></span>중심 내용 찾기</div>
+        </div>
+        <div class="ws-table-title">사막에서 살아남는 동물들</div>
+        <table class="core-table">
+          <thead>
+            <tr>
+              <th class="col-pnum">문단</th>
+              <th class="col-kw">핵심</th>
+              <th class="col-ms">중심 문장</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+          <tr>
+            <td class="col-pnum">1</td>
+            <td class="col-kw">사막 적응 동물</td>
+            <td class="col-ms">하지만 몸의 구조와 생활 방식을 사막에 알맞게 바꾼 동물들을 <span class="paren-blank-inline">( &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; )</span>이라고 해요.</td>
+          </tr>
+        
+          <tr>
+            <td class="col-pnum">2</td>
+            <td class="col-kw"><span class="paren-blank">( &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; )</span></td>
+            <td class="col-ms">사막의 배라고 불리는 낙타는 뜨거운 모래 위를 오래 걸을 수 있어요.</td>
+          </tr>
+        
+          <tr>
+            <td class="col-pnum">3</td>
+            <td class="col-kw">사막여우</td>
+            <td class="col-ms">또 다른 사막 동물은 큰 귀를 가진 <span class="paren-blank-inline">( &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; )</span>예요.</td>
+          </tr>
+        
+          <tr>
+            <td class="col-pnum">4</td>
+            <td class="col-kw"><span class="paren-blank">( &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; )</span></td>
+            <td class="col-ms">모래 속에 숨어 지내는 사막도마뱀도 사막에 잘 적응한 동물이에요.</td>
+          </tr>
+        
+      <tr class="row-overall">
+        <td class="col-pnum">전체</td>
+        <td class="col-kw">사막 적응 동물</td>
+        <td class="col-ms">
+          <div class="overall-line">하지만 몸의 구조와 생활 방식을 사막에 알맞게 바꾼 동물들을 <span class="write-line-inline"></span></div>
+          <div class="write-line-full"></div>
+        </td>
+      </tr>
+    
+          </tbody>
+        </table>
+
+        <!-- Section 2 -->
+        <div class="sec-tab-row sec-gap">
+          <div class="sec-tab"><span class="sec-tab-bar"></span>내용 간추리기</div>
+        </div>
+        <div class="organizer-tree">
+          <div class="org-root-col">
+            <div class="org-root-node">
+              <div class="org-root-text">사막에<br>적응한</div>
+              <div class="org-root-blank"><span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span></span></div>
+            </div>
+          </div>
+          <div class="org-stem-h"></div>
+          <div class="org-branches-col">
+            
+          <div class="org-branch-row">
+            <div class="org-connector-h"></div>
+            <div class="org-sub-node">낙타</div>
+            <div class="org-connector-h2"></div>
+            <div class="org-desc-box">등의 혹에 <span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span></span>을 저장한다.</div>
+          </div>
+        
+          <div class="org-branch-row">
+            <div class="org-connector-h"></div>
+            <div class="org-sub-node">사막여우</div>
+            <div class="org-connector-h2"></div>
+            <div class="org-desc-box">넓고 얇은 귀로 몸속의 <span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span></span>을<br>밖으로 내보낸다.</div>
+          </div>
+        
+          <div class="org-branch-row">
+            <div class="org-connector-h"></div>
+            <div class="org-sub-node">사막도마뱀</div>
+            <div class="org-connector-h2"></div>
+            <div class="org-desc-box">낮에는 <span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span><span class="syl-box"></span></span> 속에 숨는다.</div>
+          </div>
+        
+          </div>
+        </div>
+
+        <!-- Section 3 -->
+        <div class="sec-tab-row sec-gap">
+          <div class="sec-tab"><span class="sec-tab-bar"></span>한 문장 정리하기</div>
+        </div>
+        <div class="one-sentence-box">
+          <div class="one-sentence-text">사막 환경에 알맞게 <span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span></span>하며 살아가는 동물로는 낙타, <span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span><span class="syl-box"></span><span class="syl-box"></span></span>,<br>사막도마뱀이 있다.</div>
+        </div>
+      </div>
+
+      <div class="folio folio-right">47</div>
+    </div>
+    
+</body>
+</html>

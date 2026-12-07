@@ -1,0 +1,171 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "lesson_id": "W02D04",
+  "week": 2,
+  "day": 4,
+  "title": {
+    "body_title": "같은 낱말인데 뜻이 다르다고?",
+    "toc_title": "같은 낱말인데 뜻이 다르다고?",
+    "title_mismatch": false
+  },
+  "genre": "설명문",
+  "subject": "국어",
+  "grade_term": "5-1",
+  "pages": {
+    "passage": 64,
+    "worksheet": 65,
+    "passage_pdf": 24,
+    "worksheet_pdf": 25
+  },
+  "passage_structure": {
+    "paragraph_count": 3,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "동음이의어의 예와 정의",
+        "verified_text": "‘배를 타고 가며 맛있는 배를 먹었는데 배가 아팠다.’ 이 문장에는 ‘배’라는 낱말이 세 번 등장해요. 첫 번째 배는 ‘사람이나 짐을 싣고 다니는 배’를, 두 번째 배는 ‘배나무의 열매인 먹는 배’를, 세 번째 배는 ‘사람 몸의 배’를 뜻하지요. 읽었을 때 똑같이 ‘배’라는 소리가 나지만, 각각 다른 뜻을 지니고 있어요. 이렇게 소리는 같지만 뜻이 전혀 다른 낱말을 ‘동음이의어’라고 해요."
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "다의어의 정의와 예",
+        "verified_text": "또한 여러 가지 비슷한 뜻을 가지고 있는 하나의 낱말을 ‘다의어’라고 해요. ‘머리가 좋은 소녀는 머리를 자른 다음, 머리를 흔들며 춤을 추었다.’ 이 문장에는 ‘머리’라는 낱말이 세 번 나와요. 첫 번째 머리는 ‘머리로 생각하는 능력’을, 두 번째 머리는 ‘머리카락’을, 세 번째 머리는 ‘사람의 머리’를 뜻하는데, 세 가지 뜻 모두 사람의 머리와 서로 관련이 있어요."
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "동음이의어와 다의어의 공통점과 차이점",
+        "verified_text": "동음이의어와 다의어는 서로 비슷해 보이지만 공통점과 차이점이 있어요. 이 둘은 모두 여러 의미를 갖는 낱말이라는 공통점이 있어요. 또 *문맥을 고려하여 낱말의 뜻을 이해해야 한다는 점도 같아요. 하지만 동음이의어는 ‘타고 다니는 배’, ‘먹는 배’처럼 소리는 같지만 뜻이 서로 다르고 관련이 없기 때문에 국어사전에도 각각 다른 낱말로 표시되어 있어요. 반면 다의어는 ‘사람의 머리’, ‘머리카락’처럼 뜻이 비슷하고 서로 관련이 있는 낱말이기 때문에 국어사전에도 하나의 낱말 아래 비슷한 뜻으로 묶여 있답니다."
+      }
+    ],
+    "image_slots": [
+      {
+        "slot_id": "IMG_W02D04_01",
+        "asset_id": "SRC_P064_HOMONYM_POLYSEMY_DICT",
+        "caption": "동음이의어(배1·배2·배3)와 다의어(머리 1·2·3) 국어사전 비교 삽화"
+      }
+    ],
+    "glossary_slots": [
+      { "term": "문맥", "definition": "글이나 문장에 표현된 의미의 앞뒤 연결." }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "(        )",
+        "keyword_is_blank": true,
+        "keyword_answer": "동음이의어",
+        "main_sentence_template": "이렇게 (        )는 같지만 (        )이 전혀 다른 낱말을 ‘동음이의어’라고 해요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_1_1", "answer": "소리" },
+          { "blank_id": "B_CORE_1_2", "answer": "뜻" }
+        ],
+        "main_sentence_full": "이렇게 소리는 같지만 뜻이 전혀 다른 낱말을 ‘동음이의어’라고 해요."
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "(        )",
+        "keyword_is_blank": true,
+        "keyword_answer": "다의어",
+        "main_sentence_template": "또한 여러 가지 (        ) 뜻을 가지고 있는 하나의 낱말을 ‘다의어’라고 해요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_2_1", "answer": "비슷한" }
+        ],
+        "main_sentence_full": "또한 여러 가지 비슷한 뜻을 가지고 있는 하나의 낱말을 ‘다의어’라고 해요."
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "동음이의어와 다의어의 공통점과 차이점",
+        "keyword_is_blank": false,
+        "keyword_answer": "동음이의어와 다의어의 공통점과 차이점",
+        "main_sentence_template": "동음이의어와 다의어는 서로 비슷해 보이지만 ________이 있어요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_3_1", "answer": "공통점과 차이점" }
+        ],
+        "main_sentence_full": "동음이의어와 다의어는 서로 비슷해 보이지만 공통점과 차이점이 있어요."
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "동음이의어와 다의어",
+      "keyword_is_blank": false,
+      "keyword_answer": "동음이의어와 다의어",
+      "main_sentence_blank_lines": 2,
+      "main_sentence_suffix": "공통점과 차이점이 있어요.",
+      "main_sentence_blank_answer": "동음이의어와 다의어는 서로 비슷해 보이지만",
+      "main_sentence_full": "동음이의어와 다의어는 서로 비슷해 보이지만 공통점과 차이점이 있어요."
+    },
+    "summary_organizer": {
+      "type": "venn_diagram",
+      "left": {
+        "label": "동음이의어",
+        "items": [
+          {
+            "segments": [
+              { "type": "text", "value": "• 뜻이 서로 다르고 관련이\n" },
+              { "type": "syllable_blank", "syllable_count": 2, "answer": "없다" },
+              { "type": "text", "value": "." }
+            ]
+          },
+          {
+            "segments": [
+              { "type": "text", "value": "• 국어사전에 각각 다른 낱말로 표시되어 있다." }
+            ]
+          }
+        ]
+      },
+      "center": {
+        "items": [
+          {
+            "segments": [
+              { "type": "text", "value": "• 여러 의미를 갖는 낱말이다." }
+            ]
+          },
+          {
+            "segments": [
+              { "type": "text", "value": "• 문맥을 고려하여 낱말의 뜻을 이해해야 한다." }
+            ]
+          }
+        ]
+      },
+      "right": {
+        "label_blank": { "syllable_count": 3, "answer": "다의어" },
+        "items": [
+          {
+            "segments": [
+              { "type": "text", "value": "• 뜻이 서로 비슷하고 관련이\n" },
+              { "type": "syllable_blank", "syllable_count": 2, "answer": "있다" },
+              { "type": "text", "value": "." }
+            ]
+          },
+          {
+            "segments": [
+              { "type": "text", "value": "• 하나의 낱말에 비슷한 뜻으로 묶여 있다." }
+            ]
+          }
+        ]
+      }
+    },
+    "one_sentence_summary": {
+      "segments": [
+        { "type": "text", "value": "소리는 같지만 뜻이 다른 각각의 낱말을 " },
+        { "type": "line_blank", "answer": "동음이의어" },
+        { "type": "text", "value": ", 여러 가지\n비슷한 뜻을 가지고 있는 하나의 낱말을 " },
+        { "type": "line_blank", "answer": "다의어" },
+        { "type": "text", "value": "라고 한다." }
+      ],
+      "answer": "소리는 같지만 뜻이 다른 각각의 낱말을 동음이의어, 여러 가지 비슷한 뜻을 가지고 있는 하나의 낱말을 다의어라고 한다."
+    }
+  },
+  "answer_key_ref": "ANSWER_W02D04",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_24_25_64",
+    "notes": [
+      "내용 간추리기 벤 다이어그램의 오른쪽 상단 제목 자체가 3음절 빈칸('다의어')으로 제시됨.",
+      "정답과 해설 104쪽(PDF 64쪽)과 전 문항 대조 완료."
+    ]
+  }
+}

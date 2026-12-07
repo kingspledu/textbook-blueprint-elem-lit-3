@@ -1,9 +1,29 @@
 {
-  "words_per_day": 10,
-  "instructional_days_per_unit": 4,
-  "words_per_unit": 40,
-  "ordering": "Strict alphabetical A-Z within each Day",
-  "example_sentence_rule": "Each word MUST have exactly 1 short natural sentence (4-10 words) using the day's target grammar pattern.",
-  "review_sync_rule": "Day 5/10 'This Week's Key Words' MUST list the exact 40 words grouped by Day 1..4 in identical alphabetical order.",
-  "pos_balance": "Mix of high-frequency concrete nouns, everyday adjectives, and basic action verbs appropriate to CEFR A1."
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_001",
+  "phonics_curriculum_14_units": [
+    { "unit": 1, "sound": "a in cat", "ipa": "/æ/", "primary_spellings": ["a", "au"] },
+    { "unit": 2, "sound": "e in bed", "ipa": "/ɛ/", "primary_spellings": ["e", "ea"] },
+    { "unit": 3, "sound": "i in fish", "ipa": "/ɪ/", "primary_spellings": ["i", "y"] },
+    { "unit": 4, "sound": "o in hot", "ipa": "/ɑː/", "primary_spellings": ["o", "a"] },
+    { "unit": 5, "sound": "u in cup", "ipa": "/ʌ/", "primary_spellings": ["u", "o", "ou"] },
+    { "unit": 6, "sound": "a in cake", "ipa": "/eɪ/", "primary_spellings": ["a_e", "ai", "ay"] },
+    { "unit": 7, "sound": "e in eat", "ipa": "/iː/", "primary_spellings": ["ea", "ee", "e", "y"] },
+    { "unit": 8, "sound": "i in rice", "ipa": "/aɪ/", "primary_spellings": ["i_e", "igh", "y", "i"] },
+    { "unit": 9, "sound": "o in hello", "ipa": "/oʊ/", "primary_spellings": ["o", "o_e", "oa", "ow"] },
+    { "unit": 10, "sound": "oo in school", "ipa": "/uː/", "primary_spellings": ["oo", "u_e", "ue", "ew"] },
+    { "unit": 11, "sound": "aw in straw", "ipa": "/ɔː/", "primary_spellings": ["aw", "au", "all", "al"] },
+    { "unit": 12, "sound": "u in wood", "ipa": "/ʊ/", "primary_spellings": ["oo", "u", "oul"] },
+    { "unit": 13, "sound": "ow in flower", "ipa": "/aʊ/", "primary_spellings": ["ow", "ou"] },
+    { "unit": 14, "sound": "oy in boy", "ipa": "/ɔɪ/", "primary_spellings": ["oy", "oi"] }
+  ],
+  "generation_rules": {
+    "words_per_unit_box": { "min": 28, "max": 42, "typical": 36 },
+    "columns": 3,
+    "alphabetical_within_group": true,
+    "include_aw_badges": true,
+    "aw_badge_ratio": "5% to 15% of unit words from Academic Word List",
+    "cefr_band": "A1-A2 high-frequency general & introductory academic lexis",
+    "recycle_in_sentences_section": "At least 60% of Building Better Sentences items must recycle words from the unit Words to Know box."
+  }
 }

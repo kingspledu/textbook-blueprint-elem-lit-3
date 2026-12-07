@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://textbook-blueprint.local/schemas/answer.schema.json",
+  "title": "Textbook Answer Key Module Schema",
+  "type": "object",
+  "required": [
+    "answer_id",
+    "lesson_id",
+    "source_answer_pdf_page",
+    "source_answer_printed_page",
+    "passage_title",
+    "passage_printed_pages",
+    "core_content_answers",
+    "summary_organizer_answers",
+    "one_sentence_answer"
+  ],
+  "properties": {
+    "answer_id": { "type": "string" },
+    "lesson_id": { "type": "string" },
+    "source_answer_pdf_page": { "type": "integer" },
+    "source_answer_printed_page": { "type": "integer" },
+    "passage_title": { "type": "string" },
+    "passage_printed_pages": { "type": "array", "items": { "type": "integer" } },
+    "core_content_answers": { "type": "array" },
+    "summary_organizer_answers": { "type": "array" },
+    "one_sentence_answer": { "type": "object" },
+    "help_text": { "type": ["object", "string", "null"] }
+  }
+}

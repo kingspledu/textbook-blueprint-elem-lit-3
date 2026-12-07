@@ -1,0 +1,80 @@
+{
+  "templates": [
+    {
+      "template_id": "TPL_COVER",
+      "page_type": "COVER",
+      "description": "교재 표지 (청록 계열 배경, 대형 타이포그래피, 권수/학년 슬롯, 캐릭터 삽화, 출판 브랜드)",
+      "required_components": ["C_BOOK_TITLE", "C_IMAGE"]
+    },
+    {
+      "template_id": "TPL_TABLE_OF_CONTENTS",
+      "page_type": "TABLE_OF_CONTENTS",
+      "description": "2페이지 차례 (상단 하늘색 배너, 주차별 그룹, 일차/제목/장르/교과/쪽수, 쉬어가기 표시)",
+      "required_components": ["C_GENRE_TAG", "C_SUBJECT_TAG"]
+    },
+    {
+      "template_id": "TPL_INTRODUCTION",
+      "page_type": "INTRODUCTION",
+      "description": "학습 안내 페이지 (연노랑 배경, 상단 제목 바, 4컷 삽화 패널 + 상황 설명, 하단 쪽수)",
+      "required_components": ["C_IMAGE", "C_PAGE_NUMBER"]
+    },
+    {
+      "template_id": "TPL_WEEK_DIVIDER",
+      "page_type": "WEEK_DIVIDER",
+      "description": "주간 안내 페이지 (파랑 배경, 대형 '실전' 타이포그래피, 주차 표시, 하단 5행 학습 계획표)",
+      "required_components": ["C_WEEK_BADGE", "C_DATE_FIELD", "C_SELF_RATING", "C_PAGE_NUMBER"],
+      "fixed_constraints": { "plan_table_rows": 5 }
+    },
+    {
+      "template_id": "TPL_READING_PASSAGE",
+      "page_type": "READING_PASSAGE",
+      "description": "지문 페이지 (상단 일차/실전·장르·교과, 제목, 문단 라벨+본문, 사진/삽화+캡션, 하단 낱말 풀이, 쪽수)",
+      "required_components": ["C_DAY_BADGE", "C_GENRE_TAG", "C_SUBJECT_TAG", "C_PASSAGE_TITLE", "C_PARAGRAPH_LABEL", "C_PARAGRAPH_TEXT", "C_GLOSSARY", "C_PAGE_NUMBER"],
+      "optional_components": ["C_IMAGE", "C_IMAGE_CAPTION", "C_KEYWORD_MARK"]
+    },
+    {
+      "template_id": "TPL_NOTE_SUMMARY",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "description": "노트 정리 페이지 (상단 헤더+날짜, 좌측 스프링 장식, 우측 주차 탭, 섹션1 중심 내용 찾기 표, 섹션2 내용 간추리기 도식, 섹션3 한 문장 정리하기, 쪽수)",
+      "required_components": ["C_WORKSHEET_HEADER", "C_DATE_FIELD", "C_WEEK_BADGE", "C_CORE_CONTENT_TABLE", "C_SUMMARY_ORGANIZER", "C_ONE_SENTENCE_BOX", "C_SYLLABLE_BOX", "C_PAGE_NUMBER"],
+      "fixed_constraints": { "section_count": 3, "table_has_overall_row": true }
+    },
+    {
+      "template_id": "TPL_WEEKLY_BREAK_W01",
+      "page_type": "WEEKLY_BREAK_ACTIVITY",
+      "description": "1주 쉬어가기: 틀린 말을 찾아라! (3개 삽화 장면 + 말풍선 맞춤법 고치기)",
+      "required_components": ["C_IMAGE", "C_SPEECH_BUBBLE", "C_PAGE_NUMBER"]
+    },
+    {
+      "template_id": "TPL_WEEKLY_BREAK_W02",
+      "page_type": "WEEKLY_BREAK_ACTIVITY",
+      "description": "2주 쉬어가기: 뜻이 다양해, 다의어 퀴즈! (문장+그림 맥락 공통 낱말 찾기)",
+      "required_components": ["C_IMAGE", "C_SYLLABLE_BOX", "C_PAGE_NUMBER"]
+    },
+    {
+      "template_id": "TPL_WEEKLY_BREAK_W03",
+      "page_type": "WEEKLY_BREAK_ACTIVITY",
+      "description": "3주 쉬어가기: 떠오르는 낱말을 찾아라! (그림 묶음 연상 공통 낱말 보기 선택)",
+      "required_components": ["C_IMAGE", "C_PAGE_NUMBER"]
+    },
+    {
+      "template_id": "TPL_WEEKLY_BREAK_W04",
+      "page_type": "WEEKLY_BREAK_ACTIVITY",
+      "description": "4주 쉬어가기: 가로세로 낱말 퍼즐 (초성 힌트 + 가로/세로 설명 퍼즐)",
+      "required_components": ["C_SYLLABLE_BOX", "C_PAGE_NUMBER"]
+    },
+    {
+      "template_id": "TPL_ANSWER_COVER",
+      "page_type": "ANSWER_COVER",
+      "description": "정답과 해설 표지 (주황 계열 표지 블록, 독립 구분 페이지)",
+      "required_components": ["C_BOOK_TITLE"]
+    },
+    {
+      "template_id": "TPL_ANSWER_EXPLANATION",
+      "page_type": "ANSWER_EXPLANATION",
+      "description": "정답과 해설 페이지 (흰색 배경, 2단 편집, 주황 헤더, 녹색 영역 라벨, 정답 모듈 + 중심 내용 표 + 도움말)",
+      "required_components": ["C_ANSWER_MODULE", "C_CORE_CONTENT_TABLE", "C_HELP_TEXT", "C_PAGE_NUMBER"],
+      "fixed_constraints": { "columns": 2 }
+    }
+  ]
+}

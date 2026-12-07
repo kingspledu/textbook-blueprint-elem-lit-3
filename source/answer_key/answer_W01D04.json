@@ -1,0 +1,34 @@
+{
+  "answer_id": "ANSWER_W01D04",
+  "lesson_id": "W01D04",
+  "source_answer_pdf_page": 61,
+  "source_answer_printed_page": 101,
+  "passage_title": "화산이 폭발할 때 무엇이 나올까?",
+  "passage_printed_pages": [52, 53],
+  "core_content_answers": [
+    { "row": "1", "keyword_answer": "화산 분출물", "main_sentence_blank_answers": [] },
+    { "row": "2", "keyword_answer": "용암", "main_sentence_blank_answers": ["용암"] },
+    { "row": "3", "keyword_answer": "화산 가스", "main_sentence_blank_answers": ["기체"] },
+    { "row": "4", "keyword_answer": "화산재와 화산 암석 조각", "main_sentence_blank_answers": ["화산 암석 조각"] },
+    { "row": "전체", "keyword_answer": "화산 분출물", "main_sentence_blank_answers": ["분화구에서는 화산 분출물이 나와요."] }
+  ],
+  "summary_organizer_answers": [
+    { "slot": "branch_1_상태", "answer": "액체", "syllables": 2 },
+    { "slot": "branch_2_상태", "answer": "기체", "syllables": 2 },
+    { "slot": "branch_3_상태", "answer": "고체", "syllables": 2 }
+  ],
+  "one_sentence_answer": {
+    "blanks": [
+      { "order": 1, "answer": "화산 분출물", "syllables": 5 },
+      { "order": 2, "answer": "용암", "syllables": 2 },
+      { "order": 3, "answer": "화산재", "syllables": 3 }
+    ],
+    "full_sentence": "화산 분출물에는 액체 상태인 용암, 기체 상태인 화산 가스, 고체 상태인 화산재와 화산 암석 조각이 있다."
+  },
+  "help_text": {
+    "전체 핵심": "이 글은 용암, 화산 가스, 화산재, 화산 암석 조각을 예로 들어 화산 분출물을 설명하고 있습니다. 따라서 전체 핵심은 ‘화산 분출물’입니다.",
+    "전체 중심 문장": "이 글의 중심 내용은 화산이 폭발할 때 나오는 화산 분출물입니다. 따라서 이 글의 전체 중심 문장은 1문단의 두 번째 문장입니다.",
+    "내용 간추리기": "전체 주제인 ‘화산 분출물’과 작은 주제인 액체 상태의 ‘용암’, 기체 상태의 ‘화산 가스’, 고체 상태의 ‘화산재’와 ‘화산 암석 조각’으로 내용을 간추릴 수 있습니다.",
+    "한 문장 정리하기": "각 문단의 핵심을 연결하여 한 문장으로 정리할 수 있습니다. 즉, 화산 분출물에는 액체, 기체, 고체 상태의 다양한 종류가 있다는 내용으로 요약할 수 있으므로, 빈칸에는 각각 ‘화산 분출물’, ‘용암’, ‘화산재’가 들어가야 합니다."
+  }
+}

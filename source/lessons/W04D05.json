@@ -1,0 +1,219 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "lesson_id": "W04D05",
+  "week": 4,
+  "day": 5,
+  "title": {
+    "body_title": "다가오는 독도의 날",
+    "toc_title": "다가오는 독도의 날",
+    "title_mismatch": false
+  },
+  "genre": "기사문",
+  "subject": "사회",
+  "grade_term": "5-2",
+  "pages": {
+    "passage": 90,
+    "worksheet": 91,
+    "passage_pdf": 50,
+    "worksheet_pdf": 51
+  },
+  "passage_structure": {
+    "is_learning_guide_variant": false,
+    "paragraph_count": 4,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "도입(독도의 날과 독도가 우리 땅인 이유를 따져 볼 필요성)",
+        "verified_text": "다가오는 10월 25일은 ‘독도의 날’이다. 매년 이맘때가 되면 ‘독도는 일본 땅’이라고 우기는 일본의 억지와 위협이 한층 세진다. 그때마다 우리는 독도가 우리 땅인 이유를 설명하기 바쁘다. 독도의 날을 맞이하기 전 독도가 왜 우리 땅인지 조목조목 따져 보자."
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "근거 1(독도가 우리 영토인 지리적 증거와 치안)",
+        "verified_text": "경상남도 울릉군 울릉읍 독도리. 독도는 지리적으로 일본보다 우리나라에 더 가까이 있으며, 군대가 아닌 경찰이 지키고 있는 섬이다. 대개 나라 간에 위험하거나 다툼이 있을 만한 국경 지역은 군대가, 자기 나라의 *치안은 경찰이 맡는다. 이런 의미에서 현재 독도는 확실한 우리 영토이므로 경찰이 지키고 있는 것이다."
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "근거 2(독도가 우리 영토인 역사적 증거)",
+        "verified_text": "독도는 512년부터 우리나라의 영토였다. 조선 후기의 어부 안용복은 독도로 넘어온 일본 어부들을 몰아내고 일본으로부터 ‘독도는 조선의 땅’이라는 약속을 받아 냈다. 또한 1946년 이후 *연합국은 ‘연합국 최고 사령관 각서’를 통해 독도는 대한민국 영토임을 확실히 했다. 역사적으로 안용복 사건이나 연합국 사령관의 각서와 같이 독도가 우리 영토임을 알려 주는 증거는 이 밖에도 수없이 많다."
+      },
+      {
+        "paragraph_number": 4,
+        "label": "4문단",
+        "role": "근거 3(독도가 우리 영토인 국제법적 증거와 마무리)",
+        "verified_text": "독도는 *국제법적으로도 우리의 영토임이 틀림없다. 1900년 10월에 고종은 ‘독도는 울릉군에 속한 땅이므로 울릉군은 울릉도와 석도(독도)를 다스린다.’는 대한제국 *칙령 제41호를 발표해 독도에 대한 조선의 *권한을 세계에 알렸다. 이는 1905년 일본의 발표보다 5년이나 빠른 시점이었다. 다가오는 독도의 날을 맞아 ‘독도는 우리 땅’이라고 당당히 외쳐 보자."
+      }
+    ],
+    "article_byline": "20○○년 10월 15일\n메가일보 손현주 기자",
+    "image_slots": [
+      {
+        "slot_id": "IMG_W04D05_01",
+        "asset_id": "SRC_P090_DOKDO",
+        "caption": "▲ 독도",
+        "bbox": {
+          "x": 0.556,
+          "y": 0.635,
+          "width": 0.340,
+          "height": 0.135,
+          "coordinate_system": "normalized_page"
+        }
+      }
+    ],
+    "glossary_slots": [
+      {
+        "term": "치안",
+        "definition": "국가 사회의 안녕과 질서를 유지하고 보호함."
+      },
+      {
+        "term": "연합국",
+        "definition": "공통의 목적을 위해 서로 모여 행동을 함께하는 나라들."
+      },
+      {
+        "term": "국제법",
+        "definition": "국가 간의 협의에 따라 국가 간의 권리·의무에 대하여 정한 국제 사회의 법률."
+      },
+      {
+        "term": "칙령",
+        "definition": "임금이 내린 명령."
+      },
+      {
+        "term": "권한",
+        "definition": "어떤 사람이나 기관의 권리 또는 권력이 미치는 범위."
+      }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "독도의 날",
+        "keyword_is_blank": false,
+        "keyword_answer": "독도의 날",
+        "main_sentence_template": "(        )을 맞이하기 전 (        )가 왜 (        )인지 조목조목 따져 보자.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_1_1", "answer": "독도의 날" },
+          { "blank_id": "B_CORE_1_2", "answer": "독도" },
+          { "blank_id": "B_CORE_1_3", "answer": "우리 땅" }
+        ],
+        "main_sentence_full": "독도의 날을 맞이하기 전 독도가 왜 우리 땅인지 조목조목 따져 보자."
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "독도가\n우리 영토인 이유",
+        "keyword_is_blank": false,
+        "keyword_answer": "독도가 우리 영토인 이유",
+        "main_sentence_template": "독도는 지리적으로 일본보다 우리나라에 더 가까이 있으며, (        )가 아닌 (        )이 지키고 있는 섬이다.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_2_1", "answer": "군대" },
+          { "blank_id": "B_CORE_2_2", "answer": "경찰" }
+        ],
+        "main_sentence_full": "독도는 지리적으로 일본보다 우리나라에 더 가까이 있으며, 군대가 아닌 경찰이 지키고 있는 섬이다."
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "독도가\n우리 (        )인\n이유",
+        "keyword_is_blank": true,
+        "keyword_answer": "영토",
+        "keyword_full": "독도가 우리 영토인 이유",
+        "main_sentence_template": "역사적으로 안용복 사건이나 연합국 사령관의 각서와 같이 독도가 우리 영토임을 알려 주는 (        )는 이 밖에도 수없이 많다.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_3_1", "answer": "증거" }
+        ],
+        "main_sentence_full": "역사적으로 안용복 사건이나 연합국 사령관의 각서와 같이 독도가 우리 영토임을 알려 주는 증거는 이 밖에도 수없이 많다."
+      },
+      {
+        "paragraph_number": 4,
+        "keyword_display": "독도가\n우리 영토인 이유",
+        "keyword_is_blank": false,
+        "keyword_answer": "독도가 우리 영토인 이유",
+        "main_sentence_template": "________________________ 우리의 영토임이 틀림없다.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_4_1", "answer": "독도는 국제법적으로도" }
+        ],
+        "main_sentence_full": "독도는 국제법적으로도 우리의 영토임이 틀림없다."
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "우리 영토인 독도",
+      "keyword_is_blank": false,
+      "keyword_answer": "우리 영토인 독도",
+      "main_sentence_prefix": "독도의 날을 맞이하기 전",
+      "main_sentence_blank_lines": 2,
+      "main_sentence_blank_answer": "독도가 왜 우리 땅인지 조목조목 따져 보자.",
+      "main_sentence_full": "독도의 날을 맞이하기 전 독도가 왜 우리 땅인지 조목조목 따져 보자."
+    },
+    "summary_organizer": {
+      "type": "evidence_list_table",
+      "header": "독도가 우리 영토인 이유",
+      "rows": [
+        {
+          "row_id": "ROW_1",
+          "category_segments": [
+            { "type": "text", "value": "지리적 증거" }
+          ],
+          "detail_items": [
+            {
+              "segments": [
+                { "type": "text", "value": "일본보다 " },
+                { "type": "syllable_blank", "syllable_count": 4, "answer": "우리나라" },
+                { "type": "text", "value": "에 더 가까움" }
+              ]
+            }
+          ]
+        },
+        {
+          "row_id": "ROW_2",
+          "category_segments": [
+            { "type": "syllable_blank", "syllable_count": 2, "answer": "역사" },
+            { "type": "text", "value": "적 증거" }
+          ],
+          "detail_items": [
+            {
+              "segments": [
+                { "type": "syllable_blank", "syllable_count": 3, "answer": "안용복" },
+                { "type": "text", "value": " 사건" }
+              ]
+            },
+            {
+              "segments": [
+                { "type": "text", "value": "연합국 최고 사령관 각서" }
+              ]
+            }
+          ]
+        },
+        {
+          "row_id": "ROW_3",
+          "category_segments": [
+            { "type": "text", "value": "국제법적 증거" }
+          ],
+          "detail_items": [
+            {
+              "segments": [
+                { "type": "text", "value": "칙령 제41호" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "one_sentence_summary": {
+      "type": "line_completion",
+      "prefix": "독도가 ",
+      "blank_lines": 3,
+      "blank_answer": "틀림없는 우리 영토인 이유는 일본보다 우리나라에 더 가까이 있고, 군대가 아닌 경찰이 지키며, 역사적, 국제법적 증거가 수없이 많기 때문이다.",
+      "answer": "독도가 틀림없는 우리 영토인 이유는 일본보다 우리나라에 더 가까이 있고, 군대가 아닌 경찰이 지키며, 역사적, 국제법적 증거가 수없이 많기 때문이다."
+    }
+  },
+  "answer_key_ref": "ANSWER_W04D05",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_50_51_71",
+    "notes": [
+      "책 90~91쪽(PDF 50~51쪽) 및 정답과 해설 111쪽(PDF 71쪽) 직접 시각 확인 및 대조 완료.",
+      "원문 2문단 첫머리에 '경상남도 울릉군 울릉읍 독도리.'로 인쇄되어 있으며 원문 그대로 보존함."
+    ]
+  }
+}

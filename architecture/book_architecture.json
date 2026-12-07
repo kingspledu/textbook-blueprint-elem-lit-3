@@ -1,0 +1,44 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "title": "초등 문해력 한 문장 정리의 힘",
+  "edition": "기본편 3권",
+  "target_grade": "초등 4~5학년",
+  "core_principle": "페이지 구조는 고정하고, 콘텐츠는 슬롯 단위로 교체한다.",
+  "page_canvas_pt": {
+    "width_pt": 566.4,
+    "height_pt": 835.4,
+    "approx_width_mm": 199.8,
+    "approx_height_mm": 294.7,
+    "aspect_ratio": 0.678,
+    "orientation": "portrait"
+  },
+  "sections": [
+    { "section_id": "SEC_COVER", "page_type": "COVER", "count": 1, "pdf_range": [1, 1] },
+    { "section_id": "SEC_TOC", "page_type": "TABLE_OF_CONTENTS", "count": 2, "pdf_range": [2, 3] },
+    { "section_id": "SEC_INTRO", "page_type": "INTRODUCTION", "count": 1, "pdf_range": [4, 4], "printed_range": [8, 8] },
+    { "section_id": "SEC_MISSING_BASICS", "page_type": "MISSING_IN_SOURCE_PDF", "count": 36, "printed_range": [9, 44], "status": "not_available" },
+    {
+      "section_id": "SEC_PRACTICE",
+      "page_types": ["WEEK_DIVIDER", "READING_PASSAGE", "NOTE_SUMMARY_WORKSHEET", "WEEKLY_BREAK_ACTIVITY"],
+      "count": 48,
+      "pdf_range": [5, 52],
+      "printed_range": [45, 92],
+      "structure_formula": "4 weeks * (1 divider + 5 * (1 passage + 1 worksheet) + 1 break) = 48 pages"
+    },
+    { "section_id": "SEC_ANSWER_COVER", "page_type": "ANSWER_COVER", "count": 1, "pdf_range": [53, 53], "printed_range": [93, 93], "printed_estimated": true },
+    { "section_id": "SEC_ANSWER_EXPLANATION", "page_type": "ANSWER_EXPLANATION", "count": 18, "pdf_range": [54, 71], "printed_range": [94, 111], "columns": 2 }
+  ],
+  "genre_distribution_in_practice": {
+    "설명문": 11,
+    "감상문": 2,
+    "대화문": 2,
+    "기사문": 2,
+    "생활문": 1,
+    "기행문": 1,
+    "논설문": 1
+  },
+  "overflow_policy": {
+    "allowed_actions": ["rewrite_concisely", "remove_redundancy", "shorten_organizer_labels", "adjust_blank_position"],
+    "forbidden_actions": ["shrink_font_size_arbitrarily", "shrink_page_margins", "delete_component", "add_extra_page", "remove_table_rows_or_cols", "omit_worksheet_section"]
+  }
+}

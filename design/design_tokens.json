@@ -1,0 +1,8 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "canvas": { "width_pt": 566.4, "height_pt": 835.4, "ratio": 0.678 },
+  "spacing_pt": { "xs": 4, "sm": 8, "md": 12, "lg": 18, "xl": 24 },
+  "radii_pt": { "sm": 4, "md": 6, "lg": 8, "pill": 999 },
+  "borders_pt": { "thin": 0.8, "normal": 1.2, "accent": 1.8 },
+  "syllable_box_pt": { "width": 24, "height": 24, "border_pt": 0.9 }
+}

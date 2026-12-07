@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://textbook-blueprint.local/schemas/page.schema.json",
+  "title": "Textbook Page Schema",
+  "type": "object",
+  "required": [
+    "book_id",
+    "page_id",
+    "pdf_page_index",
+    "printed_page_number",
+    "page_type",
+    "template_id",
+    "page_size",
+    "source_image",
+    "verification"
+  ],
+  "properties": {
+    "book_id": { "type": "string" },
+    "page_id": { "type": "string" },
+    "pdf_page_index": { "type": "integer", "minimum": 1 },
+    "printed_page_number": { "type": ["integer", "null"] },
+    "page_type": {
+      "type": "string",
+      "enum": [
+        "COVER",
+        "TABLE_OF_CONTENTS",
+        "INTRODUCTION",
+        "WEEK_DIVIDER",
+        "READING_PASSAGE",
+        "NOTE_SUMMARY_WORKSHEET",
+        "WEEKLY_BREAK_ACTIVITY",
+        "ANSWER_COVER",
+        "ANSWER_EXPLANATION"
+      ]
+    },
+    "week_id": { "type": ["string", "null"] },
+    "lesson_id": { "type": ["string", "null"] },
+    "template_id": { "type": "string" },
+    "page_size": {
+      "type": "object",
+      "required": ["width_pt", "height_pt", "source"],
+      "properties": {
+        "width_pt": { "type": "number" },
+        "height_pt": { "type": "number" },
+        "source": { "type": "string" }
+      }
+    },
+    "sections": { "type": "array" },
+    "layout": {
+      "type": "object",
+      "properties": {
+        "coordinate_system": { "type": "string", "const": "normalized_page" },
+        "blocks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["block_id", "component_id", "reading_order", "bbox"],
+            "properties": {
+              "block_id": { "type": "string" },
+              "component_id": { "type": "string" },
+              "reading_order": { "type": "integer", "minimum": 1 },
+              "bbox": {
+                "type": "object",
+                "required": ["x", "y", "width", "height", "coordinate_system"],
+                "properties": {
+                  "x": { "type": "number", "minimum": 0, "maximum": 1 },
+                  "y": { "type": "number", "minimum": 0, "maximum": 1 },
+                  "width": { "type": "number", "minimum": 0, "maximum": 1 },
+                  "height": { "type": "number", "minimum": 0, "maximum": 1 },
+                  "coordinate_system": { "type": "string", "const": "normalized_page" }
+                }
+              },
+              "style_id": { "type": "string" },
+              "original_text": { "type": ["string", "null"] },
+              "verified_text": { "type": ["string", "null"] },
+              "verification_status": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "source_image": {
+      "type": "object",
+      "required": ["asset_id"],
+      "properties": {
+        "asset_id": { "type": "string" },
+        "file_path": { "type": "string" }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "required": ["ocr_status", "visual_review_status"],
+      "properties": {
+        "ocr_status": { "type": "string" },
+        "visual_review_status": { "type": "string" }
+      }
+    }
+  }
+}

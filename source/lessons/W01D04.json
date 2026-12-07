@@ -1,0 +1,170 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "lesson_id": "W01D04",
+  "week": 1,
+  "day": 4,
+  "title": {
+    "body_title": "화산이 폭발할 때 무엇이 나올까?",
+    "toc_title": "화산이 폭발할 때 무엇이 나올까?",
+    "title_mismatch": false
+  },
+  "genre": "설명문",
+  "subject": "과학",
+  "grade_term": "4-1",
+  "pages": {
+    "passage": 52,
+    "worksheet": 53,
+    "passage_pdf": 12,
+    "worksheet_pdf": 13
+  },
+  "passage_structure": {
+    "is_learning_guide_variant": false,
+    "paragraph_count": 4,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "화산 분출물의 개념과 종류 소개",
+        "verified_text": "펑! 화산이 폭발하는 모습을 텔레비전을 통해 본 적 있나요? 화산이 폭발할 때 *분화구에서는 화산 *분출물이 나와요. 보통 화산이 폭발할 때 나오는 물질로 용암을 떠올리지만, 액체, 기체, 고체 상태의 다양한 물질들이 나와요."
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "액체 상태의 화산 분출물(용암)",
+        "verified_text": "화산이 폭발할 때 나오는 용암은 액체 상태의 화산 분출물이에요. 땅속에 있던 마그마가 땅을 뚫고 나온 것을 용암이라고 하는데, 분화구에서 매우 뜨거운 액체 상태로 뿜어져 나와 땅 위의 이곳저곳으로 흘러가지요."
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "기체 상태의 화산 분출물(화산 가스)",
+        "verified_text": "화산이 폭발할 때는 기체 상태인 화산 가스도 나와요. 마치 연기처럼 보이는 화산 가스는 화산 근처의 하늘을 뒤덮기도 하지요. 대부분 *수증기로 이루어졌지만, 그 밖의 여러 가지 다른 기체도 포함되어 있어요."
+      },
+      {
+        "paragraph_number": 4,
+        "label": "4문단",
+        "role": "고체 상태의 화산 분출물(화산재와 화산 암석 조각)",
+        "verified_text": "화산재와 화산 암석 조각은 고체 상태의 화산 분출물이에요. 회색이나 갈색을 띠는 화산재는 용암의 부스러기로, *재와 비슷하게 생겼어요. 또한 그 알갱이가 아주 작기 때문에 마치 고운 밀가루처럼 부드럽지요. 화산 암석 조각은 진한 회색이고 대체로 둥근 모양이에요. 큰 조각, 작은 조각 등 크기가 다양하며 촉감은 거칠거칠하지요."
+      }
+    ],
+    "image_slots": [
+      {
+        "slot_id": "IMG_W01D04_01",
+        "asset_id": "SRC_P052_VOLCANO",
+        "caption": "▲ 화산의 폭발",
+        "bbox": { "x": 0.349, "y": 0.520, "width": 0.394, "height": 0.170, "coordinate_system": "normalized_page" }
+      }
+    ],
+    "glossary_slots": [
+      { "term": "분화구", "definition": "화산에서 용암과 화산 가스 등이 나오는 구멍." },
+      { "term": "분출물", "definition": "솟구쳐서 뿜어져 나오는 물질." },
+      { "term": "수증기", "definition": "기체 상태로 되어 있는 물." },
+      { "term": "재", "definition": "불에 타고 남는 가루 모양의 물질." }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "(        )",
+        "keyword_is_blank": true,
+        "keyword_answer": "화산 분출물",
+        "main_sentence_template": "화산이 폭발할 때 분화구에서는 화산 분출물이 나와요.",
+        "main_sentence_blanks": [],
+        "main_sentence_full": "화산이 폭발할 때 분화구에서는 화산 분출물이 나와요."
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "용암",
+        "keyword_is_blank": false,
+        "keyword_answer": "용암",
+        "main_sentence_template": "화산이 폭발할 때 나오는 (        )은 액체 상태의 화산 분출물이에요.",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_2_1", "answer": "용암" }],
+        "main_sentence_full": "화산이 폭발할 때 나오는 용암은 액체 상태의 화산 분출물이에요."
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "(        )",
+        "keyword_is_blank": true,
+        "keyword_answer": "화산 가스",
+        "main_sentence_template": "화산이 폭발할 때는 (        ) 상태인 화산 가스도 나와요.",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_3_1", "answer": "기체" }],
+        "main_sentence_full": "화산이 폭발할 때는 기체 상태인 화산 가스도 나와요."
+      },
+      {
+        "paragraph_number": 4,
+        "keyword_display": "화산재와\n화산 암석 조각",
+        "keyword_is_blank": false,
+        "keyword_answer": "화산재와 화산 암석 조각",
+        "main_sentence_template": "화산재와 (        )은 고체 상태의 화산 분출물이에요.",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_4_1", "answer": "화산 암석 조각" }],
+        "main_sentence_full": "화산재와 화산 암석 조각은 고체 상태의 화산 분출물이에요."
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "화산 분출물",
+      "keyword_is_blank": false,
+      "keyword_answer": "화산 분출물",
+      "main_sentence_prefix": "화산이 폭발할 때",
+      "main_sentence_blank_lines": 2,
+      "main_sentence_blank_answer": "분화구에서는 화산 분출물이 나와요.",
+      "main_sentence_full": "화산이 폭발할 때 분화구에서는 화산 분출물이 나와요."
+    },
+    "summary_organizer": {
+      "type": "classification_tree",
+      "orientation": "top_down",
+      "root_node": {
+        "node_id": "N_ROOT",
+        "label": "화산 분출물"
+      },
+      "branches": [
+        {
+          "branch_id": "BR_1",
+          "header_segments": [
+            { "type": "syllable_blank", "syllable_count": 2, "answer": "액체" },
+            { "type": "text", "value": " 상태" }
+          ],
+          "leaf_text": "용암"
+        },
+        {
+          "branch_id": "BR_2",
+          "header_segments": [
+            { "type": "syllable_blank", "syllable_count": 2, "answer": "기체" },
+            { "type": "text", "value": " 상태" }
+          ],
+          "leaf_text": "화산 가스"
+        },
+        {
+          "branch_id": "BR_3",
+          "header_segments": [
+            { "type": "syllable_blank", "syllable_count": 2, "answer": "고체" },
+            { "type": "text", "value": " 상태" }
+          ],
+          "leaf_text": "화산재,\n화산 암석 조각"
+        }
+      ]
+    },
+    "one_sentence_summary": {
+      "segments": [
+        { "type": "syllable_blank", "syllable_count": 2, "answer": "화산" },
+        { "type": "text", "value": " " },
+        { "type": "syllable_blank", "syllable_count": 3, "answer": "분출물" },
+        { "type": "text", "value": "에는 액체 상태인 " },
+        { "type": "syllable_blank", "syllable_count": 2, "answer": "용암" },
+        { "type": "text", "value": ", 기체 상태인 화산 가\n스, 고체 상태인 " },
+        { "type": "syllable_blank", "syllable_count": 3, "answer": "화산재" },
+        { "type": "text", "value": "와 화산 암석 조각이 있다." }
+      ],
+      "answer": "화산 분출물에는 액체 상태인 용암, 기체 상태인 화산 가스, 고체 상태인 화산재와 화산 암석 조각이 있다."
+    }
+  },
+  "answer_key_ref": "ANSWER_W01D04",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_12_13_61",
+    "notes": [
+      "본문 52쪽(PDF 12쪽), 노트 정리 53쪽(PDF 13쪽) 시각 검수 완료.",
+      "정답과 해설 101쪽(PDF 61쪽)과 전 문항 대조 완료."
+    ]
+  }
+}

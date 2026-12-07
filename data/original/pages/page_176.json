@@ -1,0 +1,757 @@
+{
+  "page_id": "PAGE_176",
+  "page_number": 176,
+  "printed_page": 164,
+  "unit_id": "UNIT_011",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 11.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_176.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.312
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 2 Writing sentences with regular simple past verbs",
+      "normalized_text": "ACTIVITY 2 Writing sentences with regular simple past verbs",
+      "position": {
+        "x": 28.61,
+        "y": 22.17,
+        "width": 142.53,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Use 01W word or phrase from each ofthe four groups tO write sentences in the simple past. Use",
+      "normalized_text": "Use 01W word or phrase from each ofthe four groups tO write sentences in the simple past. Use",
+      "position": {
+        "x": 28.78,
+        "y": 30.3,
+        "width": 153.36,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "correct capital letters, spelling, and punctuation. FolIow the example.",
+      "normalized_text": "correct capital letters, spelling, and punctuation. FolIow the example.",
+      "position": {
+        "x": 28.78,
+        "y": 35.2,
+        "width": 112.23,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SUBJECT",
+      "normalized_text": "SUBJECT",
+      "position": {
+        "x": 31.99,
+        "y": 46.21,
+        "width": 15.23,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "VERB",
+      "normalized_text": "VERB",
+      "position": {
+        "x": 68.73,
+        "y": 46.38,
+        "width": 9.31,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "OBJECT",
+      "normalized_text": "OBJECT",
+      "position": {
+        "x": 99.7,
+        "y": 46.54,
+        "width": 13.54,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TIME",
+      "normalized_text": "TIME",
+      "position": {
+        "x": 144.39,
+        "y": 46.71,
+        "width": 9.48,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "watch",
+      "normalized_text": "watch",
+      "position": {
+        "x": 68.73,
+        "y": 52.3,
+        "width": 7.96,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a football game",
+      "normalized_text": "a football game",
+      "position": {
+        "x": 99.7,
+        "y": 52.47,
+        "width": 20.31,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "last night",
+      "normalized_text": "last night",
+      "position": {
+        "x": 144.39,
+        "y": 52.64,
+        "width": 12.53,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "play",
+      "normalized_text": "play",
+      "position": {
+        "x": 68.73,
+        "y": 57.55,
+        "width": 5.59,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "yesterday",
+      "normalized_text": "yesterday",
+      "position": {
+        "x": 144.39,
+        "y": 58.05,
+        "width": 12.36,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a mOVIe",
+      "normalized_text": "a mOVIe",
+      "position": {
+        "x": 99.7,
+        "y": 58.73,
+        "width": 10.16,
+        "height": 1.52,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "they",
+      "normalized_text": "they",
+      "position": {
+        "x": 31.82,
+        "y": 62.79,
+        "width": 5.92,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "enj0Y",
+      "normalized_text": "enj0Y",
+      "position": {
+        "x": 68.73,
+        "y": 63.81,
+        "width": 7.28,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 basketball game",
+      "normalized_text": "1 basketball game",
+      "position": {
+        "x": 99.7,
+        "y": 63.13,
+        "width": 23.36,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "three days ago",
+      "normalized_text": "three days ago",
+      "position": {
+        "x": 144.39,
+        "y": 63.3,
+        "width": 18.96,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. We a movie lastnight.",
+      "normalized_text": "1. We a movie lastnight.",
+      "position": {
+        "x": 30.47,
+        "y": 76.67,
+        "width": 57.05,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2.",
+      "normalized_text": "2.",
+      "position": {
+        "x": 30.13,
+        "y": 88.18,
+        "width": 3.22,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "3.",
+      "normalized_text": "3.",
+      "position": {
+        "x": 30.13,
+        "y": 98.51,
+        "width": 3.05,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4.",
+      "normalized_text": "4.",
+      "position": {
+        "x": 29.96,
+        "y": 108.83,
+        "width": 3.22,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5.",
+      "normalized_text": "5.",
+      "position": {
+        "x": 29.96,
+        "y": 119.15,
+        "width": 3.22,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "6.",
+      "normalized_text": "6.",
+      "position": {
+        "x": 29.96,
+        "y": 129.31,
+        "width": 3.05,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 3 WhO has the most sentences that are different?",
+      "normalized_text": "ACTIVITY 3 WhO has the most sentences that are different?",
+      "position": {
+        "x": 28.1,
+        "y": 142.17,
+        "width": 140.67,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Work with a partner. Compare your sentences from Activity 2. Each sentence that is different",
+      "normalized_text": "Work with a partner. Compare your sentences from Activity 2. Each sentence that is different",
+      "position": {
+        "x": 28.1,
+        "y": 150.3,
+        "width": 153.19,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "from your partner's receives 이肥 point. Then repeat this activlty with another partner.",
+      "normalized_text": "from your partner's receives 이肥 point. Then repeat this activlty with another partner.",
+      "position": {
+        "x": 28.1,
+        "y": 155.04,
+        "width": 139.31,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "You:",
+      "normalized_text": "You:",
+      "position": {
+        "x": 27.93,
+        "y": 165.87,
+        "width": 7.28,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ 5 points",
+      "normalized_text": "/ 5 points",
+      "position": {
+        "x": 73.97,
+        "y": 165.87,
+        "width": 15.4,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Partner 1:",
+      "normalized_text": "Partner 1:",
+      "position": {
+        "x": 102.07,
+        "y": 166.21,
+        "width": 15.91,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ 5 points",
+      "normalized_text": "/ 5 points",
+      "position": {
+        "x": 155.22,
+        "y": 166.38,
+        "width": 15.57,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "You:",
+      "normalized_text": "You:",
+      "position": {
+        "x": 27.93,
+        "y": 174.16,
+        "width": 7.11,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ 5 points",
+      "normalized_text": "/ 5 points",
+      "position": {
+        "x": 73.8,
+        "y": 174.16,
+        "width": 15.57,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Partner 2:",
+      "normalized_text": "Partner 2:",
+      "position": {
+        "x": 102.07,
+        "y": 174.5,
+        "width": 15.91,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ 5 points",
+      "normalized_text": "/ 5 points",
+      "position": {
+        "x": 155.22,
+        "y": 174.67,
+        "width": 15.57,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A youth league Ame『ican football game",
+      "normalized_text": "A youth league Ame『ican football game",
+      "position": {
+        "x": 29.45,
+        "y": 191.93,
+        "width": 67.54,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "164 UNIT 11 • The Simple Past",
+      "normalized_text": "164 UNIT 11 • The Simple Past",
+      "position": {
+        "x": 7.45,
+        "y": 274.19,
+        "width": 46.38,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_176_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 192.27,
+      "width_mm": 209.9,
+      "height_mm": 93.77,
+      "coverage_ratio": 0.316
+    }
+  ]
+}

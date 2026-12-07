@@ -1,0 +1,34 @@
+{
+  "answer_id": "ANSWER_W02D03",
+  "lesson_id": "W02D03",
+  "source_answer_pdf_page": 64,
+  "source_answer_printed_page": 104,
+  "passage_title": "소중한 문화유산, 보물과 국보",
+  "passage_printed_pages": [62, 63],
+  "core_content_answers": [
+    { "row": "1", "keyword_answer": "보물과 국보", "main_sentence_blank_answers": ["문화유산"] },
+    { "row": "2", "keyword_answer": "보물", "main_sentence_blank_answers": ["보호", "문화유산"] },
+    { "row": "3", "keyword_answer": "국보", "main_sentence_blank_answers": ["보물"] },
+    { "row": "4", "keyword_answer": "보물과 국보", "main_sentence_blank_answers": ["기준"] },
+    { "row": "전체", "keyword_answer": "보물과 국보", "main_sentence_blank_answers": ["아끼고 보존해야 할 우리나라의 소중한 문화유산이랍니다."] }
+  ],
+  "summary_organizer_answers": [
+    { "slot": "left_보물_1", "answer": "나라", "syllables": 2 },
+    { "slot": "left_보물_2", "answer": "법", "syllables": 1 },
+    { "slot": "right_국보_1", "answer": "보물", "syllables": 2 }
+  ],
+  "one_sentence_answer": {
+    "blanks": [
+      { "order": 1, "answer": "보물", "syllables": 2 },
+      { "order": 2, "answer": "국보", "syllables": 2 },
+      { "order": 3, "answer": "소중한", "syllables": 3 }
+    ],
+    "full_sentence": "보물이란 문화유산 중 특별히 소중하게 아껴야 할 것을 법으로 보호하는 문화유산이고, 국보는 보물에 해당하는 문화유산 중 특별히 뛰어나고 중요한 것들을 뽑아 정한 것으로, 모두 우리나라의 소중한 문화유산이다."
+  },
+  "help_text": {
+    "전체 핵심": "이 글은 우리나라의 소중한 문화유산인 보물과 국보에 대해 이야기하고 있습니다. 따라서 이 글의 전체 핵심은 ‘보물과 국보’입니다.",
+    "전체 중심 문장": "이 글의 중심 내용은 우리나라의 소중한 문화유산인 보물과 국보이므로 전체 중심 문장은 4문단의 마지막 문장입니다.",
+    "내용 간추리기": "보물과 국보의 공통점과 차이점으로 내용을 간추릴 수 있습니다. 차이점은 보물과 국보의 의미, 공통점은 우리나라의 소중한 문화유산입니다. 따라서 보물에 해당하는 빈칸에는 ‘나라’와 ‘법’, 국보에 해당하는 빈칸에는 ‘보물’, 공통점에 해당하는 빈칸에는 ‘문화유산’이 들어가야 합니다.",
+    "한 문장 정리하기": "우리나라의 소중한 문화유산인 보물과 국보에 대해 한 문장으로 정리할 수 있습니다. 보물에 대한 내용은 2문단에, 국보에 대한 내용은 3문단에, 두 가지의 공통점은 4문단에 제시됩니다. 따라서 빈 곳에는 각각 ‘보물’, ‘국보’, ‘소중한’이 들어가야 합니다."
+  }
+}

@@ -1,0 +1,717 @@
+{
+  "page_id": "PAGE_154",
+  "page_number": 154,
+  "printed_page": 142,
+  "unit_id": "UNIT_009",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_cloze",
+  "pedagogical_purpose": "Scaffolded word-bank paragraph completion and model photo for Unit 9.",
+  "layout_id": "TPL_WRITING_CLOZE",
+  "source_image": "assets/original_pages/page_154.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.447
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "WRITING",
+      "normalized_text": "WRITING",
+      "position": {
+        "x": 30.3,
+        "y": 23.19,
+        "width": 32.33,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 2쭴 Completing a paragraph",
+      "normalized_text": "ACTIVITY 2쭴 Completing a paragraph",
+      "position": {
+        "x": 30.13,
+        "y": 38.93,
+        "width": 87.68,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Complete the paragraph with words from the box. CircIe the letters that need to be capital",
+      "normalized_text": "Complete the paragraph with words from the box. CircIe the letters that need to be capital",
+      "position": {
+        "x": 30.3,
+        "y": 47.05,
+        "width": 147.27,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "letters. Add commas in the correct places. Then copy the paragraph 巒11 separate piece 0f",
+      "normalized_text": "letters. Add commas in the correct places. Then copy the paragraph 巒11 separate piece 0f",
+      "position": {
+        "x": 30.13,
+        "y": 51.79,
+        "width": 146.42,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "paper•",
+      "normalized_text": "paper•",
+      "position": {
+        "x": 30.13,
+        "y": 57.88,
+        "width": 10.16,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "of",
+      "normalized_text": "of",
+      "position": {
+        "x": 104.78,
+        "y": 67.7,
+        "width": 2.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ViSit",
+      "normalized_text": "ViSit",
+      "position": {
+        "x": 137.79,
+        "y": 68.04,
+        "width": 5.42,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Warm",
+      "normalized_text": "Warm",
+      "position": {
+        "x": 174.69,
+        "y": 68.72,
+        "width": 7.45,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "for",
+      "normalized_text": "for",
+      "position": {
+        "x": 34.19,
+        "y": 72.61,
+        "width": 4.06,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "love",
+      "normalized_text": "love",
+      "position": {
+        "x": 68.89,
+        "y": 72.78,
+        "width": 5.25,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "to",
+      "normalized_text": "to",
+      "position": {
+        "x": 104.61,
+        "y": 72.95,
+        "width": 2.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "walk",
+      "normalized_text": "walk",
+      "position": {
+        "x": 137.96,
+        "y": 73.12,
+        "width": 6.09,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "with",
+      "normalized_text": "with",
+      "position": {
+        "x": 174.69,
+        "y": 73.29,
+        "width": 5.59,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A Tourist City",
+      "normalized_text": "A Tourist City",
+      "position": {
+        "x": 91.75,
+        "y": 85.64,
+        "width": 33.01,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 millions Of tourists go",
+      "normalized_text": "1 millions Of tourists go",
+      "position": {
+        "x": 37.24,
+        "y": 95.97,
+        "width": 37.75,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "par1S every year. many tourists",
+      "normalized_text": "par1S every year. many tourists",
+      "position": {
+        "x": 109.86,
+        "y": 96.98,
+        "width": 50.61,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "during the summer. 3 the temperature is",
+      "normalized_text": "during the summer. 3 the temperature is",
+      "position": {
+        "x": 63.99,
+        "y": 104.09,
+        "width": 64.32,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln",
+      "normalized_text": "ln",
+      "position": {
+        "x": 163.18,
+        "y": 105.78,
+        "width": 3.22,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "june july and august. 4 this makes it a perfect time",
+      "normalized_text": "june july and august. 4 this makes it a perfect time",
+      "position": {
+        "x": 29.45,
+        "y": 111.71,
+        "width": 81.08,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sightseeing•",
+      "normalized_text": "sightseeing•",
+      "position": {
+        "x": 145.58,
+        "y": 112.38,
+        "width": 18.79,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5 the tourists come",
+      "normalized_text": "5 the tourists come",
+      "position": {
+        "x": 29.79,
+        "y": 119.32,
+        "width": 30.47,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a 101핑 list ofthings to do. 6 many people like to",
+      "normalized_text": "a 101핑 list ofthings to do. 6 many people like to",
+      "position": {
+        "x": 95.3,
+        "y": 119.83,
+        "width": 76.0,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "take pictures",
+      "normalized_text": "take pictures",
+      "position": {
+        "x": 29.96,
+        "y": 127.45,
+        "width": 20.31,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the eiffel tower. 7 they also like to tour the many 01d",
+      "normalized_text": "the eiffel tower. 7 they also like to tour the many 01d",
+      "position": {
+        "x": 85.31,
+        "y": 127.45,
+        "width": 84.13,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "buildings",
+      "normalized_text": "buildings",
+      "position": {
+        "x": 29.79,
+        "y": 135.23,
+        "width": 15.07,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the city. 8 some tourists visit the louvre museum tO 100k",
+      "normalized_text": "the city. 8 some tourists visit the louvre museum tO 100k",
+      "position": {
+        "x": 79.9,
+        "y": 135.06,
+        "width": 89.72,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the famous paintings there. 9 others like to",
+      "normalized_text": "the famous paintings there. 9 others like to",
+      "position": {
+        "x": 63.82,
+        "y": 143.02,
+        "width": 68.56,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "along the seine rlver. tourists",
+      "normalized_text": "along the seine rlver. tourists",
+      "position": {
+        "x": 29.79,
+        "y": 150.64,
+        "width": 49.94,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "par1S.",
+      "normalized_text": "par1S.",
+      "position": {
+        "x": 114.77,
+        "y": 152.16,
+        "width": 8.63,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Seine River and Eiffel Tower",
+      "normalized_text": "The Seine River and Eiffel Tower",
+      "position": {
+        "x": 14.05,
+        "y": 162.65,
+        "width": 55.01,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in PariS, France",
+      "normalized_text": "in PariS, France",
+      "position": {
+        "x": 14.22,
+        "y": 167.05,
+        "width": 26.07,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "전心1특된",
+      "normalized_text": "전心1특된",
+      "position": {
+        "x": 91.41,
+        "y": 224.6,
+        "width": 115.11,
+        "height": 33.51,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "142 UNIT",
+      "normalized_text": "142 UNIT",
+      "position": {
+        "x": 9.14,
+        "y": 275.04,
+        "width": 16.59,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "prepositions",
+      "normalized_text": "prepositions",
+      "position": {
+        "x": 31.48,
+        "y": 275.04,
+        "width": 16.93,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_154_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 159.78,
+      "width_mm": 209.9,
+      "height_mm": 126.77,
+      "coverage_ratio": 0.427
+    }
+  ]
+}

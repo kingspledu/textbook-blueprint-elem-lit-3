@@ -1,0 +1,357 @@
+{
+  "page_id": "PAGE_185",
+  "page_number": 185,
+  "printed_page": 173,
+  "unit_id": "UNIT_011",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_workshop",
+  "pedagogical_purpose": "Synthesize grammar and vocabulary via scrambled sentences and error correction.",
+  "layout_id": "TPL_SENTENCES_WORKSHOP",
+  "source_image": "assets/original_pages/page_185.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.295
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "BUILDING BETTER SENTENCES",
+      "normalized_text": "BUILDING BETTER SENTENCES",
+      "position": {
+        "x": 25.56,
+        "y": 23.86,
+        "width": 113.75,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WITH VOCABULARY",
+      "normalized_text": "WITH VOCABULARY",
+      "position": {
+        "x": 25.22,
+        "y": 30.8,
+        "width": 71.6,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ACTIV/TY 15 ScrambIed sentences",
+      "normalized_text": "ACTIV/TY 15 ScrambIed sentences",
+      "position": {
+        "x": 25.05,
+        "y": 46.54,
+        "width": 81.76,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unscramble the words tO write sentences. Use correct capital letters and punctuation.",
+      "normalized_text": "Unscramble the words tO write sentences. Use correct capital letters and punctuation.",
+      "position": {
+        "x": 25.05,
+        "y": 54.84,
+        "width": 138.8,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1• english at omar college studies community the",
+      "normalized_text": "1• english at omar college studies community the",
+      "position": {
+        "x": 26.91,
+        "y": 66.01,
+        "width": 80.41,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2• yesterday 611M class the was for test his",
+      "normalized_text": "2• yesterday 611M class the was for test his",
+      "position": {
+        "x": 26.75,
+        "y": 81.41,
+        "width": 68.22,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. difficult was test very the",
+      "normalized_text": "3. difficult was test very the",
+      "position": {
+        "x": 26.75,
+        "y": 96.81,
+        "width": 45.87,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. exam hours and was tWO the tOOk long ()艫1甛 it",
+      "normalized_text": "4. exam hours and was tWO the tOOk long ()艫1甛 it",
+      "position": {
+        "x": 26.58,
+        "y": 112.22,
+        "width": 80.91,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. short have did questions not the any test",
+      "normalized_text": "5. short have did questions not the any test",
+      "position": {
+        "x": 26.58,
+        "y": 127.62,
+        "width": 71.1,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. three the omar questions not tO k110`v did answers",
+      "normalized_text": "6. three the omar questions not tO k110`v did answers",
+      "position": {
+        "x": 26.58,
+        "y": 143.02,
+        "width": 86.33,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. his he score learned just",
+      "normalized_text": "7. his he score learned just",
+      "position": {
+        "x": 26.58,
+        "y": 158.42,
+        "width": 44.01,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. 81 a he score ofgot",
+      "normalized_text": "8. 81 a he score ofgot",
+      "position": {
+        "x": 26.58,
+        "y": 173.82,
+        "width": 36.9,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "구-",
+      "normalized_text": "구-",
+      "position": {
+        "x": 110.03,
+        "y": 219.69,
+        "width": 4.06,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A student studies du『ing",
+      "normalized_text": "A student studies du『ing",
+      "position": {
+        "x": 29.96,
+        "y": 241.52,
+        "width": 41.64,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "an English class.",
+      "normalized_text": "an English class.",
+      "position": {
+        "x": 30.13,
+        "y": 246.09,
+        "width": 28.1,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "173",
+      "normalized_text": "173",
+      "position": {
+        "x": 197.04,
+        "y": 276.56,
+        "width": 4.91,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_185_01",
+      "type": "photo_or_illustration",
+      "x_mm": 24.38,
+      "y_mm": 195.66,
+      "width_mm": 185.52,
+      "height_mm": 91.74,
+      "coverage_ratio": 0.273
+    }
+  ]
+}

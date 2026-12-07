@@ -1,0 +1,183 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "lesson_id": "W01D03",
+  "week": 1,
+  "day": 3,
+  "title": {
+    "body_title": "동화 「행복한 왕자」를 읽고",
+    "toc_title": "동화 「행복한 왕자」를 읽고",
+    "title_mismatch": false
+  },
+  "genre": "감상문",
+  "subject": "국어",
+  "grade_term": "5-1",
+  "pages": {
+    "passage": 50,
+    "worksheet": 51,
+    "passage_pdf": 10,
+    "worksheet_pdf": 11
+  },
+  "passage_structure": {
+    "is_learning_guide_variant": false,
+    "paragraph_count": 3,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "책을 읽은 까닭",
+        "verified_text": "책장에 꽂혀 있는 책들을 보다가 *오스카 와일드라는 작가의 동화들을 발견했다. 여러 동화 중 ‘행복한 왕자’라는 제목이 눈에 띄었다. 왕자는 무엇 때문에 행복한 것일까 궁금해진 까닭에 책을 읽어 보기로 했다."
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "동화의 줄거리",
+        "verified_text": "이 동화는 어느 추운 겨울, 광장에 서 있던 *동상인 ‘행복한 왕자’가 우연히 찾아온 제비의 도움을 받아 자신이 가진 모든 것을 가난한 사람들에게 나누어 준다는 이야기이다. 왕자의 부탁을 받은 제비는 먼저 왕자의 칼자루에 박힌 *루비를 아픈 아이에게 가져다준다. 그리고 왕자의 눈에 박힌 *사파이어는 글을 쓰는 청년과 성냥을 파는 아이에게 전해 준다. 마지막으로 왕자의 몸에 있는 금 조각들을 가난한 사람들에게 모두 나눠 준다. 초라해진 왕자의 곁에서 제비는 죽음을 맞이하고, 자신의 모든 것을 내어 준 왕자의 심장은 둘로 쪼개진다."
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "책을 읽고 생각한 점(느낀 점)",
+        "verified_text": "「행복한 왕자」를 읽고 왕자와 제비를 통해 행복에 대해 다시 한번 생각해 보았다. 왕자는 자신이 가진 것을 전부 나누어 주고 초라한 모습이 되었지만, 사람들이 기뻐하는 모습을 보며 행복해했다. 또한 따뜻한 나라에 가지 못하고 죽음에 이른 제비도 왕자를 도우며 행복을 느꼈다. 나도 왕자와 제비처럼 가진 것을 나누고, 남을 도우며 행복을 느끼는 사람이 되어야겠다고 생각했다."
+      }
+    ],
+    "image_slots": [
+      {
+        "slot_id": "IMG_W01D03_01",
+        "asset_id": "SRC_P050_HAPPY_PRINCE",
+        "caption": null,
+        "speech_bubble": "제가 도와드릴게요!",
+        "description": "광장에 서 있는 행복한 왕자 동상과 제비 일러스트",
+        "bbox": { "x": 0.388, "y": 0.584, "width": 0.328, "height": 0.228, "coordinate_system": "normalized_page" }
+      }
+    ],
+    "glossary_slots": [
+      { "term": "오스카 와일드", "definition": "아일랜드의 시인이자 소설가." },
+      { "term": "동상", "definition": "사람이나 동물의 모습으로 만든 기념물." },
+      { "term": "루비", "definition": "붉은빛을 띤 단단한 보석." },
+      { "term": "사파이어", "definition": "푸른빛을 띤 투명하고 단단한 보석." }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "「행복한 왕자」를\n읽은 까닭",
+        "keyword_is_blank": false,
+        "keyword_answer": "「행복한 왕자」를 읽은 까닭",
+        "main_sentence_template": "(        )는 무엇 때문에 (        ) 것일까 궁금해진 까닭에 책을 읽어 보기로 했다.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_1_1", "answer": "왕자" },
+          { "blank_id": "B_CORE_1_2", "answer": "행복한" }
+        ],
+        "main_sentence_full": "왕자는 무엇 때문에 행복한 것일까 궁금해진 까닭에 책을 읽어 보기로 했다."
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "「행복한 왕자」의\n줄거리",
+        "keyword_is_blank": false,
+        "keyword_answer": "「행복한 왕자」의 줄거리",
+        "main_sentence_template": "이 동화는 어느 추운 겨울, 광장에 서 있던 동상인 ‘행복한 왕자’가 우연히 찾아온 (        )의 도움을 받아 자신이 가진 모든 것을 (        ) 사람들에게 나누어 준다는 이야기이다.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_2_1", "answer": "제비" },
+          { "blank_id": "B_CORE_2_2", "answer": "가난한" }
+        ],
+        "main_sentence_full": "이 동화는 어느 추운 겨울, 광장에 서 있던 동상인 ‘행복한 왕자’가 우연히 찾아온 제비의 도움을 받아 자신이 가진 모든 것을 가난한 사람들에게 나누어 준다는 이야기이다."
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "「행복한 왕자」를\n읽고 생각한 점",
+        "keyword_is_blank": false,
+        "keyword_answer": "「행복한 왕자」를 읽고 생각한 점",
+        "main_sentence_template": "나도 (        )와 제비처럼 가진 것을 나누고, 남을 도우며 (        )을 느끼는 사람이 되어야겠다고 생각했다.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_3_1", "answer": "왕자" },
+          { "blank_id": "B_CORE_3_2", "answer": "행복" }
+        ],
+        "main_sentence_full": "나도 왕자와 제비처럼 가진 것을 나누고, 남을 도우며 행복을 느끼는 사람이 되어야겠다고 생각했다."
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "「행복한 왕자」",
+      "keyword_is_blank": false,
+      "keyword_answer": "「행복한 왕자」",
+      "main_sentence_prefix": "",
+      "main_sentence_suffix": "남을 도우며 행복을 느끼는 사람이 되어야겠다고 생각했다.",
+      "main_sentence_blank_lines": 2,
+      "main_sentence_blank_answer": "나도 왕자와 제비처럼 가진 것을 나누고,",
+      "main_sentence_full": "나도 왕자와 제비처럼 가진 것을 나누고, 남을 도우며 행복을 느끼는 사람이 되어야겠다고 생각했다."
+    },
+    "summary_organizer": {
+      "type": "sequence_flow",
+      "title": "「행복한 왕자」의 줄거리",
+      "steps": [
+        {
+          "step_id": "STEP_1",
+          "order": 1,
+          "segments": [
+            { "type": "syllable_blank", "syllable_count": 2, "answer": "제비" },
+            { "type": "text", "value": "가\n왕자의 부탁을 받다." }
+          ]
+        },
+        {
+          "step_id": "STEP_2",
+          "order": 2,
+          "segments": [
+            { "type": "syllable_blank", "syllable_count": 2, "answer": "루비" },
+            { "type": "text", "value": "를\n아픈 아이에게 주다." }
+          ]
+        },
+        {
+          "step_id": "STEP_3",
+          "order": 3,
+          "segments": [
+            { "type": "text", "value": "사파이어를 글 쓰는\n청년과 성냥 파는\n아이에게 주다." }
+          ]
+        },
+        {
+          "step_id": "STEP_4",
+          "order": 4,
+          "segments": [
+            { "type": "text", "value": "금 조각들을 가난한\n사람들에게 주다." }
+          ]
+        },
+        {
+          "step_id": "STEP_5",
+          "order": 5,
+          "segments": [
+            { "type": "syllable_blank", "syllable_count": 2, "answer": "제비" },
+            { "type": "text", "value": "가\n죽다." }
+          ]
+        },
+        {
+          "step_id": "STEP_6",
+          "order": 6,
+          "segments": [
+            { "type": "text", "value": "왕자의 " },
+            { "type": "syllable_blank", "syllable_count": 2, "answer": "심장" },
+            { "type": "text", "value": "이\n둘로 쪼개지다." }
+          ]
+        }
+      ]
+    },
+    "one_sentence_summary": {
+      "segments": [
+        { "type": "text", "value": "동화 「행복한 왕자」를 읽고 " },
+        { "type": "syllable_blank", "syllable_count": 2, "answer": "왕자" },
+        { "type": "text", "value": "와 " },
+        { "type": "syllable_blank", "syllable_count": 2, "answer": "제비" },
+        { "type": "text", "value": "처럼 남을 도우며 행복을 느끼\n는 사람이 되어야겠다고 생각했다." }
+      ],
+      "answer": "동화 「행복한 왕자」를 읽고 왕자와 제비처럼 남을 도우며 행복을 느끼는 사람이 되어야겠다고 생각했다."
+    }
+  },
+  "answer_key_ref": "ANSWER_W01D03",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_10_11_61",
+    "notes": [
+      "본문 50쪽(PDF 10쪽), 노트 정리 51쪽(PDF 11쪽) 시각 검수 완료.",
+      "정답과 해설 101쪽(PDF 61쪽)과 전 문항 대조 완료."
+    ]
+  }
+}

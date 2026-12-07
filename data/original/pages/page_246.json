@@ -1,0 +1,687 @@
+{
+  "page_id": "PAGE_246",
+  "page_number": 246,
+  "printed_page": 234,
+  "unit_id": "WRITERS_HANDBOOK",
+  "section_id": "SEC_HANDBOOK",
+  "page_type": "handbook_reference",
+  "pedagogical_purpose": "Quick-reference writing mechanics, grammar charts, spelling rules, and peer editing.",
+  "layout_id": "TPL_HANDBOOK_REFERENCE",
+  "source_image": "assets/original_pages/page_246.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.066
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• When Other words ⅱ1 your sentence make the noun specific",
+      "normalized_text": "• When Other words ⅱ1 your sentence make the noun specific",
+      "position": {
+        "x": 31.15,
+        "y": 22.51,
+        "width": 97.16,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The cat in the picture is very pretty.",
+      "normalized_text": "The cat in the picture is very pretty.",
+      "position": {
+        "x": 42.15,
+        "y": 30.47,
+        "width": 59.75,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• with geographic locations that end in the plural (such as a group of islands), or that include",
+      "normalized_text": "• with geographic locations that end in the plural (such as a group of islands), or that include",
+      "position": {
+        "x": 30.98,
+        "y": 38.76,
+        "width": 152.18,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the words united, union, kingdom, republic",
+      "normalized_text": "the words united, union, kingdom, republic",
+      "position": {
+        "x": 33.69,
+        "y": 43.84,
+        "width": 70.59,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "We are going to the Bahamas for our vacation.",
+      "normalized_text": "We are going to the Bahamas for our vacation.",
+      "position": {
+        "x": 41.98,
+        "y": 51.79,
+        "width": 80.07,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WhO is the president Of the United States?",
+      "normalized_text": "WhO is the president Of the United States?",
+      "position": {
+        "x": 41.98,
+        "y": 57.04,
+        "width": 73.8,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• with most buildings, bodies ofwater (except lakes), mountain chains, and deserts",
+      "normalized_text": "• with most buildings, bodies ofwater (except lakes), mountain chains, and deserts",
+      "position": {
+        "x": 30.98,
+        "y": 65.33,
+        "width": 132.71,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The White House is in Washington, DC.",
+      "normalized_text": "The White House is in Washington, DC.",
+      "position": {
+        "x": 41.81,
+        "y": 73.29,
+        "width": 68.89,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Amazon is a very long river in South America.",
+      "normalized_text": "The Amazon is a very long river in South America.",
+      "position": {
+        "x": 41.81,
+        "y": 78.36,
+        "width": 84.64,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "DO 1臥)t use the:",
+      "normalized_text": "DO 1臥)t use the:",
+      "position": {
+        "x": 26.41,
+        "y": 86.32,
+        "width": 24.54,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• With the names Of cities, states, countries, continents, and lakes (except as mentioned above)",
+      "normalized_text": "• With the names Of cities, states, countries, continents, and lakes (except as mentioned above)",
+      "position": {
+        "x": 30.81,
+        "y": 94.61,
+        "width": 150.65,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SyIvie is from VenezueIa. She lives near Lake Maracaibo.",
+      "normalized_text": "SyIvie is from VenezueIa. She lives near Lake Maracaibo.",
+      "position": {
+        "x": 41.64,
+        "y": 102.57,
+        "width": 96.15,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Lake Baikal is a large freshwater lake in Russia.",
+      "normalized_text": "Lake Baikal is a large freshwater lake in Russia.",
+      "position": {
+        "x": 41.81,
+        "y": 107.81,
+        "width": 80.57,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• when you talk about something in general",
+      "normalized_text": "• when you talk about something in general",
+      "position": {
+        "x": 30.64,
+        "y": 116.11,
+        "width": 70.76,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Water freezes at 0 degrees CeIsius.",
+      "normalized_text": "Water freezes at 0 degrees CeIsius.",
+      "position": {
+        "x": 41.47,
+        "y": 124.06,
+        "width": 61.45,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Jason is going tO make a table with wood.",
+      "normalized_text": "Jason is going tO make a table with wood.",
+      "position": {
+        "x": 41.47,
+        "y": 129.14,
+        "width": 71.43,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "NOUNS AND PRONOUNS",
+      "normalized_text": "NOUNS AND PRONOUNS",
+      "position": {
+        "x": 26.58,
+        "y": 148.27,
+        "width": 91.24,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Common Non-count Nouns",
+      "normalized_text": "Common Non-count Nouns",
+      "position": {
+        "x": 26.24,
+        "y": 165.7,
+        "width": 71.26,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Count nouns can be counted. \"lhey have a singular form (phone,person) and a plural form (phones,",
+      "normalized_text": "Count nouns can be counted. \"lhey have a singular form (phone,person) and a plural form (phones,",
+      "position": {
+        "x": 26.07,
+        "y": 173.15,
+        "width": 156.92,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "people). Non-count nouns are not countable. \"lhey have 01ⅱy 011e form (money, information).",
+      "normalized_text": "people). Non-count nouns are not countable. \"lhey have 01ⅱy 011e form (money, information).",
+      "position": {
+        "x": 25.39,
+        "y": 178.22,
+        "width": 147.44,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "are some COmmOn non—count nOunS.",
+      "normalized_text": "are some COmmOn non—count nOunS.",
+      "position": {
+        "x": 35.38,
+        "y": 185.5,
+        "width": 59.42,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "COMMON NON-COUNT NOUNS",
+      "normalized_text": "COMMON NON-COUNT NOUNS",
+      "position": {
+        "x": 80.57,
+        "y": 195.49,
+        "width": 49.94,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Food items",
+      "normalized_text": "Food items",
+      "position": {
+        "x": 28.61,
+        "y": 203.27,
+        "width": 15.91,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "butter, SUgar, salt pepper, soup, rice, fish, meat, 110M, bread",
+      "normalized_text": "butter, SUgar, salt pepper, soup, rice, fish, meat, 110M, bread",
+      "position": {
+        "x": 95.47,
+        "y": 203.44,
+        "width": 76.68,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Liquids",
+      "normalized_text": "Liquids",
+      "position": {
+        "x": 28.44,
+        "y": 212.24,
+        "width": 10.16,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "milk, coffee, water, juice, cream",
+      "normalized_text": "milk, coffee, water, juice, cream",
+      "position": {
+        "x": 95.47,
+        "y": 212.58,
+        "width": 40.46,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Academic subjects",
+      "normalized_text": "Academic subjects",
+      "position": {
+        "x": 28.27,
+        "y": 221.38,
+        "width": 27.42,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "English, math, science, music, biology",
+      "normalized_text": "English, math, science, music, biology",
+      "position": {
+        "x": 95.47,
+        "y": 221.72,
+        "width": 48.92,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Abstract ideas",
+      "normalized_text": "Abstract ideas",
+      "position": {
+        "x": 28.1,
+        "y": 230.52,
+        "width": 20.65,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "love, honesty, poverty, crime, advice, luck, pain, hate, beauty, humor",
+      "normalized_text": "love, honesty, poverty, crime, advice, luck, pain, hate, beauty, humor",
+      "position": {
+        "x": 95.47,
+        "y": 230.86,
+        "width": 86.33,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Others",
+      "normalized_text": "Others",
+      "position": {
+        "x": 28.27,
+        "y": 238.99,
+        "width": 9.65,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "homework, information, money, furniture, traffic",
+      "normalized_text": "homework, information, money, furniture, traffic",
+      "position": {
+        "x": 95.3,
+        "y": 239.32,
+        "width": 61.62,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "234 WRITER'S HANDBOOK",
+      "normalized_text": "234 WRITER'S HANDBOOK",
+      "position": {
+        "x": 7.28,
+        "y": 274.53,
+        "width": 45.37,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

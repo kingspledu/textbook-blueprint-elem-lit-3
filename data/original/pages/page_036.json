@@ -1,14 +1,24 @@
 {
   "page_id": "PAGE_036",
-  "scan_index": 36,
-  "printed_page_number": 36,
-  "unit_id": "UNIT_001",
-  "day_number": 3,
-  "page_type": "day_opener",
-  "page_purpose": "Day 3 opening page introducing the daily scripture quote, essential expressions, and key vocabulary words",
-  "is_blank": false,
-  "running_header": null,
-  "running_footer": "36 | UNIT · 1",
+  "page_number": 36,
+  "printed_page": 24,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_VOCAB",
+  "page_type": "vocabulary_activity",
+  "pedagogical_purpose": "Spelling pattern drills and vocabulary contextualization for Unit 2.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_036.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.03
+  },
   "reading_order": [
     "BLOCK_001",
     "BLOCK_002",
@@ -38,803 +48,1400 @@
     "BLOCK_026",
     "BLOCK_027",
     "BLOCK_028",
-    "BLOCK_029"
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039",
+    "BLOCK_040",
+    "BLOCK_041",
+    "BLOCK_042",
+    "BLOCK_043",
+    "BLOCK_044",
+    "BLOCK_045",
+    "BLOCK_046",
+    "BLOCK_047",
+    "BLOCK_048",
+    "BLOCK_049",
+    "BLOCK_050",
+    "BLOCK_051",
+    "BLOCK_052",
+    "BLOCK_053",
+    "BLOCK_054",
+    "BLOCK_055",
+    "BLOCK_056",
+    "BLOCK_057",
+    "BLOCK_058",
+    "BLOCK_059",
+    "BLOCK_060",
+    "BLOCK_061",
+    "BLOCK_062",
+    "BLOCK_063",
+    "BLOCK_064",
+    "BLOCK_065",
+    "BLOCK_066",
+    "BLOCK_067",
+    "BLOCK_068",
+    "BLOCK_069",
+    "BLOCK_070",
+    "BLOCK_071"
   ],
   "text_blocks": [
     {
       "block_id": "BLOCK_001",
-      "section_id": "SEC_001",
-      "component_type": "day_badge",
-      "content_type": "heading",
-      "speaker": null,
-      "original_text": "UNIT · 1\nDay 3",
-      "normalized_text": "UNIT · 1\nDay 3",
-      "position_pct": {
-        "x": 8,
-        "y": 1,
-        "w": 30,
-        "h": 18
-      },
-      "style_id": "STYLE_DAY_BADGE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__DAY_BADGE_01",
-      "position_mm": {
-        "x": 14.6,
-        "y": 2.6,
-        "width": 54.6,
-        "height": 46.3,
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 8 Scrambled letters",
+      "normalized_text": "ACTIVITY 8 Scrambled letters",
+      "position": {
+        "x": 29.28,
+        "y": 21.66,
+        "width": 69.57,
+        "height": 4.4,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_002",
-      "section_id": "SEC_002",
-      "component_type": "word_of_life_header",
-      "content_type": "heading",
-      "speaker": null,
-      "original_text": "The Word of Life:",
-      "normalized_text": "The Word of Life:",
-      "position_pct": {
-        "x": 39,
-        "y": 3,
-        "w": 24,
-        "h": 4
-      },
-      "style_id": "STYLE_WORD_OF_LIFE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__WORD_OF_LIFE_HEADER_01",
-      "position_mm": {
-        "x": 71.0,
-        "y": 7.7,
-        "width": 43.7,
-        "height": 10.3,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "UnscrambIe the letters to write words that have the sound of e in bed.",
+      "normalized_text": "UnscrambIe the letters to write words that have the sound of e in bed.",
+      "position": {
+        "x": 29.28,
+        "y": 29.96,
+        "width": 111.89,
+        "height": 3.39,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_003",
-      "section_id": "SEC_002",
-      "component_type": "word_of_life_quote",
-      "content_type": "scripture",
-      "speaker": null,
-      "original_text": "\"The Lord merely spoke, and the heavens were created. He breathed the word, and all the stars were born.\" Psalm 33:6",
-      "normalized_text": "\"The Lord merely spoke, and the heavens were created. He breathed the word, and all the stars were born.\" Psalm 33:6",
-      "position_pct": {
-        "x": 40,
-        "y": 6,
-        "w": 57,
-        "h": 11
-      },
-      "style_id": "STYLE_WORD_OF_LIFE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__WORD_OF_LIFE_QUOTE_01",
-      "position_mm": {
-        "x": 72.8,
-        "y": 15.4,
-        "width": 103.7,
-        "height": 28.3,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1.llew",
+      "normalized_text": "1.llew",
+      "position": {
+        "x": 31.32,
+        "y": 41.13,
+        "width": 15.07,
+        "height": 3.05,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_004",
-      "section_id": "SEC_003",
-      "component_type": "section_header",
-      "content_type": "heading",
-      "speaker": null,
-      "original_text": "Today's Essential Expressions",
-      "normalized_text": "Today's Essential Expressions",
-      "position_pct": {
-        "x": 11,
-        "y": 21,
-        "w": 42,
-        "h": 4
-      },
-      "style_id": "STYLE_SECTION_HEADER",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__SECTION_HEADER_01",
-      "position_mm": {
-        "x": 20.0,
-        "y": 54.0,
-        "width": 76.4,
-        "height": 10.3,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "7• pells",
+      "normalized_text": "7• pells",
+      "position": {
+        "x": 109.01,
+        "y": 41.47,
+        "width": 16.76,
+        "height": 4.06,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_005",
-      "section_id": "SEC_003",
-      "component_type": "expression_item",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "• Is he a student?",
-      "normalized_text": "Is he a student?",
-      "position_pct": {
-        "x": 14,
-        "y": 26,
-        "w": 18,
-        "h": 2
-      },
-      "style_id": "STYLE_EXPRESSION_ITEM",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__EXPRESSION_ITEM_01",
-      "position_mm": {
-        "x": 25.5,
-        "y": 66.8,
-        "width": 32.8,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. r a t e",
+      "normalized_text": "2. r a t e",
+      "position": {
+        "x": 30.98,
+        "y": 51.62,
+        "width": 24.38,
+        "height": 3.05,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_006",
-      "section_id": "SEC_003",
-      "component_type": "expression_item",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "• He's a student.",
-      "normalized_text": "He's a student.",
-      "position_pct": {
-        "x": 14,
-        "y": 28,
-        "w": 17,
-        "h": 2
-      },
-      "style_id": "STYLE_EXPRESSION_ITEM",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__EXPRESSION_ITEM_02",
-      "position_mm": {
-        "x": 25.5,
-        "y": 72.0,
-        "width": 30.9,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. letl",
+      "normalized_text": "8. letl",
+      "position": {
+        "x": 109.18,
+        "y": 51.79,
+        "width": 13.37,
+        "height": 3.22,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_007",
-      "section_id": "SEC_003",
-      "component_type": "expression_item",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "• He isn't a student.",
-      "normalized_text": "He isn't a student.",
-      "position_pct": {
-        "x": 14,
-        "y": 31,
-        "w": 22,
-        "h": 2
-      },
-      "style_id": "STYLE_EXPRESSION_ITEM",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__EXPRESSION_ITEM_03",
-      "position_mm": {
-        "x": 25.5,
-        "y": 79.7,
-        "width": 40.0,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. n e t X",
+      "normalized_text": "3. n e t X",
+      "position": {
+        "x": 30.98,
+        "y": 62.12,
+        "width": 15.57,
+        "height": 3.05,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_008",
-      "section_id": "SEC_004",
-      "component_type": "section_header",
-      "content_type": "heading",
-      "speaker": null,
-      "original_text": "Today's Key Words",
-      "normalized_text": "Today's Key Words",
-      "position_pct": {
-        "x": 12,
-        "y": 36,
-        "w": 26,
-        "h": 4
-      },
-      "style_id": "STYLE_SECTION_HEADER",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__SECTION_HEADER_02",
-      "position_mm": {
-        "x": 21.8,
-        "y": 92.5,
-        "width": 47.3,
-        "height": 10.3,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "9•",
+      "normalized_text": "9•",
+      "position": {
+        "x": 109.01,
+        "y": 62.45,
+        "width": 3.22,
+        "height": 2.88,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_009",
-      "section_id": "SEC_004",
-      "component_type": "vocab_word",
-      "content_type": "vocabulary",
-      "speaker": null,
-      "original_text": "• architect",
-      "normalized_text": "architect",
-      "position_pct": {
-        "x": 15,
-        "y": 40,
-        "w": 12,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_WORD",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_01",
-      "position_mm": {
-        "x": 27.3,
-        "y": 102.8,
-        "width": 21.8,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. frndei",
+      "normalized_text": "4. frndei",
+      "position": {
+        "x": 30.81,
+        "y": 72.44,
+        "width": 20.48,
+        "height": 3.05,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_010",
-      "section_id": "SEC_004",
-      "component_type": "vocab_example",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "I'm an architect.",
-      "normalized_text": "I'm an architect.",
-      "position_pct": {
-        "x": 43,
-        "y": 38,
-        "w": 18,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_EXAMPLE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_01",
-      "position_mm": {
-        "x": 78.3,
-        "y": 97.7,
-        "width": 32.8,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "10.",
+      "normalized_text": "10.",
+      "position": {
+        "x": 107.66,
+        "y": 72.95,
+        "width": 5.08,
+        "height": 2.88,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_011",
-      "section_id": "SEC_004",
-      "component_type": "vocab_word",
-      "content_type": "vocabulary",
-      "speaker": null,
-      "original_text": "• bored",
-      "normalized_text": "bored",
-      "position_pct": {
-        "x": 15,
-        "y": 44,
-        "w": 8,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_WORD",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_02",
-      "position_mm": {
-        "x": 27.3,
-        "y": 113.1,
-        "width": 14.6,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. welloy",
+      "normalized_text": "5. welloy",
+      "position": {
+        "x": 30.98,
+        "y": 82.93,
+        "width": 20.99,
+        "height": 4.06,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_012",
-      "section_id": "SEC_004",
-      "component_type": "vocab_example",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "I'm not bored.",
-      "normalized_text": "I'm not bored.",
-      "position_pct": {
-        "x": 43,
-        "y": 42,
-        "w": 16,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_EXAMPLE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_02",
-      "position_mm": {
-        "x": 78.3,
-        "y": 107.9,
-        "width": 29.1,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ll.der",
+      "normalized_text": "ll.der",
+      "position": {
+        "x": 107.66,
+        "y": 83.27,
+        "width": 14.05,
+        "height": 3.05,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_013",
-      "section_id": "SEC_004",
-      "component_type": "vocab_word",
-      "content_type": "vocabulary",
-      "speaker": null,
-      "original_text": "• busy",
-      "normalized_text": "busy",
-      "position_pct": {
-        "x": 15,
-        "y": 48,
-        "w": 7,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_WORD",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_03",
-      "position_mm": {
-        "x": 27.3,
-        "y": 123.4,
-        "width": 12.7,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. elph",
+      "normalized_text": "6. elph",
+      "position": {
+        "x": 30.98,
+        "y": 93.43,
+        "width": 15.4,
+        "height": 4.06,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_014",
-      "section_id": "SEC_004",
-      "component_type": "vocab_example",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "You're not busy.",
-      "normalized_text": "You're not busy.",
-      "position_pct": {
-        "x": 43,
-        "y": 46,
-        "w": 17,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_EXAMPLE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_03",
-      "position_mm": {
-        "x": 78.3,
-        "y": 118.2,
-        "width": 30.9,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "12. n t W",
+      "normalized_text": "12. n t W",
+      "position": {
+        "x": 107.66,
+        "y": 93.77,
+        "width": 15.07,
+        "height": 3.05,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_015",
-      "section_id": "SEC_004",
-      "component_type": "vocab_word",
-      "content_type": "vocabulary",
-      "speaker": null,
-      "original_text": "• engineer",
-      "normalized_text": "engineer",
-      "position_pct": {
-        "x": 15,
-        "y": 51,
-        "w": 11,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_WORD",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_04",
-      "position_mm": {
-        "x": 27.3,
-        "y": 131.1,
-        "width": 20.0,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• ACTlVITY9 Spelling practice",
+      "normalized_text": "• ACTlVITY9 Spelling practice",
+      "position": {
+        "x": 34.19,
+        "y": 106.12,
+        "width": 73.8,
+        "height": 5.42,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_016",
-      "section_id": "SEC_004",
-      "component_type": "vocab_example",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Is she an engineer?",
-      "normalized_text": "Is she an engineer?",
-      "position_pct": {
-        "x": 44,
-        "y": 50,
-        "w": 20,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_EXAMPLE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_04",
-      "position_mm": {
-        "x": 80.1,
-        "y": 128.5,
-        "width": 36.4,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write the words that you hear. You will hear each word two times.",
+      "normalized_text": "Write the words that you hear. You will hear each word two times.",
+      "position": {
+        "x": 28.95,
+        "y": 114.42,
+        "width": 107.32,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_017",
-      "section_id": "SEC_004",
-      "component_type": "vocab_word",
-      "content_type": "vocabulary",
-      "speaker": null,
-      "original_text": "• hungry",
-      "normalized_text": "hungry",
-      "position_pct": {
-        "x": 16,
-        "y": 55,
-        "w": 9,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_WORD",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_05",
-      "position_mm": {
-        "x": 29.1,
-        "y": 141.4,
-        "width": 16.4,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5.",
+      "normalized_text": "5.",
+      "position": {
+        "x": 83.62,
+        "y": 125.92,
+        "width": 3.05,
+        "height": 2.88,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_018",
-      "section_id": "SEC_004",
-      "component_type": "vocab_example",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Are they hungry?",
-      "normalized_text": "Are they hungry?",
-      "position_pct": {
-        "x": 44,
-        "y": 53,
-        "w": 18,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_EXAMPLE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_05",
-      "position_mm": {
-        "x": 80.1,
-        "y": 136.2,
-        "width": 32.8,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "9.",
+      "normalized_text": "9.",
+      "position": {
+        "x": 136.44,
+        "y": 126.09,
+        "width": 3.22,
+        "height": 2.88,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_019",
-      "section_id": "SEC_004",
-      "component_type": "vocab_word",
-      "content_type": "vocabulary",
-      "speaker": null,
-      "original_text": "• journalist",
-      "normalized_text": "journalist",
-      "position_pct": {
-        "x": 16,
-        "y": 58,
-        "w": 12,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_WORD",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_06",
-      "position_mm": {
-        "x": 29.1,
-        "y": 149.1,
-        "width": 21.8,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2.",
+      "normalized_text": "2.",
+      "position": {
+        "x": 30.81,
+        "y": 136.08,
+        "width": 3.05,
+        "height": 2.88,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_020",
-      "section_id": "SEC_004",
-      "component_type": "vocab_example",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "She's a journalist.",
-      "normalized_text": "She's a journalist.",
-      "position_pct": {
-        "x": 44,
-        "y": 57,
-        "w": 18,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_EXAMPLE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_06",
-      "position_mm": {
-        "x": 80.1,
-        "y": 146.5,
-        "width": 32.8,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "6.",
+      "normalized_text": "6.",
+      "position": {
+        "x": 83.62,
+        "y": 136.25,
+        "width": 3.05,
+        "height": 3.05,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_021",
-      "section_id": "SEC_004",
-      "component_type": "vocab_word",
-      "content_type": "vocabulary",
-      "speaker": null,
-      "original_text": "• lazy",
-      "normalized_text": "lazy",
-      "position_pct": {
-        "x": 16,
-        "y": 62,
-        "w": 6,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_WORD",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_07",
-      "position_mm": {
-        "x": 29.1,
-        "y": 159.3,
-        "width": 10.9,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "10.",
+      "normalized_text": "10.",
+      "position": {
+        "x": 135.08,
+        "y": 136.42,
+        "width": 5.08,
+        "height": 3.05,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_022",
-      "section_id": "SEC_004",
-      "component_type": "vocab_example",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "I'm not lazy.",
-      "normalized_text": "I'm not lazy.",
-      "position_pct": {
-        "x": 44,
-        "y": 61,
-        "w": 14,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_EXAMPLE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_07",
-      "position_mm": {
-        "x": 80.1,
-        "y": 156.8,
-        "width": 25.5,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "3.",
+      "normalized_text": "3.",
+      "position": {
+        "x": 30.64,
+        "y": 146.57,
+        "width": 3.22,
+        "height": 2.88,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_023",
-      "section_id": "SEC_004",
-      "component_type": "vocab_word",
-      "content_type": "vocabulary",
-      "speaker": null,
-      "original_text": "• photographer",
-      "normalized_text": "photographer",
-      "position_pct": {
-        "x": 16,
-        "y": 65,
-        "w": 16,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_WORD",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_08",
-      "position_mm": {
-        "x": 29.1,
-        "y": 167.1,
-        "width": 29.1,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "7.",
+      "normalized_text": "7.",
+      "position": {
+        "x": 83.62,
+        "y": 146.74,
+        "width": 3.05,
+        "height": 2.88,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_024",
-      "section_id": "SEC_004",
-      "component_type": "vocab_example",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "He's a photographer.",
-      "normalized_text": "He's a photographer.",
-      "position_pct": {
-        "x": 44,
-        "y": 64,
-        "w": 21,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_EXAMPLE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_08",
-      "position_mm": {
-        "x": 80.1,
-        "y": 164.5,
-        "width": 38.2,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4.",
+      "normalized_text": "4.",
+      "position": {
+        "x": 30.64,
+        "y": 157.07,
+        "width": 3.05,
+        "height": 2.88,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_025",
-      "section_id": "SEC_004",
-      "component_type": "vocab_word",
-      "content_type": "vocabulary",
-      "speaker": null,
-      "original_text": "• president",
-      "normalized_text": "president",
-      "position_pct": {
-        "x": 16,
-        "y": 69,
-        "w": 12,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_WORD",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_09",
-      "position_mm": {
-        "x": 29.1,
-        "y": 177.3,
-        "width": 21.8,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "8.",
+      "normalized_text": "8.",
+      "position": {
+        "x": 83.62,
+        "y": 157.07,
+        "width": 3.05,
+        "height": 3.05,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_026",
-      "section_id": "SEC_004",
-      "component_type": "vocab_example",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Who is the president of South Korea?",
-      "normalized_text": "Who is the president of South Korea?",
-      "position_pct": {
-        "x": 44,
-        "y": 68,
-        "w": 39,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_EXAMPLE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_09",
-      "position_mm": {
-        "x": 80.1,
-        "y": 174.8,
-        "width": 71.0,
-        "height": 5.1,
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 10 Which spelling is correct?",
+      "normalized_text": "ACTIVITY 10 Which spelling is correct?",
+      "position": {
+        "x": 28.78,
+        "y": 169.59,
+        "width": 92.42,
+        "height": 5.42,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_027",
-      "section_id": "SEC_004",
-      "component_type": "vocab_word",
-      "content_type": "vocabulary",
-      "speaker": null,
-      "original_text": "• tired",
-      "normalized_text": "tired",
-      "position_pct": {
-        "x": 16,
-        "y": 73,
-        "w": 7,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_WORD",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_WORD_10",
-      "position_mm": {
-        "x": 29.1,
-        "y": 187.6,
-        "width": 12.7,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read each pair ofwords. CircIe the word that is spelled correctly.",
+      "normalized_text": "Read each pair ofwords. CircIe the word that is spelled correctly.",
+      "position": {
+        "x": 28.95,
+        "y": 177.89,
+        "width": 105.46,
+        "height": 4.4,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_028",
-      "section_id": "SEC_004",
-      "component_type": "vocab_example",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Aren't you tired?",
-      "normalized_text": "Aren't you tired?",
-      "position_pct": {
-        "x": 44,
-        "y": 72,
-        "w": 18,
-        "h": 2
-      },
-      "style_id": "STYLE_VOCAB_EXAMPLE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__VOCAB_EXAMPLE_10",
-      "position_mm": {
-        "x": 80.1,
-        "y": 185.0,
-        "width": 32.8,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1.",
+      "normalized_text": "1.",
+      "position": {
+        "x": 30.64,
+        "y": 194.3,
+        "width": 2.88,
+        "height": 2.88,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_029",
-      "section_id": "SEC_005",
-      "component_type": "footer",
-      "content_type": "navigation",
-      "speaker": null,
-      "original_text": "36  UNIT · 1",
-      "normalized_text": "36 | UNIT · 1",
-      "position_pct": {
-        "x": 10,
-        "y": 90,
-        "w": 15,
-        "h": 3
-      },
-      "style_id": "STYLE_FOOTER_PAGE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DAY_OPENER__FOOTER_01",
-      "position_mm": {
-        "x": 18.2,
-        "y": 231.3,
-        "width": 27.3,
-        "height": 7.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "weather",
+      "normalized_text": "weather",
+      "position": {
+        "x": 63.14,
+        "y": 194.3,
+        "width": 13.03,
+        "height": 3.05,
         "unit": "mm"
-      }
-    }
-  ],
-  "visual_elements": [
-    {
-      "element_id": "VIS_001",
-      "type": "badge",
-      "description": "Textured teal rectangular header badge containing 'UNIT · 1' and 'Day 3'",
-      "position_pct": {
-        "x": 8,
-        "y": 1,
-        "w": 30,
-        "h": 18
       },
-      "has_embedded_text": true,
-      "embedded_text": "UNIT · 1 Day 3",
-      "asset_id": "VIS_P036_01",
-      "position_mm": {
-        "x": 14.6,
-        "y": 2.6,
-        "width": 54.6,
-        "height": 46.3,
-        "unit": "mm"
-      }
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
-      "element_id": "VIS_002",
-      "type": "scan_artifact",
-      "description": "Person's fingertips holding the bottom edge of the page during scanning",
-      "position_pct": {
-        "x": 29,
-        "y": 93,
-        "w": 51,
-        "h": 7
-      },
-      "has_embedded_text": false,
-      "embedded_text": "",
-      "asset_id": "VIS_P036_02",
-      "position_mm": {
-        "x": 52.8,
-        "y": 239.0,
-        "width": 92.8,
-        "height": 18.0,
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 1",
+      "normalized_text": "1 1",
+      "position": {
+        "x": 107.32,
+        "y": 194.64,
+        "width": 3.72,
+        "height": 2.88,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": ". seven",
+      "normalized_text": ". seven",
+      "position": {
+        "x": 111.72,
+        "y": 195.66,
+        "width": 11.17,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2.",
+      "normalized_text": "2.",
+      "position": {
+        "x": 30.47,
+        "y": 201.58,
+        "width": 3.05,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "wint",
+      "normalized_text": "wint",
+      "position": {
+        "x": 35.72,
+        "y": 201.75,
+        "width": 7.45,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "12• alredy",
+      "normalized_text": "12• alredy",
+      "position": {
+        "x": 107.32,
+        "y": 201.75,
+        "width": 16.59,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "already",
+      "normalized_text": "already",
+      "position": {
+        "x": 136.27,
+        "y": 201.75,
+        "width": 11.51,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. bed",
+      "normalized_text": "3. bed",
+      "position": {
+        "x": 30.47,
+        "y": 208.69,
+        "width": 11.17,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "baid",
+      "normalized_text": "baid",
+      "position": {
+        "x": 63.14,
+        "y": 208.86,
+        "width": 6.94,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_037",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "13• any",
+      "normalized_text": "13• any",
+      "position": {
+        "x": 107.32,
+        "y": 209.2,
+        "width": 12.53,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_038",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "eny",
+      "normalized_text": "eny",
+      "position": {
+        "x": 136.27,
+        "y": 210.21,
+        "width": 5.76,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_039",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_040",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4• ready",
+      "normalized_text": "4• ready",
+      "position": {
+        "x": 30.3,
+        "y": 215.97,
+        "width": 14.22,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_040",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_041",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "raidy",
+      "normalized_text": "raidy",
+      "position": {
+        "x": 63.14,
+        "y": 216.14,
+        "width": 8.29,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_041",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_042",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "14. bred",
+      "normalized_text": "14. bred",
+      "position": {
+        "x": 107.32,
+        "y": 216.31,
+        "width": 14.05,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_042",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_043",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "bread",
+      "normalized_text": "bread",
+      "position": {
+        "x": 136.27,
+        "y": 216.31,
+        "width": 8.8,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_043",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_044",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5.",
+      "normalized_text": "5.",
+      "position": {
+        "x": 30.3,
+        "y": 223.41,
+        "width": 3.05,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_044",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_045",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "15. dead",
+      "normalized_text": "15. dead",
+      "position": {
+        "x": 107.32,
+        "y": 223.58,
+        "width": 14.39,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_045",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_046",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ded",
+      "normalized_text": "ded",
+      "position": {
+        "x": 136.27,
+        "y": 223.58,
+        "width": 5.92,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_046",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_047",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sa1S",
+      "normalized_text": "Sa1S",
+      "position": {
+        "x": 35.72,
+        "y": 224.43,
+        "width": 5.42,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_047",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_048",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "says",
+      "normalized_text": "says",
+      "position": {
+        "x": 63.14,
+        "y": 224.6,
+        "width": 6.26,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_048",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_049",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. heallo",
+      "normalized_text": "6. heallo",
+      "position": {
+        "x": 30.3,
+        "y": 230.52,
+        "width": 14.9,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_049",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_050",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "he110",
+      "normalized_text": "he110",
+      "position": {
+        "x": 62.97,
+        "y": 230.69,
+        "width": 7.96,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_050",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_051",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "16. weall",
+      "normalized_text": "16. weall",
+      "position": {
+        "x": 107.32,
+        "y": 230.86,
+        "width": 15.07,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_051",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_052",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "well",
+      "normalized_text": "well",
+      "position": {
+        "x": 136.1,
+        "y": 230.86,
+        "width": 6.77,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_052",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_053",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "7.",
+      "normalized_text": "7.",
+      "position": {
+        "x": 30.3,
+        "y": 237.97,
+        "width": 3.05,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_053",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_054",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "17. tel",
+      "normalized_text": "17. tel",
+      "position": {
+        "x": 107.32,
+        "y": 238.14,
+        "width": 10.83,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_054",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_055",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tell",
+      "normalized_text": "tell",
+      "position": {
+        "x": 136.27,
+        "y": 238.14,
+        "width": 5.08,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_055",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_056",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "many",
+      "normalized_text": "many",
+      "position": {
+        "x": 35.55,
+        "y": 238.99,
+        "width": 8.97,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_056",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_057",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "8.",
+      "normalized_text": "8.",
+      "position": {
+        "x": 30.3,
+        "y": 245.25,
+        "width": 3.05,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_057",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_058",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ageln",
+      "normalized_text": "ageln",
+      "position": {
+        "x": 35.55,
+        "y": 246.26,
+        "width": 8.63,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_058",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_059",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "agaln",
+      "normalized_text": "agaln",
+      "position": {
+        "x": 63.14,
+        "y": 246.26,
+        "width": 8.46,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_059",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_060",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "18. test",
+      "normalized_text": "18. test",
+      "position": {
+        "x": 107.32,
+        "y": 245.59,
+        "width": 12.53,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_060",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_061",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tSt",
+      "normalized_text": "tSt",
+      "position": {
+        "x": 136.27,
+        "y": 246.26,
+        "width": 4.06,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_061",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_062",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. breakfast",
+      "normalized_text": "9. breakfast",
+      "position": {
+        "x": 30.13,
+        "y": 252.36,
+        "width": 19.97,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_062",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_063",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "brekfast",
+      "normalized_text": "brekfast",
+      "position": {
+        "x": 62.8,
+        "y": 252.36,
+        "width": 13.2,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_063",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_064",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "spell",
+      "normalized_text": "spell",
+      "position": {
+        "x": 136.27,
+        "y": 252.7,
+        "width": 7.28,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_064",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_065",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. friend",
+      "normalized_text": "10. friend",
+      "position": {
+        "x": 28.61,
+        "y": 259.63,
+        "width": 16.59,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_065",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_066",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "frend",
+      "normalized_text": "frend",
+      "position": {
+        "x": 62.97,
+        "y": 259.63,
+        "width": 8.63,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_066",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_067",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "20",
+      "normalized_text": "20",
+      "position": {
+        "x": 106.98,
+        "y": 260.14,
+        "width": 4.4,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_067",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_068",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• eagg",
+      "normalized_text": "• eagg",
+      "position": {
+        "x": 111.55,
+        "y": 261.16,
+        "width": 9.99,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_068",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_069",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "egg",
+      "normalized_text": "egg",
+      "position": {
+        "x": 136.27,
+        "y": 261.16,
+        "width": 5.59,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_069",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_070",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "24",
+      "normalized_text": "24",
+      "position": {
+        "x": 8.13,
+        "y": 273.85,
+        "width": 3.55,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_071",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 2 • The Simple Present Of Be",
+      "normalized_text": "UNIT 2 • The Simple Present Of Be",
+      "position": {
+        "x": 15.74,
+        "y": 273.68,
+        "width": 48.58,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
     }
   ],
-  "handwritten_annotations": [],
-  "layout_notes": "Verso Day 3 opener page, skewed slightly counterclockwise due to book curvature. Top left teal badge for Day 3, scripture quote at top right, followed by 'Today's Essential Expressions' and two-column 'Today's Key Words' (alphabetical 10-item list with example sentences).",
-  "extraction_method": "gemini_direct_vision",
-  "raw_page_type": "day_opener",
-  "layout_id": "LAYOUT_DAY_OPENER",
-  "source_asset": {
-    "asset_id": "ASSET_PAGE_036",
-    "image_path": "assets/original_pages/page_036.png",
-    "scan_width_pt": 599.0,
-    "scan_height_pt": 1000.0,
-    "scan_width_mm": 211.31,
-    "scan_height_mm": 352.78,
-    "rendered_px": [
-      899,
-      1500
-    ],
-    "orientation": "portrait",
-    "canonical_trim_mm": {
-      "width": 182.0,
-      "height": 257.0
-    }
-  },
-  "canonical_reading_order_index": 35,
-  "is_duplicate_scan": false,
-  "duplicate_of_scan_index": null,
-  "is_swapped_scan": false
+  "image_regions": []
 }

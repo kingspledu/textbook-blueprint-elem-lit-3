@@ -1,0 +1,282 @@
+{
+  "page_id": "PAGE_149",
+  "page_number": 149,
+  "printed_page": 137,
+  "unit_id": "UNIT_009",
+  "section_id": "SEC_VOCAB",
+  "page_type": "vocabulary_activity",
+  "pedagogical_purpose": "Spelling pattern drills and vocabulary contextualization for Unit 9.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_149.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.205
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 12 | Matching",
+      "normalized_text": "ACTIVITY 12 | Matching",
+      "position": {
+        "x": 26.91,
+        "y": 21.83,
+        "width": 51.97,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "vocab_box_header",
+      "content_type": "label",
+      "original_text": "Match each picture with a word from the Words to Know fist.",
+      "normalized_text": "Match each picture with a word from the Words to Know fist.",
+      "position": {
+        "x": 26.75,
+        "y": 30.47,
+        "width": 100.38,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ACTIV/TY 13 1 Spelling words with the sound Of 0 in he〃O",
+      "normalized_text": "ACTIV/TY 13 1 Spelling words with the sound Of 0 in he〃O",
+      "position": {
+        "x": 25.73,
+        "y": 200.9,
+        "width": 132.54,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Fi11 in the missing letters t0 spell words with the sound Of 0 in hello. Then copy each word.",
+      "normalized_text": "Fi11 in the missing letters t0 spell words with the sound Of 0 in hello. Then copy each word.",
+      "position": {
+        "x": 25.56,
+        "y": 209.71,
+        "width": 146.59,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. bel",
+      "normalized_text": "1. bel",
+      "position": {
+        "x": 27.42,
+        "y": 220.2,
+        "width": 9.99,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. Oct",
+      "normalized_text": "7. Oct",
+      "position": {
+        "x": 106.81,
+        "y": 229.68,
+        "width": 11.68,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ber",
+      "normalized_text": "ber",
+      "position": {
+        "x": 143.21,
+        "y": 229.85,
+        "width": 5.42,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ld",
+      "normalized_text": "ld",
+      "position": {
+        "x": 61.79,
+        "y": 256.93,
+        "width": 3.05,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. alth",
+      "normalized_text": "10. alth",
+      "position": {
+        "x": 105.29,
+        "y": 256.59,
+        "width": 12.86,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "137",
+      "normalized_text": "137",
+      "position": {
+        "x": 197.54,
+        "y": 275.71,
+        "width": 4.91,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_149_06",
+      "type": "photo_or_illustration",
+      "x_mm": 115.78,
+      "y_mm": 39.61,
+      "width_mm": 46.21,
+      "height_mm": 39.77,
+      "coverage_ratio": 0.029
+    },
+    {
+      "region_id": "IMG_149_05",
+      "type": "photo_or_illustration",
+      "x_mm": 28.27,
+      "y_mm": 46.71,
+      "width_mm": 58.57,
+      "height_mm": 31.48,
+      "coverage_ratio": 0.03
+    },
+    {
+      "region_id": "IMG_149_04",
+      "type": "photo_or_illustration",
+      "x_mm": 26.41,
+      "y_mm": 91.4,
+      "width_mm": 61.11,
+      "height_mm": 40.62,
+      "coverage_ratio": 0.04
+    },
+    {
+      "region_id": "IMG_149_03",
+      "type": "photo_or_illustration",
+      "x_mm": 104.61,
+      "y_mm": 91.9,
+      "width_mm": 63.48,
+      "height_mm": 40.62,
+      "coverage_ratio": 0.041
+    },
+    {
+      "region_id": "IMG_149_02",
+      "type": "photo_or_illustration",
+      "x_mm": 25.73,
+      "y_mm": 154.02,
+      "width_mm": 61.45,
+      "height_mm": 30.97,
+      "coverage_ratio": 0.031
+    },
+    {
+      "region_id": "IMG_149_01",
+      "type": "photo_or_illustration",
+      "x_mm": 119.17,
+      "y_mm": 156.56,
+      "width_mm": 48.75,
+      "height_mm": 23.86,
+      "coverage_ratio": 0.019
+    }
+  ]
+}

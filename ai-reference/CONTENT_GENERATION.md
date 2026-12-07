@@ -1,17 +1,22 @@
-# CONTENT GENERATION RULES
+# CONTENT GENERATION INSTRUCTIONS — Slot-by-Slot Rules
 
-## 1. Slot Budgets & Strict Constraints
+## Core Principle
+Replace **theme, lexis, characters, sentences, paragraphs, and photos** while preserving **100% of structural slot counts, grammar targets, phonics targets, and character budgets**.
 
-| Component | Fixed Rule | Character / Word Budget |
-|---|---|---|
-| `CMP_ESSENTIAL_EXPRESSIONS` | 2–5 items per Day | ≤ 85 chars per expression |
-| `CMP_KEYWORDS_GRID` | **Exactly 10 words** per Day, strict A–Z alphabetical | Word: 1–2 words; Example: 4–10 words (≤ 75 chars) |
-| `CMP_DIALOGUE_BOX` | 2 speakers, **10–14 turns** | ≤ 110 chars per turn (avg 8 words) |
-| `CMP_DRILL_SUBSTITUTION` | 1 model + **6–20 numbered cues** | ≤ 90 chars per cue |
-| `CMP_REVIEW_KEYWORDS` | 4 Day groups × 10 words = **40 words** | Must match Day 1–4 Key Words 100% |
-
-## 2. Pedagogical Rules (Audio-Lingual Progression)
-- **CEFR Level**: Maintain Level 1 (`CEFR A1`) vocabulary and sentence simplicity.
-- **Inductive Grammar**: Teach grammar through model + substitution/response cues, NOT long abstract explanations.
-- **Cross-Page Synchronization**: Generating a new Unit MUST automatically propagate all 40 Day 1–4 Key Words into Day 5 `This Week's Key Words`, and all Essential Expressions into Day 5 `This Week's Essential Expressions`.
-- **Overflow Policy**: Never shrink font sizes or break page boundaries. Regenerate concise text to fit the fixed slot.
+## Slot Budgets & Pedagogical Rules
+1. **Unit Opener (`COMP_UNIT_OPENER_LEFT` & `RIGHT`)**
+   - `unit_title`: 1–5 words matching the grammar target (e.g., `Sentences`).
+   - `objectives`: Exactly **3 bullets** — Bullet 1: Grammar skill; Bullet 2: Phonics/spelling target; Bullet 3: New thematic writing topic.
+   - `freewrite_prompt`: Single imperative sentence (`Write five sentences about ...`, <= 16 words).
+2. **Grammar Explanation & Table (`COMP_GRAMMAR_EXPLANATION`, `COMP_GRAMMAR_TABLE`)**
+   - Keep rules under 70 words; bold target grammar words in example sentences.
+   - Table must keep the exact column count (e.g., `SENTENCE | SUBJECT | VERB`) and row count (3–6 rows).
+3. **Vocabulary Grid (`COMP_VOCAB_GRID`)**
+   - Maintain the exact vowel sound target for the unit (e.g., Unit 1 = `/æ/` as in *cat*).
+   - Supply 30–36 words sorted alphabetically per spelling group; tag 2–4 Academic Word List items with `AW`.
+4. **Scrambled Sentences (`COMP_SCRAMBLED_SENTENCES`)**
+   - Exactly **5 items**, each with 3–5 slash-separated chunks (` / `), 5–9 words total, recycling unit vocabulary.
+5. **Error Correction (`COMP_ERROR_CORRECTION`)**
+   - Exactly **6 items**. Item 1 is the solved model showing the error sentence, `(N)` error count, and corrected blue sentence. Items 2–6 each include `(1)` or `(2)` matching the exact number of planted errors.
+6. **Cloze Paragraph (`COMP_WORD_BANK_PARAGRAPH`)**
+   - Exactly **8 words** in an alphabetical 4×2 Word Bank matching **8 numbered blanks** (`1`–`8`) in a cohesive 6–8 sentence paragraph with a short centered title.

@@ -1,0 +1,667 @@
+{
+  "page_id": "PAGE_253",
+  "page_number": 253,
+  "printed_page": 241,
+  "unit_id": "WRITERS_HANDBOOK",
+  "section_id": "SEC_HANDBOOK",
+  "page_type": "handbook_reference",
+  "pedagogical_purpose": "Quick-reference writing mechanics, grammar charts, spelling rules, and peer editing.",
+  "layout_id": "TPL_HANDBOOK_REFERENCE",
+  "source_image": "assets/original_pages/page_253.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.05
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PEER EDITING FORM",
+      "normalized_text": "PEER EDITING FORM",
+      "position": {
+        "x": 24.04,
+        "y": 23.02,
+        "width": 75.16,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "name:",
+      "normalized_text": "name:",
+      "position": {
+        "x": 32.5,
+        "y": 42.31,
+        "width": 9.99,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Your partner's name:",
+      "normalized_text": "Your partner's name:",
+      "position": {
+        "x": 108.0,
+        "y": 41.64,
+        "width": 33.69,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Date:",
+      "normalized_text": "Date:",
+      "position": {
+        "x": 23.36,
+        "y": 53.82,
+        "width": 9.31,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Number the sentences 巒1 your partner s paper. How many did he or she write?",
+      "normalized_text": "1. Number the sentences 巒1 your partner s paper. How many did he or she write?",
+      "position": {
+        "x": 23.53,
+        "y": 67.7,
+        "width": 131.53,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Does every sentence begin with a capital letter?",
+      "normalized_text": "2. Does every sentence begin with a capital letter?",
+      "position": {
+        "x": 23.19,
+        "y": 80.73,
+        "width": 81.42,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 Yes",
+      "normalized_text": "口 Yes",
+      "position": {
+        "x": 155.9,
+        "y": 81.41,
+        "width": 10.66,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 NO",
+      "normalized_text": "口 NO",
+      "position": {
+        "x": 172.66,
+        "y": 81.41,
+        "width": 10.5,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Does every sentence end with a period?",
+      "normalized_text": "3. Does every sentence end with a period?",
+      "position": {
+        "x": 23.19,
+        "y": 93.94,
+        "width": 68.56,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 Yes",
+      "normalized_text": "口 Yes",
+      "position": {
+        "x": 156.24,
+        "y": 94.44,
+        "width": 10.66,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 No",
+      "normalized_text": "口 No",
+      "position": {
+        "x": 173.0,
+        "y": 94.61,
+        "width": 10.5,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Does every sentence have a subject?",
+      "normalized_text": "4. Does every sentence have a subject?",
+      "position": {
+        "x": 23.02,
+        "y": 106.97,
+        "width": 62.8,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 Yes",
+      "normalized_text": "口 Yes",
+      "position": {
+        "x": 156.24,
+        "y": 107.65,
+        "width": 10.66,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 No",
+      "normalized_text": "口 No",
+      "position": {
+        "x": 173.0,
+        "y": 107.65,
+        "width": 10.5,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Does every sentence have a verb?",
+      "normalized_text": "5. Does every sentence have a verb?",
+      "position": {
+        "x": 23.02,
+        "y": 120.0,
+        "width": 58.23,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 Yes",
+      "normalized_text": "口 Yes",
+      "position": {
+        "x": 155.9,
+        "y": 120.68,
+        "width": 10.66,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 No",
+      "normalized_text": "口 No",
+      "position": {
+        "x": 172.66,
+        "y": 120.68,
+        "width": 10.33,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lfnot, which sentences need a verb? Write the numbers here:",
+      "normalized_text": "lfnot, which sentences need a verb? Write the numbers here:",
+      "position": {
+        "x": 27.08,
+        "y": 133.2,
+        "width": 99.53,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. every sentence have correct word",
+      "normalized_text": "6. every sentence have correct word",
+      "position": {
+        "x": 22.85,
+        "y": 146.4,
+        "width": 67.71,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 Yes",
+      "normalized_text": "口 Yes",
+      "position": {
+        "x": 155.73,
+        "y": 146.91,
+        "width": 10.66,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "口 No",
+      "normalized_text": "口 No",
+      "position": {
+        "x": 172.49,
+        "y": 146.91,
+        "width": 10.5,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lfnot, which sentences have incorrect word order? Write the numbers here:",
+      "normalized_text": "lfnot, which sentences have incorrect word order? Write the numbers here:",
+      "position": {
+        "x": 26.91,
+        "y": 159.27,
+        "width": 122.89,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. What is something your partner did well in his or her sentences?",
+      "normalized_text": "7. What is something your partner did well in his or her sentences?",
+      "position": {
+        "x": 22.68,
+        "y": 172.47,
+        "width": 109.52,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. Are there any other mistakes? lfso, write any mistakes corrections here.",
+      "normalized_text": "8. Are there any other mistakes? lfso, write any mistakes corrections here.",
+      "position": {
+        "x": 22.34,
+        "y": 207.0,
+        "width": 128.31,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "MISTAKE",
+      "normalized_text": "MISTAKE",
+      "position": {
+        "x": 59.25,
+        "y": 218.17,
+        "width": 14.05,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "CORRECTION",
+      "normalized_text": "CORRECTION",
+      "position": {
+        "x": 131.02,
+        "y": 218.68,
+        "width": 21.33,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2",
+      "normalized_text": "2",
+      "position": {
+        "x": 24.71,
+        "y": 234.08,
+        "width": 1.52,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "3",
+      "normalized_text": "3",
+      "position": {
+        "x": 24.54,
+        "y": 242.54,
+        "width": 1.69,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4",
+      "normalized_text": "4",
+      "position": {
+        "x": 24.38,
+        "y": 251.0,
+        "width": 1.86,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5",
+      "normalized_text": "5",
+      "position": {
+        "x": 24.38,
+        "y": 259.47,
+        "width": 1.69,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Peer Editing Form",
+      "normalized_text": "Peer Editing Form",
+      "position": {
+        "x": 164.03,
+        "y": 276.73,
+        "width": 24.38,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "241",
+      "normalized_text": "241",
+      "position": {
+        "x": 196.19,
+        "y": 277.24,
+        "width": 4.74,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

@@ -1,0 +1,347 @@
+{
+  "page_id": "PAGE_199",
+  "page_number": 199,
+  "printed_page": 187,
+  "unit_id": "UNIT_012",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 12.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_199.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.035
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. You need tO buy a new computer. Your computer is broken.",
+      "normalized_text": "4. You need tO buy a new computer. Your computer is broken.",
+      "position": {
+        "x": 28.27,
+        "y": 20.99,
+        "width": 100.38,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Sarah travels to China in November. The ticket will be expensive.",
+      "normalized_text": "5. Sarah travels to China in November. The ticket will be expensive.",
+      "position": {
+        "x": 27.93,
+        "y": 47.05,
+        "width": 110.87,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. I do not know the meaning ofa word. 1100k up the meaning in a dictionary.",
+      "normalized_text": "6. I do not know the meaning ofa word. 1100k up the meaning in a dictionary.",
+      "position": {
+        "x": 27.76,
+        "y": 73.12,
+        "width": 128.48,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 9 Writing Complex Sentences",
+      "normalized_text": "ACTIVITY 9 Writing Complex Sentences",
+      "position": {
+        "x": 25.73,
+        "y": 101.72,
+        "width": 94.12,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Add information t0 each dependent clause t0 make complete complex sentences.",
+      "normalized_text": "Add information t0 each dependent clause t0 make complete complex sentences.",
+      "position": {
+        "x": 25.56,
+        "y": 109.68,
+        "width": 131.86,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Because I need to learn English to get a better job",
+      "normalized_text": "1. Because I need to learn English to get a better job",
+      "position": {
+        "x": 27.42,
+        "y": 120.85,
+        "width": 86.16,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ßecause I need tO learn EngIish tO 26t a betterjob, | selected this 5d10이.",
+      "normalized_text": "ßecause I need tO learn EngIish tO 26t a betterjob, | selected this 5d10이.",
+      "position": {
+        "x": 35.72,
+        "y": 127.96,
+        "width": 119.0,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "OR I selected this school because I need tO learn EngIish tO a betterjob.",
+      "normalized_text": "OR I selected this school because I need tO learn EngIish tO a betterjob.",
+      "position": {
+        "x": 35.55,
+        "y": 135.4,
+        "width": 123.4,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. 1Ⅵ1디1 my family takes a trip",
+      "normalized_text": "2. 1Ⅵ1디1 my family takes a trip",
+      "position": {
+        "x": 26.91,
+        "y": 146.91,
+        "width": 51.97,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Before everyone entered the office",
+      "normalized_text": "3. Before everyone entered the office",
+      "position": {
+        "x": 26.75,
+        "y": 164.85,
+        "width": 60.94,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. lfyou work very hard this year",
+      "normalized_text": "4. lfyou work very hard this year",
+      "position": {
+        "x": 26.41,
+        "y": 182.96,
+        "width": 55.18,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. After you add the onions and the other vegetables to the pan",
+      "normalized_text": "5. After you add the onions and the other vegetables to the pan",
+      "position": {
+        "x": 26.41,
+        "y": 201.24,
+        "width": 104.1,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. Because we dO not have an lnternet connection",
+      "normalized_text": "6. Because we dO not have an lnternet connection",
+      "position": {
+        "x": 26.24,
+        "y": 219.35,
+        "width": 82.27,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. When the weather in our area is very hOt",
+      "normalized_text": "7. When the weather in our area is very hOt",
+      "position": {
+        "x": 25.9,
+        "y": 237.63,
+        "width": 72.45,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. Because my new phone takes beautiful photos",
+      "normalized_text": "8. Because my new phone takes beautiful photos",
+      "position": {
+        "x": 25.73,
+        "y": 255.74,
+        "width": 80.24,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "187",
+      "normalized_text": "187",
+      "position": {
+        "x": 196.19,
+        "y": 274.87,
+        "width": 4.91,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

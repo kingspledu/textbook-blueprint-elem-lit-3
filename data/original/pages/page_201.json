@@ -1,0 +1,193 @@
+{
+  "page_id": "PAGE_201",
+  "page_number": 201,
+  "printed_page": 189,
+  "unit_id": "UNIT_012",
+  "section_id": "SEC_VOCAB",
+  "page_type": "vocabulary_activity",
+  "pedagogical_purpose": "Spelling pattern drills and vocabulary contextualization for Unit 12.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_201.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.159
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 11 Matching",
+      "normalized_text": "ACTIVITY 11 Matching",
+      "position": {
+        "x": 27.59,
+        "y": 21.33,
+        "width": 51.97,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Match each picture with a word from the Words to K110w list.",
+      "normalized_text": "Match each picture with a word from the Words to K110w list.",
+      "position": {
+        "x": 27.59,
+        "y": 29.28,
+        "width": 100.38,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 12 1 Spelling words with the sound 0f 00 in wood",
+      "normalized_text": "ACTIVITY 12 1 Spelling words with the sound 0f 00 in wood",
+      "position": {
+        "x": 25.39,
+        "y": 198.37,
+        "width": 137.45,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Fi11 in the missing letters to spell words with the sound ofoo in 700M. Then copy each word.",
+      "normalized_text": "Fi11 in the missing letters to spell words with the sound ofoo in 700M. Then copy each word.",
+      "position": {
+        "x": 25.39,
+        "y": 207.17,
+        "width": 149.13,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. underst",
+      "normalized_text": "7. underst",
+      "position": {
+        "x": 106.81,
+        "y": 229.68,
+        "width": 17.27,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "189",
+      "normalized_text": "189",
+      "position": {
+        "x": 196.7,
+        "y": 275.38,
+        "width": 5.08,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_201_05",
+      "type": "photo_or_illustration",
+      "x_mm": 26.91,
+      "y_mm": 31.14,
+      "width_mm": 61.95,
+      "height_mm": 46.88,
+      "coverage_ratio": 0.047
+    },
+    {
+      "region_id": "IMG_201_04",
+      "type": "photo_or_illustration",
+      "x_mm": 112.4,
+      "y_mm": 40.11,
+      "width_mm": 55.18,
+      "height_mm": 34.19,
+      "coverage_ratio": 0.03
+    },
+    {
+      "region_id": "IMG_201_03",
+      "type": "photo_or_illustration",
+      "x_mm": 39.61,
+      "y_mm": 92.24,
+      "width_mm": 31.32,
+      "height_mm": 30.47,
+      "coverage_ratio": 0.015
+    },
+    {
+      "region_id": "IMG_201_02",
+      "type": "photo_or_illustration",
+      "x_mm": 105.97,
+      "y_mm": 136.76,
+      "width_mm": 58.74,
+      "height_mm": 41.3,
+      "coverage_ratio": 0.039
+    },
+    {
+      "region_id": "IMG_201_01",
+      "type": "photo_or_illustration",
+      "x_mm": 25.73,
+      "y_mm": 139.46,
+      "width_mm": 61.95,
+      "height_mm": 38.76,
+      "coverage_ratio": 0.039
+    }
+  ]
+}

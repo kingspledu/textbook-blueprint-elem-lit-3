@@ -1,0 +1,160 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "break_id": "W04_BREAK",
+  "week": 4,
+  "pages": {
+    "activity": 92,
+    "activity_pdf": 52,
+    "answer": 111,
+    "answer_pdf": 71
+  },
+  "activity_title": "가로 세로 낱말 퍼즐",
+  "activity_type": "crossword_with_initial_consonant_hints",
+  "instructions": "가로 퍼즐과 세로 퍼즐을 읽고, 낱말 퍼즐을 완성하세요. 정답의 힌트는 초성에서 얻을 수 있어요.",
+  "clues": {
+    "across": [
+      {
+        "number": 1,
+        "clue": "살아 있는 화석, 앵무조개와 비슷함",
+        "initial_consonant_hint": "ㅇㅁㄴㅇㅌ",
+        "start_row": 2,
+        "start_col": 0,
+        "length": 5,
+        "answer": "암모나이트"
+      },
+      {
+        "number": 2,
+        "clue": "조개처럼 생긴 잎이 있는 벌레잡이 식물",
+        "initial_consonant_hint": "ㅍㄹㅈㅇ",
+        "start_row": 4,
+        "start_col": 0,
+        "length": 4,
+        "answer": "파리지옥"
+      },
+      {
+        "number": 3,
+        "clue": "그리스 신화에 나오는 최고의 신",
+        "initial_consonant_hint": "ㅈㅇㅅ",
+        "start_row": 5,
+        "start_col": 4,
+        "length": 3,
+        "answer": "제우스"
+      },
+      {
+        "number": 4,
+        "clue": "‘언제나 한결같이 꼭 그렇게’라는 뜻의 순우리말",
+        "initial_consonant_hint": "ㄸㅂㄱ",
+        "start_row": 7,
+        "start_col": 2,
+        "length": 3,
+        "answer": "또바기"
+      },
+      {
+        "number": 5,
+        "clue": "우리나라 최초의 소방 기관",
+        "initial_consonant_hint": "ㄱㅎㄷㄱ",
+        "start_row": 2,
+        "start_col": 6,
+        "length": 4,
+        "answer": "금화도감"
+      },
+      {
+        "number": 6,
+        "clue": "조선 시대에 소설을 읽어 주던 사람",
+        "initial_consonant_hint": "ㅈㄱㅅ",
+        "start_row": 5,
+        "start_col": 8,
+        "length": 3,
+        "answer": "전기수"
+      }
+    ],
+    "down": [
+      {
+        "number": 1,
+        "clue": "‘빈틈없이 아주 여무진 사람’이라는 뜻의 순우리말",
+        "initial_consonant_hint": "ㅁㄷㄹ",
+        "start_row": 2,
+        "start_col": 1,
+        "length": 3,
+        "answer": "모도리"
+      },
+      {
+        "number": 2,
+        "clue": "사실과 다르게 해석하거나 그릇되게 함",
+        "initial_consonant_hint": "ㅇㄱ",
+        "start_row": 0,
+        "start_col": 10,
+        "length": 2,
+        "answer": "왜곡"
+      },
+      {
+        "number": 3,
+        "clue": "스키장 같은 곳에서 인공적으로 눈을 만드는 기계",
+        "initial_consonant_hint": "ㅈㅅㄱ",
+        "start_row": 5,
+        "start_col": 4,
+        "length": 3,
+        "answer": "제설기"
+      },
+      {
+        "number": 4,
+        "clue": "주로 요리할 때 쓰는 짠맛이 나는 흰색의 물질",
+        "initial_consonant_hint": "ㅅㄱ",
+        "start_row": 1,
+        "start_col": 6,
+        "length": 2,
+        "answer": "소금"
+      },
+      {
+        "number": 5,
+        "clue": "마그마가 땅속 깊은 곳에서 천천히 식어 굳어진 암석",
+        "initial_consonant_hint": "ㅎㄱㅇ",
+        "start_row": 2,
+        "start_col": 7,
+        "length": 3,
+        "answer": "화강암"
+      },
+      {
+        "number": 6,
+        "clue": "이 식물에서 설탕을 얻을 수 있음",
+        "initial_consonant_hint": "ㅅㅌㅅㅅ",
+        "start_row": 3,
+        "start_col": 10,
+        "length": 4,
+        "answer": "사탕수수"
+      }
+    ]
+  },
+  "grid": {
+    "rows": 8,
+    "cols": 11,
+    "hint_matrix": [
+      [null, null, null, null, null, null, null, null, null, null, "ㅇ"],
+      [null, null, null, null, null, null, "ㅅ", null, null, null, "ㄱ"],
+      ["ㅇ", "ㅁ", "ㄴ", "ㅇ", "ㅌ", null, "ㄱ", "ㅎ", "ㄷ", "ㄱ", null],
+      [null, "ㄷ", null, null, null, null, null, "ㄱ", null, null, "ㅅ"],
+      ["ㅍ", "ㄹ", "ㅈ", "ㅇ", null, null, null, "ㅇ", null, null, "ㅌ"],
+      [null, null, null, null, "ㅈ", "ㅇ", "ㅅ", null, "ㅈ", "ㄱ", "ㅅ"],
+      [null, null, null, null, "ㅅ", null, null, null, null, null, "ㅅ"],
+      [null, null, "ㄸ", "ㅂ", "ㄱ", null, null, null, null, null, null]
+    ],
+    "answer_matrix": [
+      [null, null, null, null, null, null, null, null, null, null, "왜"],
+      [null, null, null, null, null, null, "소", null, null, null, "곡"],
+      ["암", "모", "나", "이", "트", null, "금", "화", "도", "감", null],
+      [null, "도", null, null, null, null, null, "강", null, null, "사"],
+      ["파", "리", "지", "옥", null, null, null, "암", null, null, "탕"],
+      [null, null, null, null, "제", "우", "스", null, "전", "기", "수"],
+      [null, null, null, null, "설", null, null, null, null, null, "수"],
+      [null, null, "또", "바", "기", null, null, null, null, null, null]
+    ]
+  },
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_52_71",
+    "notes": [
+      "책 92쪽(PDF 52쪽) 및 정답과 해설 111쪽(PDF 71쪽) 직접 시각 확인 및 대조 완료."
+    ]
+  }
+}

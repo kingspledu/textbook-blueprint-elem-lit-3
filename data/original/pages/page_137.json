@@ -1,0 +1,157 @@
+{
+  "page_id": "PAGE_137",
+  "page_number": 137,
+  "printed_page": 125,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_production",
+  "pedagogical_purpose": "Independent paragraph writing, peer editing, additional topics, and test prep for Unit 8.",
+  "layout_id": "TPL_WRITING_PRODUCTION",
+  "source_image": "assets/original_pages/page_137.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.463
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 23 Writing sentences or a paragraph",
+      "normalized_text": "ACTIVITY 23 Writing sentences or a paragraph",
+      "position": {
+        "x": 26.41,
+        "y": 104.09,
+        "width": 109.35,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write five tO ten sentences on a separate piece ofpaper. Write about hOW tO make 011e Ofyour",
+      "normalized_text": "Write five tO ten sentences on a separate piece ofpaper. Write about hOW tO make 011e Ofyour",
+      "position": {
+        "x": 26.41,
+        "y": 112.22,
+        "width": 152.01,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "favorite foods. Use articles correctly. For help, you can follow the examples in Activity 21 and",
+      "normalized_text": "favorite foods. Use articles correctly. For help, you can follow the examples in Activity 21 and",
+      "position": {
+        "x": 26.41,
+        "y": 116.95,
+        "width": 151.5,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "Activity 22. For more information about writing a paragraph, see the Writer's Handbook.",
+      "normalized_text": "Activity 22. For more information about writing a paragraph, see the Writer's Handbook.",
+      "position": {
+        "x": 26.24,
+        "y": 121.86,
+        "width": 143.38,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A family cooks together in",
+      "normalized_text": "A family cooks together in",
+      "position": {
+        "x": 32.33,
+        "y": 138.45,
+        "width": 44.52,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Kazakhstan.",
+      "normalized_text": "Kazakhstan.",
+      "position": {
+        "x": 32.5,
+        "y": 142.85,
+        "width": 20.65,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_137_01",
+      "type": "photo_or_illustration",
+      "x_mm": 25.9,
+      "y_mm": 132.53,
+      "width_mm": 184.0,
+      "height_mm": 153.17,
+      "coverage_ratio": 0.452
+    }
+  ]
+}

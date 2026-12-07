@@ -1,14 +1,24 @@
 {
   "page_id": "PAGE_050",
-  "scan_index": 50,
-  "printed_page_number": 51,
-  "unit_id": "UNIT_001",
-  "day_number": 4,
-  "page_type": "functional_questions",
-  "page_purpose": "Functional Question 6 practice focusing on preferences and types using 'What kind(s) of' (items 6-10).",
-  "is_blank": false,
-  "running_header": "DAY · 4",
-  "running_footer": "UNIT · 1 51",
+  "page_number": 50,
+  "printed_page": 38,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 3.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_050.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.024
+  },
   "reading_order": [
     "BLOCK_001",
     "BLOCK_002",
@@ -17,257 +27,361 @@
     "BLOCK_005",
     "BLOCK_006",
     "BLOCK_007",
-    "BLOCK_008"
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018"
   ],
   "text_blocks": [
     {
       "block_id": "BLOCK_001",
-      "section_id": "SEC_001",
-      "component_type": "running_header",
-      "content_type": "header",
-      "speaker": null,
-      "original_text": "DAY · 4",
-      "normalized_text": "DAY · 4",
-      "position_pct": {
-        "x": 79,
-        "y": 5,
-        "w": 10,
-        "h": 2
-      },
-      "style_id": "STYLE_RUNNING_HEADER",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FUNCTIONAL_Q__RUNNING_HEADER_01",
-      "position_mm": {
-        "x": 143.8,
-        "y": 12.9,
-        "width": 18.2,
-        "height": 5.1,
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 6 Writing sentences",
+      "normalized_text": "ACTIVITY 6 Writing sentences",
+      "position": {
+        "x": 27.93,
+        "y": 23.7,
+        "width": 70.59,
+        "height": 5.25,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_002",
-      "section_id": "SEC_001",
-      "component_type": "section_header",
-      "content_type": "heading",
-      "speaker": null,
-      "original_text": "Functional Question 6 : Kind",
-      "normalized_text": "Functional Question 6: Kind",
-      "position_pct": {
-        "x": 14,
-        "y": 16,
-        "w": 46,
-        "h": 3
-      },
-      "style_id": "STYLE_SECTION_HEADER",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FUNCTIONAL_Q__SECTION_HEADER_01",
-      "position_mm": {
-        "x": 25.5,
-        "y": 41.1,
-        "width": 83.7,
-        "height": 7.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Circle the verb in each sentence. Then COPY the sentences. Use correct capital letters and",
+      "normalized_text": "Circle the verb in each sentence. Then COPY the sentences. Use correct capital letters and",
+      "position": {
+        "x": 28.1,
+        "y": 31.65,
+        "width": 143.71,
+        "height": 4.4,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_003",
-      "section_id": "SEC_001",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_item",
-      "speaker": null,
-      "original_text": "6. What kind of music do you like?\na) I like classical music.\nb) I really like pop music and jazz.",
-      "normalized_text": "6. What kind of music do you like?\na) I like classical music.\nb) I really like pop music and jazz.",
-      "position_pct": {
-        "x": 15,
-        "y": 19,
-        "w": 39,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FUNCTIONAL_Q__CONVERSATION_PROMPT_01",
-      "position_mm": {
-        "x": 27.3,
-        "y": 48.8,
-        "width": 71.0,
-        "height": 20.6,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "punctuation.",
+      "normalized_text": "punctuation.",
+      "position": {
+        "x": 27.93,
+        "y": 37.24,
+        "width": 21.33,
+        "height": 3.89,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_004",
-      "section_id": "SEC_001",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_item",
-      "speaker": null,
-      "original_text": "7. What kinds of teachers do you like?\na) I like friendly teachers.\nb) I like strict teachers. I can learn a lot from them.",
-      "normalized_text": "7. What kinds of teachers do you like?\na) I like friendly teachers.\nb) I like strict teachers. I can learn a lot from them.",
-      "position_pct": {
-        "x": 15,
-        "y": 31,
-        "w": 56,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FUNCTIONAL_Q__CONVERSATION_PROMPT_02",
-      "position_mm": {
-        "x": 27.3,
-        "y": 79.7,
-        "width": 101.9,
-        "height": 20.6,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. i@english at smith college",
+      "normalized_text": "1. i@english at smith college",
+      "position": {
+        "x": 29.96,
+        "y": 47.05,
+        "width": 55.01,
+        "height": 5.92,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_005",
-      "section_id": "SEC_001",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_item",
-      "speaker": null,
-      "original_text": "8. What kind of food do you like?\na) I like pasta. Italian food is really delicious.\nb) I really like pancakes and waffles. They're so good.",
-      "normalized_text": "8. What kind of food do you like?\na) I like pasta. Italian food is really delicious.\nb) I really like pancakes and waffles. They're so good.",
-      "position_pct": {
-        "x": 15,
-        "y": 43,
-        "w": 60,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FUNCTIONAL_Q__CONVERSATION_PROMPT_03",
-      "position_mm": {
-        "x": 27.3,
-        "y": 110.5,
-        "width": 109.2,
-        "height": 20.6,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I study EngIi3h at Smith CoIIege.",
+      "normalized_text": "I study EngIi3h at Smith CoIIege.",
+      "position": {
+        "x": 36.73,
+        "y": 54.84,
+        "width": 52.81,
+        "height": 3.89,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_006",
-      "section_id": "SEC_001",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_item",
-      "speaker": null,
-      "original_text": "9. What kinds of movies do you usually watch?\na) I usually watch romance movies and comedies.\nb) I usually watch action movies.",
-      "normalized_text": "9. What kinds of movies do you usually watch?\na) I usually watch romance movies and comedies.\nb) I usually watch action movies.",
-      "position_pct": {
-        "x": 15,
-        "y": 55,
-        "w": 57,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FUNCTIONAL_Q__CONVERSATION_PROMPT_04",
-      "position_mm": {
-        "x": 27.3,
-        "y": 141.4,
-        "width": 103.7,
-        "height": 20.6,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. i am in the beginning class",
+      "normalized_text": "2. i am in the beginning class",
+      "position": {
+        "x": 29.79,
+        "y": 66.18,
+        "width": 48.75,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_007",
-      "section_id": "SEC_001",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_item",
-      "speaker": null,
-      "original_text": "10. What kinds of clothes do you buy?\na) I buy stylish clothes. I like to look good.\nb) I buy inexpensive clothes.",
-      "normalized_text": "10. What kinds of clothes do you buy?\na) I buy stylish clothes. I like to look good.\nb) I buy inexpensive clothes.",
-      "position_pct": {
-        "x": 14,
-        "y": 67,
-        "w": 50,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FUNCTIONAL_Q__CONVERSATION_PROMPT_05",
-      "position_mm": {
-        "x": 25.5,
-        "y": 172.2,
-        "width": 91.0,
-        "height": 20.6,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. my class has 12 students",
+      "normalized_text": "3. my class has 12 students",
+      "position": {
+        "x": 29.79,
+        "y": 84.46,
+        "width": 45.03,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_008",
-      "section_id": "SEC_001",
-      "component_type": "footer_page",
-      "content_type": "footer",
-      "speaker": null,
-      "original_text": "UNIT · 1 51",
-      "normalized_text": "UNIT · 1 51",
-      "position_pct": {
-        "x": 78,
-        "y": 91,
-        "w": 15,
-        "h": 3
-      },
-      "style_id": "STYLE_FOOTER_PAGE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FUNCTIONAL_Q__FOOTER_PAGE_01",
-      "position_mm": {
-        "x": 142.0,
-        "y": 233.9,
-        "width": 27.3,
-        "height": 7.7,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. am from saudi arabia",
+      "normalized_text": "4. am from saudi arabia",
+      "position": {
+        "x": 29.79,
+        "y": 102.74,
+        "width": 41.81,
+        "height": 3.22,
         "unit": "mm"
-      }
-    }
-  ],
-  "visual_elements": [
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
     {
-      "element_id": "VIS_001",
-      "type": "icon",
-      "description": "Teal circular arrow bullet icon preceding the Functional Question 6 heading.",
-      "position_pct": {
-        "x": 14,
-        "y": 16,
-        "w": 3,
-        "h": 2
-      },
-      "has_embedded_text": false,
-      "embedded_text": "",
-      "asset_id": "VIS_P050_01",
-      "position_mm": {
-        "x": 25.5,
-        "y": 41.1,
-        "width": 5.5,
-        "height": 5.1,
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. four students come from japan",
+      "normalized_text": "5. four students come from japan",
+      "position": {
+        "x": 29.96,
+        "y": 120.85,
+        "width": 55.18,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. they speakjapanese",
+      "normalized_text": "6. they speakjapanese",
+      "position": {
+        "x": 30.13,
+        "y": 139.13,
+        "width": 37.07,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. five students speak spanish",
+      "normalized_text": "7. five students speak spanish",
+      "position": {
+        "x": 30.13,
+        "y": 157.24,
+        "width": 49.09,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. they come from mexlco and peru",
+      "normalized_text": "8. they come from mexlco and peru",
+      "position": {
+        "x": 30.3,
+        "y": 175.52,
+        "width": 58.91,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. meilin is from china",
+      "normalized_text": "9. meilin is from china",
+      "position": {
+        "x": 30.3,
+        "y": 193.63,
+        "width": 38.09,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. she speaks chinese",
+      "normalized_text": "10. she speaks chinese",
+      "position": {
+        "x": 28.95,
+        "y": 211.91,
+        "width": 36.56,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "11. one student comes from korea",
+      "normalized_text": "11. one student comes from korea",
+      "position": {
+        "x": 28.95,
+        "y": 230.02,
+        "width": 56.03,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "12. his name is lovan",
+      "normalized_text": "12. his name is lovan",
+      "position": {
+        "x": 28.95,
+        "y": 248.29,
+        "width": 34.87,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 3 • The Simple Present",
+      "normalized_text": "UNIT 3 • The Simple Present",
+      "position": {
+        "x": 16.25,
+        "y": 275.88,
+        "width": 40.12,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "38",
+      "normalized_text": "38",
+      "position": {
+        "x": 8.63,
+        "y": 276.22,
+        "width": 3.55,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
     }
   ],
-  "handwritten_annotations": [],
-  "layout_notes": "Single-column Functional Question layout with items 6-10 and two sample answers (a, b) per question containing underlined key words and italicized follow-up sentences. Printed page number is 51 (printed page 50 is missing between scan 49 and scan 50).",
-  "extraction_method": "gemini_direct_vision",
-  "raw_page_type": "functional_questions",
-  "layout_id": "LAYOUT_FUNCTIONAL_Q",
-  "source_asset": {
-    "asset_id": "ASSET_PAGE_050",
-    "image_path": "assets/original_pages/page_050.png",
-    "scan_width_pt": 662.0,
-    "scan_height_pt": 1000.0,
-    "scan_width_mm": 233.54,
-    "scan_height_mm": 352.78,
-    "rendered_px": [
-      993,
-      1500
-    ],
-    "orientation": "portrait",
-    "canonical_trim_mm": {
-      "width": 182.0,
-      "height": 257.0
-    }
-  },
-  "canonical_reading_order_index": 49,
-  "is_duplicate_scan": false,
-  "duplicate_of_scan_index": null,
-  "is_swapped_scan": true
+  "image_regions": []
 }

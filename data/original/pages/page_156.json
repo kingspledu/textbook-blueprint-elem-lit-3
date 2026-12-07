@@ -1,0 +1,217 @@
+{
+  "page_id": "PAGE_156",
+  "page_number": 156,
+  "printed_page": 144,
+  "unit_id": "UNIT_010",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_left",
+  "pedagogical_purpose": "Unit 10 left opener with hero photo and 3 core learning objectives.",
+  "layout_id": "TPL_UNIT_OPENER_LEFT",
+  "source_image": "assets/original_pages/page_156.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.906
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "10 Simp1eÄndlGåmpbuhd",
+      "normalized_text": "10 Simp1eÄndlGåmpbuhd",
+      "position": {
+        "x": 27.59,
+        "y": 23.36,
+        "width": 134.23,
+        "height": 17.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "S",
+      "normalized_text": "S",
+      "position": {
+        "x": 50.11,
+        "y": 40.79,
+        "width": 5.25,
+        "height": 8.97,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "nte ees",
+      "normalized_text": "nte ees",
+      "position": {
+        "x": 61.62,
+        "y": 43.16,
+        "width": 35.38,
+        "height": 7.28,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "opener_label",
+      "content_type": "label",
+      "original_text": "OBJECTIVES",
+      "normalized_text": "OBJECTIVES",
+      "position": {
+        "x": 27.42,
+        "y": 242.88,
+        "width": 29.28,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "• Recognize simple and compound sentences",
+      "normalized_text": "• Recognize simple and compound sentences",
+      "position": {
+        "x": 63.31,
+        "y": 243.22,
+        "width": 82.94,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "• compound sentences",
+      "normalized_text": "• compound sentences",
+      "position": {
+        "x": 63.31,
+        "y": 248.97,
+        "width": 52.81,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "• SpeII common words with the sound Of in school",
+      "normalized_text": "• SpeII common words with the sound Of in school",
+      "position": {
+        "x": 63.31,
+        "y": 254.39,
+        "width": 97.5,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "• Write about a hObby Of a family member or friend",
+      "normalized_text": "• Write about a hObby Of a family member or friend",
+      "position": {
+        "x": 63.31,
+        "y": 260.14,
+        "width": 90.73,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "144",
+      "normalized_text": "144",
+      "position": {
+        "x": 7.96,
+        "y": 275.71,
+        "width": 5.08,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_156_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.9,
+      "height_mm": 297.04,
+      "coverage_ratio": 0.906
+    }
+  ]
+}

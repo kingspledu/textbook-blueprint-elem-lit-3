@@ -1,0 +1,306 @@
+{
+  "page_id": "PAGE_186",
+  "page_number": 186,
+  "printed_page": 174,
+  "unit_id": "UNIT_011",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_activity",
+  "pedagogical_purpose": "Guided sentence writing using Unit 11 vocabulary.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_186.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.398
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 16 Finding and correcting mistakes",
+      "normalized_text": "ACTIVITY 16 Finding and correcting mistakes",
+      "position": {
+        "x": 29.96,
+        "y": 23.36,
+        "width": 105.63,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Circle the mistake(s) in each sentence. The number in parentheses ( ) is the number of mistakes",
+      "normalized_text": "Circle the mistake(s) in each sentence. The number in parentheses ( ) is the number of mistakes",
+      "position": {
+        "x": 30.13,
+        "y": 31.48,
+        "width": 155.39,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in that sentence. Then write the sentences correctly.",
+      "normalized_text": "in that sentence. Then write the sentences correctly.",
+      "position": {
+        "x": 29.96,
+        "y": 36.22,
+        "width": 84.3,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. My husband and I live in very small town in Texas. (1)",
+      "normalized_text": "1. My husband and I live in very small town in Texas. (1)",
+      "position": {
+        "x": 31.82,
+        "y": 47.56,
+        "width": 93.1,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. My mother come t0 visit us yesterday, so we go t0 the airport t0 pick her up. (2)",
+      "normalized_text": "2. My mother come t0 visit us yesterday, so we go t0 the airport t0 pick her up. (2)",
+      "position": {
+        "x": 31.65,
+        "y": 62.96,
+        "width": 133.73,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Unfortunately, his flight did 1℃t arrived 011 time. (2)",
+      "normalized_text": "3. Unfortunately, his flight did 1℃t arrived 011 time. (2)",
+      "position": {
+        "x": 31.65,
+        "y": 78.36,
+        "width": 89.21,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. The weather was very bad, a11 the flights arrive late. (2)",
+      "normalized_text": "4. The weather was very bad, a11 the flights arrive late. (2)",
+      "position": {
+        "x": 31.48,
+        "y": 93.6,
+        "width": 93.95,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. My mother's flight was two hour late. (1)",
+      "normalized_text": "5. My mother's flight was two hour late. (1)",
+      "position": {
+        "x": 31.48,
+        "y": 109.17,
+        "width": 71.77,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. My husband and I Ⅸ) wanted to go h011W, but we waited at the airport. (2)",
+      "normalized_text": "6. My husband and I Ⅸ) wanted to go h011W, but we waited at the airport. (2)",
+      "position": {
+        "x": 31.48,
+        "y": 124.57,
+        "width": 126.11,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. We were got home in midnight. (2)",
+      "normalized_text": "7. We were got home in midnight. (2)",
+      "position": {
+        "x": 31.48,
+        "y": 139.97,
+        "width": 62.97,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. We was a11 very tired, we went tO bed as SO()11 as we got home. (2)",
+      "normalized_text": "8. We was a11 very tired, we went tO bed as SO()11 as we got home. (2)",
+      "position": {
+        "x": 31.48,
+        "y": 155.37,
+        "width": 111.04,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Thunderstorm over a small town in Texas",
+      "normalized_text": "Thunderstorm over a small town in Texas",
+      "position": {
+        "x": 129.33,
+        "y": 176.87,
+        "width": 69.4,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "174 UNIT 11 • The SimplePaSt",
+      "normalized_text": "174 UNIT 11 • The SimplePaSt",
+      "position": {
+        "x": 9.31,
+        "y": 275.71,
+        "width": 46.04,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_186_02",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 173.32,
+      "width_mm": 59.58,
+      "height_mm": 29.79,
+      "coverage_ratio": 0.028
+    },
+    {
+      "region_id": "IMG_186_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 173.48,
+      "width_mm": 209.9,
+      "height_mm": 113.91,
+      "coverage_ratio": 0.383
+    }
+  ]
+}

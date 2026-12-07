@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://textbook-blueprint.local/schemas/lesson.schema.json",
+  "title": "Textbook Lesson Schema",
+  "type": "object",
+  "required": [
+    "book_id",
+    "lesson_id",
+    "week",
+    "day",
+    "title",
+    "genre",
+    "subject",
+    "grade_term",
+    "pages",
+    "passage_structure",
+    "learning_data",
+    "answer_key_ref",
+    "source_verification"
+  ],
+  "properties": {
+    "book_id": { "type": "string" },
+    "lesson_id": { "type": "string", "pattern": "^W0[1-4]D0[1-5]$" },
+    "week": { "type": "integer", "minimum": 1, "maximum": 4 },
+    "day": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "title": {
+      "type": "object",
+      "required": ["body_title", "toc_title", "title_mismatch"],
+      "properties": {
+        "body_title": { "type": "string" },
+        "toc_title": { "type": "string" },
+        "title_mismatch": { "type": "boolean" },
+        "review_note": { "type": "string" }
+      }
+    },
+    "genre": { "type": "string" },
+    "subject": { "type": "string" },
+    "grade_term": { "type": "string" },
+    "pages": {
+      "type": "object",
+      "required": ["passage", "worksheet"],
+      "properties": {
+        "passage": { "type": "integer" },
+        "worksheet": { "type": "integer" },
+        "passage_pdf": { "type": "integer" },
+        "worksheet_pdf": { "type": "integer" }
+      }
+    },
+    "passage_structure": {
+      "type": "object",
+      "required": ["paragraph_count", "paragraphs", "image_slots", "glossary_slots"],
+      "properties": {
+        "paragraph_count": { "type": "integer", "minimum": 1 },
+        "paragraphs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["paragraph_number", "label", "verified_text"],
+            "properties": {
+              "paragraph_number": { "type": "integer", "minimum": 1 },
+              "label": { "type": "string" },
+              "verified_text": { "type": "string" },
+              "role": { "type": "string" }
+            }
+          }
+        },
+        "image_slots": { "type": "array" },
+        "glossary_slots": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["term", "definition"],
+            "properties": {
+              "term": { "type": "string" },
+              "definition": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "learning_data": {
+      "type": "object",
+      "required": ["paragraph_analysis", "overall_core_content", "summary_organizer", "one_sentence_summary"],
+      "properties": {
+        "paragraph_analysis": { "type": "array" },
+        "overall_core_content": { "type": "object" },
+        "summary_organizer": { "type": "object" },
+        "one_sentence_summary": { "type": "object" }
+      }
+    },
+    "answer_key_ref": { "type": "string" },
+    "source_verification": {
+      "type": "object",
+      "required": ["text_verified", "layout_verified", "notes"],
+      "properties": {
+        "text_verified": { "type": "boolean" },
+        "layout_verified": { "type": "boolean" },
+        "notes": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

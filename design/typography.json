@@ -1,0 +1,17 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "font_identification_status": "original_font_name_unconfirmed_using_role_substitutes",
+  "substitute_font_stack_korean": "'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif",
+  "roles": {
+    "FONT_SECTION_TITLE": { "size_pt": 16.5, "weight": 700, "line_height": 1.3, "usage": "지문 제목, 활동 제목" },
+    "FONT_PASSAGE_BODY": { "size_pt": 11.5, "weight": 400, "line_height": 2.05, "letter_spacing_em": -0.01, "usage": "지문 문단 본문" },
+    "FONT_PARAGRAPH_LABEL": { "size_pt": 8.5, "weight": 700, "line_height": 1.0, "usage": "1문단~4문단 둥근 라벨" },
+    "FONT_META_TAG": { "size_pt": 8.2, "weight": 700, "line_height": 1.0, "usage": "설명문 | 과학 4-1 태그" },
+    "FONT_CAPTION": { "size_pt": 8.5, "weight": 400, "line_height": 1.3, "usage": "이미지 캡션" },
+    "FONT_GLOSSARY": { "size_pt": 8.2, "weight": 400, "line_height": 1.6, "usage": "하단 낱말 풀이" },
+    "FONT_WORKSHEET_HEADER": { "size_pt": 10.5, "weight": 600, "line_height": 1.3, "usage": "노트 정리 상단 안내 문구" },
+    "FONT_TABLE_HEADER": { "size_pt": 9.5, "weight": 700, "line_height": 1.2, "usage": "중심 내용 찾기 표 헤더" },
+    "FONT_TABLE_BODY": { "size_pt": 9.8, "weight": 400, "line_height": 1.65, "usage": "중심 내용 찾기 표·내용 간추리기·한 문장 정리 본문" },
+    "FONT_PAGE_NUMBER": { "size_pt": 10.0, "weight": 700, "line_height": 1.0, "usage": "하단 쪽수" }
+  }
+}

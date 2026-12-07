@@ -1,0 +1,177 @@
+{
+  "page_id": "PAGE_189",
+  "page_number": 189,
+  "printed_page": 177,
+  "unit_id": "UNIT_011",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_production",
+  "pedagogical_purpose": "Independent paragraph writing, peer editing, additional topics, and test prep for Unit 11.",
+  "layout_id": "TPL_WRITING_PRODUCTION",
+  "source_image": "assets/original_pages/page_189.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.47
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 20 Writing sentences or a paragraph",
+      "normalized_text": "ACTIVITY 20 Writing sentences or a paragraph",
+      "position": {
+        "x": 25.73,
+        "y": 115.26,
+        "width": 109.52,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write six tO twelve sentences on a separate piece ofpaper. Write about an important personal",
+      "normalized_text": "Write six tO twelve sentences on a separate piece ofpaper. Write about an important personal",
+      "position": {
+        "x": 25.56,
+        "y": 123.39,
+        "width": 152.18,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "event that happened in the past• Examples include a birthday, a graduation, gettmg your",
+      "normalized_text": "event that happened in the past• Examples include a birthday, a graduation, gettmg your",
+      "position": {
+        "x": 25.73,
+        "y": 128.29,
+        "width": 144.05,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "driver's license, or another very lmportant event t0 you. Use simple past verbs. For help, you",
+      "normalized_text": "driver's license, or another very lmportant event t0 you. Use simple past verbs. For help, you",
+      "position": {
+        "x": 25.73,
+        "y": 132.86,
+        "width": 149.64,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "can follow the examples in Activity 18 and Activity 19. For more information aboutwriting a",
+      "normalized_text": "can follow the examples in Activity 18 and Activity 19. For more information aboutwriting a",
+      "position": {
+        "x": 25.73,
+        "y": 137.77,
+        "width": 152.18,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "paragraph, see the Writer's Handbook.",
+      "normalized_text": "paragraph, see the Writer's Handbook.",
+      "position": {
+        "x": 25.73,
+        "y": 142.68,
+        "width": 60.77,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "-국수로?",
+      "normalized_text": "-국수로?",
+      "position": {
+        "x": 5.76,
+        "y": 162.31,
+        "width": 183.49,
+        "height": 61.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_189_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 152.84,
+      "width_mm": 209.9,
+      "height_mm": 135.4,
+      "coverage_ratio": 0.456
+    }
+  ]
+}

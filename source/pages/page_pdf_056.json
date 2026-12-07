@@ -1,0 +1,28 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "page_id": "PRINTED_096",
+  "pdf_page_index": 56,
+  "printed_page_number": 96,
+  "page_type": "ANSWER_EXPLANATION",
+  "week_id": null,
+  "lesson_id": null,
+  "template_id": "TPL_ANSWER_EXPLANATION",
+  "page_size": {
+    "width_pt": 566.4,
+    "height_pt": 835.4,
+    "source": "scanned_pdf_canvas"
+  },
+  "sections": [],
+  "layout": {
+    "coordinate_system": "normalized_page",
+    "blocks": []
+  },
+  "source_image": {
+    "asset_id": "SRC_PDF_PAGE_056",
+    "file_path": "assets/original_page_images/page_pdf_056.png"
+  },
+  "verification": {
+    "ocr_status": "direct_vision_extracted",
+    "visual_review_status": "ai_visually_verified"
+  }
+}

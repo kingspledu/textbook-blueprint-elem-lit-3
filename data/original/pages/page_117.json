@@ -1,0 +1,727 @@
+{
+  "page_id": "PAGE_117",
+  "page_number": 117,
+  "printed_page": 105,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_activity",
+  "pedagogical_purpose": "Guided sentence writing using Unit 7 vocabulary.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_117.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.034
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Dave and I have mathclass on monday and thursday. (3)",
+      "normalized_text": "3. Dave and I have mathclass on monday and thursday. (3)",
+      "position": {
+        "x": 27.08,
+        "y": 23.19,
+        "width": 95.47,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Jacob, Daniel,Joshua are no in our class. (2)",
+      "normalized_text": "4. Jacob, Daniel,Joshua are no in our class. (2)",
+      "position": {
+        "x": 26.91,
+        "y": 38.59,
+        "width": 75.83,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Dave andJacob have fifteen year old. (2)",
+      "normalized_text": "5. Dave andJacob have fifteen year old. (2)",
+      "position": {
+        "x": 26.91,
+        "y": 53.99,
+        "width": 70.59,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 17 Writing sentences With vocabulary in context",
+      "normalized_text": "ACTIVITY 17 Writing sentences With vocabulary in context",
+      "position": {
+        "x": 25.05,
+        "y": 71.76,
+        "width": 135.59,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Complete each sentence with the correct word from the box. Then copy the sentences with the",
+      "normalized_text": "Complete each sentence with the correct word from the box. Then copy the sentences with the",
+      "position": {
+        "x": 25.22,
+        "y": 79.89,
+        "width": 153.53,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "correct capital letters and punctuation.",
+      "normalized_text": "correct capital letters and punctuation.",
+      "position": {
+        "x": 25.05,
+        "y": 84.8,
+        "width": 63.31,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "country",
+      "normalized_text": "country",
+      "position": {
+        "x": 29.12,
+        "y": 93.77,
+        "width": 10.5,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "leave",
+      "normalized_text": "leave",
+      "position": {
+        "x": 67.03,
+        "y": 93.77,
+        "width": 6.94,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ninety",
+      "normalized_text": "ninety",
+      "position": {
+        "x": 101.9,
+        "y": 94.27,
+        "width": 8.13,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PlZZa",
+      "normalized_text": "PlZZa",
+      "position": {
+        "x": 138.3,
+        "y": 94.95,
+        "width": 6.6,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "three",
+      "normalized_text": "three",
+      "position": {
+        "x": 170.97,
+        "y": 94.27,
+        "width": 7.11,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "dream",
+      "normalized_text": "dream",
+      "position": {
+        "x": 29.12,
+        "y": 98.84,
+        "width": 8.63,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "mean",
+      "normalized_text": "mean",
+      "position": {
+        "x": 67.03,
+        "y": 99.86,
+        "width": 7.45,
+        "height": 1.69,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "pe叩le",
+      "normalized_text": "pe叩le",
+      "position": {
+        "x": 101.9,
+        "y": 99.35,
+        "width": 9.14,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "teach",
+      "normalized_text": "teach",
+      "position": {
+        "x": 138.13,
+        "y": 99.52,
+        "width": 7.62,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "year",
+      "normalized_text": "year",
+      "position": {
+        "x": 170.97,
+        "y": 100.2,
+        "width": 5.92,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. miSS jones and mr. mills",
+      "normalized_text": "1. miSS jones and mr. mills",
+      "position": {
+        "x": 26.91,
+        "y": 107.98,
+        "width": 43.84,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "at washington high school",
+      "normalized_text": "at washington high school",
+      "position": {
+        "x": 105.8,
+        "y": 108.32,
+        "width": 42.49,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2• my grandfather is",
+      "normalized_text": "2• my grandfather is",
+      "position": {
+        "x": 26.58,
+        "y": 123.22,
+        "width": 34.02,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "years 01d",
+      "normalized_text": "years 01d",
+      "position": {
+        "x": 95.3,
+        "y": 123.72,
+        "width": 14.39,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. my brother is 01훼y",
+      "normalized_text": "3. my brother is 01훼y",
+      "position": {
+        "x": 26.41,
+        "y": 138.62,
+        "width": 35.38,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "years old",
+      "normalized_text": "years old",
+      "position": {
+        "x": 96.49,
+        "y": 138.96,
+        "width": 14.22,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. how many",
+      "normalized_text": "4. how many",
+      "position": {
+        "x": 26.24,
+        "y": 154.02,
+        "width": 22.68,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "are in your family",
+      "normalized_text": "are in your family",
+      "position": {
+        "x": 83.79,
+        "y": 154.36,
+        "width": 28.61,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. ilike",
+      "normalized_text": "5. ilike",
+      "position": {
+        "x": 26.24,
+        "y": 169.42,
+        "width": 13.37,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "with a 10t cheese and vegetables",
+      "normalized_text": "with a 10t cheese and vegetables",
+      "position": {
+        "x": 74.48,
+        "y": 169.59,
+        "width": 55.86,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. there are 365 days in one",
+      "normalized_text": "6. there are 365 days in one",
+      "position": {
+        "x": 26.24,
+        "y": 184.82,
+        "width": 46.04,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. what time does the bus",
+      "normalized_text": "7. what time does the bus",
+      "position": {
+        "x": 26.07,
+        "y": 200.06,
+        "width": 43.0,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. the words begin and start",
+      "normalized_text": "8. the words begin and start",
+      "position": {
+        "x": 26.07,
+        "y": 215.46,
+        "width": 46.04,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the same thing",
+      "normalized_text": "the same thing",
+      "position": {
+        "x": 106.47,
+        "y": 215.8,
+        "width": 24.21,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. a11 students",
+      "normalized_text": "9. a11 students",
+      "position": {
+        "x": 25.9,
+        "y": 230.86,
+        "width": 23.7,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Of a life without tests",
+      "normalized_text": "Of a life without tests",
+      "position": {
+        "x": 84.98,
+        "y": 231.2,
+        "width": 34.19,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. germany is a",
+      "normalized_text": "10. germany is a",
+      "position": {
+        "x": 24.38,
+        "y": 246.26,
+        "width": 27.25,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln europe",
+      "normalized_text": "ln europe",
+      "position": {
+        "x": 86.84,
+        "y": 247.62,
+        "width": 15.23,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "105",
+      "normalized_text": "105",
+      "position": {
+        "x": 196.53,
+        "y": 276.05,
+        "width": 5.08,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

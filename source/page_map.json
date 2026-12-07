@@ -1,0 +1,1504 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "total_pdf_pages": 71,
+  "pages": [
+    {
+      "pdf_page_index": 1,
+      "printed_page_number": null,
+      "page_id": "PDF_001_COVER",
+      "page_type": "COVER",
+      "template_id": "TPL_COVER",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_001.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 2,
+      "printed_page_number": null,
+      "page_id": "PDF_002_TOC_01",
+      "page_type": "TABLE_OF_CONTENTS",
+      "template_id": "TPL_TABLE_OF_CONTENTS",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_002.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 3,
+      "printed_page_number": null,
+      "page_id": "PDF_003_TOC_02",
+      "page_type": "TABLE_OF_CONTENTS",
+      "template_id": "TPL_TABLE_OF_CONTENTS",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_003.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 4,
+      "printed_page_number": 8,
+      "page_id": "PRINTED_008",
+      "page_type": "INTRODUCTION",
+      "template_id": "TPL_INTRODUCTION",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_004.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 5,
+      "printed_page_number": 45,
+      "page_id": "PRINTED_045",
+      "page_type": "WEEK_DIVIDER",
+      "template_id": "TPL_WEEK_DIVIDER",
+      "week_id": "W01",
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_005.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 6,
+      "printed_page_number": 46,
+      "page_id": "PRINTED_046",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W01",
+      "lesson_id": "W01D01",
+      "body_title": "바닷속의 살아 있는 화석들",
+      "toc_title": "바닷속의 살아 있는 화석들",
+      "title_mismatch": false,
+      "genre": "설명문",
+      "subject": "과학",
+      "grade_term": "4-1",
+      "source_image": "assets/original_page_images/page_pdf_006.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 7,
+      "printed_page_number": 47,
+      "page_id": "PRINTED_047",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W01",
+      "lesson_id": "W01D01",
+      "body_title": "바닷속의 살아 있는 화석들",
+      "source_image": "assets/original_page_images/page_pdf_007.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 8,
+      "printed_page_number": 48,
+      "page_id": "PRINTED_048",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W01",
+      "lesson_id": "W01D02",
+      "body_title": "키즈 마케팅과 실버 마케팅",
+      "toc_title": "키즈 마케팅과 실버 마케팅",
+      "title_mismatch": false,
+      "genre": "설명문",
+      "subject": "사회",
+      "grade_term": "4-2",
+      "source_image": "assets/original_page_images/page_pdf_008.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 9,
+      "printed_page_number": 49,
+      "page_id": "PRINTED_049",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W01",
+      "lesson_id": "W01D02",
+      "body_title": "키즈 마케팅과 실버 마케팅",
+      "source_image": "assets/original_page_images/page_pdf_009.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 10,
+      "printed_page_number": 50,
+      "page_id": "PRINTED_050",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W01",
+      "lesson_id": "W01D03",
+      "body_title": "동화 「행복한 왕자」를 읽고",
+      "toc_title": "동화 「행복한 왕자」를 읽고",
+      "title_mismatch": false,
+      "genre": "감상문",
+      "subject": "국어",
+      "grade_term": "5-1",
+      "source_image": "assets/original_page_images/page_pdf_010.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 11,
+      "printed_page_number": 51,
+      "page_id": "PRINTED_051",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W01",
+      "lesson_id": "W01D03",
+      "body_title": "동화 「행복한 왕자」를 읽고",
+      "source_image": "assets/original_page_images/page_pdf_011.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 12,
+      "printed_page_number": 52,
+      "page_id": "PRINTED_052",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W01",
+      "lesson_id": "W01D04",
+      "body_title": "화산이 폭발할 때 무엇이 나올까?",
+      "toc_title": "화산이 폭발할 때 무엇이 나올까?",
+      "title_mismatch": false,
+      "genre": "설명문",
+      "subject": "과학",
+      "grade_term": "4-1",
+      "source_image": "assets/original_page_images/page_pdf_012.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 13,
+      "printed_page_number": 53,
+      "page_id": "PRINTED_053",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W01",
+      "lesson_id": "W01D04",
+      "body_title": "화산이 폭발할 때 무엇이 나올까?",
+      "source_image": "assets/original_page_images/page_pdf_013.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 14,
+      "printed_page_number": 54,
+      "page_id": "PRINTED_054",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W01",
+      "lesson_id": "W01D05",
+      "body_title": "세계화, 빛과 그림자",
+      "toc_title": "세계화, 빛과 그림자",
+      "title_mismatch": false,
+      "genre": "대화문",
+      "subject": "사회",
+      "grade_term": "4-1",
+      "source_image": "assets/original_page_images/page_pdf_014.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 15,
+      "printed_page_number": 55,
+      "page_id": "PRINTED_055",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W01",
+      "lesson_id": "W01D05",
+      "body_title": "세계화, 빛과 그림자",
+      "source_image": "assets/original_page_images/page_pdf_015.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 16,
+      "printed_page_number": 56,
+      "page_id": "PRINTED_056",
+      "page_type": "WEEKLY_BREAK_ACTIVITY",
+      "template_id": "TPL_WEEKLY_BREAK_W01",
+      "week_id": "W01",
+      "lesson_id": null,
+      "activity_title": "틀린 말을 찾아라!",
+      "activity_type": "spelling_correction_scenes",
+      "source_image": "assets/original_page_images/page_pdf_016.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 17,
+      "printed_page_number": 57,
+      "page_id": "PRINTED_057",
+      "page_type": "WEEK_DIVIDER",
+      "template_id": "TPL_WEEK_DIVIDER",
+      "week_id": "W02",
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_017.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 18,
+      "printed_page_number": 58,
+      "page_id": "PRINTED_058",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W02",
+      "lesson_id": "W02D01",
+      "body_title": "세계가 인정한 한글의 우수성",
+      "toc_title": "세계가 인정한 한글의 우수성",
+      "title_mismatch": false,
+      "genre": "기사문",
+      "subject": "국어",
+      "grade_term": "5-2",
+      "source_image": "assets/original_page_images/page_pdf_018.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 19,
+      "printed_page_number": 59,
+      "page_id": "PRINTED_059",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W02",
+      "lesson_id": "W02D01",
+      "body_title": "세계가 인정한 한글의 우수성",
+      "source_image": "assets/original_page_images/page_pdf_019.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 20,
+      "printed_page_number": 60,
+      "page_id": "PRINTED_060",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W02",
+      "lesson_id": "W02D02",
+      "body_title": "신기한 빛, 엑스선의 사용",
+      "toc_title": "신기한 빛, 엑스선의 사용",
+      "title_mismatch": false,
+      "genre": "설명문",
+      "subject": "과학",
+      "grade_term": "5-1",
+      "source_image": "assets/original_page_images/page_pdf_020.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 21,
+      "printed_page_number": 61,
+      "page_id": "PRINTED_061",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W02",
+      "lesson_id": "W02D02",
+      "body_title": "신기한 빛, 엑스선의 사용",
+      "source_image": "assets/original_page_images/page_pdf_021.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 22,
+      "printed_page_number": 62,
+      "page_id": "PRINTED_062",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W02",
+      "lesson_id": "W02D03",
+      "body_title": "소중한 문화유산, 보물과 국보",
+      "toc_title": "소중한 국가유산, 보물과 국보",
+      "title_mismatch": true,
+      "genre": "설명문",
+      "subject": "사회",
+      "grade_term": "4-1",
+      "source_image": "assets/original_page_images/page_pdf_022.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 23,
+      "printed_page_number": 63,
+      "page_id": "PRINTED_063",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W02",
+      "lesson_id": "W02D03",
+      "body_title": "소중한 문화유산, 보물과 국보",
+      "source_image": "assets/original_page_images/page_pdf_023.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 24,
+      "printed_page_number": 64,
+      "page_id": "PRINTED_064",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W02",
+      "lesson_id": "W02D04",
+      "body_title": "같은 낱말인데 뜻이 다르다고?",
+      "toc_title": "같은 낱말인데 뜻이 다르다고?",
+      "title_mismatch": false,
+      "genre": "설명문",
+      "subject": "국어",
+      "grade_term": "5-1",
+      "source_image": "assets/original_page_images/page_pdf_024.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 25,
+      "printed_page_number": 65,
+      "page_id": "PRINTED_065",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W02",
+      "lesson_id": "W02D04",
+      "body_title": "같은 낱말인데 뜻이 다르다고?",
+      "source_image": "assets/original_page_images/page_pdf_025.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 26,
+      "printed_page_number": 66,
+      "page_id": "PRINTED_066",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W02",
+      "lesson_id": "W02D05",
+      "body_title": "바다를 살려야 해!",
+      "toc_title": "바다를 살려야 해!",
+      "title_mismatch": false,
+      "genre": "생활문",
+      "subject": "과학",
+      "grade_term": "5-2",
+      "source_image": "assets/original_page_images/page_pdf_026.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 27,
+      "printed_page_number": 67,
+      "page_id": "PRINTED_067",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W02",
+      "lesson_id": "W02D05",
+      "body_title": "바다를 살려야 해!",
+      "source_image": "assets/original_page_images/page_pdf_027.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 28,
+      "printed_page_number": 68,
+      "page_id": "PRINTED_068",
+      "page_type": "WEEKLY_BREAK_ACTIVITY",
+      "template_id": "TPL_WEEKLY_BREAK_W02",
+      "week_id": "W02",
+      "lesson_id": null,
+      "activity_title": "뜻이 다양해, 다의어 퀴즈!",
+      "activity_type": "polysemy_common_word_quiz",
+      "source_image": "assets/original_page_images/page_pdf_028.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 29,
+      "printed_page_number": 69,
+      "page_id": "PRINTED_069",
+      "page_type": "WEEK_DIVIDER",
+      "template_id": "TPL_WEEK_DIVIDER",
+      "week_id": "W03",
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_029.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 30,
+      "printed_page_number": 70,
+      "page_id": "PRINTED_070",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W03",
+      "lesson_id": "W03D01",
+      "body_title": "문화유산의 도시, 경주를 다녀와서",
+      "toc_title": "문화유산의 도시, 경주를 다녀와서",
+      "title_mismatch": false,
+      "genre": "기행문",
+      "subject": "사회",
+      "grade_term": "4-1",
+      "source_image": "assets/original_page_images/page_pdf_030.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 31,
+      "printed_page_number": 71,
+      "page_id": "PRINTED_071",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W03",
+      "lesson_id": "W03D01",
+      "body_title": "문화유산의 도시, 경주를 다녀와서",
+      "source_image": "assets/original_page_images/page_pdf_031.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 32,
+      "printed_page_number": 72,
+      "page_id": "PRINTED_072",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W03",
+      "lesson_id": "W03D02",
+      "body_title": "대한민국에서 가장 높은 산은?",
+      "toc_title": "대한민국에서 가장 높은 산은?",
+      "title_mismatch": false,
+      "genre": "설명문",
+      "subject": "사회",
+      "grade_term": "5-1",
+      "source_image": "assets/original_page_images/page_pdf_032.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 33,
+      "printed_page_number": 73,
+      "page_id": "PRINTED_073",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W03",
+      "lesson_id": "W03D02",
+      "body_title": "대한민국에서 가장 높은 산은?",
+      "source_image": "assets/original_page_images/page_pdf_033.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 34,
+      "printed_page_number": 74,
+      "page_id": "PRINTED_074",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W03",
+      "lesson_id": "W03D03",
+      "body_title": "반짝반짝, 별과 행성의 구별",
+      "toc_title": "반짝반짝, 별과 행성의 구별",
+      "title_mismatch": false,
+      "genre": "설명문",
+      "subject": "과학",
+      "grade_term": "4-2",
+      "source_image": "assets/original_page_images/page_pdf_034.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 35,
+      "printed_page_number": 75,
+      "page_id": "PRINTED_075",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W03",
+      "lesson_id": "W03D03",
+      "body_title": "반짝반짝, 별과 행성의 구별",
+      "source_image": "assets/original_page_images/page_pdf_035.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 36,
+      "printed_page_number": 76,
+      "page_id": "PRINTED_076",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W03",
+      "lesson_id": "W03D04",
+      "body_title": "위인전 「유일한」을 읽고",
+      "toc_title": "위인전 「유일한」을 읽고",
+      "title_mismatch": false,
+      "genre": "감상문",
+      "subject": "국어",
+      "grade_term": "4-2",
+      "source_image": "assets/original_page_images/page_pdf_036.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 37,
+      "printed_page_number": 77,
+      "page_id": "PRINTED_077",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W03",
+      "lesson_id": "W03D04",
+      "body_title": "위인전 「유일한」을 읽고",
+      "source_image": "assets/original_page_images/page_pdf_037.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 38,
+      "printed_page_number": 78,
+      "page_id": "PRINTED_078",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W03",
+      "lesson_id": "W03D05",
+      "body_title": "역사 왜곡, 더 이상은 안 됩니다!",
+      "toc_title": "역사 왜곡, 더 이상은 안 됩니다!",
+      "title_mismatch": false,
+      "genre": "논설문",
+      "subject": "국어",
+      "grade_term": "5-1",
+      "source_image": "assets/original_page_images/page_pdf_038.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 39,
+      "printed_page_number": 79,
+      "page_id": "PRINTED_079",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W03",
+      "lesson_id": "W03D05",
+      "body_title": "역사 왜곡, 더 이상은 안 됩니다!",
+      "source_image": "assets/original_page_images/page_pdf_039.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 40,
+      "printed_page_number": 80,
+      "page_id": "PRINTED_080",
+      "page_type": "WEEKLY_BREAK_ACTIVITY",
+      "template_id": "TPL_WEEKLY_BREAK_W03",
+      "week_id": "W03",
+      "lesson_id": null,
+      "activity_title": "떠오르는 낱말을 찾아라!",
+      "activity_type": "image_association_word_choice",
+      "source_image": "assets/original_page_images/page_pdf_040.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 41,
+      "printed_page_number": 81,
+      "page_id": "PRINTED_081",
+      "page_type": "WEEK_DIVIDER",
+      "template_id": "TPL_WEEK_DIVIDER",
+      "week_id": "W04",
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_041.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 42,
+      "printed_page_number": 82,
+      "page_id": "PRINTED_082",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W04",
+      "lesson_id": "W04D01",
+      "body_title": "인디언의 온도계, 귀뚜라미",
+      "toc_title": "인디언의 온도계, 귀뚜라미",
+      "title_mismatch": false,
+      "genre": "설명문",
+      "subject": "과학",
+      "grade_term": "4-2",
+      "source_image": "assets/original_page_images/page_pdf_042.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 43,
+      "printed_page_number": 83,
+      "page_id": "PRINTED_083",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W04",
+      "lesson_id": "W04D01",
+      "body_title": "인디언의 온도계, 귀뚜라미",
+      "source_image": "assets/original_page_images/page_pdf_043.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 44,
+      "printed_page_number": 84,
+      "page_id": "PRINTED_084",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W04",
+      "lesson_id": "W04D02",
+      "body_title": "기행문과 견문록",
+      "toc_title": "기행문과 견문록",
+      "title_mismatch": false,
+      "genre": "설명문",
+      "subject": "국어",
+      "grade_term": "5-2",
+      "source_image": "assets/original_page_images/page_pdf_044.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 45,
+      "printed_page_number": 85,
+      "page_id": "PRINTED_085",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W04",
+      "lesson_id": "W04D02",
+      "body_title": "기행문과 견문록",
+      "source_image": "assets/original_page_images/page_pdf_045.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 46,
+      "printed_page_number": 86,
+      "page_id": "PRINTED_086",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W04",
+      "lesson_id": "W04D03",
+      "body_title": "독일까, 약일까? 곰팡이의 두 얼굴",
+      "toc_title": "독일까, 약일까? 곰팡이의 두 얼굴",
+      "title_mismatch": false,
+      "genre": "설명문",
+      "subject": "과학",
+      "grade_term": "4-1",
+      "source_image": "assets/original_page_images/page_pdf_046.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 47,
+      "printed_page_number": 87,
+      "page_id": "PRINTED_087",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W04",
+      "lesson_id": "W04D03",
+      "body_title": "독일까, 약일까? 곰팡이의 두 얼굴",
+      "source_image": "assets/original_page_images/page_pdf_047.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 48,
+      "printed_page_number": 88,
+      "page_id": "PRINTED_088",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W04",
+      "lesson_id": "W04D04",
+      "body_title": "평등한 권리를 주장한 넬슨 만델라",
+      "toc_title": "평등한 권리를 주장한 넬슨 만델라",
+      "title_mismatch": false,
+      "genre": "대화문",
+      "subject": "사회",
+      "grade_term": "5-1",
+      "source_image": "assets/original_page_images/page_pdf_048.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 49,
+      "printed_page_number": 89,
+      "page_id": "PRINTED_089",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W04",
+      "lesson_id": "W04D04",
+      "body_title": "평등한 권리를 주장한 넬슨 만델라",
+      "source_image": "assets/original_page_images/page_pdf_049.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 50,
+      "printed_page_number": 90,
+      "page_id": "PRINTED_090",
+      "page_type": "READING_PASSAGE",
+      "template_id": "TPL_READING_PASSAGE",
+      "week_id": "W04",
+      "lesson_id": "W04D05",
+      "body_title": "다가오는 독도의 날",
+      "toc_title": "다가오는 독도의 날",
+      "title_mismatch": false,
+      "genre": "기사문",
+      "subject": "사회",
+      "grade_term": "5-2",
+      "source_image": "assets/original_page_images/page_pdf_050.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 51,
+      "printed_page_number": 91,
+      "page_id": "PRINTED_091",
+      "page_type": "NOTE_SUMMARY_WORKSHEET",
+      "template_id": "TPL_NOTE_SUMMARY",
+      "week_id": "W04",
+      "lesson_id": "W04D05",
+      "body_title": "다가오는 독도의 날",
+      "source_image": "assets/original_page_images/page_pdf_051.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 52,
+      "printed_page_number": 92,
+      "page_id": "PRINTED_092",
+      "page_type": "WEEKLY_BREAK_ACTIVITY",
+      "template_id": "TPL_WEEKLY_BREAK_W04",
+      "week_id": "W04",
+      "lesson_id": null,
+      "activity_title": "가로세로 낱말 퍼즐",
+      "activity_type": "crossword_with_initial_consonant_hints",
+      "source_image": "assets/original_page_images/page_pdf_052.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 53,
+      "printed_page_number": 93,
+      "printed_page_estimated": true,
+      "page_id": "PRINTED_093_EST",
+      "page_type": "ANSWER_COVER",
+      "template_id": "TPL_ANSWER_COVER",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_053.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 54,
+      "printed_page_number": 94,
+      "page_id": "PRINTED_094",
+      "page_type": "ANSWER_EXPLANATION",
+      "template_id": "TPL_ANSWER_EXPLANATION",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_054.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 55,
+      "printed_page_number": 95,
+      "page_id": "PRINTED_095",
+      "page_type": "ANSWER_EXPLANATION",
+      "template_id": "TPL_ANSWER_EXPLANATION",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_055.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 56,
+      "printed_page_number": 96,
+      "page_id": "PRINTED_096",
+      "page_type": "ANSWER_EXPLANATION",
+      "template_id": "TPL_ANSWER_EXPLANATION",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_056.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 57,
+      "printed_page_number": 97,
+      "page_id": "PRINTED_097",
+      "page_type": "ANSWER_EXPLANATION",
+      "template_id": "TPL_ANSWER_EXPLANATION",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_057.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 58,
+      "printed_page_number": 98,
+      "page_id": "PRINTED_098",
+      "page_type": "ANSWER_EXPLANATION",
+      "template_id": "TPL_ANSWER_EXPLANATION",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_058.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 59,
+      "printed_page_number": 99,
+      "page_id": "PRINTED_099",
+      "page_type": "ANSWER_EXPLANATION",
+      "template_id": "TPL_ANSWER_EXPLANATION",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_059.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 60,
+      "printed_page_number": 100,
+      "page_id": "PRINTED_100",
+      "page_type": "ANSWER_EXPLANATION",
+      "template_id": "TPL_ANSWER_EXPLANATION",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_060.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 61,
+      "printed_page_number": 101,
+      "page_id": "PRINTED_101",
+      "page_type": "ANSWER_EXPLANATION",
+      "template_id": "TPL_ANSWER_EXPLANATION",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_061.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 62,
+      "printed_page_number": 102,
+      "page_id": "PRINTED_102",
+      "page_type": "ANSWER_EXPLANATION",
+      "template_id": "TPL_ANSWER_EXPLANATION",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_062.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 63,
+      "printed_page_number": 103,
+      "page_id": "PRINTED_103",
+      "page_type": "ANSWER_EXPLANATION",
+      "template_id": "TPL_ANSWER_EXPLANATION",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_063.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 64,
+      "printed_page_number": 104,
+      "page_id": "PRINTED_104",
+      "page_type": "ANSWER_EXPLANATION",
+      "template_id": "TPL_ANSWER_EXPLANATION",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_064.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 65,
+      "printed_page_number": 105,
+      "page_id": "PRINTED_105",
+      "page_type": "ANSWER_EXPLANATION",
+      "template_id": "TPL_ANSWER_EXPLANATION",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_065.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 66,
+      "printed_page_number": 106,
+      "page_id": "PRINTED_106",
+      "page_type": "ANSWER_EXPLANATION",
+      "template_id": "TPL_ANSWER_EXPLANATION",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_066.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 67,
+      "printed_page_number": 107,
+      "page_id": "PRINTED_107",
+      "page_type": "ANSWER_EXPLANATION",
+      "template_id": "TPL_ANSWER_EXPLANATION",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_067.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 68,
+      "printed_page_number": 108,
+      "page_id": "PRINTED_108",
+      "page_type": "ANSWER_EXPLANATION",
+      "template_id": "TPL_ANSWER_EXPLANATION",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_068.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 69,
+      "printed_page_number": 109,
+      "page_id": "PRINTED_109",
+      "page_type": "ANSWER_EXPLANATION",
+      "template_id": "TPL_ANSWER_EXPLANATION",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_069.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 70,
+      "printed_page_number": 110,
+      "page_id": "PRINTED_110",
+      "page_type": "ANSWER_EXPLANATION",
+      "template_id": "TPL_ANSWER_EXPLANATION",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_070.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    },
+    {
+      "pdf_page_index": 71,
+      "printed_page_number": 111,
+      "page_id": "PRINTED_111",
+      "page_type": "ANSWER_EXPLANATION",
+      "template_id": "TPL_ANSWER_EXPLANATION",
+      "week_id": null,
+      "lesson_id": null,
+      "source_image": "assets/original_page_images/page_pdf_071.png",
+      "page_size_pt": {
+        "width_pt": 566.4,
+        "height_pt": 835.4,
+        "source": "scanned_pdf_canvas"
+      },
+      "image_size_px": {
+        "width": 1180,
+        "height": 1741
+      }
+    }
+  ]
+}

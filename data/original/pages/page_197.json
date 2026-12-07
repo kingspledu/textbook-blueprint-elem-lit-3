@@ -1,0 +1,557 @@
+{
+  "page_id": "PAGE_197",
+  "page_number": 197,
+  "printed_page": 185,
+  "unit_id": "UNIT_012",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 12.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_197.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.063
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 6 Writing complex sentences With time clauses",
+      "normalized_text": "ACTIVITY 6 Writing complex sentences With time clauses",
+      "position": {
+        "x": 26.58,
+        "y": 23.86,
+        "width": 133.56,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Combine the tWO simple sentences tO make tWO complex sentences. Use the connector in",
+      "normalized_text": "Combine the tWO simple sentences tO make tWO complex sentences. Use the connector in",
+      "position": {
+        "x": 26.75,
+        "y": 31.82,
+        "width": 144.22,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "parentheses. Use pronouns tO avoid repeating noun. Be careful with punctuation.",
+      "normalized_text": "parentheses. Use pronouns tO avoid repeating noun. Be careful with punctuation.",
+      "position": {
+        "x": 26.58,
+        "y": 36.73,
+        "width": 134.57,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. (when) I heard your good news. I was so happy.",
+      "normalized_text": "1. (when) I heard your good news. I was so happy.",
+      "position": {
+        "x": 28.44,
+        "y": 44.51,
+        "width": 81.59,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I `,•韜5 50 happy when heard your 200겭 news.",
+      "normalized_text": "I `,•韜5 50 happy when heard your 200겭 news.",
+      "position": {
+        "x": 34.87,
+        "y": 51.79,
+        "width": 71.43,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "When I heard your news, I was 50 happy.",
+      "normalized_text": "When I heard your news, I was 50 happy.",
+      "position": {
+        "x": 34.87,
+        "y": 59.24,
+        "width": 72.79,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. (before) You should read the bill carefully. You pay the bill.",
+      "normalized_text": "2. (before) You should read the bill carefully. You pay the bill.",
+      "position": {
+        "x": 27.93,
+        "y": 70.58,
+        "width": 99.7,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. (before) We went to bed. We watched that 101뾩 movie.",
+      "normalized_text": "3. (before) We went to bed. We watched that 101뾩 movie.",
+      "position": {
+        "x": 27.76,
+        "y": 95.97,
+        "width": 94.12,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. (after) I ate lunch. I washed my dish and put it in the cabinet.",
+      "normalized_text": "4. (after) I ate lunch. I washed my dish and put it in the cabinet.",
+      "position": {
+        "x": 27.42,
+        "y": 121.19,
+        "width": 105.12,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. (before) Natalia went to England. Natalia did not speak any English.",
+      "normalized_text": "5. (before) Natalia went to England. Natalia did not speak any English.",
+      "position": {
+        "x": 27.42,
+        "y": 146.57,
+        "width": 116.63,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. (when) My sister decided to buy those shoes. My sister saw the low price.",
+      "normalized_text": "6. (when) My sister decided to buy those shoes. My sister saw the low price.",
+      "position": {
+        "x": 27.25,
+        "y": 171.79,
+        "width": 124.08,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Using lffor Condition",
+      "normalized_text": "Using lffor Condition",
+      "position": {
+        "x": 25.56,
+        "y": 199.72,
+        "width": 55.35,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Use the connector ifin a dependent clause tO shOW a condition. 로弋 dependent clause that starts",
+      "normalized_text": "Use the connector ifin a dependent clause tO shOW a condition. 로弋 dependent clause that starts",
+      "position": {
+        "x": 25.05,
+        "y": 207.84,
+        "width": 152.69,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "with ifis called an ifclause.",
+      "normalized_text": "with ifis called an ifclause.",
+      "position": {
+        "x": 25.05,
+        "y": 212.92,
+        "width": 45.37,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "INDEPENDENT CLAUSE",
+      "normalized_text": "INDEPENDENT CLAUSE",
+      "position": {
+        "x": 28.44,
+        "y": 224.09,
+        "width": 37.92,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "IF CLAUSE",
+      "normalized_text": "IF CLAUSE",
+      "position": {
+        "x": 106.81,
+        "y": 224.6,
+        "width": 16.76,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "You cannot check your emall in this room",
+      "normalized_text": "You cannot check your emall in this room",
+      "position": {
+        "x": 28.27,
+        "y": 230.02,
+        "width": 56.71,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "if the lnternet does not work here.",
+      "normalized_text": "if the lnternet does not work here.",
+      "position": {
+        "x": 106.81,
+        "y": 230.52,
+        "width": 47.23,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "You need six eggs",
+      "normalized_text": "You need six eggs",
+      "position": {
+        "x": 28.1,
+        "y": 235.94,
+        "width": 25.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "if you want to make a cake for ten people.",
+      "normalized_text": "if you want to make a cake for ten people.",
+      "position": {
+        "x": 106.81,
+        "y": 236.62,
+        "width": 58.23,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The passengers will miss their second flight",
+      "normalized_text": "The passengers will miss their second flight",
+      "position": {
+        "x": 28.1,
+        "y": 242.03,
+        "width": 60.77,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "if their fi「st flight arrives late.",
+      "normalized_text": "if their fi「st flight arrives late.",
+      "position": {
+        "x": 106.81,
+        "y": 242.54,
+        "width": 39.44,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Remember tO use a comma after an ifclause at the beginning Of a sentence.",
+      "normalized_text": "Remember tO use a comma after an ifclause at the beginning Of a sentence.",
+      "position": {
+        "x": 24.88,
+        "y": 254.05,
+        "width": 122.39,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "If we have extra time, we want tO play basketball.",
+      "normalized_text": "If we have extra time, we want tO play basketball.",
+      "position": {
+        "x": 31.99,
+        "y": 262.51,
+        "width": 81.76,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "We want tO play basketball if we have extra time.",
+      "normalized_text": "We want tO play basketball if we have extra time.",
+      "position": {
+        "x": 31.65,
+        "y": 267.59,
+        "width": 81.59,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "185",
+      "normalized_text": "185",
+      "position": {
+        "x": 196.7,
+        "y": 277.24,
+        "width": 4.91,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_197_01",
+      "type": "photo_or_illustration",
+      "x_mm": 24.88,
+      "y_mm": 222.06,
+      "width_mm": 156.75,
+      "height_mm": 25.73,
+      "coverage_ratio": 0.065
+    }
+  ]
+}

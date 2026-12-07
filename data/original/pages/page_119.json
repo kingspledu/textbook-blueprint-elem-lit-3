@@ -1,0 +1,557 @@
+{
+  "page_id": "PAGE_119",
+  "page_number": 119,
+  "printed_page": 107,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_production",
+  "pedagogical_purpose": "Independent paragraph writing, peer editing, additional topics, and test prep for Unit 7.",
+  "layout_id": "TPL_WRITING_PRODUCTION",
+  "source_image": "assets/original_pages/page_119.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.316
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 19 Guided writing",
+      "normalized_text": "ACTIVITY 19 Guided writing",
+      "position": {
+        "x": 26.58,
+        "y": 22.0,
+        "width": 65.17,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write the paragraph from Activity 18 again, but make the changes listed below.",
+      "normalized_text": "Write the paragraph from Activity 18 again, but make the changes listed below.",
+      "position": {
+        "x": 26.41,
+        "y": 30.3,
+        "width": 129.16,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Title:",
+      "normalized_text": "Title:",
+      "position": {
+        "x": 26.24,
+        "y": 37.57,
+        "width": 9.14,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change Our to 71/꾀r.",
+      "normalized_text": "Change Our to 71/꾀r.",
+      "position": {
+        "x": 52.14,
+        "y": 37.74,
+        "width": 33.69,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 1:",
+      "normalized_text": "Sentence 1:",
+      "position": {
+        "x": 26.58,
+        "y": 43.33,
+        "width": 18.62,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change to his cousin.",
+      "normalized_text": "Change to his cousin.",
+      "position": {
+        "x": 52.14,
+        "y": 43.5,
+        "width": 35.55,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 2:",
+      "normalized_text": "Sentence 2:",
+      "position": {
+        "x": 26.58,
+        "y": 48.91,
+        "width": 18.62,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I_Jse correct possessive pronoun.",
+      "normalized_text": "I_Jse correct possessive pronoun.",
+      "position": {
+        "x": 51.97,
+        "y": 49.08,
+        "width": 57.05,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 3:",
+      "normalized_text": "Sentence 3:",
+      "position": {
+        "x": 26.41,
+        "y": 54.67,
+        "width": 18.79,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Use the correct subject pronoun here and in sentences 4-10.",
+      "normalized_text": "Use the correct subject pronoun here and in sentences 4-10.",
+      "position": {
+        "x": 51.8,
+        "y": 54.84,
+        "width": 96.82,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 5:",
+      "normalized_text": "Sentence 5:",
+      "position": {
+        "x": 26.41,
+        "y": 60.25,
+        "width": 18.62,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Add Saturdays to the list of days they work.",
+      "normalized_text": "Add Saturdays to the list of days they work.",
+      "position": {
+        "x": 51.8,
+        "y": 60.42,
+        "width": 70.08,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 6:",
+      "normalized_text": "Sentence 6:",
+      "position": {
+        "x": 26.41,
+        "y": 66.01,
+        "width": 18.62,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change the same to different. Use the plural form ofjob.",
+      "normalized_text": "Change the same to different. Use the plural form ofjob.",
+      "position": {
+        "x": 51.97,
+        "y": 66.18,
+        "width": 88.87,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 7:",
+      "normalized_text": "Sentence 7:",
+      "position": {
+        "x": 26.41,
+        "y": 71.59,
+        "width": 18.62,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change mornings t0 nights.",
+      "normalized_text": "Change mornings t0 nights.",
+      "position": {
+        "x": 51.8,
+        "y": 71.76,
+        "width": 43.5,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 20 Writing sentences or a paragraph",
+      "normalized_text": "ACTIVITY 20 Writing sentences or a paragraph",
+      "position": {
+        "x": 25.73,
+        "y": 153.68,
+        "width": 109.52,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write five to ten sentences 이1 a separate piece ofpaper. Write about your weekly schedule. Use",
+      "normalized_text": "Write five to ten sentences 이1 a separate piece ofpaper. Write about your weekly schedule. Use",
+      "position": {
+        "x": 25.39,
+        "y": 161.81,
+        "width": 154.55,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the conjunction and tO connect nouns, verbs, and adjectives as necessary. For help, you can",
+      "normalized_text": "the conjunction and tO connect nouns, verbs, and adjectives as necessary. For help, you can",
+      "position": {
+        "x": 25.56,
+        "y": 166.55,
+        "width": 147.61,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "follow the examples in Activity 18 and Activity 19. For information about writing a paragraph,",
+      "normalized_text": "follow the examples in Activity 18 and Activity 19. For information about writing a paragraph,",
+      "position": {
+        "x": 25.39,
+        "y": 171.28,
+        "width": 154.89,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "see the Writer's Handbook.",
+      "normalized_text": "see the Writer's Handbook.",
+      "position": {
+        "x": 25.56,
+        "y": 176.19,
+        "width": 41.81,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ti『ed",
+      "normalized_text": "Ti『ed",
+      "position": {
+        "x": 27.76,
+        "y": 205.14,
+        "width": 8.29,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "businessmen",
+      "normalized_text": "businessmen",
+      "position": {
+        "x": 27.93,
+        "y": 209.54,
+        "width": 22.17,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "nap during",
+      "normalized_text": "nap during",
+      "position": {
+        "x": 27.93,
+        "y": 214.11,
+        "width": 17.94,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "thei『 COmmute.",
+      "normalized_text": "thei『 COmmute.",
+      "position": {
+        "x": 27.59,
+        "y": 218.51,
+        "width": 25.56,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "1예",
+      "normalized_text": "1예",
+      "position": {
+        "x": 197.2,
+        "y": 275.38,
+        "width": 5.08,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_119_01",
+      "type": "photo_or_illustration",
+      "x_mm": 24.88,
+      "y_mm": 187.87,
+      "width_mm": 185.02,
+      "height_mm": 98.67,
+      "coverage_ratio": 0.293
+    }
+  ]
+}

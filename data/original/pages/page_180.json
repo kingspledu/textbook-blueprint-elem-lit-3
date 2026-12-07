@@ -1,0 +1,337 @@
+{
+  "page_id": "PAGE_180",
+  "page_number": 180,
+  "printed_page": 168,
+  "unit_id": "UNIT_011",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 11.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_180.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.399
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 7 Scrambled sentences",
+      "normalized_text": "ACTIVITY 7 Scrambled sentences",
+      "position": {
+        "x": 28.44,
+        "y": 22.17,
+        "width": 79.22,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unscramble the words tO write sentences. Use correct capital letters and punctuation.",
+      "normalized_text": "Unscramble the words tO write sentences. Use correct capital letters and punctuation.",
+      "position": {
+        "x": 28.44,
+        "y": 30.47,
+        "width": 138.8,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. vacation not was my fun florida tO",
+      "normalized_text": "1. vacation not was my fun florida tO",
+      "position": {
+        "x": 30.3,
+        "y": 41.64,
+        "width": 60.6,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. flight my did leave not 011 time",
+      "normalized_text": "2. flight my did leave not 011 time",
+      "position": {
+        "x": 30.13,
+        "y": 57.04,
+        "width": 55.52,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. connecting catch not flight i did my",
+      "normalized_text": "3. connecting catch not flight i did my",
+      "position": {
+        "x": 30.13,
+        "y": 72.44,
+        "width": 63.82,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. suitcase arrive not my did florida in",
+      "normalized_text": "4. suitcase arrive not my did florida in",
+      "position": {
+        "x": 29.96,
+        "y": 88.01,
+        "width": 62.8,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. reservation my have hotel not did the",
+      "normalized_text": "5. reservation my have hotel not did the",
+      "position": {
+        "x": 29.96,
+        "y": 103.24,
+        "width": 66.02,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. i like the room they gave did me 1叡)t",
+      "normalized_text": "6. i like the room they gave did me 1叡)t",
+      "position": {
+        "x": 29.96,
+        "y": 118.65,
+        "width": 64.32,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. was good weather 1℃t the",
+      "normalized_text": "7. was good weather 1℃t the",
+      "position": {
+        "x": 29.96,
+        "y": 134.05,
+        "width": 46.89,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. did have not i fun",
+      "normalized_text": "8. did have not i fun",
+      "position": {
+        "x": 29.96,
+        "y": 149.45,
+        "width": 34.02,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Storm clouds over an empty beac",
+      "normalized_text": "Storm clouds over an empty beac",
+      "position": {
+        "x": 9.82,
+        "y": 173.82,
+        "width": 56.71,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "on San Ma『co lsland, Florida *",
+      "normalized_text": "on San Ma『co lsland, Florida *",
+      "position": {
+        "x": 9.82,
+        "y": 178.05,
+        "width": 55.69,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4.",
+      "normalized_text": "4.",
+      "position": {
+        "x": 58.57,
+        "y": 254.73,
+        "width": 2.03,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "168",
+      "normalized_text": "168",
+      "position": {
+        "x": 7.79,
+        "y": 275.04,
+        "width": 5.25,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 11 • Thé Simple Past",
+      "normalized_text": "UNIT 11 • Thé Simple Past",
+      "position": {
+        "x": 16.76,
+        "y": 274.7,
+        "width": 37.24,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_180_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 169.76,
+      "width_mm": 209.9,
+      "height_mm": 116.11,
+      "coverage_ratio": 0.391
+    }
+  ]
+}

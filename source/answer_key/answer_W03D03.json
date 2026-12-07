@@ -1,0 +1,30 @@
+{
+  "answer_id": "ANSWER_W03D03",
+  "lesson_id": "W03D03",
+  "source_answer_pdf_page": 67,
+  "source_answer_printed_page": 107,
+  "passage_title": "반짝반짝, 별과 행성의 구별",
+  "passage_printed_pages": [74, 75],
+  "core_content_answers": [
+    { "row": "1", "keyword_answer": "별과 행성", "main_sentence_blank_answers": ["행성"] },
+    { "row": "2", "keyword_answer": "행성", "main_sentence_blank_answers": ["빛", "태양 빛을 반사하기 때문에 별처럼 보이는 것이지요."] },
+    { "row": "3", "keyword_answer": "별과 행성", "main_sentence_blank_answers": ["별과 행성", "관측", "변화"] },
+    { "row": "전체", "keyword_answer": "별과 행성", "main_sentence_blank_answers": ["나타나는 위치의 변화로 구별할 수 있어요."] }
+  ],
+  "summary_organizer_answers": [
+    { "slot": "left_별_item_2", "answer": "행성", "syllables": 2 },
+    { "slot": "right_행성_item_2", "answer": "별", "syllables": 1 },
+    { "slot": "right_행성_item_3", "answer": "변하는", "syllables": 3 }
+  ],
+  "one_sentence_answer": {
+    "prefix": "별과 행성은 밤하늘에서 모두 반짝이지만,",
+    "blank_answer": "별은 스스로 빛을 내고 행성은 스스로 빛을 내지 못하며, 여러 날 동안 관측하여 나타나는 위치의 변화로 구별할 수 있다.",
+    "full_sentence": "별과 행성은 밤하늘에서 모두 반짝이지만, 별은 스스로 빛을 내고 행성은 스스로 빛을 내지 못하며, 여러 날 동안 관측하여 나타나는 위치의 변화로 구별할 수 있다."
+  },
+  "help_text": {
+    "전체 핵심": "이 글은 반짝이는 별과 행성을 구별하는 방법에 대해 다루고 있습니다. 따라서 이 글의 전체 핵심은 ‘별과 행성’입니다.",
+    "전체 중심 문장": "이 글의 중심 내용은 밤하늘에 반짝이는 천체인 별과 행성의 구별이므로 3문단의 마지막 문장이 전체 중심 문장입니다.",
+    "내용 간추리기": "별과 행성의 공통점과 차이점으로 이 글의 내용을 간추릴 수 있습니다. 별과 행성의 공통점은 둘 다 천체라는 것으로 2문단에 제시되어 있으며, 차이점은 2~3문단에 제시되어 있습니다.",
+    "한 문장 정리하기": "이 글의 주요 내용인 별과 행성의 구별 방법을 한 문장으로 정리할 수 있습니다. 빈 곳에는 여러 날 동안 관측해 나타나는 위치의 변화로 별과 행성을 구별할 수 있다는 내용이 정리되어야 합니다. 예시 정답 외에도 구별 방법과 함께 차이점에 대한 추가 내용이 함께 제시되었을 경우에도 정답으로 처리합니다."
+  }
+}

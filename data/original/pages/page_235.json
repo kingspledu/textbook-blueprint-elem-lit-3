@@ -1,0 +1,367 @@
+{
+  "page_id": "PAGE_235",
+  "page_number": 235,
+  "printed_page": 223,
+  "unit_id": "UNIT_014",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_activity",
+  "pedagogical_purpose": "Guided sentence writing using Unit 14 vocabulary.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_235.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.033
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. many things he buying is",
+      "normalized_text": "2. many things he buying is",
+      "position": {
+        "x": 27.08,
+        "y": 22.68,
+        "width": 46.04,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. dinner for cousin's planning a lucas is his big birthday",
+      "normalized_text": "3. dinner for cousin's planning a lucas is his big birthday",
+      "position": {
+        "x": 27.08,
+        "y": 37.91,
+        "width": 91.92,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. delicious dinner for tonight's getting some big food he is",
+      "normalized_text": "4. delicious dinner for tonight's getting some big food he is",
+      "position": {
+        "x": 26.91,
+        "y": 53.15,
+        "width": 96.82,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. right waiting in 1℃W is lucas line",
+      "normalized_text": "5. right waiting in 1℃W is lucas line",
+      "position": {
+        "x": 27.08,
+        "y": 68.72,
+        "width": 58.06,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. but the hard little cashier she is a is working very slow",
+      "normalized_text": "6. but the hard little cashier she is a is working very slow",
+      "position": {
+        "x": 27.08,
+        "y": 84.12,
+        "width": 92.76,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. lucas is watch his he is thinking about the because looking at time",
+      "normalized_text": "7. lucas is watch his he is thinking about the because looking at time",
+      "position": {
+        "x": 26.91,
+        "y": 99.52,
+        "width": 112.23,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. great cousin tO his a have lucas wants dinner with",
+      "normalized_text": "8. great cousin tO his a have lucas wants dinner with",
+      "position": {
+        "x": 26.91,
+        "y": 114.92,
+        "width": 85.31,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 14 Finding and correcting mistakes",
+      "normalized_text": "ACTIVITY 14 Finding and correcting mistakes",
+      "position": {
+        "x": 25.22,
+        "y": 132.69,
+        "width": 105.8,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Circle the mistake(s) in each sentence. The number in parentheses ( ) is the number of mistakes",
+      "normalized_text": "Circle the mistake(s) in each sentence. The number in parentheses ( ) is the number of mistakes",
+      "position": {
+        "x": 25.22,
+        "y": 140.82,
+        "width": 155.39,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in that sentence. sentences",
+      "normalized_text": "in that sentence. sentences",
+      "position": {
+        "x": 25.05,
+        "y": 145.73,
+        "width": 68.89,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Much pe叩le are visit the zoo today. (2)",
+      "normalized_text": "1. Much pe叩le are visit the zoo today. (2)",
+      "position": {
+        "x": 27.08,
+        "y": 156.73,
+        "width": 69.23,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Two giraffes eating leaffrom the tall trees. (2)",
+      "normalized_text": "2. Two giraffes eating leaffrom the tall trees. (2)",
+      "position": {
+        "x": 26.75,
+        "y": 172.13,
+        "width": 79.39,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. An elephant is drink some water. (1)",
+      "normalized_text": "3. An elephant is drink some water. (1)",
+      "position": {
+        "x": 26.75,
+        "y": 187.53,
+        "width": 64.32,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Right now, some children are laugh at the monkeys funny. (2)",
+      "normalized_text": "4. Right now, some children are laugh at the monkeys funny. (2)",
+      "position": {
+        "x": 26.58,
+        "y": 202.94,
+        "width": 105.12,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. One child pointing to the sky because an airplane is fly overhead. (2)",
+      "normalized_text": "5. One child pointing to the sky because an airplane is fly overhead. (2)",
+      "position": {
+        "x": 26.58,
+        "y": 218.17,
+        "width": 116.63,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. Everyone has a good time at the ,八)0 today. (1)",
+      "normalized_text": "6. Everyone has a good time at the ,八)0 today. (1)",
+      "position": {
+        "x": 26.58,
+        "y": 233.57,
+        "width": 80.57,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "223",
+      "normalized_text": "223",
+      "position": {
+        "x": 196.7,
+        "y": 275.21,
+        "width": 5.25,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

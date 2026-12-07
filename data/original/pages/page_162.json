@@ -1,0 +1,607 @@
+{
+  "page_id": "PAGE_162",
+  "page_number": 162,
+  "printed_page": 150,
+  "unit_id": "UNIT_010",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 10.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_162.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.047
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. The word on has more than 20 meanings. lt is difficult to learn well.",
+      "normalized_text": "7. The word on has more than 20 meanings. lt is difficult to learn well.",
+      "position": {
+        "x": 30.81,
+        "y": 22.85,
+        "width": 115.61,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. My sister runs 611t miles every day. She is in good shape.",
+      "normalized_text": "8. My sister runs 611t miles every day. She is in good shape.",
+      "position": {
+        "x": 30.98,
+        "y": 38.42,
+        "width": 96.49,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 6 Unscrambling clauses tO make compound sentences",
+      "normalized_text": "ACTIVITY 6 Unscrambling clauses tO make compound sentences",
+      "position": {
+        "x": 28.95,
+        "y": 56.19,
+        "width": 153.19,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unscramble the clauses in A and B. Then combine them into a compound sentence with the",
+      "normalized_text": "Unscramble the clauses in A and B. Then combine them into a compound sentence with the",
+      "position": {
+        "x": 29.28,
+        "y": 64.32,
+        "width": 150.82,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "connector provided. Use correct capital letters and punctuation. FoIlow the example•",
+      "normalized_text": "connector provided. Use correct capital letters and punctuation. FoIlow the example•",
+      "position": {
+        "x": 29.28,
+        "y": 69.06,
+        "width": 137.79,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. A COOk a mother very my is good My mother is a very 000결 000k.",
+      "normalized_text": "1. A COOk a mother very my is good My mother is a very 000결 000k.",
+      "position": {
+        "x": 31.32,
+        "y": 79.04,
+        "width": 113.41,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "B. make cannot pizza she pizza.",
+      "normalized_text": "B. make cannot pizza she pizza.",
+      "position": {
+        "x": 36.56,
+        "y": 86.32,
+        "width": 83.28,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "but: My mother is a very 000결 000k, but she cannot make pizza.",
+      "normalized_text": "but: My mother is a very 000결 000k, but she cannot make pizza.",
+      "position": {
+        "x": 36.56,
+        "y": 92.92,
+        "width": 104.27,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. A. my are from cousins France",
+      "normalized_text": "2. A. my are from cousins France",
+      "position": {
+        "x": 31.15,
+        "y": 103.92,
+        "width": 55.52,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "B. French speak they",
+      "normalized_text": "B. French speak they",
+      "position": {
+        "x": 36.56,
+        "y": 110.86,
+        "width": 35.55,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. A. swim day my every friends",
+      "normalized_text": "3. A. swim day my every friends",
+      "position": {
+        "x": 31.15,
+        "y": 127.45,
+        "width": 53.32,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "B. they good swimmers are very",
+      "normalized_text": "B. they good swimmers are very",
+      "position": {
+        "x": 36.56,
+        "y": 134.39,
+        "width": 53.32,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SO:",
+      "normalized_text": "SO:",
+      "position": {
+        "x": 36.73,
+        "y": 142.51,
+        "width": 4.23,
+        "height": 2.03,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. A. an country is lndia interesting",
+      "normalized_text": "4. A. an country is lndia interesting",
+      "position": {
+        "x": 31.15,
+        "y": 150.97,
+        "width": 59.58,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "B. go month next plan there to we",
+      "normalized_text": "B. go month next plan there to we",
+      "position": {
+        "x": 36.56,
+        "y": 157.91,
+        "width": 57.21,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and:",
+      "normalized_text": "and:",
+      "position": {
+        "x": 36.73,
+        "y": 164.85,
+        "width": 6.77,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. A. math books table are the on the",
+      "normalized_text": "5. A. math books table are the on the",
+      "position": {
+        "x": 31.15,
+        "y": 174.5,
+        "width": 62.29,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "B. books are on the the science desk",
+      "normalized_text": "B. books are on the the science desk",
+      "position": {
+        "x": 36.73,
+        "y": 181.44,
+        "width": 60.09,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and:",
+      "normalized_text": "and:",
+      "position": {
+        "x": 36.73,
+        "y": 188.38,
+        "width": 6.6,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. A. Michael 훼1 vacation and Rob are",
+      "normalized_text": "6. A. Michael 훼1 vacation and Rob are",
+      "position": {
+        "x": 31.32,
+        "y": 198.03,
+        "width": 65.0,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "B. isatnobodytheirhouse",
+      "normalized_text": "B. isatnobodytheirhouse",
+      "position": {
+        "x": 36.73,
+        "y": 204.97,
+        "width": 44.01,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SO:",
+      "normalized_text": "SO:",
+      "position": {
+        "x": 36.73,
+        "y": 213.09,
+        "width": 4.23,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. A. my easy math class is",
+      "normalized_text": "7. A. my easy math class is",
+      "position": {
+        "x": 31.32,
+        "y": 221.55,
+        "width": 45.2,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "B. are difficult my classes English and Arabic",
+      "normalized_text": "B. are difficult my classes English and Arabic",
+      "position": {
+        "x": 36.73,
+        "y": 228.32,
+        "width": 75.16,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "but:",
+      "normalized_text": "but:",
+      "position": {
+        "x": 36.56,
+        "y": 235.43,
+        "width": 6.26,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. A. fight breakfast my father eats a",
+      "normalized_text": "8. A. fight breakfast my father eats a",
+      "position": {
+        "x": 31.32,
+        "y": 245.08,
+        "width": 61.11,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "B. lunch he salad for eats",
+      "normalized_text": "B. lunch he salad for eats",
+      "position": {
+        "x": 36.56,
+        "y": 251.85,
+        "width": 42.15,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and:",
+      "normalized_text": "and:",
+      "position": {
+        "x": 36.73,
+        "y": 258.79,
+        "width": 6.77,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "150 UNIT 10 • Simple and Compound Sentences",
+      "normalized_text": "150 UNIT 10 • Simple and Compound Sentences",
+      "position": {
+        "x": 9.65,
+        "y": 275.21,
+        "width": 71.43,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

@@ -1,0 +1,27 @@
+{
+  "components": [
+    { "component_id": "C_BOOK_TITLE", "component_type": "title", "required": true, "allowed_page_types": ["COVER", "ANSWER_COVER"], "style_id": "STYLE_COVER_TITLE" },
+    { "component_id": "C_WEEK_BADGE", "component_type": "badge", "required": true, "allowed_page_types": ["WEEK_DIVIDER", "NOTE_SUMMARY_WORKSHEET"], "style_id": "STYLE_WEEK_BADGE" },
+    { "component_id": "C_DAY_BADGE", "component_type": "badge", "required": true, "allowed_page_types": ["READING_PASSAGE"], "style_id": "STYLE_DAY_BADGE" },
+    { "component_id": "C_GENRE_TAG", "component_type": "tag", "required": true, "allowed_page_types": ["READING_PASSAGE", "TABLE_OF_CONTENTS"], "style_id": "STYLE_META_TAG" },
+    { "component_id": "C_SUBJECT_TAG", "component_type": "tag", "required": true, "allowed_page_types": ["READING_PASSAGE", "TABLE_OF_CONTENTS"], "style_id": "STYLE_META_TAG" },
+    { "component_id": "C_PASSAGE_TITLE", "component_type": "heading", "required": true, "allowed_page_types": ["READING_PASSAGE"], "style_id": "STYLE_PASSAGE_TITLE" },
+    { "component_id": "C_PARAGRAPH_LABEL", "component_type": "label", "required": true, "allowed_page_types": ["READING_PASSAGE"], "style_id": "STYLE_PARAGRAPH_LABEL" },
+    { "component_id": "C_PARAGRAPH_TEXT", "component_type": "body_text", "required": true, "allowed_page_types": ["READING_PASSAGE"], "style_id": "STYLE_PASSAGE_BODY" },
+    { "component_id": "C_KEYWORD_MARK", "component_type": "inline_mark", "required": false, "allowed_page_types": ["READING_PASSAGE", "ANSWER_EXPLANATION"], "style_id": "STYLE_KEYWORD_MARK" },
+    { "component_id": "C_IMAGE", "component_type": "media", "required": false, "allowed_page_types": ["COVER", "INTRODUCTION", "WEEK_DIVIDER", "READING_PASSAGE", "WEEKLY_BREAK_ACTIVITY"], "style_id": "STYLE_IMAGE_FRAME" },
+    { "component_id": "C_IMAGE_CAPTION", "component_type": "caption", "required": false, "allowed_page_types": ["READING_PASSAGE"], "style_id": "STYLE_CAPTION" },
+    { "component_id": "C_GLOSSARY", "component_type": "glossary_box", "required": true, "allowed_page_types": ["READING_PASSAGE"], "style_id": "STYLE_GLOSSARY" },
+    { "component_id": "C_WORKSHEET_HEADER", "component_type": "header", "required": true, "allowed_page_types": ["NOTE_SUMMARY_WORKSHEET"], "style_id": "STYLE_WORKSHEET_HEADER" },
+    { "component_id": "C_DATE_FIELD", "component_type": "input_field", "required": true, "allowed_page_types": ["WEEK_DIVIDER", "NOTE_SUMMARY_WORKSHEET"], "style_id": "STYLE_DATE_FIELD" },
+    { "component_id": "C_CORE_CONTENT_TABLE", "component_type": "table", "required": true, "allowed_page_types": ["NOTE_SUMMARY_WORKSHEET", "ANSWER_EXPLANATION"], "style_id": "STYLE_CORE_TABLE" },
+    { "component_id": "C_SUMMARY_ORGANIZER", "component_type": "diagram", "required": true, "allowed_page_types": ["NOTE_SUMMARY_WORKSHEET"], "style_id": "STYLE_ORGANIZER" },
+    { "component_id": "C_ONE_SENTENCE_BOX", "component_type": "summary_box", "required": true, "allowed_page_types": ["NOTE_SUMMARY_WORKSHEET"], "style_id": "STYLE_ONE_SENTENCE" },
+    { "component_id": "C_SYLLABLE_BOX", "component_type": "input_boxes", "required": true, "allowed_page_types": ["NOTE_SUMMARY_WORKSHEET", "WEEKLY_BREAK_ACTIVITY"], "style_id": "STYLE_SYLLABLE_BOX" },
+    { "component_id": "C_SPEECH_BUBBLE", "component_type": "callout", "required": false, "allowed_page_types": ["WEEKLY_BREAK_ACTIVITY", "INTRODUCTION"], "style_id": "STYLE_SPEECH_BUBBLE" },
+    { "component_id": "C_ANSWER_MODULE", "component_type": "module", "required": true, "allowed_page_types": ["ANSWER_EXPLANATION"], "style_id": "STYLE_ANSWER_MODULE" },
+    { "component_id": "C_HELP_TEXT", "component_type": "callout", "required": false, "allowed_page_types": ["ANSWER_EXPLANATION"], "style_id": "STYLE_HELP_TEXT" },
+    { "component_id": "C_SELF_RATING", "component_type": "rating_icons", "required": true, "allowed_page_types": ["WEEK_DIVIDER"], "style_id": "STYLE_SELF_RATING" },
+    { "component_id": "C_PAGE_NUMBER", "component_type": "folio", "required": true, "allowed_page_types": ["INTRODUCTION", "WEEK_DIVIDER", "READING_PASSAGE", "NOTE_SUMMARY_WORKSHEET", "WEEKLY_BREAK_ACTIVITY", "ANSWER_EXPLANATION"], "style_id": "STYLE_PAGE_NUMBER" }
+  ]
+}

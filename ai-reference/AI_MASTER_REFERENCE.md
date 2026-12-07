@@ -1,35 +1,44 @@
-# AI MASTER REFERENCE — TEXTBOOK BLUEPRINT
-## Source Edition: *You Too Can Speak English (New Edition, Level 1)* — SDA Books
+# AI MASTER REFERENCE — TEXTBOOK BLUEPRINT (Great Writing Foundations, 5th Ed.)
 
-> **Mission**: Enable any AI agent to generate a brand-new English conversation textbook with **100% identical edition geometry, typography, component counts, and pedagogical progression** — without ever viewing the original PDF.
+> **Mission**: Enable any AI system to produce a brand-new textbook with **100% identical edition specifications** (page count, layout coordinates, typography, color palette, component counts, and pedagogical cycle) **without ever viewing the original PDF**.
 
 ---
 
-## 1. Authoritative Data Sources
+## 1. Canonical Book Identity
+- **Book ID**: `BOOK_001`
+- **Source Edition**: *Great Writing Foundations* (Fifth Edition), Keith S. Folse, National Geographic Learning
+- **Total Pages**: `256` (PDF Pages `PAGE_001`–`PAGE_256`; Front Matter 13 pp., 14 Units 224 pp., Writer's Handbook 16 pp., Index 3 pp.)
+- **Trim & Canvas Size**: `210.0 mm × 297.0 mm` (`595.0 pt × 842.0 pt`, A4 scan ratio `1 : 1.414`)
+- **Pagination Formula**: For all main body & back matter pages (`PAGE_014`–`PAGE_256`), `pdf_page = printed_page + 12`.
 
-| Layer | File Path | Purpose |
+---
+
+## 2. Mandatory Reading Order for AI Agents
+Before generating a single word of replacement content, load and obey these JSON specifications in order:
+1. `data/architecture/book_architecture.json` — Macro book map (14 units + front/back matter)
+2. `data/architecture/page_templates.json` — Fixed template IDs & coordinate zones
+3. `data/design/design_tokens.json` & `data/design/styles.json` — Immutable colors, typography, spacing
+4. `data/components/components.json` — Fixed component contracts & variable slot limits
+5. `data/learning/learning_structure.json` — 5-stage unit pedagogy & CEFR A1–A2 progression
+6. `data/original/pages/page_NNN.json` — Exact original text blocks, positions, and slot counts for the target page
+
+---
+
+## 3. Immutable Fixed Elements vs. Replaceable Variable Elements
+
+| Category | FIXED (Never Modify) | VARIABLE (AI Generates New Content) |
 |---|---|---|
-| Master Original Text | `data/original/original_textbook_master.json` | Complete 101-page verbatim text, block coordinates (mm & %), styles, and canonical reading order |
-| Per-Page JSONs | `data/original/pages/page_001.json` … `page_101.json` | Individual page blueprints with slot IDs & bounding boxes |
-| Unit Rollups | `data/original/units/unit_001.json`, `unit_002.json` | Aggregated vocabulary, expressions, dialogues, drills by Unit & Day |
-| Search Index | `data/original/text_index.json` | 1,580 indexed blocks & 1,567 tokens |
-| Book Architecture | `data/architecture/book_architecture.json` | 5-day unit cycle, macro structure, fixed vs. variable contract |
-| Page Templates | `data/architecture/page_templates.json` | 11 canonical page layouts with mm zone coordinates & fixed slot counts |
-| Dependency Map | `data/architecture/dependency_map.json` | Cross-page rollup constraints (Day 1–4 → Day 5 Review) |
-| Design System | `data/design/design_tokens.json`, `colors.json`, `typography.json`, `grid_system.json`, `styles.json` | Measured SDA Teal palette, JIS B5 grid, 24 `STYLE_*` definitions |
-| Component Library | `data/components/components.json`, `component_schemas.json` | 14 reusable components & strict item/character limits |
-| Pedagogical Rules | `data/learning/learning_structure.json`, `vocabulary_rules.json`, `sentence_rules.json`, `grammar_rules.json`, `exercise_patterns.json` | Audio-lingual drill-to-conversation rules |
-| JSON Schemas | `data/schemas/*.schema.json` | Automated structural validation |
+| **Macro Structure** | 256 pages, 14 units, exact page sequence, 5-stage unit cycle | Unit themes, photographic subjects, characters, cultural contexts |
+| **Page Geometry** | 210×297 mm, 25 mm margins, 160 mm content width, top bar (`y=8mm`) | Text inside variable slots (strictly within `max_chars`) |
+| **Design System** | `#3B6E8C` teal, `#7D6E6B` taupe, `#6B8E78` AW badge, `#2C82A0` model blue | New illustrations / editorial photos fitting the exact image region box |
+| **Component Counts** | Exact number of activities, blanks (8), scrambled items (5), error items (6) | New vocabulary words, example sentences, cloze paragraphs, error prompts |
+| **Pedagogy** | Grammar scope & sequence (Units 1–14), 14 vowel phonics targets | Fresh domain contexts (e.g., Global Food, Space, Everyday Tech, Travel) |
 
 ---
 
-## 2. Non-Negotiable Edition Laws (Fixed vs. Variable)
-
-1. **NEVER alter layout geometry or design tokens** to fit longer generated text. If text overflows a slot's character budget, regenerate shorter text.
-2. **Preserve exact trim & margins**: JIS B5 (`182 × 257 mm`), top/bottom `18 mm`, inner gutter `20 mm`, outer `16 mm`.
-3. **Preserve exact unit cadence**:
-   - `Unit Divider` → `Blank Verso` → **4 Instructional Days** → **1 Review Day** (5th day).
-   - Every Day Opener MUST contain: **1 Teal Day Badge**, **1 Quote (`The Word of Life`)**, **2–5 Essential Expressions**, and **EXACTLY 10 alphabetical Key Words** with 1 example sentence each.
-   - Every Dialogue page MUST contain: **Setting line**, **Grayscale Illustration (`w:80%, h:24%`)**, and **10–14 alternating speaker turns** inside a rounded `#8FB8B4` bordered box.
-   - Every Review Day MUST contain the exact 4-part sequence: **(1) This Week's Essential Expressions**, **(2) This Week's Key Words (exact 40-word rollup)**, **(3) Q & A: Interview**, **(4) Stopwatch**.
-4. **Separation of Concerns**: AI generates structured JSON matching `data/schemas/content.schema.json`. The deterministic rendering engine (`engine/renderer.js`) applies `templates/` and `design_tokens.json` to render print-ready pages.
+## 4. Strict AI Generation Contract
+1. **Never alter layout or CSS**: Output structured slot JSON matching `data/schemas/content.schema.json`. The deterministic rendering engine (`engine/renderer.js`) applies all coordinates, fonts, and colors.
+2. **Never overflow a slot**: If generated text exceeds `max_chars` or line budget, rewrite the content more concisely—never shrink fonts or expand boxes.
+3. **Preserve exact item counts**: If `PAGE_024` has 5 scrambled sentences and 6 error-correction items (with item 1 pre-solved as a blue model), your replacement must have exactly 5 and 6 items.
+4. **Maintain CEFR A1–A2 readability**: Match sentence length bands defined in `data/learning/sentence_rules.json`.
+5. **Run automated validation**: Pass `engine/validator.js` with `0` structural, slot-count, or overflow errors before PDF export.

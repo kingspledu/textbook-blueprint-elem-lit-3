@@ -1,0 +1,717 @@
+{
+  "page_id": "PAGE_122",
+  "page_number": 122,
+  "printed_page": 110,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_intro",
+  "pedagogical_purpose": "Introduce Unit 8 core grammar rule (Count/Non-Count, A/An, The, Zero Article with Places) with structured table and feature photo.",
+  "layout_id": "TPL_GRAMMAR_INTRO",
+  "source_image": "assets/original_pages/page_122.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.184
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "GRAMMAR FOR WRITING",
+      "normalized_text": "GRAMMAR FOR WRITING",
+      "position": {
+        "x": 28.95,
+        "y": 21.66,
+        "width": 90.39,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "What ls an Article?",
+      "normalized_text": "What ls an Article?",
+      "position": {
+        "x": 28.78,
+        "y": 37.24,
+        "width": 49.6,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The words an, and the are articles. We use them 1ⅵt11 nouns.",
+      "normalized_text": "The words an, and the are articles. We use them 1ⅵt11 nouns.",
+      "position": {
+        "x": 28.61,
+        "y": 45.36,
+        "width": 102.58,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A zebra iS an animal.",
+      "normalized_text": "A zebra iS an animal.",
+      "position": {
+        "x": 35.89,
+        "y": 53.99,
+        "width": 33.18,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A sentence does not end with a comma.",
+      "normalized_text": "A sentence does not end with a comma.",
+      "position": {
+        "x": 35.89,
+        "y": 59.07,
+        "width": 64.32,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Lee and I are in the same class.",
+      "normalized_text": "Lee and I are in the same class.",
+      "position": {
+        "x": 36.06,
+        "y": 64.15,
+        "width": 50.78,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "What is the title of the bOQk?",
+      "normalized_text": "What is the title of the bOQk?",
+      "position": {
+        "x": 35.89,
+        "y": 69.22,
+        "width": 47.23,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Some nouns dO 1※)t need an article. use the zero article (0) before these nouns.",
+      "normalized_text": "Some nouns dO 1※)t need an article. use the zero article (0) before these nouns.",
+      "position": {
+        "x": 28.95,
+        "y": 76.16,
+        "width": 135.42,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(0) Lions and (0) elephants are (0) animals.",
+      "normalized_text": "(0) Lions and (0) elephants are (0) animals.",
+      "position": {
+        "x": 36.06,
+        "y": 84.63,
+        "width": 71.77,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I have (0) money in the bank.",
+      "normalized_text": "I have (0) money in the bank.",
+      "position": {
+        "x": 36.06,
+        "y": 89.7,
+        "width": 47.06,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 1 ldentifying articles",
+      "normalized_text": "ACTIVITY 1 ldentifying articles",
+      "position": {
+        "x": 28.78,
+        "y": 100.2,
+        "width": 70.59,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Circle the nouns 111 each sentence. Underline the articles.",
+      "normalized_text": "Circle the nouns 111 each sentence. Underline the articles.",
+      "position": {
+        "x": 28.95,
+        "y": 108.49,
+        "width": 93.1,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. This is 4乭0f4쯔",
+      "normalized_text": "1. This is 4乭0f4쯔",
+      "position": {
+        "x": 30.81,
+        "y": 118.99,
+        "width": 46.55,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. The park in the photo is near my house.",
+      "normalized_text": "2. The park in the photo is near my house.",
+      "position": {
+        "x": 30.47,
+        "y": 128.97,
+        "width": 70.42,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. There are not many people in the park•",
+      "normalized_text": "3. There are not many people in the park•",
+      "position": {
+        "x": 30.47,
+        "y": 138.62,
+        "width": 68.89,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4.",
+      "normalized_text": "4.",
+      "position": {
+        "x": 30.47,
+        "y": 148.6,
+        "width": 3.22,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "YO(1 can see trees in the park.",
+      "normalized_text": "YO(1 can see trees in the park.",
+      "position": {
+        "x": 35.89,
+        "y": 148.44,
+        "width": 47.06,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. The flowers on the trees are very pretty.",
+      "normalized_text": "5. The flowers on the trees are very pretty.",
+      "position": {
+        "x": 30.47,
+        "y": 158.08,
+        "width": 69.74,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "6.",
+      "normalized_text": "6.",
+      "position": {
+        "x": 30.64,
+        "y": 168.07,
+        "width": 3.05,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "There iS a woman in the phOtO.",
+      "normalized_text": "There iS a woman in the phOtO.",
+      "position": {
+        "x": 35.89,
+        "y": 167.73,
+        "width": 50.95,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. She has a book.",
+      "normalized_text": "7. She has a book.",
+      "position": {
+        "x": 30.47,
+        "y": 177.55,
+        "width": 30.81,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. The woman fikes to read in the park.",
+      "normalized_text": "8. The woman fikes to read in the park.",
+      "position": {
+        "x": 30.64,
+        "y": 187.19,
+        "width": 65.34,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. The name of this park is La Quinta de los M01i110s Park.",
+      "normalized_text": "9. The name of this park is La Quinta de los M01i110s Park.",
+      "position": {
+        "x": 30.47,
+        "y": 196.84,
+        "width": 98.18,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. There is a lake in the park.",
+      "normalized_text": "10. There is a lake in the park.",
+      "position": {
+        "x": 29.12,
+        "y": 206.66,
+        "width": 50.11,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "11. We cannot see the lake in the photo.",
+      "normalized_text": "11. We cannot see the lake in the photo.",
+      "position": {
+        "x": 29.12,
+        "y": 216.31,
+        "width": 66.36,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "『ees 100m",
+      "normalized_text": "『ees 100m",
+      "position": {
+        "x": 155.39,
+        "y": 221.55,
+        "width": 18.79,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "12. I often sit by the lake and relax.",
+      "normalized_text": "12. I often sit by the lake and relax.",
+      "position": {
+        "x": 29.12,
+        "y": 226.12,
+        "width": 57.89,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "La•Quinta de105 MOlinOS Pa",
+      "normalized_text": "La•Quinta de105 MOlinOS Pa",
+      "position": {
+        "x": 139.82,
+        "y": 226.12,
+        "width": 47.74,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Articles with Count and Non-Count Nouns",
+      "normalized_text": "Articles with Count and Non-Count Nouns",
+      "position": {
+        "x": 28.95,
+        "y": 240.34,
+        "width": 110.87,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Remember, in English there are tWO kinds Of nouns: count and non-count. Count nouns are",
+      "normalized_text": "Remember, in English there are tWO kinds Of nouns: count and non-count. Count nouns are",
+      "position": {
+        "x": 28.95,
+        "y": 248.29,
+        "width": 149.81,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "countable. They have singular form (year) and a plural form (years). Non-count nouns are not",
+      "normalized_text": "countable. They have singular form (year) and a plural form (years). Non-count nouns are not",
+      "position": {
+        "x": 28.95,
+        "y": 253.37,
+        "width": 154.38,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "countable. They do not have a plural form (money, homework).",
+      "normalized_text": "countable. They do not have a plural form (money, homework).",
+      "position": {
+        "x": 28.95,
+        "y": 258.45,
+        "width": 100.38,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "110",
+      "normalized_text": "110",
+      "position": {
+        "x": 8.8,
+        "y": 273.85,
+        "width": 4.74,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 8 • Articles",
+      "normalized_text": "UNIT 8 • Articles",
+      "position": {
+        "x": 17.77,
+        "y": 273.68,
+        "width": 23.53,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_122_01",
+      "type": "photo_or_illustration",
+      "x_mm": 134.91,
+      "y_mm": 120.51,
+      "width_mm": 74.99,
+      "height_mm": 109.68,
+      "coverage_ratio": 0.132
+    }
+  ]
+}

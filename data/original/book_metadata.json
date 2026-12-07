@@ -1,136 +1,69 @@
 {
-  "book_id": "SDA_YTCSE_L1_NE",
-  "book_title": "You Too Can Speak English (New Edition) — Level 1",
-  "series_title": "You Too Can Speak English",
-  "edition": "New Edition",
-  "level": 1,
-  "publisher": "SDA BOOKS (SDA 삼육외국어학원)",
-  "original_copyright_basis": "Modern English Series - Cycle One, Seido Foundation, Japan (1985)",
-  "languages": [
-    "en",
-    "ko"
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_001",
+  "book_title": "Great Writing Foundations",
+  "edition": "Fifth Edition",
+  "authors": [
+    "Keith S. Folse"
   ],
-  "source_pdf": {
-    "file_name": "sda1단계001-101.pdf",
-    "file_size_bytes": 17300367,
-    "total_pages": 101,
-    "is_scanned_pdf": true,
-    "producer": "mlkit",
-    "canonical_trim_mm": {
-      "width": 182.0,
-      "height": 257.0,
-      "standard": "JIS B5"
-    }
+  "publisher": "National Geographic Learning",
+  "source_pdf": "Great Writing Foundation.pdf",
+  "file_size_bytes": 130493253,
+  "total_pages": 256,
+  "page_dimensions_mm": {
+    "width": 210.0,
+    "height": 297.0
   },
-  "coverage": {
-    "scanned_range": "001-101",
-    "units_covered": [
-      "FRONT_MATTER",
-      "CONTENTS",
-      "UNIT_001",
-      "UNIT_002",
-      "UNIT_003 (divider only)"
-    ],
-    "total_units_in_full_book": 7,
-    "days_per_unit": 5,
-    "class_period_minutes": 50,
-    "course_duration": "2-month course (35 class periods + appendix)"
+  "page_dimensions_pt": {
+    "width": 595.0,
+    "height": 842.0
   },
-  "extraction_stats": {
-    "total_pages_transcribed": 101,
-    "completion_rate_pct": 100.0,
-    "total_text_blocks": 1580,
-    "total_characters": 60745,
-    "total_visual_elements": 170,
-    "extraction_method": "gemini_direct_vision",
-    "generated_at": "2026-12-01T15:10:36.285921",
-    "schema_version": "1.0.0"
+  "is_scanned": true,
+  "scan_producer": "SAMSUNG MFP (PDF - 300X300 dpi)",
+  "ocr_engine": "Windows.Media.Ocr + Gemini Vision Gold Verification (Unit 1)",
+  "pagination_offset": 12,
+  "unit_count": 14,
+  "total_text_blocks": 10526,
+  "total_extracted_chars": 241425,
+  "gold_verified_pages": [
+    14,
+    15,
+    16,
+    21,
+    24,
+    26
+  ],
+  "page_type_distribution": {
+    "cover_title": 1,
+    "copyright_credits": 2,
+    "table_of_contents": 4,
+    "preface_overview": 6,
+    "unit_opener_left": 14,
+    "unit_opener_right": 14,
+    "grammar_intro": 14,
+    "grammar_activity": 71,
+    "vocabulary_grid": 14,
+    "vocabulary_activity": 40,
+    "sentences_workshop": 14,
+    "sentences_activity": 19,
+    "writing_cloze": 14,
+    "writing_production": 10,
+    "handbook_reference": 16,
+    "index_page": 3
   },
-  "pagination_audit": {
-    "total_scanned_pages": 101,
-    "unique_logical_pages": 99,
-    "swapped_scan_pairs": [
-      {
-        "scan_a": 40,
-        "scan_b": 41,
-        "printed_a": 41,
-        "printed_b": 40
-      },
-      {
-        "scan_a": 50,
-        "scan_b": 51,
-        "printed_a": 51,
-        "printed_b": 50
-      },
-      {
-        "scan_a": 52,
-        "scan_b": 53,
-        "printed_a": 53,
-        "printed_b": 52
-      },
-      {
-        "scan_a": 54,
-        "scan_b": 55,
-        "printed_a": 55,
-        "printed_b": 54
-      },
-      {
-        "scan_a": 60,
-        "scan_b": 61,
-        "printed_a": 61,
-        "printed_b": 60
-      },
-      {
-        "scan_a": 64,
-        "scan_b": 65,
-        "printed_a": 65,
-        "printed_b": 64
-      },
-      {
-        "scan_a": 80,
-        "scan_b": 81,
-        "printed_a": 81,
-        "printed_b": 80
-      },
-      {
-        "scan_a": 94,
-        "scan_b": 95,
-        "printed_a": 95,
-        "printed_b": 94
-      }
-    ],
-    "duplicate_scans": [
-      {
-        "scan_index": 14,
-        "duplicate_of": 13,
-        "printed_page_number": null,
-        "note": "Duplicate scan in source PDF"
-      },
-      {
-        "scan_index": 43,
-        "duplicate_of": 42,
-        "printed_page_number": 43,
-        "note": "Duplicate scan in source PDF"
-      }
-    ],
-    "missing_printed_pages_in_range_19_100": [
-      42,
-      58,
-      59
-    ],
-    "missing_toc_units": [
-      "UNIT 4 (omitted between scan 12 Unit 3 TOC and scan 13 Unit 5 TOC)"
-    ],
-    "landscape_rotated_scans": [
-      59
-    ],
-    "blank_pages": [
-      18,
-      59
-    ],
-    "pages_with_handwritten_annotations": [
-      1,
-      97
-    ]
-  }
+  "layout_distribution": {
+    "TPL_COVER_TITLE": 1,
+    "TPL_FRONT_MATTER": 12,
+    "TPL_UNIT_OPENER_LEFT": 14,
+    "TPL_UNIT_OPENER_RIGHT": 14,
+    "TPL_GRAMMAR_INTRO": 14,
+    "TPL_GRAMMAR_ACTIVITY": 130,
+    "TPL_VOCAB_GRID": 14,
+    "TPL_SENTENCES_WORKSHOP": 14,
+    "TPL_WRITING_CLOZE": 14,
+    "TPL_WRITING_PRODUCTION": 10,
+    "TPL_HANDBOOK_REFERENCE": 16,
+    "TPL_INDEX": 3
+  },
+  "generated_at": "2026-12-01T17:42:01"
 }

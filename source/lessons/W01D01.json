@@ -1,0 +1,167 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "lesson_id": "W01D01",
+  "week": 1,
+  "day": 1,
+  "title": {
+    "body_title": "바닷속의 살아 있는 화석들",
+    "toc_title": "바닷속의 살아 있는 화석들",
+    "title_mismatch": false
+  },
+  "genre": "설명문",
+  "subject": "과학",
+  "grade_term": "4-1",
+  "pages": {
+    "passage": 46,
+    "worksheet": 47,
+    "passage_pdf": 6,
+    "worksheet_pdf": 7
+  },
+  "passage_structure": {
+    "is_learning_guide_variant": true,
+    "paragraph_count": 4,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "개념 제시(살아 있는 화석의 정의)",
+        "verified_text": "살아 있는 화석으로 불리는 생물들이 있다는 사실, 알고 있나요? 화석으로 발견되는 대부분의 생물들은 먼 옛날 멸종되어 지금은 살아 있는 모습을 볼 수 없어요. 하지만 화석 속 모습과 거의 같은 형태로 지금까지 살아 있는 생물을 ‘살아 있는 화석’이라고 해요."
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "사례 1(투구게의 특징과 이름 유래)",
+        "verified_text": "약 4억 년 전에 생겨난 투구게는 바닷속의 살아 있는 화석이라고 불려요. 단단한 껍데기와 칼처럼 길고 뾰족한 꼬리를 가졌는데, *투구와 비슷하게 생겼다고 해서 투구게라고 불리지요."
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "사례 2(앵무조개의 특징과 이름 유래)",
+        "verified_text": "또 다른 살아 있는 화석은 약 5억 년 전부터 살고 있는 동물, 앵무조개예요. 껍데기의 끝부분이 앵무새의 부리와 비슷하다고 해서 앵무조개라는 이름이 붙었으며, 오징어나 문어와 같은 *두족류이지요. 빙그르르 말려 있는 단단한 껍데기가 앵무조개의 연약한 몸을 보호해 주어요."
+      },
+      {
+        "paragraph_number": 4,
+        "label": "4문단",
+        "role": "사례 3(바다나리의 특징과 분류)",
+        "verified_text": "약 5억 년 전에 생겨난 바다나리도 살아 있는 화석이에요. 나리꽃과 비슷하게 생겨서 바다나리라는 이름이 붙었지만, 사실은 불가사리와 같은 *극피동물에 속한답니다."
+      }
+    ],
+    "image_slots": [
+      {
+        "slot_id": "IMG_W01D01_01",
+        "asset_id": "SRC_P046_NAUTILUS",
+        "caption": "▲ 앵무조개",
+        "bbox": { "x": 0.362, "y": 0.540, "width": 0.318, "height": 0.138, "coordinate_system": "normalized_page" }
+      }
+    ],
+    "glossary_slots": [
+      { "term": "투구", "definition": "예전에, 군인이 싸울 때에 적의 화살이나 칼날로부터 머리를 보호하기 위하여 쓰던 쇠로 만든 모자." },
+      { "term": "두족류", "definition": "몸이 연하며 머리에 다리가 달려 있는 동물의 종류를 이르는 말." },
+      { "term": "극피동물", "definition": "성게, 불가사리와 같이 몸의 바깥쪽에 가시가 돋친 껍질을 가진 동물들을 이르는 말." }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "살아 있는 화석",
+        "keyword_is_blank": false,
+        "keyword_answer": "살아 있는 화석",
+        "main_sentence_template": "하지만 화석 속 모습과 거의 같은 형태로 지금까지 살아 있는 생물을 (        )이라고 해요.",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_1_1", "answer": "‘살아 있는 화석’" }],
+        "main_sentence_full": "하지만 화석 속 모습과 거의 같은 형태로 지금까지 살아 있는 생물을 ‘살아 있는 화석’이라고 해요."
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "(        )",
+        "keyword_is_blank": true,
+        "keyword_answer": "투구게",
+        "main_sentence_template": "약 4억 년 전에 생겨난 투구게는 바닷속의 살아 있는 화석이라고 불려요.",
+        "main_sentence_blanks": [],
+        "main_sentence_full": "약 4억 년 전에 생겨난 투구게는 바닷속의 살아 있는 화석이라고 불려요."
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "앵무조개",
+        "keyword_is_blank": false,
+        "keyword_answer": "앵무조개",
+        "main_sentence_template": "또 다른 살아 있는 화석은 약 5억 년 전부터 살고 있는 동물, (        )예요.",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_3_1", "answer": "앵무조개" }],
+        "main_sentence_full": "또 다른 살아 있는 화석은 약 5억 년 전부터 살고 있는 동물, 앵무조개예요."
+      },
+      {
+        "paragraph_number": 4,
+        "keyword_display": "(        )",
+        "keyword_is_blank": true,
+        "keyword_answer": "바다나리",
+        "main_sentence_template": "약 5억 년 전에 생겨난 바다나리도 살아 있는 화석이에요.",
+        "main_sentence_blanks": [],
+        "main_sentence_full": "약 5억 년 전에 생겨난 바다나리도 살아 있는 화석이에요."
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "살아 있는 화석",
+      "keyword_is_blank": false,
+      "keyword_answer": "살아 있는 화석",
+      "main_sentence_prefix": "하지만 화석 속 모습과 거의 같은 형태로 지금까지 살아 있는 생물을",
+      "main_sentence_blank_lines": 2,
+      "main_sentence_blank_answer": "‘살아 있는 화석’이라고 해요.",
+      "main_sentence_full": "하지만 화석 속 모습과 거의 같은 형태로 지금까지 살아 있는 생물을 ‘살아 있는 화석’이라고 해요."
+    },
+    "summary_organizer": {
+      "type": "classification_tree",
+      "root_node": {
+        "node_id": "N_ROOT",
+        "prefix_lines": ["바닷속", "살아 있는"],
+        "syllable_blank": { "syllable_count": 2, "answer": "화석" }
+      },
+      "branches": [
+        {
+          "branch_id": "BR_1",
+          "label": "투구게",
+          "segments": [
+            { "type": "syllable_blank", "syllable_count": 2, "answer": "투구" },
+            { "type": "text", "value": "와 비슷하게 생겼다." }
+          ]
+        },
+        {
+          "branch_id": "BR_2",
+          "label": "앵무조개",
+          "segments": [
+            { "type": "text", "value": "껍데기 끝부분이 " },
+            { "type": "syllable_blank", "syllable_count": 3, "answer": "앵무새" },
+            { "type": "text", "value": "의\n부리와 비슷하게 생겼다." }
+          ]
+        },
+        {
+          "branch_id": "BR_3",
+          "label": "바다나리",
+          "segments": [
+            { "type": "syllable_blank", "syllable_count": 3, "answer": "나리꽃" },
+            { "type": "text", "value": "과 비슷하게 생겼다." }
+          ]
+        }
+      ]
+    },
+    "one_sentence_summary": {
+      "segments": [
+        { "type": "text", "value": "화석 속 " },
+        { "type": "syllable_blank", "syllable_count": 2, "answer": "모습" },
+        { "type": "text", "value": "과 거의 같은 형태로 지금까지 살고 있는 바닷속의 살아 있는 화석\n으로 투구게, " },
+        { "type": "syllable_blank", "syllable_count": 4, "answer": "앵무조개" },
+        { "type": "text", "value": ", 바다나리가 있다." }
+      ],
+      "answer": "화석 속 모습과 거의 같은 형태로 지금까지 살고 있는 바닷속의 살아 있는 화석으로 투구게, 앵무조개, 바다나리가 있다."
+    }
+  },
+  "answer_key_ref": "ANSWER_W01D01",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_6_7_60",
+    "notes": [
+      "책 46쪽은 실전 첫 페이지로 '학습 길잡이' 테두리·형광펜·원형·붉은 라벨이 포함되어 있으며, 주석 레이어(annotations/scan_annotations.json)에 별도 분리 기록함.",
+      "정답과 해설 100쪽(PDF 60쪽)과 전 문항 대조 완료."
+    ]
+  }
+}

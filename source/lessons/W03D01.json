@@ -1,0 +1,171 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "lesson_id": "W03D01",
+  "week": 3,
+  "day": 1,
+  "title": {
+    "body_title": "문화유산의 도시, 경주를 다녀와서",
+    "toc_title": "문화유산의 도시, 경주를 다녀와서",
+    "title_mismatch": false
+  },
+  "genre": "기행문",
+  "subject": "사회",
+  "grade_term": "4-1",
+  "pages": {
+    "passage": 70,
+    "worksheet": 71,
+    "passage_pdf": 30,
+    "worksheet_pdf": 31
+  },
+  "passage_structure": {
+    "is_learning_guide_variant": false,
+    "paragraph_count": 4,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "여행지 결정(경주로 여행지를 정한 계기)",
+        "verified_text": "여름 방학을 맞아 여행지를 결정하기 위해 가족이 모였다. 나는 천 년 동안 신라의 수도였던 경주의 여러 *문화유산을 살펴보고 싶다고 말했다. 그래서 우리는 신라의 역사를 간직한 도시인 경주로 여행지를 정하고 2박 3일 동안의 여행을 시작했다."
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "여행 첫째 날(경주 시내 중심 유적지 관람)",
+        "verified_text": "날씨가 화창했던 여행 첫째 날에는 경주 시내 중심에 모여 있는 *유적지들을 찾았다. *석빙고가 보관되어 있는 *궁궐터 반월성과 동양에서 가장 오래된 천문대인 첨성대, 그리고 신라 시대 왕과 왕비, 귀족의 무덤들이 모여 있는 대릉원을 둘러보았다. 이 유적지들은 모두 걸어서 이동할 정도로 가까웠다. 도시 전체가 박물관이라는 말이 왜 생겼는지 알 것 같았다."
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "여행 둘째 날(경주의 대표적인 유적지 관람)",
+        "verified_text": "경주 여행 둘째 날, 우리는 차를 타고 이동하며 경주의 대표적인 유적지들을 둘러보았다. 신라 사람들의 뛰어난 건축 기술을 볼 수 있는 석굴암과 불국사, 삼국 통일을 이룬 *문무왕의 바닷속 무덤인 문무 대왕릉까지! 유적지 곳곳을 구경하다 보니, 역사책에서 보았던 인물과 사건들이 떠올라 더욱 흥미로웠다."
+      },
+      {
+        "paragraph_number": 4,
+        "label": "4문단",
+        "role": "여행 마지막 날 및 소감(국립 경주 박물관 관람과 약속)",
+        "verified_text": "경주 여행 마지막 날에는 국립 경주 박물관을 관람했다. 기대했던 대로 신라의 탄생과 성장, 문화, 국보와 보물까지, 신라 역사를 한눈에 볼 수 있는 곳이었다. 도시의 찬란한 역사와 문화가 살아 숨 쉬는 경주 여행을 마치며, 우리 가족은 다시 경주를 찾기로 약속했다."
+      }
+    ],
+    "image_slots": [
+      {
+        "slot_id": "IMG_W03D01_01",
+        "asset_id": "SRC_P070_CHEOMSEONGDAE",
+        "caption": "▲ 첨성대",
+        "bbox": { "x": 0.362, "y": 0.602, "width": 0.371, "height": 0.163, "coordinate_system": "normalized_page" }
+      }
+    ],
+    "glossary_slots": [
+      { "term": "문화유산", "definition": "국가유산 중에서 눈으로 볼 수 있고 손으로 만질 수 있는 것." },
+      { "term": "유적지", "definition": "건축물, 왕의 무덤 등 역사적 사실이 남아 있는 자리나 흔적이 있는 곳." },
+      { "term": "석빙고", "definition": "얼음을 넣어 두던 창고." },
+      { "term": "궁궐터", "definition": "궁궐이 있던 자리." },
+      { "term": "문무왕", "definition": "신라 제30대 왕. 김유신과 함께 백제, 고구려를 멸망시키고 중국 당나라 세력을 몰아내어 삼국 통일을 이룩함." }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "여행지로 정한 (        )",
+        "keyword_is_blank": true,
+        "keyword_answer": "경주",
+        "keyword_full": "여행지로 정한 경주",
+        "main_sentence_template": "그래서 우리는 (        )를 간직한 도시인 경주로 여행지를 정하고 2박 3일 동안의 여행을 시작했다.",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_1_1", "answer": "신라의 역사" }],
+        "main_sentence_full": "그래서 우리는 신라의 역사를 간직한 도시인 경주로 여행지를 정하고 2박 3일 동안의 여행을 시작했다."
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "경주 여행 첫째 날",
+        "keyword_is_blank": false,
+        "keyword_answer": "경주 여행 첫째 날",
+        "main_sentence_template": "날씨가 화창했던 여행 첫째 날에는 경주 시내 중심에 모여 있는 ________",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_2_1", "answer": "유적지들을 찾았다." }],
+        "main_sentence_full": "날씨가 화창했던 여행 첫째 날에는 경주 시내 중심에 모여 있는 유적지들을 찾았다."
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "경주 여행 둘째 날",
+        "keyword_is_blank": false,
+        "keyword_answer": "경주 여행 둘째 날",
+        "main_sentence_template": "경주 여행 둘째 날, 우리는 차를 타고 이동하며 ________ 둘러보았다.",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_3_1", "answer": "경주의 대표적인 유적지들을" }],
+        "main_sentence_full": "경주 여행 둘째 날, 우리는 차를 타고 이동하며 경주의 대표적인 유적지들을 둘러보았다."
+      },
+      {
+        "paragraph_number": 4,
+        "keyword_display": "경주 여행 마지막 날",
+        "keyword_is_blank": false,
+        "keyword_answer": "경주 여행 마지막 날",
+        "main_sentence_template": "경주 여행 마지막 날에는 국립 경주 박물관을 관람했다.",
+        "main_sentence_blanks": [],
+        "main_sentence_full": "경주 여행 마지막 날에는 국립 경주 박물관을 관람했다."
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "경주 여행",
+      "keyword_is_blank": false,
+      "keyword_answer": "경주 여행",
+      "main_sentence_prefix": "",
+      "main_sentence_suffix": "우리 가족은 다시 경주를 찾기로 약속했다.",
+      "main_sentence_blank_lines": 2,
+      "main_sentence_blank_answer": "도시의 찬란한 역사와 문화가 살아 숨 쉬는 경주 여행을 마치며,",
+      "main_sentence_full": "도시의 찬란한 역사와 문화가 살아 숨 쉬는 경주 여행을 마치며, 우리 가족은 다시 경주를 찾기로 약속했다."
+    },
+    "summary_organizer": {
+      "type": "classification_tree",
+      "root_node": {
+        "node_id": "N_ROOT",
+        "label": "경주 여행"
+      },
+      "branches": [
+        {
+          "branch_id": "BR_1",
+          "label": "첫째 날",
+          "segments": [
+            { "type": "text", "value": "반월성 → " },
+            { "type": "syllable_blank", "syllable_count": 3, "answer": "첨성대" },
+            { "type": "text", "value": " → 대릉원" }
+          ]
+        },
+        {
+          "branch_id": "BR_2",
+          "label": "둘째 날",
+          "segments": [
+            { "type": "text", "value": "석굴암 → " },
+            { "type": "syllable_blank", "syllable_count": 3, "answer": "불국사" },
+            { "type": "text", "value": " → 문무 대왕릉" }
+          ]
+        },
+        {
+          "branch_id": "BR_3",
+          "label": "마지막 날",
+          "segments": [
+            { "type": "syllable_blank", "syllable_count": 2, "answer": "국립" },
+            { "type": "text", "value": " " },
+            { "type": "syllable_blank", "syllable_count": 2, "answer": "경주" },
+            { "type": "text", "value": " " },
+            { "type": "syllable_blank", "syllable_count": 3, "answer": "박물관" }
+          ]
+        }
+      ]
+    },
+    "one_sentence_summary": {
+      "type": "free_write_with_prefix",
+      "prefix": "경주 여행 첫째 날에 반월성, 첨성대, 대릉원을,",
+      "blank_lines": 3,
+      "blank_answer": "둘째 날에 석굴암, 불국사, 문무 대왕릉을 찾은 다음, 마지막 날에 국립 경주 박물관을 관람한 우리 가족은 다시 경주를 찾기로 약속했다.",
+      "answer": "경주 여행 첫째 날에 반월성, 첨성대, 대릉원을, 둘째 날에 석굴암, 불국사, 문무 대왕릉을 찾은 다음, 마지막 날에 국립 경주 박물관을 관람한 우리 가족은 다시 경주를 찾기로 약속했다."
+    }
+  },
+  "answer_key_ref": "ANSWER_W03D01",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_30_31_66",
+    "notes": [
+      "3주차 1일차 기행문(사회 4-1). 3주차부터 '한 문장 정리하기'가 제시어 이후 자유 서술(줄 빈칸) 형태로 전환됨.",
+      "정답과 해설 106쪽(PDF 66쪽)과 전 문항 대조 완료."
+    ]
+  }
+}

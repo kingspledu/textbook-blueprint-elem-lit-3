@@ -1,0 +1,50 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "page_id": "PRINTED_046",
+  "pdf_page_index": 6,
+  "printed_page_number": 46,
+  "page_type": "READING_PASSAGE",
+  "week_id": "W01",
+  "lesson_id": "W01D01",
+  "template_id": "TPL_READING_PASSAGE",
+  "template_variant": "learning_guide_first_day",
+  "page_size": {
+    "width_pt": 566.4,
+    "height_pt": 835.4,
+    "source": "scanned_pdf_canvas"
+  },
+  "sections": [
+    { "section_id": "SEC_DAY_RIBBON", "component_type": "badge", "reading_order": 1, "data_ref": "W01D01.day" },
+    { "section_id": "SEC_META_TAGS", "component_type": "tag", "reading_order": 2, "data_ref": "W01D01.genre_subject" },
+    { "section_id": "SEC_TITLE", "component_type": "heading", "reading_order": 3, "data_ref": "W01D01.title.body_title" },
+    { "section_id": "SEC_PASSAGE_BODY", "component_type": "paragraphs", "reading_order": 4, "data_ref": "W01D01.passage_structure.paragraphs" },
+    { "section_id": "SEC_PASSAGE_IMAGE", "component_type": "media", "reading_order": 5, "data_ref": "W01D01.passage_structure.image_slots[0]" },
+    { "section_id": "SEC_GLOSSARY", "component_type": "glossary_box", "reading_order": 6, "data_ref": "W01D01.passage_structure.glossary_slots" },
+    { "section_id": "SEC_FOLIO", "component_type": "folio", "reading_order": 7, "data_ref": "printed_page_number" }
+  ],
+  "layout": {
+    "coordinate_system": "normalized_page",
+    "blocks": [
+      { "block_id": "B046_RIBBON", "component_id": "C_DAY_BADGE", "reading_order": 1, "bbox": { "x": 0.008, "y": 0.062, "width": 0.116, "height": 0.093, "coordinate_system": "normalized_page" }, "style_id": "STYLE_DAY_BADGE", "original_text": "1일차 실전", "verified_text": "1일차 실전", "verification_status": "ai_visually_verified" },
+      { "block_id": "B046_META", "component_id": "C_GENRE_TAG", "reading_order": 2, "bbox": { "x": 0.744, "y": 0.075, "width": 0.125, "height": 0.015, "coordinate_system": "normalized_page" }, "style_id": "STYLE_META_TAG", "original_text": "설명문 | 과학 4-1", "verified_text": "설명문 | 과학 4-1", "verification_status": "ai_visually_verified" },
+      { "block_id": "B046_TITLE", "component_id": "C_PASSAGE_TITLE", "reading_order": 3, "bbox": { "x": 0.365, "y": 0.092, "width": 0.305, "height": 0.024, "coordinate_system": "normalized_page" }, "style_id": "STYLE_PASSAGE_TITLE", "original_text": "바닷속의 살아 있는 화석들", "verified_text": "바닷속의 살아 있는 화석들", "verification_status": "ai_visually_verified" },
+      { "block_id": "B046_P1", "component_id": "C_PARAGRAPH_TEXT", "reading_order": 4, "bbox": { "x": 0.168, "y": 0.130, "width": 0.703, "height": 0.100, "coordinate_system": "normalized_page" }, "style_id": "STYLE_PASSAGE_BODY", "original_text": null, "verified_text": "살아 있는 화석으로 불리는 생물들이 있다는 사실, 알고 있나요? 화석으로 발견되는 대부분의 생물들은 먼 옛날 멸종되어 지금은 살아 있는 모습을 볼 수 없어요. 하지만 화석 속 모습과 거의 같은 형태로 지금까지 살아 있는 생물을 ‘살아 있는 화석’이라고 해요.", "verification_status": "ai_visually_verified" },
+      { "block_id": "B046_P2", "component_id": "C_PARAGRAPH_TEXT", "reading_order": 5, "bbox": { "x": 0.168, "y": 0.240, "width": 0.703, "height": 0.075, "coordinate_system": "normalized_page" }, "style_id": "STYLE_PASSAGE_BODY", "original_text": null, "verified_text": "약 4억 년 전에 생겨난 투구게는 바닷속의 살아 있는 화석이라고 불려요. 단단한 껍데기와 칼처럼 길고 뾰족한 꼬리를 가졌는데, *투구와 비슷하게 생겼다고 해서 투구게라고 불리지요.", "verification_status": "ai_visually_verified" },
+      { "block_id": "B046_P3", "component_id": "C_PARAGRAPH_TEXT", "reading_order": 6, "bbox": { "x": 0.168, "y": 0.323, "width": 0.703, "height": 0.101, "coordinate_system": "normalized_page" }, "style_id": "STYLE_PASSAGE_BODY", "original_text": null, "verified_text": "또 다른 살아 있는 화석은 약 5억 년 전부터 살고 있는 동물, 앵무조개예요. 껍데기의 끝부분이 앵무새의 부리와 비슷하다고 해서 앵무조개라는 이름이 붙었으며, 오징어나 문어와 같은 *두족류이지요. 빙그르르 말려 있는 단단한 껍데기가 앵무조개의 연약한 몸을 보호해 주어요.", "verification_status": "ai_visually_verified" },
+      { "block_id": "B046_P4", "component_id": "C_PARAGRAPH_TEXT", "reading_order": 7, "bbox": { "x": 0.168, "y": 0.433, "width": 0.703, "height": 0.075, "coordinate_system": "normalized_page" }, "style_id": "STYLE_PASSAGE_BODY", "original_text": null, "verified_text": "약 5억 년 전에 생겨난 바다나리도 살아 있는 화석이에요. 나리꽃과 비슷하게 생겨서 바다나리라는 이름이 붙었지만, 사실은 불가사리와 같은 *극피동물에 속한답니다.", "verification_status": "ai_visually_verified" },
+      { "block_id": "B046_IMG1", "component_id": "C_IMAGE", "reading_order": 8, "bbox": { "x": 0.362, "y": 0.540, "width": 0.318, "height": 0.138, "coordinate_system": "normalized_page" }, "style_id": "STYLE_IMAGE_FRAME", "original_text": null, "verified_text": null, "verification_status": "ai_visually_verified" },
+      { "block_id": "B046_CAP1", "component_id": "C_IMAGE_CAPTION", "reading_order": 9, "bbox": { "x": 0.362, "y": 0.684, "width": 0.120, "height": 0.015, "coordinate_system": "normalized_page" }, "style_id": "STYLE_CAPTION", "original_text": "▲ 앵무조개", "verified_text": "▲ 앵무조개", "verification_status": "ai_visually_verified" },
+      { "block_id": "B046_GLOSSARY", "component_id": "C_GLOSSARY", "reading_order": 10, "bbox": { "x": 0.131, "y": 0.855, "width": 0.772, "height": 0.075, "coordinate_system": "normalized_page" }, "style_id": "STYLE_GLOSSARY", "original_text": null, "verified_text": "투구 / 두족류 / 극피동물", "verification_status": "ai_visually_verified" },
+      { "block_id": "B046_FOLIO", "component_id": "C_PAGE_NUMBER", "reading_order": 11, "bbox": { "x": 0.102, "y": 0.952, "width": 0.030, "height": 0.016, "coordinate_system": "normalized_page" }, "style_id": "STYLE_PAGE_NUMBER", "original_text": "46", "verified_text": "46", "verification_status": "ai_visually_verified" }
+    ]
+  },
+  "source_image": {
+    "asset_id": "SRC_PDF_PAGE_006",
+    "file_path": "assets/original_page_images/page_pdf_006.png"
+  },
+  "annotation_refs": ["ANN_P046_001", "ANN_P046_002", "ANN_P046_003"],
+  "verification": {
+    "ocr_status": "direct_vision_extracted",
+    "visual_review_status": "ai_visually_verified"
+  }
+}

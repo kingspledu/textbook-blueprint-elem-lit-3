@@ -1,0 +1,697 @@
+{
+  "page_id": "PAGE_146",
+  "page_number": 146,
+  "printed_page": 134,
+  "unit_id": "UNIT_009",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 9.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_146.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.28
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Common Mistakes",
+      "normalized_text": "Common Mistakes",
+      "position": {
+        "x": 29.12,
+        "y": 23.53,
+        "width": 42.15,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "MISTAKE",
+      "normalized_text": "MISTAKE",
+      "position": {
+        "x": 32.33,
+        "y": 32.16,
+        "width": 14.39,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PROBLEM",
+      "normalized_text": "PROBLEM",
+      "position": {
+        "x": 85.14,
+        "y": 32.33,
+        "width": 15.57,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "CORRECT",
+      "normalized_text": "CORRECT",
+      "position": {
+        "x": 138.47,
+        "y": 32.33,
+        "width": 15.57,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Miami and Orlando are on Florlda.",
+      "normalized_text": "Miami and Orlando are on Florlda.",
+      "position": {
+        "x": 32.33,
+        "y": 37.91,
+        "width": 46.55,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "wrong preposition",
+      "normalized_text": "wrong preposition",
+      "position": {
+        "x": 84.98,
+        "y": 38.25,
+        "width": 24.54,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Miami and Orlando are in",
+      "normalized_text": "Miami and Orlando are in",
+      "position": {
+        "x": 138.47,
+        "y": 38.25,
+        "width": 34.7,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Florida.",
+      "normalized_text": "Florida.",
+      "position": {
+        "x": 138.47,
+        "y": 42.65,
+        "width": 9.82,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I like tO listen music in my car.",
+      "normalized_text": "I like tO listen music in my car.",
+      "position": {
+        "x": 32.33,
+        "y": 48.58,
+        "width": 40.96,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "preposition missing",
+      "normalized_text": "preposition missing",
+      "position": {
+        "x": 85.14,
+        "y": 48.75,
+        "width": 26.41,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "| like tO listen tO music in my car.",
+      "normalized_text": "| like tO listen tO music in my car.",
+      "position": {
+        "x": 138.47,
+        "y": 48.75,
+        "width": 44.86,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ed goes 예 Tuesdays and",
+      "normalized_text": "Ed goes 예 Tuesdays and",
+      "position": {
+        "x": 32.33,
+        "y": 54.67,
+        "width": 35.38,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "time before place",
+      "normalized_text": "time before place",
+      "position": {
+        "x": 84.98,
+        "y": 54.67,
+        "width": 24.04,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ed goes tO hiS classes on",
+      "normalized_text": "Ed goes tO hiS classes on",
+      "position": {
+        "x": 138.47,
+        "y": 54.84,
+        "width": 37.92,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Thursdays tO his classes.",
+      "normalized_text": "Thursdays tO his classes.",
+      "position": {
+        "x": 32.16,
+        "y": 59.24,
+        "width": 34.36,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Tuesdays and Thursdays.",
+      "normalized_text": "Tuesdays and Thursdays.",
+      "position": {
+        "x": 138.3,
+        "y": 59.58,
+        "width": 38.26,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "On the weekends | 90 tO the",
+      "normalized_text": "On the weekends | 90 tO the",
+      "position": {
+        "x": 32.16,
+        "y": 65.33,
+        "width": 39.44,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "comma missing after prepositional",
+      "normalized_text": "comma missing after prepositional",
+      "position": {
+        "x": 84.98,
+        "y": 65.5,
+        "width": 47.23,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "On the weekends, 1 90 tO the",
+      "normalized_text": "On the weekends, 1 90 tO the",
+      "position": {
+        "x": 138.47,
+        "y": 65.5,
+        "width": 40.12,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "beach.",
+      "normalized_text": "beach.",
+      "position": {
+        "x": 32.16,
+        "y": 69.9,
+        "width": 8.97,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "phrase that begins a sentence",
+      "normalized_text": "phrase that begins a sentence",
+      "position": {
+        "x": 85.14,
+        "y": 70.07,
+        "width": 41.64,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "beach.",
+      "normalized_text": "beach.",
+      "position": {
+        "x": 138.47,
+        "y": 70.07,
+        "width": 8.8,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 9 Starting sentences with prepositional phrases",
+      "normalized_text": "ACTIVITY 9 Starting sentences with prepositional phrases",
+      "position": {
+        "x": 28.78,
+        "y": 83.78,
+        "width": 136.1,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write each sentence again. Move the last prepositional phrase tO the beginning ofyour new",
+      "normalized_text": "Write each sentence again. Move the last prepositional phrase tO the beginning ofyour new",
+      "position": {
+        "x": 28.78,
+        "y": 91.9,
+        "width": 149.64,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentence. Use correct capital letters and commas.",
+      "normalized_text": "sentence. Use correct capital letters and commas.",
+      "position": {
+        "x": 28.95,
+        "y": 96.64,
+        "width": 79.73,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. My sister has English class 011 Mondays.",
+      "normalized_text": "1. My sister has English class 011 Mondays.",
+      "position": {
+        "x": 30.64,
+        "y": 107.81,
+        "width": 71.1,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Lynn, Jane, and Karen usually take bus 28 on Tuesdays and Thursdays.",
+      "normalized_text": "2. Lynn, Jane, and Karen usually take bus 28 on Tuesdays and Thursdays.",
+      "position": {
+        "x": 30.47,
+        "y": 126.09,
+        "width": 119.51,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. You can see a business map ofdo`ⅥltmⅥ1 011 page 128.",
+      "normalized_text": "3. You can see a business map ofdo`ⅥltmⅥ1 011 page 128.",
+      "position": {
+        "x": 30.3,
+        "y": 144.2,
+        "width": 93.78,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Adjectives often come before nouns in English.",
+      "normalized_text": "4. Adjectives often come before nouns in English.",
+      "position": {
+        "x": 30.3,
+        "y": 162.48,
+        "width": 82.27,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Kevin and I have a very important meeting at 7:00 tonight.",
+      "normalized_text": "5. Kevin and I have a very important meeting at 7:00 tonight.",
+      "position": {
+        "x": 30.3,
+        "y": 180.42,
+        "width": 101.4,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. You need a photo ID for many reasons.",
+      "normalized_text": "6. You need a photo ID for many reasons.",
+      "position": {
+        "x": 30.3,
+        "y": 198.7,
+        "width": 69.06,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "RiO de Janeiro, Brazil",
+      "normalized_text": "RiO de Janeiro, Brazil",
+      "position": {
+        "x": 8.46,
+        "y": 218.84,
+        "width": 35.55,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "134 .,UNIT 9 • prepqsiti,ons",
+      "normalized_text": "134 .,UNIT 9 • prepqsiti,ons",
+      "position": {
+        "x": 8.29,
+        "y": 275.21,
+        "width": 39.27,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_146_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 217.15,
+      "width_mm": 209.9,
+      "height_mm": 69.9,
+      "coverage_ratio": 0.235
+    }
+  ]
+}

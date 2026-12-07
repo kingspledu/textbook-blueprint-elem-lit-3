@@ -1,0 +1,567 @@
+{
+  "page_id": "PAGE_245",
+  "page_number": 245,
+  "printed_page": 233,
+  "unit_id": "WRITERS_HANDBOOK",
+  "section_id": "SEC_HANDBOOK",
+  "page_type": "handbook_reference",
+  "pedagogical_purpose": "Quick-reference writing mechanics, grammar charts, spelling rules, and peer editing.",
+  "layout_id": "TPL_HANDBOOK_REFERENCE",
+  "source_image": "assets/original_pages/page_245.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.04
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ARTICLES",
+      "normalized_text": "ARTICLES",
+      "position": {
+        "x": 23.36,
+        "y": 22.68,
+        "width": 35.55,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A and An",
+      "normalized_text": "A and An",
+      "position": {
+        "x": 23.36,
+        "y": 40.28,
+        "width": 24.21,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Use or an before a singular count noun when itS meaning is general. Use a before a word that",
+      "normalized_text": "Use or an before a singular count noun when itS meaning is general. Use a before a word that",
+      "position": {
+        "x": 23.19,
+        "y": 49.42,
+        "width": 153.19,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Starts with a consonant sound. Use an before a word that starts with a vowel sound.",
+      "normalized_text": "Starts with a consonant sound. Use an before a word that starts with a vowel sound.",
+      "position": {
+        "x": 23.36,
+        "y": 54.67,
+        "width": 134.07,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Words that begin with the letters and 72 can take a or an depending on their 叩ening sound.",
+      "normalized_text": "Words that begin with the letters and 72 can take a or an depending on their 叩ening sound.",
+      "position": {
+        "x": 23.19,
+        "y": 62.62,
+        "width": 150.99,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• When the h is pronounced, use a.",
+      "normalized_text": "• When the h is pronounced, use a.",
+      "position": {
+        "x": 27.59,
+        "y": 70.92,
+        "width": 56.88,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a horse / a hat / a hOt day / a huge d09",
+      "normalized_text": "a horse / a hat / a hOt day / a huge d09",
+      "position": {
+        "x": 38.26,
+        "y": 78.87,
+        "width": 68.05,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• When the h is silent, use an.",
+      "normalized_text": "• When the h is silent, use an.",
+      "position": {
+        "x": 27.59,
+        "y": 87.17,
+        "width": 48.41,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "an hour / an honor / an honorable man / an herbal tea",
+      "normalized_text": "an hour / an honor / an honorable man / an herbal tea",
+      "position": {
+        "x": 38.26,
+        "y": 95.12,
+        "width": 93.1,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• When the u sounds like you, use a (because the first sound in the word is a vowel sound).",
+      "normalized_text": "• When the u sounds like you, use a (because the first sound in the word is a vowel sound).",
+      "position": {
+        "x": 27.59,
+        "y": 103.41,
+        "width": 145.75,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a university / a uniform / a useful invention / a unique idea",
+      "normalized_text": "a university / a uniform / a useful invention / a unique idea",
+      "position": {
+        "x": 38.09,
+        "y": 111.54,
+        "width": 99.53,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• When the “ sounds like 177, use an.",
+      "normalized_text": "• When the “ sounds like 177, use an.",
+      "position": {
+        "x": 27.59,
+        "y": 119.83,
+        "width": 59.08,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "an umpire / an umbrella / an ugly shirt / an uncomfortable chair",
+      "normalized_text": "an umpire / an umbrella / an ugly shirt / an uncomfortable chair",
+      "position": {
+        "x": 38.09,
+        "y": 127.79,
+        "width": 109.01,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The",
+      "normalized_text": "The",
+      "position": {
+        "x": 23.87,
+        "y": 139.97,
+        "width": 8.8,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Use the:",
+      "normalized_text": "Use the:",
+      "position": {
+        "x": 23.02,
+        "y": 149.11,
+        "width": 12.7,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• a singular or plural COunt nOun or a non—count noun itS meaning iS specifiC",
+      "normalized_text": "• a singular or plural COunt nOun or a non—count noun itS meaning iS specifiC",
+      "position": {
+        "x": 27.42,
+        "y": 157.41,
+        "width": 145.07,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "need tO ask my parents tO borrow the tOday.",
+      "normalized_text": "need tO ask my parents tO borrow the tOday.",
+      "position": {
+        "x": 40.46,
+        "y": 165.36,
+        "width": 82.27,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• the second (and third, fourth, etc.) time you write about something",
+      "normalized_text": "• the second (and third, fourth, etc.) time you write about something",
+      "position": {
+        "x": 27.42,
+        "y": 173.48,
+        "width": 111.38,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I bought a new coat yesterday. The CO잢 is blue and gray.",
+      "normalized_text": "I bought a new coat yesterday. The CO잢 is blue and gray.",
+      "position": {
+        "x": 38.43,
+        "y": 181.61,
+        "width": 98.18,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• When the noun you are referring tO iS umque—there iS 이규y one",
+      "normalized_text": "• When the noun you are referring tO iS umque—there iS 이규y one",
+      "position": {
+        "x": 27.42,
+        "y": 189.9,
+        "width": 105.97,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Sun and the Earth are both in the",
+      "normalized_text": "The Sun and the Earth are both in the",
+      "position": {
+        "x": 38.26,
+        "y": 197.86,
+        "width": 66.02,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Eiffel Tower is a beautiful monument.",
+      "normalized_text": "The Eiffel Tower is a beautiful monument.",
+      "position": {
+        "x": 38.26,
+        "y": 202.94,
+        "width": 70.59,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• with specific time periods",
+      "normalized_text": "• with specific time periods",
+      "position": {
+        "x": 27.25,
+        "y": 211.23,
+        "width": 44.35,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "You must be very quiet for the next hour.",
+      "normalized_text": "You must be very quiet for the next hour.",
+      "position": {
+        "x": 38.09,
+        "y": 219.18,
+        "width": 69.4,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The 1920s was a time Of great change in the United States.",
+      "normalized_text": "The 1920s was a time Of great change in the United States.",
+      "position": {
+        "x": 38.09,
+        "y": 224.26,
+        "width": 103.43,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Articles",
+      "normalized_text": "Articles",
+      "position": {
+        "x": 179.09,
+        "y": 275.88,
+        "width": 10.33,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "233",
+      "normalized_text": "233",
+      "position": {
+        "x": 197.2,
+        "y": 276.05,
+        "width": 5.08,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

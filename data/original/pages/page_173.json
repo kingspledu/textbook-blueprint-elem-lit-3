@@ -1,0 +1,35 @@
+{
+  "page_id": "PAGE_173",
+  "page_number": 173,
+  "printed_page": 161,
+  "unit_id": "UNIT_011",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_right",
+  "pedagogical_purpose": "Unit 11 right opener with continuation photo, caption, and Freewrite prompt.",
+  "layout_id": "TPL_UNIT_OPENER_RIGHT",
+  "source_image": "assets/original_pages/page_173.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.907
+  },
+  "reading_order": [],
+  "text_blocks": [],
+  "image_regions": [
+    {
+      "region_id": "IMG_173_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.9,
+      "height_mm": 297.04,
+      "coverage_ratio": 0.907
+    }
+  ]
+}

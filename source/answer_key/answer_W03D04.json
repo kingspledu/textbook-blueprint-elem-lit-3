@@ -1,0 +1,31 @@
+{
+  "answer_id": "ANSWER_W03D04",
+  "lesson_id": "W03D04",
+  "source_answer_pdf_page": 67,
+  "source_answer_printed_page": 107,
+  "passage_title": "위인전 「유일한」을 읽고",
+  "passage_printed_pages": [76, 77],
+  "core_content_answers": [
+    { "row": "1", "keyword_answer": "「유일한」을 읽게 된 계기", "main_sentence_blank_answers": [] },
+    { "row": "2", "keyword_answer": "유일한", "main_sentence_blank_answers": ["독립운동가로서 우리나라의 독립을 위해 애썼다."] },
+    { "row": "3", "keyword_answer": "기업가이자 교육 사업가, 유일한", "main_sentence_blank_answers": ["기업가", "교육 사업가"] },
+    { "row": "4", "keyword_answer": "느낀 점", "main_sentence_blank_answers": ["사회에 기부한 유일한의 모습을 보며 느낀 점이 많았다."] },
+    { "row": "전체", "keyword_answer": "유일한", "main_sentence_blank_answers": ["힘든 상황에서도 독립을 위해 애쓰고"] }
+  ],
+  "summary_organizer_answers": [
+    { "slot": "root", "answer": "유일한", "syllables": 3 },
+    { "slot": "col_2_기업가", "answer": "기부", "syllables": 2 },
+    { "slot": "col_3_교육 사업가", "answer": "학교", "syllables": 2 }
+  ],
+  "one_sentence_answer": {
+    "prefix": "독립운동가, 기업가, 교육 사업가였던 유일한의 이야기를 읽고,",
+    "blank_answer": "유일한의 훌륭한 점을 본받아 내가 가진 것을 나누는 사람이 되어야겠다고 생각했다.",
+    "full_sentence": "독립운동가, 기업가, 교육 사업가였던 유일한의 이야기를 읽고, 유일한의 훌륭한 점을 본받아 내가 가진 것을 나누는 사람이 되어야겠다고 생각했다."
+  },
+  "help_text": {
+    "전체 핵심": "이 글은 감상문으로 위인전의 줄거리와 위인전을 읽은 뒤의 느낀 점을 다루고 있습니다. 따라서 이 글의 전체 핵심은 ‘유일한’입니다.",
+    "전체 중심 문장": "이 글의 중심 내용은 유일한에 관한 책을 읽고 난 후의 느낀 점입니다. 그러므로 4문단의 첫 번째 문장이 전체 중심 문장입니다.",
+    "내용 간추리기": "독립운동가, 기업가, 교육 사업가로 나눠 유일한의 활동 내용을 표로 간추릴 수 있습니다. 자신이 번 돈을 사회에 기부했다는 내용과 학교를 세워 교육을 위해 힘썼다는 내용을 3문단에서 찾을 수 있습니다.",
+    "한 문장 정리하기": "이 글은 위인전을 읽고 난 뒤에 쓴 감상문입니다. 따라서 빈 곳에는 위인전을 읽고 난 뒤의 느낀 점이 간략하게 정리되어야 합니다. 예시 정답 외에도 4문단에 제시된 글쓴이의 느낀 점을 조금 더 구체적으로 쓴 경우에도 정답으로 인정합니다."
+  }
+}

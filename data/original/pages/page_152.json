@@ -1,0 +1,427 @@
+{
+  "page_id": "PAGE_152",
+  "page_number": 152,
+  "printed_page": 140,
+  "unit_id": "UNIT_009",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_workshop",
+  "pedagogical_purpose": "Synthesize grammar and vocabulary via scrambled sentences and error correction.",
+  "layout_id": "TPL_SENTENCES_WORKSHOP",
+  "source_image": "assets/original_pages/page_152.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.045
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "BUILDING BETTER SENTENCES",
+      "normalized_text": "BUILDING BETTER SENTENCES",
+      "position": {
+        "x": 29.45,
+        "y": 22.68,
+        "width": 113.92,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WITH VOCABULARY",
+      "normalized_text": "WITH VOCABULARY",
+      "position": {
+        "x": 29.12,
+        "y": 29.79,
+        "width": 71.6,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 18 Scrambled sentences",
+      "normalized_text": "ACTIVITY 18 Scrambled sentences",
+      "position": {
+        "x": 28.95,
+        "y": 45.53,
+        "width": 81.76,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unscramble the words and phrases tO write sentences. Use correct capital letters and",
+      "normalized_text": "Unscramble the words and phrases tO write sentences. Use correct capital letters and",
+      "position": {
+        "x": 28.95,
+        "y": 53.82,
+        "width": 137.11,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "punctuation.",
+      "normalized_text": "punctuation.",
+      "position": {
+        "x": 28.95,
+        "y": 58.9,
+        "width": 21.33,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. the schedules / are / 101평 / for / these three flights",
+      "normalized_text": "1. the schedules / are / 101평 / for / these three flights",
+      "position": {
+        "x": 30.81,
+        "y": 69.73,
+        "width": 86.16,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. on / international airlines / are / flights / the",
+      "normalized_text": "2. on / international airlines / are / flights / the",
+      "position": {
+        "x": 30.64,
+        "y": 85.13,
+        "width": 77.19,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. from new 四rl( / number / goes / 434 / flight / to 1이귄on",
+      "normalized_text": "3. from new 四rl( / number / goes / 434 / flight / to 1이귄on",
+      "position": {
+        "x": 30.64,
+        "y": 100.54,
+        "width": 96.82,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. and / arrives at 8 a.m. / it / leaves at 8 p.m.",
+      "normalized_text": "4. and / arrives at 8 a.m. / it / leaves at 8 p.m.",
+      "position": {
+        "x": 30.47,
+        "y": 115.94,
+        "width": 74.48,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. goes / frorn new york / 221 / flight / to tokyo / number",
+      "normalized_text": "5. goes / frorn new york / 221 / flight / to tokyo / number",
+      "position": {
+        "x": 30.64,
+        "y": 131.34,
+        "width": 94.62,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. leaves at 3•30 p.m. / it/ the next day/ arrives at 11:30 a.m. / 011e day / and",
+      "normalized_text": "6. leaves at 3•30 p.m. / it/ the next day/ arrives at 11:30 a.m. / 011e day / and",
+      "position": {
+        "x": 30.64,
+        "y": 146.74,
+        "width": 125.77,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. to lima / 395 / goes / from new york/ flight / number",
+      "normalized_text": "7. to lima / 395 / goes / from new york/ flight / number",
+      "position": {
+        "x": 30.64,
+        "y": 161.98,
+        "width": 92.76,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. it / arrives at 8 p.m./ and / leaves at 9 a.m.",
+      "normalized_text": "8. it / arrives at 8 p.m./ and / leaves at 9 a.m.",
+      "position": {
+        "x": 30.64,
+        "y": 177.55,
+        "width": 74.31,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. stops / hours / in / panama / two / this flight / for",
+      "normalized_text": "9. stops / hours / in / panama / two / this flight / for",
+      "position": {
+        "x": 30.47,
+        "y": 192.78,
+        "width": 86.5,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 19 Finding and correcting mistakes",
+      "normalized_text": "ACTIVITY 19 Finding and correcting mistakes",
+      "position": {
+        "x": 28.78,
+        "y": 210.55,
+        "width": 106.3,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "CircIe the mistake(s) in each sentence. The number in parentheses ( ) is the number of mistakes",
+      "normalized_text": "CircIe the mistake(s) in each sentence. The number in parentheses ( ) is the number of mistakes",
+      "position": {
+        "x": 28.95,
+        "y": 218.68,
+        "width": 156.24,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in that sentence. Then write the sentences correctly.",
+      "normalized_text": "in that sentence. Then write the sentences correctly.",
+      "position": {
+        "x": 28.78,
+        "y": 223.41,
+        "width": 84.98,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. 1 am student at Washington High Sd1001. (1)",
+      "normalized_text": "1. 1 am student at Washington High Sd1001. (1)",
+      "position": {
+        "x": 30.64,
+        "y": 234.59,
+        "width": 79.39,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. My class favorite is the geography• (2)",
+      "normalized_text": "2. My class favorite is the geography• (2)",
+      "position": {
+        "x": 30.3,
+        "y": 249.82,
+        "width": 66.86,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "140 UNIT 9 • Prepositions",
+      "normalized_text": "140 UNIT 9 • Prepositions",
+      "position": {
+        "x": 8.63,
+        "y": 274.7,
+        "width": 39.44,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

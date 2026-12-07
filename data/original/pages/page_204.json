@@ -1,0 +1,347 @@
+{
+  "page_id": "PAGE_204",
+  "page_number": 204,
+  "printed_page": 192,
+  "unit_id": "UNIT_012",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_workshop",
+  "pedagogical_purpose": "Synthesize grammar and vocabulary via scrambled sentences and error correction.",
+  "layout_id": "TPL_SENTENCES_WORKSHOP",
+  "source_image": "assets/original_pages/page_204.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.041
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "BUILDING BETTER SENTENCES",
+      "normalized_text": "BUILDING BETTER SENTENCES",
+      "position": {
+        "x": 28.1,
+        "y": 22.68,
+        "width": 113.92,
+        "height": 6.43,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WITH VOCABULARY",
+      "normalized_text": "WITH VOCABULARY",
+      "position": {
+        "x": 27.76,
+        "y": 30.3,
+        "width": 71.6,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 17 ScrambIed sentences",
+      "normalized_text": "ACTIVITY 17 ScrambIed sentences",
+      "position": {
+        "x": 27.76,
+        "y": 46.04,
+        "width": 81.76,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unscramble the words and phrases tO write sentences. lfthere iS a comma, it must stay with its",
+      "normalized_text": "Unscramble the words and phrases tO write sentences. lfthere iS a comma, it must stay with its",
+      "position": {
+        "x": 27.93,
+        "y": 53.48,
+        "width": 153.7,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "word as shown. DO not add any commas. Use correct capital letters and punctuation.",
+      "normalized_text": "word as shown. DO not add any commas. Use correct capital letters and punctuation.",
+      "position": {
+        "x": 27.93,
+        "y": 58.56,
+        "width": 137.79,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. food / is / my/ favorite / pizza",
+      "normalized_text": "1. food / is / my/ favorite / pizza",
+      "position": {
+        "x": 29.96,
+        "y": 69.9,
+        "width": 54.84,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. because / it / pizza/ alot of/ has/ i/like/ cheese",
+      "normalized_text": "2. because / it / pizza/ alot of/ has/ i/like/ cheese",
+      "position": {
+        "x": 29.96,
+        "y": 87.17,
+        "width": 87.01,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. went / a pizza yesterday, so / a pizza restaurant / wanted / I / to / 1",
+      "normalized_text": "3. went / a pizza yesterday, so / a pizza restaurant / wanted / I / to / 1",
+      "position": {
+        "x": 30.13,
+        "y": 104.43,
+        "width": 112.4,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. was / name / the / pizza country / the / restaurant / of",
+      "normalized_text": "4. was / name / the / pizza country / the / restaurant / of",
+      "position": {
+        "x": 30.13,
+        "y": 122.03,
+        "width": 93.61,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. went/ this restaurant / because / to / a friend / told me / about it / i",
+      "normalized_text": "5. went/ this restaurant / because / to / a friend / told me / about it / i",
+      "position": {
+        "x": 30.47,
+        "y": 139.46,
+        "width": 115.11,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. walked / 1 / had / about / the place / when / inside, / a good feeling",
+      "normalized_text": "6. walked / 1 / had / about / the place / when / inside, / a good feeling",
+      "position": {
+        "x": 30.64,
+        "y": 157.07,
+        "width": 116.8,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. the restaurant / looked / menu / was / long / nice, and / the pizza",
+      "normalized_text": "7. the restaurant / looked / menu / was / long / nice, and / the pizza",
+      "position": {
+        "x": 30.81,
+        "y": 174.67,
+        "width": 111.04,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. the menu, I / order / after / I / read / decided to / the chicken pizza",
+      "normalized_text": "8. the menu, I / order / after / I / read / decided to / the chicken pizza",
+      "position": {
+        "x": 30.98,
+        "y": 192.1,
+        "width": 114.77,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. choice / happy / my / when / i/ tried / my pizza, i was / with",
+      "normalized_text": "9. choice / happy / my / when / i/ tried / my pizza, i was / with",
+      "position": {
+        "x": 30.98,
+        "y": 210.04,
+        "width": 104.44,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. this restaurant / pizza, I recommend / want / to / if/ you / eat / really delicious",
+      "normalized_text": "10. this restaurant / pizza, I recommend / want / to / if/ you / eat / really delicious",
+      "position": {
+        "x": 29.79,
+        "y": 227.82,
+        "width": 137.62,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "192 UNIT 12 • Complex Sentences",
+      "normalized_text": "192 UNIT 12 • Complex Sentences",
+      "position": {
+        "x": 9.82,
+        "y": 275.54,
+        "width": 51.8,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

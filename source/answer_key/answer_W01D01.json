@@ -1,0 +1,34 @@
+{
+  "answer_id": "ANSWER_W01D01",
+  "lesson_id": "W01D01",
+  "source_answer_pdf_page": 60,
+  "source_answer_printed_page": 100,
+  "passage_title": "바닷속의 살아 있는 화석들",
+  "passage_printed_pages": [46, 47],
+  "core_content_answers": [
+    { "row": "1", "keyword_answer": "살아 있는 화석", "main_sentence_blank_answers": ["‘살아 있는 화석’"] },
+    { "row": "2", "keyword_answer": "투구게", "main_sentence_blank_answers": [] },
+    { "row": "3", "keyword_answer": "앵무조개", "main_sentence_blank_answers": ["앵무조개"] },
+    { "row": "4", "keyword_answer": "바다나리", "main_sentence_blank_answers": [] },
+    { "row": "전체", "keyword_answer": "살아 있는 화석", "main_sentence_blank_answers": ["‘살아 있는 화석’이라고 해요."] }
+  ],
+  "summary_organizer_answers": [
+    { "slot": "root", "answer": "화석", "syllables": 2 },
+    { "slot": "branch_1_투구게", "answer": "투구", "syllables": 2 },
+    { "slot": "branch_2_앵무조개", "answer": "앵무새", "syllables": 3 },
+    { "slot": "branch_3_바다나리", "answer": "나리꽃", "syllables": 3 }
+  ],
+  "one_sentence_answer": {
+    "blanks": [
+      { "order": 1, "answer": "모습", "syllables": 2 },
+      { "order": 2, "answer": "앵무조개", "syllables": 4 }
+    ],
+    "full_sentence": "화석 속 모습과 거의 같은 형태로 지금까지 살고 있는 바닷속의 살아 있는 화석으로 투구게, 앵무조개, 바다나리가 있다."
+  },
+  "help_text": {
+    "전체 핵심": "이 글은 투구게, 앵무조개, 바다나리를 예로 들어, 살아 있는 화석이 무엇인지 설명한 글이므로, 전체 핵심은 ‘살아 있는 화석’입니다.",
+    "전체 중심 문장": "이 글의 중심 내용은 살아 있는 화석이므로, 이 글의 전체 중심 문장은 1문단의 마지막 문장입니다.",
+    "내용 간추리기": "전체 주제인 ‘살아 있는 화석’, 작은 주제인 ‘투구게’, ‘앵무조개’, ‘바다나리’로 이 글의 내용을 간추릴 수 있습니다. 투구게의 모습이 투구와 닮았다는 내용은 2문단, 앵무조개의 껍데기가 앵무새의 부리와 닮았다는 내용은 3문단, 바다나리의 모습이 나리꽃과 닮았다는 내용은 4문단에서 찾을 수 있습니다.",
+    "한 문장 정리하기": "살아 있는 화석의 의미와 종류를 한 문장으로 정리할 수 있습니다. 따라서 빈칸에는 각각 ‘모습’, ‘앵무조개’가 들어가야 합니다."
+  }
+}

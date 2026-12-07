@@ -1,14 +1,24 @@
 {
   "page_id": "PAGE_083",
-  "scan_index": 83,
-  "printed_page_number": 83,
-  "unit_id": "UNIT_002",
-  "day_number": 8,
-  "page_type": "drill",
-  "page_purpose": "Day 8 Section 3 Substitution drill (Adjectives and Nouns) practicing subject, adjective, noun, statement, negative, and affirmative transformations.",
-  "is_blank": false,
-  "running_header": "DAY · 8",
-  "running_footer": "UNIT · 2 | 83",
+  "page_number": 83,
+  "printed_page": 71,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_workshop",
+  "pedagogical_purpose": "Synthesize grammar and vocabulary via scrambled sentences and error correction.",
+  "layout_id": "TPL_SENTENCES_WORKSHOP",
+  "source_image": "assets/original_pages/page_083.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.04
+  },
   "reading_order": [
     "BLOCK_001",
     "BLOCK_002",
@@ -28,1120 +38,370 @@
     "BLOCK_016",
     "BLOCK_017",
     "BLOCK_018",
-    "BLOCK_019",
-    "BLOCK_020",
-    "BLOCK_021",
-    "BLOCK_022",
-    "BLOCK_023",
-    "BLOCK_024",
-    "BLOCK_025",
-    "BLOCK_026",
-    "BLOCK_027",
-    "BLOCK_028",
-    "BLOCK_029",
-    "BLOCK_030",
-    "BLOCK_031",
-    "BLOCK_032",
-    "BLOCK_033",
-    "BLOCK_034",
-    "BLOCK_035",
-    "BLOCK_036",
-    "BLOCK_037",
-    "BLOCK_038",
-    "BLOCK_039",
-    "BLOCK_040"
+    "BLOCK_019"
   ],
   "text_blocks": [
     {
       "block_id": "BLOCK_001",
-      "section_id": "SEC_001",
-      "component_type": "running_header",
-      "content_type": "navigation",
-      "speaker": null,
-      "original_text": "DAY · 8",
-      "normalized_text": "DAY · 8",
-      "position_pct": {
-        "x": 80,
-        "y": 5,
-        "w": 9,
-        "h": 2
-      },
-      "style_id": "STYLE_RUNNING_HEADER",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__RUNNING_HEADER_01",
-      "position_mm": {
-        "x": 145.6,
-        "y": 12.9,
-        "width": 16.4,
-        "height": 5.1,
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "BUILDING BETTER SENTENCES",
+      "normalized_text": "BUILDING BETTER SENTENCES",
+      "position": {
+        "x": 27.08,
+        "y": 24.03,
+        "width": 113.75,
+        "height": 5.92,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_002",
-      "section_id": "SEC_002",
-      "component_type": "section_header",
-      "content_type": "heading",
-      "speaker": null,
-      "original_text": "3 SUBSTITUTION",
-      "normalized_text": "3 SUBSTITUTION",
-      "position_pct": {
-        "x": 9,
-        "y": 5,
-        "w": 29,
-        "h": 5
-      },
-      "style_id": "STYLE_SECTION_HEADER",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__SECTION_HEADER_01",
-      "position_mm": {
-        "x": 16.4,
-        "y": 12.9,
-        "width": 52.8,
-        "height": 12.9,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WITH VOCABULARY",
+      "normalized_text": "WITH VOCABULARY",
+      "position": {
+        "x": 26.75,
+        "y": 31.14,
+        "width": 71.6,
+        "height": 5.42,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_003",
-      "section_id": "SEC_002",
-      "component_type": "section_subtitle",
-      "content_type": "heading",
-      "speaker": null,
-      "original_text": "Adjectives and Nouns",
-      "normalized_text": "Adjectives and Nouns",
-      "position_pct": {
-        "x": 15,
-        "y": 8,
-        "w": 21,
-        "h": 2
-      },
-      "style_id": "STYLE_SECTION_SUBTITLE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__SECTION_SUBTITLE_01",
-      "position_mm": {
-        "x": 27.3,
-        "y": 20.6,
-        "width": 38.2,
-        "height": 5.1,
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 12 | Scrambled sentences",
+      "normalized_text": "ACTIVITY 12 | Scrambled sentences",
+      "position": {
+        "x": 26.58,
+        "y": 46.21,
+        "width": 81.59,
+        "height": 5.25,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_004",
-      "section_id": "SEC_002",
-      "component_type": "drill_model",
-      "content_type": "example_sentences",
-      "speaker": null,
-      "original_text": "He's a good student.\nYou're a good student.\nAre you a good student?",
-      "normalized_text": "He's a good student.\nYou're a good student.\nAre you a good student?",
-      "position_pct": {
-        "x": 9,
-        "y": 11,
-        "w": 80,
-        "h": 10
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_01",
-      "position_mm": {
-        "x": 16.4,
-        "y": 28.3,
-        "width": 145.6,
-        "height": 25.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unscramble the words tO write sentences. Use correct capital letters and punctuation.",
+      "normalized_text": "Unscramble the words tO write sentences. Use correct capital letters and punctuation.",
+      "position": {
+        "x": 26.41,
+        "y": 55.01,
+        "width": 138.64,
+        "height": 4.91,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_005",
-      "section_id": "SEC_002",
-      "component_type": "instruction",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "Continue",
-      "normalized_text": "Continue",
-      "position_pct": {
-        "x": 15,
-        "y": 21,
-        "w": 11,
-        "h": 2
-      },
-      "style_id": "STYLE_INSTRUCTION",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__INSTRUCTION_01",
-      "position_mm": {
-        "x": 27.3,
-        "y": 54.0,
-        "width": 20.0,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. maria gonzalez doctor iS a",
+      "normalized_text": "1. maria gonzalez doctor iS a",
+      "position": {
+        "x": 28.27,
+        "y": 64.15,
+        "width": 47.57,
+        "height": 4.06,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_006",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "1. hardworking",
-      "normalized_text": "1. hardworking",
-      "position_pct": {
-        "x": 14,
-        "y": 24,
-        "w": 19,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_01",
-      "position_mm": {
-        "x": 25.5,
-        "y": 61.7,
-        "width": 34.6,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. is doctor 1 she family",
+      "normalized_text": "2. is doctor 1 she family",
+      "position": {
+        "x": 28.1,
+        "y": 78.7,
+        "width": 39.95,
+        "height": 4.4,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_007",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Are you a hardworking student?",
-      "normalized_text": "Are you a hardworking student?",
-      "position_pct": {
-        "x": 50,
-        "y": 25,
-        "w": 35,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_01",
-      "position_mm": {
-        "x": 91.0,
-        "y": 64.2,
-        "width": 63.7,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. people sees ages she a11 of",
+      "normalized_text": "3. people sees ages she a11 of",
+      "position": {
+        "x": 27.93,
+        "y": 93.43,
+        "width": 47.4,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_008",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "2. she",
-      "normalized_text": "2. she",
-      "position_pct": {
-        "x": 14,
-        "y": 28,
-        "w": 9,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_02",
-      "position_mm": {
-        "x": 25.5,
-        "y": 72.0,
-        "width": 16.4,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. them helps with she their health problems",
+      "normalized_text": "4. them helps with she their health problems",
+      "position": {
+        "x": 27.76,
+        "y": 108.15,
+        "width": 73.97,
+        "height": 4.57,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_009",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Is she a hardworking student?",
-      "normalized_text": "Is she a hardworking student?",
-      "position_pct": {
-        "x": 50,
-        "y": 29,
-        "w": 33,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_02",
-      "position_mm": {
-        "x": 91.0,
-        "y": 74.5,
-        "width": 60.1,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. many her people visit",
+      "normalized_text": "5. many her people visit",
+      "position": {
+        "x": 27.76,
+        "y": 122.88,
+        "width": 40.12,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_010",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "3. girl",
-      "normalized_text": "3. girl",
-      "position_pct": {
-        "x": 14,
-        "y": 32,
-        "w": 8,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_03",
-      "position_mm": {
-        "x": 25.5,
-        "y": 82.2,
-        "width": 14.6,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. busy is very she",
+      "normalized_text": "6. busy is very she",
+      "position": {
+        "x": 27.59,
+        "y": 137.43,
+        "width": 30.47,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_011",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Is she a hardworking girl?",
-      "normalized_text": "Is she a hardworking girl?",
-      "position_pct": {
-        "x": 50,
-        "y": 33,
-        "w": 28,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_03",
-      "position_mm": {
-        "x": 91.0,
-        "y": 84.8,
-        "width": 51.0,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. a not have break does she",
+      "normalized_text": "7. a not have break does she",
+      "position": {
+        "x": 27.59,
+        "y": 152.16,
+        "width": 46.55,
+        "height": 3.39,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_012",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "4. nice",
-      "normalized_text": "4. nice",
-      "position_pct": {
-        "x": 14,
-        "y": 36,
-        "w": 10,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_04",
-      "position_mm": {
-        "x": 25.5,
-        "y": 92.5,
-        "width": 18.2,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. likes her she job",
+      "normalized_text": "8. likes her she job",
+      "position": {
+        "x": 27.42,
+        "y": 166.88,
+        "width": 31.48,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_013",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Is she a nice girl?",
-      "normalized_text": "Is she a nice girl?",
-      "position_pct": {
-        "x": 50,
-        "y": 37,
-        "w": 20,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_04",
-      "position_mm": {
-        "x": 91.0,
-        "y": 95.1,
-        "width": 36.4,
-        "height": 5.1,
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 13 Finding and correcting mistakes",
+      "normalized_text": "ACTIVITY 13 Finding and correcting mistakes",
+      "position": {
+        "x": 25.56,
+        "y": 183.98,
+        "width": 106.47,
+        "height": 5.59,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_014",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "5. they",
-      "normalized_text": "5. they",
-      "position_pct": {
-        "x": 14,
-        "y": 40,
-        "w": 10,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_05",
-      "position_mm": {
-        "x": 25.5,
-        "y": 102.8,
-        "width": 18.2,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Circle the mistake(s) in each sentence. The number ⅱ1 parentheses ( ) is the number Of mistakes",
+      "normalized_text": "Circle the mistake(s) in each sentence. The number ⅱ1 parentheses ( ) is the number Of mistakes",
+      "position": {
+        "x": 25.73,
+        "y": 192.1,
+        "width": 155.73,
+        "height": 4.57,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_015",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Are they nice girls?",
-      "normalized_text": "Are they nice girls?",
-      "position_pct": {
-        "x": 50,
-        "y": 41,
-        "w": 22,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_05",
-      "position_mm": {
-        "x": 91.0,
-        "y": 105.4,
-        "width": 40.0,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in that sentence. write sentences correctly.",
+      "normalized_text": "in that sentence. write sentences correctly.",
+      "position": {
+        "x": 25.56,
+        "y": 196.84,
+        "width": 84.81,
+        "height": 4.57,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_016",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "6. (statement)",
-      "normalized_text": "6. (statement)",
-      "position_pct": {
-        "x": 14,
-        "y": 44,
-        "w": 18,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_06",
-      "position_mm": {
-        "x": 25.5,
-        "y": 113.1,
-        "width": 32.8,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. My grandmother and my grandfather are interesting peoples• (1)",
+      "normalized_text": "1. My grandmother and my grandfather are interesting peoples• (1)",
+      "position": {
+        "x": 27.42,
+        "y": 208.01,
+        "width": 110.03,
+        "height": 4.74,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_017",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "They're nice girls.",
-      "normalized_text": "They're nice girls.",
-      "position_pct": {
-        "x": 50,
-        "y": 44,
-        "w": 20,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_06",
-      "position_mm": {
-        "x": 91.0,
-        "y": 113.1,
-        "width": 36.4,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. My grandmother has 82 years old. (1)",
+      "normalized_text": "2. My grandmother has 82 years old. (1)",
+      "position": {
+        "x": 27.08,
+        "y": 225.45,
+        "width": 66.69,
+        "height": 4.4,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_018",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "7. Joanna",
-      "normalized_text": "7. Joanna",
-      "position_pct": {
-        "x": 14,
-        "y": 48,
-        "w": 13,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_07",
-      "position_mm": {
-        "x": 25.5,
-        "y": 123.4,
-        "width": 23.7,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Her is a wonderful cook. (1)",
+      "normalized_text": "3. Her is a wonderful cook. (1)",
+      "position": {
+        "x": 26.91,
+        "y": 242.88,
+        "width": 51.12,
+        "height": 4.06,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_019",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Joanna is a nice girl.",
-      "normalized_text": "Joanna is a nice girl.",
-      "position_pct": {
-        "x": 50,
-        "y": 48,
-        "w": 23,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_07",
-      "position_mm": {
-        "x": 91.0,
-        "y": 123.4,
-        "width": 41.9,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. My grandfather 80 years old. (1)",
+      "normalized_text": "4. My grandfather 80 years old. (1)",
+      "position": {
+        "x": 26.75,
+        "y": 260.31,
+        "width": 58.06,
+        "height": 4.23,
         "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_020",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "8. quiet",
-      "normalized_text": "8. quiet",
-      "position_pct": {
-        "x": 14,
-        "y": 52,
-        "w": 10,
-        "h": 2
       },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_08",
-      "position_mm": {
-        "x": 25.5,
-        "y": 133.6,
-        "width": 18.2,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_021",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Joanna is a quiet girl.",
-      "normalized_text": "Joanna is a quiet girl.",
-      "position_pct": {
-        "x": 50,
-        "y": 52,
-        "w": 24,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_08",
-      "position_mm": {
-        "x": 91.0,
-        "y": 133.6,
-        "width": 43.7,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_022",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "9. (negative)",
-      "normalized_text": "9. (negative)",
-      "position_pct": {
-        "x": 14,
-        "y": 56,
-        "w": 17,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_09",
-      "position_mm": {
-        "x": 25.5,
-        "y": 143.9,
-        "width": 30.9,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_023",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Joanna isn't a quiet girl.",
-      "normalized_text": "Joanna isn't a quiet girl.",
-      "position_pct": {
-        "x": 50,
-        "y": 56,
-        "w": 27,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_09",
-      "position_mm": {
-        "x": 91.0,
-        "y": 143.9,
-        "width": 49.1,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_024",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "10. tall",
-      "normalized_text": "10. tall",
-      "position_pct": {
-        "x": 14,
-        "y": 59,
-        "w": 8,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_10",
-      "position_mm": {
-        "x": 25.5,
-        "y": 151.6,
-        "width": 14.6,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_025",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Joanna isn't a tall girl.",
-      "normalized_text": "Joanna isn't a tall girl.",
-      "position_pct": {
-        "x": 50,
-        "y": 60,
-        "w": 25,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_10",
-      "position_mm": {
-        "x": 91.0,
-        "y": 154.2,
-        "width": 45.5,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_026",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "11. he",
-      "normalized_text": "11. he",
-      "position_pct": {
-        "x": 14,
-        "y": 63,
-        "w": 8,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_11",
-      "position_mm": {
-        "x": 25.5,
-        "y": 161.9,
-        "width": 14.6,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_027",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "He isn't a tall boy.",
-      "normalized_text": "He isn't a tall boy.",
-      "position_pct": {
-        "x": 50,
-        "y": 64,
-        "w": 21,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_11",
-      "position_mm": {
-        "x": 91.0,
-        "y": 164.5,
-        "width": 38.2,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_028",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "12. shy",
-      "normalized_text": "12. shy",
-      "position_pct": {
-        "x": 14,
-        "y": 67,
-        "w": 9,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_12",
-      "position_mm": {
-        "x": 25.5,
-        "y": 172.2,
-        "width": 16.4,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_029",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "He isn't a shy boy.",
-      "normalized_text": "He isn't a shy boy.",
-      "position_pct": {
-        "x": 50,
-        "y": 68,
-        "w": 22,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_12",
-      "position_mm": {
-        "x": 91.0,
-        "y": 174.8,
-        "width": 40.0,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_030",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "13. they",
-      "normalized_text": "13. they",
-      "position_pct": {
-        "x": 14,
-        "y": 71,
-        "w": 10,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_13",
-      "position_mm": {
-        "x": 25.5,
-        "y": 182.5,
-        "width": 18.2,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_031",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "They aren't shy boys.",
-      "normalized_text": "They aren't shy boys.",
-      "position_pct": {
-        "x": 50,
-        "y": 72,
-        "w": 24,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_13",
-      "position_mm": {
-        "x": 91.0,
-        "y": 185.0,
-        "width": 43.7,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_032",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "14. (affirmative)",
-      "normalized_text": "14. (affirmative)",
-      "position_pct": {
-        "x": 14,
-        "y": 75,
-        "w": 19,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_14",
-      "position_mm": {
-        "x": 25.5,
-        "y": 192.8,
-        "width": 34.6,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_033",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "They're shy boys.",
-      "normalized_text": "They're shy boys.",
-      "position_pct": {
-        "x": 50,
-        "y": 75,
-        "w": 20,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_14",
-      "position_mm": {
-        "x": 91.0,
-        "y": 192.8,
-        "width": 36.4,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_034",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "15. careful",
-      "normalized_text": "15. careful",
-      "position_pct": {
-        "x": 13,
-        "y": 79,
-        "w": 12,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_15",
-      "position_mm": {
-        "x": 23.7,
-        "y": 203.0,
-        "width": 21.8,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_035",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "They're careful boys.",
-      "normalized_text": "They're careful boys.",
-      "position_pct": {
-        "x": 50,
-        "y": 79,
-        "w": 24,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_15",
-      "position_mm": {
-        "x": 91.0,
-        "y": 203.0,
-        "width": 43.7,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_036",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "16. workers",
-      "normalized_text": "16. workers",
-      "position_pct": {
-        "x": 13,
-        "y": 83,
-        "w": 14,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_16",
-      "position_mm": {
-        "x": 23.7,
-        "y": 213.3,
-        "width": 25.5,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_037",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "They're careful workers.",
-      "normalized_text": "They're careful workers.",
-      "position_pct": {
-        "x": 51,
-        "y": 83,
-        "w": 26,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_16",
-      "position_mm": {
-        "x": 92.8,
-        "y": 213.3,
-        "width": 47.3,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_038",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "17. we",
-      "normalized_text": "17. we",
-      "position_pct": {
-        "x": 13,
-        "y": 87,
-        "w": 9,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_17",
-      "position_mm": {
-        "x": 23.7,
-        "y": 223.6,
-        "width": 16.4,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_039",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "We're careful workers.",
-      "normalized_text": "We're careful workers.",
-      "position_pct": {
-        "x": 51,
-        "y": 87,
-        "w": 24,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_17",
-      "position_mm": {
-        "x": 92.8,
-        "y": 223.6,
-        "width": 43.7,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_040",
-      "section_id": "SEC_003",
-      "component_type": "footer",
-      "content_type": "navigation",
-      "speaker": null,
-      "original_text": "UNIT · 2  83",
-      "normalized_text": "UNIT · 2 | 83",
-      "position_pct": {
-        "x": 78,
-        "y": 92,
-        "w": 15,
-        "h": 3
-      },
-      "style_id": "STYLE_FOOTER_PAGE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__FOOTER_01",
-      "position_mm": {
-        "x": 142.0,
-        "y": 236.4,
-        "width": 27.3,
-        "height": 7.7,
-        "unit": "mm"
-      }
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     }
   ],
-  "visual_elements": [
-    {
-      "element_id": "VIS_001",
-      "type": "divider",
-      "description": "Horizontal teal rule beneath '3 SUBSTITUTION'",
-      "position_pct": {
-        "x": 15,
-        "y": 6,
-        "w": 75,
-        "h": 2
-      },
-      "has_embedded_text": false,
-      "embedded_text": "",
-      "asset_id": "VIS_P083_01",
-      "position_mm": {
-        "x": 27.3,
-        "y": 15.4,
-        "width": 136.5,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "element_id": "VIS_002",
-      "type": "box",
-      "description": "Rounded-rectangle border box enclosing the three model sentences, with a teal circle-arrow bullet icon inside",
-      "position_pct": {
-        "x": 9,
-        "y": 11,
-        "w": 80,
-        "h": 10
-      },
-      "has_embedded_text": false,
-      "embedded_text": "",
-      "asset_id": "VIS_P083_02",
-      "position_mm": {
-        "x": 16.4,
-        "y": 28.3,
-        "width": 145.6,
-        "height": 25.7,
-        "unit": "mm"
-      }
-    },
-    {
-      "element_id": "VIS_003",
-      "type": "icon",
-      "description": "Outlined right-pointing arrow icon preceding 'Continue'",
-      "position_pct": {
-        "x": 11,
-        "y": 21,
-        "w": 3,
-        "h": 2
-      },
-      "has_embedded_text": false,
-      "embedded_text": "",
-      "asset_id": "VIS_P083_03",
-      "position_mm": {
-        "x": 20.0,
-        "y": 54.0,
-        "width": 5.5,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    }
-  ],
-  "handwritten_annotations": [],
-  "layout_notes": "Recto page. Section 3 Substitution (Adjectives and Nouns) with a boxed 3-line model at top and 17 two-column cue/response items below 'Continue'. Parenthetical transformation cues '(statement)', '(negative)', '(affirmative)' are italicized.",
-  "extraction_method": "gemini_direct_vision",
-  "raw_page_type": "substitution",
-  "layout_id": "LAYOUT_DRILL",
-  "source_asset": {
-    "asset_id": "ASSET_PAGE_083",
-    "image_path": "assets/original_pages/page_083.png",
-    "scan_width_pt": 661.0,
-    "scan_height_pt": 1000.0,
-    "scan_width_mm": 233.19,
-    "scan_height_mm": 352.78,
-    "rendered_px": [
-      992,
-      1500
-    ],
-    "orientation": "portrait",
-    "canonical_trim_mm": {
-      "width": 182.0,
-      "height": 257.0
-    }
-  },
-  "canonical_reading_order_index": 81,
-  "is_duplicate_scan": false,
-  "duplicate_of_scan_index": null,
-  "is_swapped_scan": false
+  "image_regions": []
 }

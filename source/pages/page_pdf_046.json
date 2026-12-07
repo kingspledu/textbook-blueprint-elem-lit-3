@@ -1,0 +1,53 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "page_id": "PRINTED_086",
+  "pdf_page_index": 46,
+  "printed_page_number": 86,
+  "page_type": "READING_PASSAGE",
+  "week_id": "W04",
+  "lesson_id": "W04D03",
+  "template_id": "TPL_READING_PASSAGE",
+  "page_size": {
+    "width_pt": 566.4,
+    "height_pt": 835.4,
+    "source": "scanned_pdf_canvas"
+  },
+  "sections": [
+    {
+      "section_id": "SEC_DAY_RIBBON",
+      "component_type": "badge",
+      "reading_order": 1,
+      "data_ref": "W04D03.day"
+    },
+    {
+      "section_id": "SEC_TITLE",
+      "component_type": "heading",
+      "reading_order": 2,
+      "data_ref": "W04D03.title.body_title"
+    },
+    {
+      "section_id": "SEC_PASSAGE_BODY",
+      "component_type": "paragraphs",
+      "reading_order": 3,
+      "data_ref": "W04D03.passage_structure.paragraphs"
+    },
+    {
+      "section_id": "SEC_GLOSSARY",
+      "component_type": "glossary_box",
+      "reading_order": 4,
+      "data_ref": "W04D03.passage_structure.glossary_slots"
+    }
+  ],
+  "layout": {
+    "coordinate_system": "normalized_page",
+    "blocks": []
+  },
+  "source_image": {
+    "asset_id": "SRC_PDF_PAGE_046",
+    "file_path": "assets/original_page_images/page_pdf_046.png"
+  },
+  "verification": {
+    "ocr_status": "direct_vision_extracted",
+    "visual_review_status": "ai_visually_verified"
+  }
+}

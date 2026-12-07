@@ -1,0 +1,178 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "lesson_id": "W03D05",
+  "week": 3,
+  "day": 5,
+  "title": {
+    "body_title": "역사 왜곡, 더 이상은 안 됩니다!",
+    "toc_title": "역사 왜곡, 더 이상은 안 됩니다!",
+    "title_mismatch": false
+  },
+  "genre": "논설문",
+  "subject": "국어",
+  "grade_term": "5-1",
+  "pages": {
+    "passage": 78,
+    "worksheet": 79,
+    "passage_pdf": 38,
+    "worksheet_pdf": 39
+  },
+  "passage_structure": {
+    "is_learning_guide_variant": false,
+    "paragraph_count": 4,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "도입(역사의 의미와 역사를 공부하는 이유)",
+        "verified_text": "역사란 ‘과거에 있었던 사실’, 그리고 ‘과거에 있었던 사실에 대한 기록’을 말합니다. 우리는 역사를 공부하면서 과거에 있었던 일들을 통해 우리가 앞으로 어떻게 살아야 하는지를 배웁니다. 또 자랑스러운 역사에 *자부심을 느끼고 부끄러운 역사는 반성하며 되풀이하지 않기 위해 노력하지요."
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "개념 제시(역사 왜곡의 의미)",
+        "verified_text": "그런데 자기 나라의 부끄러운 역사를 감추거나 사실과 다르게 해석하고, 자부심을 느꼈으면 하는 역사는 *과장하는 경우가 있습니다. 또 자신들에게 유리한 방향으로 역사를 해석하거나 사실과 다르게 지어내는 경우도 있지요. 이처럼 사실과 다른 역사, 과장된 역사, 지어낸 역사 모두 ‘역사 *왜곡’이라고 할 수 있습니다."
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "사례 제시(일본과 중국의 역사 왜곡)",
+        "verified_text": "역사를 왜곡하는 대표적인 나라는 일본과 중국입니다. 일본은 우리나라를 침략한 역사를, 중국은 중국 동북 지역의 역사를 왜곡하고 있습니다. 일본 교과서에는 *일제 강점기 동안 일본이 우리나라가 발전할 수 있도록 도왔다고 표현되어 있습니다. 일본은 조선을 침략하여 지배했던 사실을 올바른 일이었던 것처럼 역사를 왜곡하고 있는 것입니다. 중국은 중국 동북 지역에서 일어났던 모든 역사를 중국의 역사에 포함시키려고 합니다. 우리의 고조선사, 부여사, 발해사 모두가 중국사라고 말합니다."
+      },
+      {
+        "paragraph_number": 4,
+        "label": "4문단",
+        "role": "주장 제시(역사 왜곡을 막기 위한 노력)",
+        "verified_text": "그렇다면 역사 왜곡을 막기 위해서 우리는 어떻게 해야 할까요? 우리의 역사를 바로 알아야 하고, 왜곡된 역사를 바로잡아야 합니다. 우리의 역사뿐 아니라, 일본과 중국의 역사도 공부해 무엇이 사실이고 무엇이 왜곡인지를 알아야 합니다. 그리고 역사 왜곡에 대한 근거를 찾아 바로잡으려는 노력을 해야 할 것입니다."
+      }
+    ],
+    "image_slots": [],
+    "glossary_slots": [
+      { "term": "자부심", "definition": "자기 자신 또는 자기와 관련되어 있는 것에 대하여 스스로 그 가치나 능력을 믿고 당당히 여기는 마음." },
+      { "term": "과장", "definition": "지나치게 불려서 나타냄." },
+      { "term": "왜곡", "definition": "사실과 다르게 해석하거나 그릇되게 함." },
+      { "term": "일제 강점기", "definition": "1910년 일본에 나라를 빼앗긴 이후 1945년 나라를 되찾기까지 35년간의 시대." }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "역사",
+        "keyword_is_blank": false,
+        "keyword_answer": "역사",
+        "main_sentence_template": "역사란 ‘과거에 있었던 (        )’, 그리고 ‘과거에 있었던 사실에 대한 (        )’을 말합니다.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_1_1", "answer": "사실" },
+          { "blank_id": "B_CORE_1_2", "answer": "기록" }
+        ],
+        "main_sentence_full": "역사란 ‘과거에 있었던 사실’, 그리고 ‘과거에 있었던 사실에 대한 기록’을 말합니다."
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "(        )",
+        "keyword_is_blank": true,
+        "keyword_answer": "역사 왜곡",
+        "main_sentence_template": "이처럼 사실과 다른 역사, (        ) 역사, 지어낸 역사 모두 ‘역사 왜곡’이라고 할 수 있습니다.",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_2_1", "answer": "과장된" }],
+        "main_sentence_full": "이처럼 사실과 다른 역사, 과장된 역사, 지어낸 역사 모두 ‘역사 왜곡’이라고 할 수 있습니다."
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "일본과 (        )의 역사 왜곡",
+        "keyword_is_blank": true,
+        "keyword_answer": "중국",
+        "keyword_full": "일본과 중국의 역사 왜곡",
+        "main_sentence_template": "역사를 왜곡하는 대표적인 나라는 ________",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_3_1", "answer": "일본과 중국입니다." }],
+        "main_sentence_full": "역사를 왜곡하는 대표적인 나라는 일본과 중국입니다."
+      },
+      {
+        "paragraph_number": 4,
+        "keyword_display": "역사 왜곡 바로잡기",
+        "keyword_is_blank": false,
+        "keyword_answer": "역사 왜곡 바로잡기",
+        "main_sentence_template": "(        )의 (        )를 바로 알아야 하고, 왜곡된 역사를 바로잡아야 합니다.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_4_1", "answer": "우리" },
+          { "blank_id": "B_CORE_4_2", "answer": "역사" }
+        ],
+        "main_sentence_full": "우리의 역사를 바로 알아야 하고, 왜곡된 역사를 바로잡아야 합니다."
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "역사 왜곡",
+      "keyword_is_blank": false,
+      "keyword_answer": "역사 왜곡",
+      "main_sentence_prefix": "우리의 역사를 바로 알아야 하고,",
+      "main_sentence_blank_lines": 2,
+      "main_sentence_blank_answer": "왜곡된 역사를 바로잡아야 합니다.",
+      "main_sentence_full": "우리의 역사를 바로 알아야 하고, 왜곡된 역사를 바로잡아야 합니다."
+    },
+    "summary_organizer": {
+      "type": "topic_and_branches",
+      "root_node": {
+        "node_id": "N_ROOT",
+        "segments": [
+          { "type": "syllable_blank", "syllable_count": 2, "answer": "역사" },
+          { "type": "text", "value": " " },
+          { "type": "syllable_blank", "syllable_count": 2, "answer": "왜곡" }
+        ]
+      },
+      "sections": [
+        {
+          "section_id": "SEC_1",
+          "label": "역사를 왜곡하는 나라",
+          "sub_branches": [
+            {
+              "sub_id": "SUB_1",
+              "label_segments": [
+                { "type": "syllable_blank", "syllable_count": 2, "answer": "일본" }
+              ],
+              "content_segments": [
+                { "type": "text", "value": "우리나라를 " },
+                { "type": "syllable_blank", "syllable_count": 2, "answer": "침략" },
+                { "type": "text", "value": "한 역사를 왜곡" }
+              ]
+            },
+            {
+              "sub_id": "SUB_2",
+              "label_segments": [
+                { "type": "syllable_blank", "syllable_count": 2, "answer": "중국" }
+              ],
+              "content_segments": [
+                { "type": "text", "value": "중국 " },
+                { "type": "syllable_blank", "syllable_count": 2, "answer": "동북" },
+                { "type": "text", "value": " 지역의 역사를 왜곡" }
+              ]
+            }
+          ]
+        },
+        {
+          "section_id": "SEC_2",
+          "label": "역사 왜곡을 막는 방법",
+          "content_segments": [
+            { "type": "text", "value": "우리의 역사를 바로 알고, 왜곡된 역사를 바로잡는다." }
+          ]
+        }
+      ]
+    },
+    "one_sentence_summary": {
+      "type": "free_write_with_prefix",
+      "prefix": "일본과 중국의 역사 왜곡을 막기 위해서는",
+      "blank_lines": 3,
+      "blank_answer": "우리의 역사를 바로 알아야 하고, 왜곡된 역사를 바로잡아야 합니다.",
+      "answer": "일본과 중국의 역사 왜곡을 막기 위해서는 우리의 역사를 바로 알아야 하고, 왜곡된 역사를 바로잡아야 합니다."
+    }
+  },
+  "answer_key_ref": "ANSWER_W03D05",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_38_39_68",
+    "notes": [
+      "3주차 5일차 논설문(국어 5-1). 본문 지문 페이지(78쪽)에 별도 사진/삽화 없음.",
+      "정답과 해설 108쪽(PDF 68쪽)과 전 문항 대조 완료."
+    ]
+  }
+}

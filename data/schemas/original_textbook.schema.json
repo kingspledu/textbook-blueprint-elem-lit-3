@@ -1,168 +1,90 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "OriginalTextbookMaster",
+  "$id": "https://textbook-blueprint.local/schemas/original_textbook.schema.json",
+  "title": "Original Textbook Master Schema",
+  "description": "Validates original_textbook_master.json containing full book metadata, units, and all pages.",
   "type": "object",
-  "required": [
-    "schema_version",
-    "book_id",
-    "book_title",
-    "source",
-    "canonical_reading_order_scan_indices",
-    "pages"
-  ],
+  "required": ["schema_version", "book_id", "book_title", "source", "units", "pages"],
   "properties": {
-    "schema_version": {
-      "type": "string"
+    "schema_version": { "type": "string" },
+    "book_id": { "type": "string", "pattern": "^BOOK_[0-9]{3}$" },
+    "book_title": { "type": "string", "minLength": 1 },
+    "edition": { "type": "string" },
+    "authors": { "type": "array", "items": { "type": "string" } },
+    "publisher": { "type": "string" },
+    "source": {
+      "type": "object",
+      "required": ["file_name", "total_pages", "page_width", "page_height", "unit"],
+      "properties": {
+        "file_name": { "type": "string" },
+        "total_pages": { "type": "integer", "minimum": 1 },
+        "page_width": { "type": "number", "exclusiveMinimum": 0 },
+        "page_height": { "type": "number", "exclusiveMinimum": 0 },
+        "unit": { "type": "string", "enum": ["mm", "pt", "px"] },
+        "is_scanned": { "type": "boolean" },
+        "dpi": { "type": "integer" }
+      }
     },
-    "book_id": {
-      "type": "string"
-    },
-    "book_title": {
-      "type": "string"
+    "units": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["unit_id", "title", "pdf_start_page", "pdf_end_page"],
+        "properties": {
+          "unit_id": { "type": "string" },
+          "unit_number": { "type": ["integer", "null"] },
+          "title": { "type": "string" },
+          "pdf_start_page": { "type": "integer", "minimum": 1 },
+          "pdf_end_page": { "type": "integer", "minimum": 1 },
+          "printed_start_page": { "type": ["string", "integer", "null"] },
+          "printed_end_page": { "type": ["string", "integer", "null"] }
+        }
+      }
     },
     "pages": {
       "type": "array",
-      "minItems": 101,
-      "maxItems": 101,
+      "minItems": 1,
       "items": {
-        "$schema": "http://json-schema.org/draft-07/schema#",
-        "title": "TextbookBlueprintPage",
         "type": "object",
-        "required": [
-          "page_id",
-          "scan_index",
-          "unit_id",
-          "page_type",
-          "layout_id",
-          "is_blank",
-          "reading_order",
-          "text_blocks",
-          "source_asset",
-          "extraction_method"
-        ],
+        "required": ["page_id", "page_number", "unit_id", "page_type", "reading_order", "text_blocks"],
         "properties": {
-          "page_id": {
-            "type": "string",
-            "pattern": "^PAGE_[0-9]{3}$"
-          },
-          "scan_index": {
-            "type": "integer",
-            "minimum": 1,
-            "maximum": 101
-          },
-          "printed_page_number": {
-            "type": [
-              "integer",
-              "null"
-            ]
-          },
-          "canonical_reading_order_index": {
-            "type": [
-              "integer",
-              "null"
-            ]
-          },
-          "unit_id": {
-            "type": "string",
-            "enum": [
-              "FRONT_MATTER",
-              "CONTENTS",
-              "UNIT_001",
-              "UNIT_002",
-              "UNIT_003",
-              "BLANK"
-            ]
-          },
-          "day_number": {
-            "type": [
-              "integer",
-              "null"
-            ]
-          },
-          "page_type": {
-            "type": "string"
-          },
-          "layout_id": {
-            "type": "string"
-          },
-          "is_blank": {
-            "type": "boolean"
-          },
-          "reading_order": {
-            "type": "array",
-            "items": {
-              "type": "string"
-            }
-          },
+          "page_id": { "type": "string", "pattern": "^PAGE_[0-9]{3}$" },
+          "page_number": { "type": "integer", "minimum": 1 },
+          "printed_page": { "type": ["string", "integer", "null"] },
+          "unit_id": { "type": "string" },
+          "section_id": { "type": ["string", "null"] },
+          "page_type": { "type": "string" },
+          "layout_id": { "type": "string" },
+          "reading_order": { "type": "array", "items": { "type": "string" } },
           "text_blocks": {
             "type": "array",
             "items": {
               "type": "object",
-              "required": [
-                "block_id",
-                "component_type",
-                "content_type",
-                "original_text",
-                "normalized_text",
-                "style_id",
-                "position_mm",
-                "slot_id"
-              ],
+              "required": ["block_id", "component_type", "content_type", "original_text", "normalized_text", "position", "style_id"],
               "properties": {
-                "block_id": {
-                  "type": "string"
-                },
-                "slot_id": {
-                  "type": "string"
-                },
-                "component_type": {
-                  "type": "string"
-                },
-                "content_type": {
-                  "type": "string"
-                },
-                "original_text": {
-                  "type": "string"
-                },
-                "normalized_text": {
-                  "type": "string"
-                },
-                "style_id": {
-                  "type": "string"
-                },
-                "position_mm": {
+                "block_id": { "type": "string" },
+                "component_type": { "type": "string" },
+                "content_type": { "type": "string" },
+                "original_text": { "type": "string" },
+                "normalized_text": { "type": "string" },
+                "position": {
                   "type": "object",
-                  "required": [
-                    "x",
-                    "y",
-                    "width",
-                    "height",
-                    "unit"
-                  ],
+                  "required": ["x", "y", "width", "height", "unit"],
                   "properties": {
-                    "x": {
-                      "type": "number"
-                    },
-                    "y": {
-                      "type": "number"
-                    },
-                    "width": {
-                      "type": "number"
-                    },
-                    "height": {
-                      "type": "number"
-                    },
-                    "unit": {
-                      "type": "string",
-                      "const": "mm"
-                    }
+                    "x": { "type": "number" },
+                    "y": { "type": "number" },
+                    "width": { "type": "number" },
+                    "height": { "type": "number" },
+                    "unit": { "type": "string" }
                   }
-                }
+                },
+                "style_id": { "type": "string" },
+                "slot_id": { "type": ["string", "null"] },
+                "ocr_corrected": { "type": "boolean" },
+                "confidence": { "type": "number", "minimum": 0, "maximum": 1 }
               }
             }
-          },
-          "extraction_method": {
-            "type": "string"
           }
         }
       }

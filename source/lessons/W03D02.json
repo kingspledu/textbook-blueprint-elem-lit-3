@@ -1,0 +1,188 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "lesson_id": "W03D02",
+  "week": 3,
+  "day": 2,
+  "title": {
+    "body_title": "대한민국에서 가장 높은 산은?",
+    "toc_title": "대한민국에서 가장 높은 산은?",
+    "title_mismatch": false
+  },
+  "genre": "설명문",
+  "subject": "사회",
+  "grade_term": "5-1",
+  "pages": {
+    "passage": 72,
+    "worksheet": 73,
+    "passage_pdf": 32,
+    "worksheet_pdf": 33
+  },
+  "passage_structure": {
+    "is_learning_guide_variant": false,
+    "paragraph_count": 4,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "도입 및 질문 제시(대한민국의 산, 강, 도, 섬)",
+        "verified_text": "대한민국 지도를 자세히 들여다보면 대한민국에 산과 강이 많다는 것을 알 수 있어요. 땅은 9개의 *도로 나뉘어 있고, 동·서·남쪽의 바다에는 크고 작은 섬들이 있다는 것도 알 수 있지요. 그렇다면 대한민국에서 가장 높은 산, 가장 긴 강, 가장 넓은 도, 가장 큰 섬은 어디인지 알아볼까요?"
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "설명 1(가장 높은 산 한라산, 가장 긴 강 낙동강)",
+        "verified_text": "대한민국에서 가장 높은 산은 한라산, 가장 긴 강은 낙동강이에요. 제주도에 있는 한라산은 높이가 약 1,950미터로 우리나라에서 가장 높은 산이지요. 화산 활동으로 만들어졌으며, 봉우리에는 ‘백록담’이라는 *화구호가 있어요. 낙동강은 총 길이가 약 510킬로미터로 대한민국에서 가장 긴 강이에요. 강원도 태백시의 황지 연못에서 시작해 경상도를 지나 남해로 흘러가지요."
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "설명 2(가장 넓은 도 경상북도)",
+        "verified_text": "대한민국에서 가장 땅이 넓은 도는 경상북도예요. 대한민국 땅은 경기도, 강원도, 충청북도, 충청남도, 전라북도, 전라남도, 경상북도, 경상남도, 제주특별자치도의 총 9개의 도로 나뉘어 있어요. 그중 경상북도가 *면적 약 19,031제곱킬로미터로 가장 넓은 땅을 가지고 있지요."
+      },
+      {
+        "paragraph_number": 4,
+        "label": "4문단",
+        "role": "설명 3(가장 큰 섬 제주도)",
+        "verified_text": "마지막으로 대한민국에서 가장 큰 섬은 어디일까요? 대한민국에는 강화도, 거제도, 울릉도, 제주도 등 많은 섬이 있어요. 그중에서 가장 큰 섬은 바로 남쪽 바다에 있는 섬, 제주도예요. 제주도는 면적이 약 1,848제곱킬로미터이며, 세계적으로도 유명한 *화산섬으로 *자연 경관이 아름다워 관광지로 널리 알려져 있답니다."
+      }
+    ],
+    "image_slots": [
+      {
+        "slot_id": "IMG_W03D02_01",
+        "asset_id": "SRC_P072_HALLASAN",
+        "caption": "▲ 한라산",
+        "bbox": { "x": 0.354, "y": 0.629, "width": 0.372, "height": 0.141, "coordinate_system": "normalized_page" }
+      }
+    ],
+    "glossary_slots": [
+      { "term": "도", "definition": "우리나라 지방 행정 구역의 하나. 시와 군 따위를 다스림." },
+      { "term": "화구호", "definition": "화산의 용암, 화산 가스가 나오던 화구가 막혀 물이 고인 호수." },
+      { "term": "면적", "definition": "공간을 차지하는 넓이의 크기." },
+      { "term": "화산섬", "definition": "섬 전체 또는 대부분이 바다 밑에 생긴 화산의 분출물이 쌓여서 이루어진 섬." },
+      { "term": "자연 경관", "definition": "사람의 손을 더하지 아니한 자연 그대로의 풍경." }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "대한민국",
+        "keyword_is_blank": false,
+        "keyword_answer": "대한민국",
+        "main_sentence_template": "그렇다면 (        )에서 가장 높은 산, 가장 긴 강, 가장 넓은 도, 가장 큰 섬은 어디인지 알아볼까요?",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_1_1", "answer": "대한민국" }],
+        "main_sentence_full": "그렇다면 대한민국에서 가장 높은 산, 가장 긴 강, 가장 넓은 도, 가장 큰 섬은 어디인지 알아볼까요?"
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "가장 높은 산, 가장 긴 강",
+        "keyword_is_blank": false,
+        "keyword_answer": "가장 높은 산, 가장 긴 강",
+        "main_sentence_template": "대한민국에서 가장 높은 산은 한라산, ________",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_2_1", "answer": "가장 긴 강은 낙동강이에요." }],
+        "main_sentence_full": "대한민국에서 가장 높은 산은 한라산, 가장 긴 강은 낙동강이에요."
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "가장 넓은 도",
+        "keyword_is_blank": false,
+        "keyword_answer": "가장 넓은 도",
+        "main_sentence_template": "대한민국에서 가장 (        )이 넓은 도는 경상북도예요.",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_3_1", "answer": "땅" }],
+        "main_sentence_full": "대한민국에서 가장 땅이 넓은 도는 경상북도예요."
+      },
+      {
+        "paragraph_number": 4,
+        "keyword_display": "가장 큰 (        )",
+        "keyword_is_blank": true,
+        "keyword_answer": "섬",
+        "keyword_full": "가장 큰 섬",
+        "main_sentence_template": "그중에서 가장 큰 섬은 바로 남쪽 (        )에 있는 섬, (        )예요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_4_1", "answer": "바다" },
+          { "blank_id": "B_CORE_4_2", "answer": "제주도" }
+        ],
+        "main_sentence_full": "그중에서 가장 큰 섬은 바로 남쪽 바다에 있는 섬, 제주도예요."
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "대한민국의 산, 강, 도, 섬",
+      "keyword_is_blank": false,
+      "keyword_answer": "대한민국의 산, 강, 도, 섬",
+      "main_sentence_prefix": "그렇다면 대한민국에서",
+      "main_sentence_blank_lines": 3,
+      "main_sentence_blank_answer": "가장 높은 산, 가장 긴 강, 가장 넓은 도, 가장 큰 섬은 어디인지 알아볼까요?",
+      "main_sentence_full": "그렇다면 대한민국에서 가장 높은 산, 가장 긴 강, 가장 넓은 도, 가장 큰 섬은 어디인지 알아볼까요?"
+    },
+    "summary_organizer": {
+      "type": "classification_tree",
+      "root_node": {
+        "node_id": "N_ROOT",
+        "label": "대한민국의 산, 강, 도, 섬"
+      },
+      "branches": [
+        {
+          "branch_id": "BR_1",
+          "label_segments": [
+            { "type": "text", "value": "가장 높은 " },
+            { "type": "syllable_blank", "syllable_count": 1, "answer": "산" }
+          ],
+          "middle_segments": [
+            { "type": "syllable_blank", "syllable_count": 3, "answer": "한라산" }
+          ],
+          "detail": "높이 약 1,950미터"
+        },
+        {
+          "branch_id": "BR_2",
+          "label_segments": [
+            { "type": "text", "value": "가장 긴 " },
+            { "type": "syllable_blank", "syllable_count": 1, "answer": "강" }
+          ],
+          "middle_segments": [
+            { "type": "text", "value": "낙동강" }
+          ],
+          "detail": "길이 약 510킬로미터"
+        },
+        {
+          "branch_id": "BR_3",
+          "label_segments": [
+            { "type": "text", "value": "가장 넓은 " },
+            { "type": "syllable_blank", "syllable_count": 1, "answer": "도" }
+          ],
+          "middle_segments": [
+            { "type": "text", "value": "경상북도" }
+          ],
+          "detail": "면적 약 19,031제곱킬로미터"
+        },
+        {
+          "branch_id": "BR_4",
+          "label_segments": [
+            { "type": "text", "value": "가장 큰 " },
+            { "type": "syllable_blank", "syllable_count": 1, "answer": "섬" }
+          ],
+          "middle_segments": [
+            { "type": "text", "value": "제주도" }
+          ],
+          "detail": "면적 약 1,848제곱킬로미터"
+        }
+      ]
+    },
+    "one_sentence_summary": {
+      "type": "free_write_with_prefix",
+      "prefix": "대한민국에서 가장 높은 산은 한라산,",
+      "blank_lines": 2,
+      "blank_answer": "가장 긴 강은 낙동강, 가장 넓은 도는 경상북도, 가장 큰 섬은 제주도이다.",
+      "answer": "대한민국에서 가장 높은 산은 한라산, 가장 긴 강은 낙동강, 가장 넓은 도는 경상북도, 가장 큰 섬은 제주도이다."
+    }
+  },
+  "answer_key_ref": "ANSWER_W03D02",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_32_33_66",
+    "notes": [
+      "3주차 2일차 설명문(사회 5-1).",
+      "정답과 해설 106쪽(PDF 66쪽)과 전 문항 대조 완료."
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "lesson_id": "W01D02",
+  "week": 1,
+  "day": 2,
+  "title": {
+    "body_title": "키즈 마케팅과 실버 마케팅",
+    "toc_title": "키즈 마케팅과 실버 마케팅",
+    "title_mismatch": false
+  },
+  "genre": "설명문",
+  "subject": "사회",
+  "grade_term": "4-2",
+  "pages": {
+    "passage": 48,
+    "worksheet": 49,
+    "passage_pdf": 8,
+    "worksheet_pdf": 9
+  },
+  "passage_structure": {
+    "is_learning_guide_variant": false,
+    "paragraph_count": 3,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "개념 제시(마케팅의 의미와 예)",
+        "verified_text": "‘마케팅’이라는 말을 들어 본 적 있나요? 마케팅이란 상품이나 *서비스를 *소비자에게 판매하는 과정에서 일어나는 모든 활동을 말해요. 만약 어떤 회사에서 장난감을 만든다면, 먼저 아이들이 좋아하는 장난감이 무엇인지 조사할 거예요. 조사 내용을 바탕으로 장난감이 만들어진 다음에는 소비자에게 장난감을 널리 알리는 홍보 활동을 해요. 이러한 모든 활동이 마케팅이에요."
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "대상별 마케팅(키즈 마케팅과 실버 마케팅)",
+        "verified_text": "키즈 마케팅이나 실버 마케팅처럼 특정한 *연령대를 대상으로 마케팅을 하기도 해요. ‘키즈(Kids) 마케팅’은 어린이의 마음을 사로잡기 위한 마케팅을 말해요. 아기들을 위한 분유부터 장난감, 옷, 학용품 등 어린이와 관련된 다양한 물건을 판매하기 위한 키즈 마케팅을 하고 있지요. ‘실버(Silver) 마케팅’은 노인을 대상으로 하는 마케팅이에요. 건강과 관련된 운동용품이나 건강식품 외에도 노인 전문 시설이나 관광 상품 등 노인과 관련된 다양한 물건이나 서비스를 판매하는 데 실버 마케팅을 하고 있어요."
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "비교(키즈 마케팅과 실버 마케팅의 차이점과 공통점)",
+        "verified_text": "키즈 마케팅과 실버 마케팅은 마케팅의 대상이 되는 연령대가 다르다는 차이점이 있지만, 소비자의 마음을 사로잡기 위해 다양한 노력을 한다는 공통점이 있어요. 키즈 마케팅은 어린이를, 실버 마케팅은 노인을 중요한 소비자로 보기 때문에 마케팅을 하는 제품이나 방식은 다르지만 물건이나 서비스를 많이 팔고자 하는 목적은 같지요."
+      }
+    ],
+    "image_slots": [
+      {
+        "slot_id": "IMG_W01D02_01",
+        "asset_id": "SRC_P048_KIDS_MARKETING",
+        "caption": null,
+        "description": "장난감 매장에서 어린이가 블록놀이를 하고 직원이 부모에게 설명하는 일러스트",
+        "bbox": { "x": 0.258, "y": 0.576, "width": 0.254, "height": 0.172, "coordinate_system": "normalized_page" }
+      },
+      {
+        "slot_id": "IMG_W01D02_02",
+        "asset_id": "SRC_P048_SILVER_MARKETING",
+        "caption": null,
+        "description": "노인이 안마 의자에 앉아 체험하고 직원이 안내하는 일러스트",
+        "bbox": { "x": 0.540, "y": 0.576, "width": 0.254, "height": 0.172, "coordinate_system": "normalized_page" }
+      }
+    ],
+    "glossary_slots": [
+      { "term": "서비스", "definition": "다른 사람들에게 만족을 주기 위해 일하는 활동." },
+      { "term": "소비자", "definition": "물건이나 서비스를 돈을 내고 구매하는 사람." },
+      { "term": "연령대", "definition": "나이가 같거나 비슷한 나이의 사람들로 이루어지는 무리." }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "(        )",
+        "keyword_is_blank": true,
+        "keyword_answer": "마케팅",
+        "main_sentence_template": "마케팅이란 상품이나 서비스를 (        )에게 판매하는 과정에서 일어나는 모든 활동을 말해요.",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_1_1", "answer": "소비자" }],
+        "main_sentence_full": "마케팅이란 상품이나 서비스를 소비자에게 판매하는 과정에서 일어나는 모든 활동을 말해요."
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "키즈 마케팅과\n실버 마케팅",
+        "keyword_is_blank": false,
+        "keyword_answer": "키즈 마케팅과 실버 마케팅",
+        "main_sentence_template": "키즈 마케팅이나 (        ) 마케팅처럼 특정한 연령대를 대상으로 마케팅을 하기도 해요.",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_2_1", "answer": "실버" }],
+        "main_sentence_full": "키즈 마케팅이나 실버 마케팅처럼 특정한 연령대를 대상으로 마케팅을 하기도 해요."
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "키즈 마케팅과\n실버 마케팅의\n차이점과 공통점",
+        "keyword_is_blank": false,
+        "keyword_answer": "키즈 마케팅과 실버 마케팅의 차이점과 공통점",
+        "main_sentence_template": "키즈 마케팅과 실버 마케팅은 마케팅의 대상이 되는 연령대가 다르다는 차이점이 있지만, (        )의 (        )을 사로잡기 위해 다양한 노력을 한다는 공통점이 있어요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_3_1", "answer": "소비자" },
+          { "blank_id": "B_CORE_3_2", "answer": "마음" }
+        ],
+        "main_sentence_full": "키즈 마케팅과 실버 마케팅은 마케팅의 대상이 되는 연령대가 다르다는 차이점이 있지만, 소비자의 마음을 사로잡기 위해 다양한 노력을 한다는 공통점이 있어요."
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "키즈 마케팅과\n실버 마케팅",
+      "keyword_is_blank": false,
+      "keyword_answer": "키즈 마케팅과 실버 마케팅",
+      "main_sentence_prefix": "키즈 마케팅과 실버 마케팅은 마케팅의 대상이 되는 연령대가 다르다는 차이점이 있지만,",
+      "main_sentence_blank_lines": 3,
+      "main_sentence_blank_answer": "소비자의 마음을 사로잡기 위해 다양한 노력을 한다는 공통점이 있어요.",
+      "main_sentence_full": "키즈 마케팅과 실버 마케팅은 마케팅의 대상이 되는 연령대가 다르다는 차이점이 있지만, 소비자의 마음을 사로잡기 위해 다양한 노력을 한다는 공통점이 있어요."
+    },
+    "summary_organizer": {
+      "type": "venn_diagram",
+      "left_group": {
+        "group_id": "GRP_LEFT",
+        "label": "키즈 마케팅",
+        "items": [
+          {
+            "segments": [
+              { "type": "syllable_blank", "syllable_count": 3, "answer": "어린이" },
+              { "type": "text", "value": " 대상" }
+            ]
+          },
+          {
+            "segments": [
+              { "type": "text", "value": "분유, 장난감, 옷, 학용품 등" }
+            ]
+          }
+        ]
+      },
+      "center_overlap": {
+        "group_id": "GRP_CENTER",
+        "text": "소비자의 마음을\n사로잡기 위해\n다양한 노력을 함."
+      },
+      "right_group": {
+        "group_id": "GRP_RIGHT",
+        "label": "실버 마케팅",
+        "items": [
+          {
+            "segments": [
+              { "type": "syllable_blank", "syllable_count": 2, "answer": "노인" },
+              { "type": "text", "value": " 대상" }
+            ]
+          },
+          {
+            "segments": [
+              { "type": "text", "value": "운동용품, 건강식품 등" }
+            ]
+          }
+        ]
+      }
+    },
+    "one_sentence_summary": {
+      "segments": [
+        { "type": "syllable_blank", "syllable_count": 3, "answer": "마케팅" },
+        { "type": "text", "value": "이란 상품이나 서비스를 판매하는 과정에서 일어나는 모든 활동을\n말하는데, 어린이 대상의 " },
+        { "type": "syllable_blank", "syllable_count": 2, "answer": "키즈" },
+        { "type": "text", "value": " 마케팅과 노인 대상의 " },
+        { "type": "syllable_blank", "syllable_count": 2, "answer": "실버" },
+        { "type": "text", "value": " 마케팅처럼\n특정한 연령대를 대상으로 하는 마케팅도 있다." }
+      ],
+      "answer": "마케팅이란 상품이나 서비스를 판매하는 과정에서 일어나는 모든 활동을 말하는데, 어린이 대상의 키즈 마케팅과 노인 대상의 실버 마케팅처럼 특정한 연령대를 대상으로 하는 마케팅도 있다."
+    }
+  },
+  "answer_key_ref": "ANSWER_W01D02",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_8_9_60",
+    "notes": [
+      "본문 48쪽(PDF 8쪽), 노트 정리 49쪽(PDF 9쪽) 시각 검수 완료.",
+      "정답과 해설 100쪽(PDF 60쪽)과 전 문항 대조 완료."
+    ]
+  }
+}

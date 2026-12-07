@@ -1,0 +1,183 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "lesson_id": "W04D01",
+  "week": 4,
+  "day": 1,
+  "title": {
+    "body_title": "인디언의 온도계, 귀뚜라미",
+    "toc_title": "인디언의 온도계, 귀뚜라미",
+    "title_mismatch": false
+  },
+  "genre": "설명문",
+  "subject": "과학",
+  "grade_term": "4-2",
+  "pages": {
+    "passage": 82,
+    "worksheet": 83,
+    "passage_pdf": 42,
+    "worksheet_pdf": 43
+  },
+  "passage_structure": {
+    "is_learning_guide_variant": false,
+    "paragraph_count": 4,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "도입(가을을 알리는 귀뚜라미 울음소리)",
+        "verified_text": "봄이 되면 개구리가 개굴개굴 울기 시작하고, 여름이 되면 매미들이 맴맴 울어대요. 그렇다면 가을에는 어떨까요? 선선한 바람이 불기 시작하는 가을, 해가 뉘엿뉘엿 지면 귀뚤귀뚤 소리가 들려요. 바로 가을이 왔음을 알리는 곤충, 귀뚜라미의 울음소리예요."
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "원리(온도에 따른 귀뚜라미 울음소리 변화와 인디언의 활용)",
+        "verified_text": "대부분의 귀뚜라미는 수컷이 두 앞날개를 서로 비벼서 소리를 내요. 귀뚜라미는 *변온 동물로 온도에 매우 *민감한데, 주변의 온도에 따라 날개를 비비는 횟수가 달라지지요. 보통 주변의 온도가 높을수록 날개를 비비는 횟수가 많아져 더 빠르고 시끄러운 소리로 울고, 주변 온도가 낮을수록 날개를 비비는 횟수가 줄어 느리게 울고 소리의 크기도 작아져요. 이 때문에 온도계가 없었던 옛날, 인디언들은 귀뚜라미의 울음소리를 온도계로 삼아 주변의 기온을 확인했다고 해요."
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "근거(아모스 돌베어의 과학적 연구)",
+        "verified_text": "이와 같은 일이 실제로 가능한지는 연구를 통해서도 밝혀졌어요. 1897년 미국의 과학자 아모스 돌베어는 귀뚜라미의 울음소리로 온도를 알 수 있다는 연구 결과를 발표했어요. 그는 온도계 *구실을 하는 귀뚜라미에 대한 *논문을 썼는데, 거기에는 긴꼬리귀뚜라미의 우는 횟수로 주변 온도를 계산하는 방법이 담겨 있어요."
+      },
+      {
+        "paragraph_number": 4,
+        "label": "4문단",
+        "role": "마무리(귀뚜라미 울음소리가 가장 아름다운 기온과 당부)",
+        "verified_text": "귀뚜라미 울음소리는 보통 기온이 24℃ 안팎일 때 많이 들리고 가장 아름답다고 해요. 약간의 늦더위와 함께 가을이 찾아올 때이니, 초가을 정도가 되겠지요? 올해 가을에는 귀뚜라미 울음소리를 들으며 주변의 온도를 예측해 보세요."
+      }
+    ],
+    "image_slots": [
+      {
+        "slot_id": "IMG_W04D01_01",
+        "asset_id": "SRC_P082_CRICKET",
+        "caption": "▲ 잎에 앉아 있는 귀뚜라미",
+        "bbox": {
+          "x": 0.375,
+          "y": 0.631,
+          "width": 0.317,
+          "height": 0.130,
+          "coordinate_system": "normalized_page"
+        }
+      }
+    ],
+    "glossary_slots": [
+      {
+        "term": "변온 동물",
+        "definition": "체온을 조절하는 능력이 없어서 바깥 온도에 따라 체온이 달라지는 동물."
+      },
+      {
+        "term": "민감",
+        "definition": "자극에 빠르게 반응을 보이거나 쉽게 영향을 받음. 또는 그런 상태."
+      },
+      {
+        "term": "구실",
+        "definition": "마땅히 해야 할 맡은 바 책임."
+      },
+      {
+        "term": "논문",
+        "definition": "어떤 문제에 대한 연구 결과를 체계적으로 적은 글."
+      }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "귀뚜라미 울음소리",
+        "keyword_is_blank": false,
+        "keyword_answer": "귀뚜라미 울음소리",
+        "main_sentence_template": "바로 (        )이 왔음을 알리는 곤충, 귀뚜라미의 (        )예요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_1_1", "answer": "가을" },
+          { "blank_id": "B_CORE_1_2", "answer": "울음소리" }
+        ],
+        "main_sentence_full": "바로 가을이 왔음을 알리는 곤충, 귀뚜라미의 울음소리예요."
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "(        )\n울음소리",
+        "keyword_is_blank": true,
+        "keyword_answer": "귀뚜라미",
+        "keyword_full": "귀뚜라미 울음소리",
+        "main_sentence_template": "이 때문에 온도계가 없었던 옛날, 인디언들은 귀뚜라미의 울음소리를 온도계로 삼아 ________________________",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_2_1", "answer": "주변의 기온을 확인했다고 해요." }
+        ],
+        "main_sentence_full": "이 때문에 온도계가 없었던 옛날, 인디언들은 귀뚜라미의 울음소리를 온도계로 삼아 주변의 기온을 확인했다고 해요."
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "아모스 돌베어의 연구",
+        "keyword_is_blank": false,
+        "keyword_answer": "아모스 돌베어의 연구",
+        "main_sentence_template": "1897년 미국의 과학자 아모스 돌베어는 귀뚜라미의 울음소리로 온도를 알 수 있다는 연구 결과를 발표했어요.",
+        "main_sentence_blanks": [],
+        "main_sentence_full": "1897년 미국의 과학자 아모스 돌베어는 귀뚜라미의 울음소리로 온도를 알 수 있다는 연구 결과를 발표했어요."
+      },
+      {
+        "paragraph_number": 4,
+        "keyword_display": "귀뚜라미 울음소리",
+        "keyword_is_blank": false,
+        "keyword_answer": "귀뚜라미 울음소리",
+        "main_sentence_template": "귀뚜라미 울음소리는 보통 (        )이 24℃ 안팎일 때 많이 들리고 가장 아름답다고 해요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_4_1", "answer": "기온" }
+        ],
+        "main_sentence_full": "귀뚜라미 울음소리는 보통 기온이 24℃ 안팎일 때 많이 들리고 가장 아름답다고 해요."
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "귀뚜라미\n(        )",
+      "keyword_is_blank": true,
+      "keyword_answer": "울음소리",
+      "keyword_full": "귀뚜라미 울음소리",
+      "main_sentence_prefix": "이 때문에 온도계가 없었던 옛날,",
+      "main_sentence_blank_lines": 3,
+      "main_sentence_blank_answer": "인디언들은 귀뚜라미의 울음소리를 온도계로 삼아 주변의 기온을 확인했다고 해요.",
+      "main_sentence_full": "이 때문에 온도계가 없었던 옛날, 인디언들은 귀뚜라미의 울음소리를 온도계로 삼아 주변의 기온을 확인했다고 해요."
+    },
+    "summary_organizer": {
+      "type": "condition_result_tree",
+      "root_node": {
+        "node_id": "N_ROOT",
+        "syllable_blank": { "syllable_count": 3, "answer": "온도계" },
+        "suffix_lines": ["구실을 하는 귀뚜라미"]
+      },
+      "branches": [
+        {
+          "branch_id": "BR_1",
+          "condition_segments": [
+            { "type": "syllable_blank", "syllable_count": 2, "answer": "온도" },
+            { "type": "text", "value": "가 높다." }
+          ],
+          "result": "빠르고 시끄럽게 운다."
+        },
+        {
+          "branch_id": "BR_2",
+          "condition_segments": [
+            { "type": "text", "value": "온도가 " },
+            { "type": "syllable_blank", "syllable_count": 2, "answer": "낮다" },
+            { "type": "text", "value": "." }
+          ],
+          "result": "느리고 작게 운다."
+        }
+      ]
+    },
+    "one_sentence_summary": {
+      "type": "line_completion",
+      "prefix": "귀뚜라미는 ",
+      "blank_lines": 2,
+      "blank_answer": "온도에 따라 울음소리가 달라지는데, 옛날 인디언들은 귀뚜라미의 울음소리로 주변의 기온을 확인했다.",
+      "answer": "귀뚜라미는 온도에 따라 울음소리가 달라지는데, 옛날 인디언들은 귀뚜라미의 울음소리로 주변의 기온을 확인했다."
+    }
+  },
+  "answer_key_ref": "ANSWER_W04D01",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_42_43_69",
+    "notes": [
+      "책 82~83쪽(PDF 42~43쪽) 및 정답과 해설 109쪽(PDF 69쪽) 직접 시각 확인 및 대조 완료."
+    ]
+  }
+}

@@ -1,0 +1,1037 @@
+{
+  "page_id": "PAGE_193",
+  "page_number": 193,
+  "printed_page": 181,
+  "unit_id": "UNIT_012",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 12.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_193.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.099
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039",
+    "BLOCK_040",
+    "BLOCK_041",
+    "BLOCK_042",
+    "BLOCK_043",
+    "BLOCK_044",
+    "BLOCK_045",
+    "BLOCK_046",
+    "BLOCK_047",
+    "BLOCK_048",
+    "BLOCK_049",
+    "BLOCK_050"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. I can put frosting on the cake after it c001s do`Ⅵ1.",
+      "normalized_text": "5. I can put frosting on the cake after it c001s do`Ⅵ1.",
+      "position": {
+        "x": 26.41,
+        "y": 24.88,
+        "width": 84.81,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. Lim will be so happy when he sees his birthday cake.",
+      "normalized_text": "6. Lim will be so happy when he sees his birthday cake.",
+      "position": {
+        "x": 26.41,
+        "y": 35.37,
+        "width": 90.73,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. My brother bought 26 candles for Lim's cake because Lim will be 26 years old.",
+      "normalized_text": "7. My brother bought 26 candles for Lim's cake because Lim will be 26 years old.",
+      "position": {
+        "x": 26.41,
+        "y": 45.87,
+        "width": 132.37,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. My brother will put the candles on the cake when it is ready.",
+      "normalized_text": "8. My brother will put the candles on the cake when it is ready.",
+      "position": {
+        "x": 26.41,
+        "y": 56.19,
+        "width": 103.09,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. Lim's sister will sing \"Happy Birthday” because she has a great voice.",
+      "normalized_text": "9. Lim's sister will sing \"Happy Birthday” because she has a great voice.",
+      "position": {
+        "x": 26.41,
+        "y": 66.69,
+        "width": 115.78,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. Everyone will be happy ifLim is happy",
+      "normalized_text": "10. Everyone will be happy ifLim is happy",
+      "position": {
+        "x": 24.88,
+        "y": 77.18,
+        "width": 71.1,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Word Order in CompIex Sentences",
+      "normalized_text": "Word Order in CompIex Sentences",
+      "position": {
+        "x": 24.71,
+        "y": 91.9,
+        "width": 91.58,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The usual word order in a complex sentence is independent clause + dependent clause. The",
+      "normalized_text": "The usual word order in a complex sentence is independent clause + dependent clause. The",
+      "position": {
+        "x": 24.54,
+        "y": 100.03,
+        "width": 147.1,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "connectors because, after, before, 10/꼬n, and ifalways come at the beginning a dependent clause.",
+      "normalized_text": "connectors because, after, before, 10/꼬n, and ifalways come at the beginning a dependent clause.",
+      "position": {
+        "x": 24.71,
+        "y": 105.28,
+        "width": 155.22,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "INDEPENDENT CLAIJSE",
+      "normalized_text": "INDEPENDENT CLAIJSE",
+      "position": {
+        "x": 28.1,
+        "y": 116.28,
+        "width": 37.75,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "DEPENDENT CLAIJSE",
+      "normalized_text": "DEPENDENT CLAIJSE",
+      "position": {
+        "x": 106.3,
+        "y": 116.45,
+        "width": 34.02,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "COn",
+      "normalized_text": "COn",
+      "position": {
+        "x": 109.52,
+        "y": 122.88,
+        "width": 4.91,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "S",
+      "normalized_text": "S",
+      "position": {
+        "x": 121.37,
+        "y": 122.88,
+        "width": 1.35,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "V",
+      "normalized_text": "V",
+      "position": {
+        "x": 131.02,
+        "y": 122.88,
+        "width": 1.52,
+        "height": 1.69,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "JOhn jS hungry now",
+      "normalized_text": "JOhn jS hungry now",
+      "position": {
+        "x": 27.93,
+        "y": 126.6,
+        "width": 27.08,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "because he did not eat breakfast.",
+      "normalized_text": "because he did not eat breakfast.",
+      "position": {
+        "x": 106.13,
+        "y": 126.77,
+        "width": 47.23,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lt is alSO possible tO begin sentence with dependent clause. ln this case, a comma must come",
+      "normalized_text": "lt is alSO possible tO begin sentence with dependent clause. ln this case, a comma must come",
+      "position": {
+        "x": 24.71,
+        "y": 138.79,
+        "width": 154.38,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "after the dependent clause.",
+      "normalized_text": "after the dependent clause.",
+      "position": {
+        "x": 24.71,
+        "y": 143.87,
+        "width": 43.33,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "DEPENDENT CLAUSE",
+      "normalized_text": "DEPENDENT CLAUSE",
+      "position": {
+        "x": 28.1,
+        "y": 155.04,
+        "width": 34.19,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "INDEPENDENT CLAUSE",
+      "normalized_text": "INDEPENDENT CLAUSE",
+      "position": {
+        "x": 106.47,
+        "y": 155.04,
+        "width": 37.75,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "COn",
+      "normalized_text": "COn",
+      "position": {
+        "x": 32.16,
+        "y": 161.64,
+        "width": 4.91,
+        "height": 1.69,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Because JOhn did not eat breakfast,",
+      "normalized_text": "Because JOhn did not eat breakfast,",
+      "position": {
+        "x": 27.93,
+        "y": 165.36,
+        "width": 51.29,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "he is hungry now•",
+      "normalized_text": "he is hungry now•",
+      "position": {
+        "x": 106.13,
+        "y": 165.36,
+        "width": 24.04,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "111 a sentence with 1 noun and a pronoun, you usually use a noun in the first part Of the sentence",
+      "normalized_text": "111 a sentence with 1 noun and a pronoun, you usually use a noun in the first part Of the sentence",
+      "position": {
+        "x": 24.54,
+        "y": 177.38,
+        "width": 155.56,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and a pronoun in the second part Of the sentence. lt does not matter which clause comes first",
+      "normalized_text": "and a pronoun in the second part Of the sentence. lt does not matter which clause comes first",
+      "position": {
+        "x": 24.71,
+        "y": 182.62,
+        "width": 150.48,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "JOhn is hungry now because he did not eat breakfast.",
+      "normalized_text": "JOhn is hungry now because he did not eat breakfast.",
+      "position": {
+        "x": 31.65,
+        "y": 190.92,
+        "width": 86.84,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Because JOhn did not eat breakfast, he is hungry now.",
+      "normalized_text": "Because JOhn did not eat breakfast, he is hungry now.",
+      "position": {
+        "x": 31.82,
+        "y": 196.16,
+        "width": 88.53,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Common Mistakes",
+      "normalized_text": "Common Mistakes",
+      "position": {
+        "x": 24.71,
+        "y": 206.32,
+        "width": 42.15,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "MISTAKE",
+      "normalized_text": "MISTAKE",
+      "position": {
+        "x": 27.93,
+        "y": 214.78,
+        "width": 14.22,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PROBLEM",
+      "normalized_text": "PROBLEM",
+      "position": {
+        "x": 83.62,
+        "y": 214.78,
+        "width": 15.57,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "CORRECT",
+      "normalized_text": "CORRECT",
+      "position": {
+        "x": 129.49,
+        "y": 214.78,
+        "width": 15.57,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Because the weather is cold.",
+      "normalized_text": "Because the weather is cold.",
+      "position": {
+        "x": 27.93,
+        "y": 220.71,
+        "width": 39.95,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentence fragment",
+      "normalized_text": "sentence fragment",
+      "position": {
+        "x": 83.28,
+        "y": 220.71,
+        "width": 26.41,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Because the weather is cold,",
+      "normalized_text": "Because the weather is cold,",
+      "position": {
+        "x": 129.49,
+        "y": 220.71,
+        "width": 43.84,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "you need a sweater.",
+      "normalized_text": "you need a sweater.",
+      "position": {
+        "x": 129.33,
+        "y": 225.28,
+        "width": 30.47,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "OR",
+      "normalized_text": "OR",
+      "position": {
+        "x": 129.33,
+        "y": 229.85,
+        "width": 4.57,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "You need a sweater because the",
+      "normalized_text": "You need a sweater because the",
+      "position": {
+        "x": 129.33,
+        "y": 234.42,
+        "width": 49.77,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_037",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "weather is cold.",
+      "normalized_text": "weather is cold.",
+      "position": {
+        "x": 129.33,
+        "y": 238.99,
+        "width": 23.87,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_038",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "You need a sweater, because the",
+      "normalized_text": "You need a sweater, because the",
+      "position": {
+        "x": 27.76,
+        "y": 244.91,
+        "width": 45.87,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_039",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_040",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "comma before a dependent",
+      "normalized_text": "comma before a dependent",
+      "position": {
+        "x": 83.28,
+        "y": 245.08,
+        "width": 38.59,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_040",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_041",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "You need a sweater because the",
+      "normalized_text": "You need a sweater because the",
+      "position": {
+        "x": 129.33,
+        "y": 245.08,
+        "width": 45.37,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_041",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_042",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "weather is cold.",
+      "normalized_text": "weather is cold.",
+      "position": {
+        "x": 27.76,
+        "y": 249.48,
+        "width": 21.33,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_042",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_043",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Clause",
+      "normalized_text": "Clause",
+      "position": {
+        "x": 83.28,
+        "y": 249.65,
+        "width": 8.97,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_043",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_044",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "weather is cold.",
+      "normalized_text": "weather is cold.",
+      "position": {
+        "x": 129.33,
+        "y": 249.65,
+        "width": 21.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_044",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_045",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Because the weather is cold you",
+      "normalized_text": "Because the weather is cold you",
+      "position": {
+        "x": 27.76,
+        "y": 255.57,
+        "width": 45.2,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_045",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_046",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Because the weather is cold, you",
+      "normalized_text": "Because the weather is cold, you",
+      "position": {
+        "x": 129.49,
+        "y": 255.57,
+        "width": 45.53,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_046",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_047",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "comma mlsslng",
+      "normalized_text": "comma mlsslng",
+      "position": {
+        "x": 83.28,
+        "y": 258.62,
+        "width": 21.67,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_047",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_048",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "need a sweater.",
+      "normalized_text": "need a sweater.",
+      "position": {
+        "x": 27.76,
+        "y": 260.14,
+        "width": 21.67,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_048",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_049",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "need a sweater.",
+      "normalized_text": "need a sweater.",
+      "position": {
+        "x": 129.49,
+        "y": 260.14,
+        "width": 21.67,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_049",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_050",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "181",
+      "normalized_text": "181",
+      "position": {
+        "x": 196.7,
+        "y": 277.24,
+        "width": 4.57,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_193_01",
+      "type": "photo_or_illustration",
+      "x_mm": 24.54,
+      "y_mm": 206.32,
+      "width_mm": 156.75,
+      "height_mm": 58.56,
+      "coverage_ratio": 0.147
+    }
+  ]
+}

@@ -1,0 +1,587 @@
+{
+  "page_id": "PAGE_214",
+  "page_number": 214,
+  "printed_page": 202,
+  "unit_id": "UNIT_013",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 13.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_214.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.042
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 4 Writing sentences with adverbs Of frequency",
+      "normalized_text": "ACTIVITY 4 Writing sentences with adverbs Of frequency",
+      "position": {
+        "x": 28.44,
+        "y": 21.66,
+        "width": 133.05,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Answer each question with a complete sentence. Use an adverb offrequency•",
+      "normalized_text": "Answer each question with a complete sentence. Use an adverb offrequency•",
+      "position": {
+        "x": 28.44,
+        "y": 29.79,
+        "width": 124.25,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What is something that you always do 011 Mondays?",
+      "normalized_text": "1. What is something that you always do 011 Mondays?",
+      "position": {
+        "x": 30.47,
+        "y": 41.13,
+        "width": 90.22,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I always wake up early 에 Mondays",
+      "normalized_text": "I always wake up early 에 Mondays",
+      "position": {
+        "x": 37.41,
+        "y": 47.05,
+        "width": 56.03,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. What do you usually eat for breakfast?",
+      "normalized_text": "2. What do you usually eat for breakfast?",
+      "position": {
+        "x": 30.3,
+        "y": 56.7,
+        "width": 67.71,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. \\Ⅵ11t is something that you never eat for breakfast?",
+      "normalized_text": "3. \\Ⅵ11t is something that you never eat for breakfast?",
+      "position": {
+        "x": 30.47,
+        "y": 71.93,
+        "width": 89.21,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. What is something that you seldom do during the week?",
+      "normalized_text": "4. What is something that you seldom do during the week?",
+      "position": {
+        "x": 30.47,
+        "y": 87.33,
+        "width": 97.5,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Av,Vhat iS something that your mother sometimes does on the weekends?",
+      "normalized_text": "5. Av,Vhat iS something that your mother sometimes does on the weekends?",
+      "position": {
+        "x": 30.64,
+        "y": 102.57,
+        "width": 121.37,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 5 | lnterviewing a classmate",
+      "normalized_text": "ACTIVITY 5 | lnterviewing a classmate",
+      "position": {
+        "x": 28.95,
+        "y": 120.17,
+        "width": 85.65,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Use the five questions from Activity 4 tO interview another student. Write your classmate's",
+      "normalized_text": "Use the five questions from Activity 4 tO interview another student. Write your classmate's",
+      "position": {
+        "x": 29.12,
+        "y": 128.46,
+        "width": 147.78,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "answers on a separate piece ofpaper. Use adverbs offrequency and correct capital letters",
+      "normalized_text": "answers on a separate piece ofpaper. Use adverbs offrequency and correct capital letters",
+      "position": {
+        "x": 29.28,
+        "y": 133.37,
+        "width": 143.21,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "punctuation.",
+      "normalized_text": "punctuation.",
+      "position": {
+        "x": 29.12,
+        "y": 138.96,
+        "width": 21.16,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Adverbs of Degree",
+      "normalized_text": "Adverbs of Degree",
+      "position": {
+        "x": 29.28,
+        "y": 154.02,
+        "width": 48.75,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Adverbs Of degree answer the question I-Iou \"\"1祊?",
+      "normalized_text": "Adverbs Of degree answer the question I-Iou \"\"1祊?",
+      "position": {
+        "x": 29.12,
+        "y": 161.98,
+        "width": 83.62,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The bus station was very crowded. lt was extremely hOt.",
+      "normalized_text": "The bus station was very crowded. lt was extremely hOt.",
+      "position": {
+        "x": 36.39,
+        "y": 170.27,
+        "width": 91.41,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Here are some common adverbs Of degree.",
+      "normalized_text": "Here are some common adverbs Of degree.",
+      "position": {
+        "x": 29.45,
+        "y": 179.24,
+        "width": 69.06,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "completely",
+      "normalized_text": "completely",
+      "position": {
+        "x": 30.98,
+        "y": 188.55,
+        "width": 17.6,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "incredibly",
+      "normalized_text": "incredibly",
+      "position": {
+        "x": 77.02,
+        "y": 188.38,
+        "width": 16.25,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "extremely",
+      "normalized_text": "extremely",
+      "position": {
+        "x": 30.98,
+        "y": 194.64,
+        "width": 15.74,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "really",
+      "normalized_text": "really",
+      "position": {
+        "x": 77.19,
+        "y": 194.47,
+        "width": 8.8,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tOO",
+      "normalized_text": "tOO",
+      "position": {
+        "x": 122.55,
+        "y": 194.98,
+        "width": 5.25,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The adverb of degree too has a negative meaning• lt is not used 1ⅵt11 positive words.",
+      "normalized_text": "The adverb of degree too has a negative meaning• lt is not used 1ⅵt11 positive words.",
+      "position": {
+        "x": 29.45,
+        "y": 203.44,
+        "width": 135.42,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ The soup was t00 5킨다l• (negative meaning)",
+      "normalized_text": "/ The soup was t00 5킨다l• (negative meaning)",
+      "position": {
+        "x": 36.73,
+        "y": 211.91,
+        "width": 73.97,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "X The soup was t00",
+      "normalized_text": "X The soup was t00",
+      "position": {
+        "x": 36.56,
+        "y": 217.32,
+        "width": 32.16,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Adverbs of degree “11 come before an adjective or an adverb.",
+      "normalized_text": "Adverbs of degree “11 come before an adjective or an adverb.",
+      "position": {
+        "x": 29.45,
+        "y": 227.14,
+        "width": 99.19,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The test was extremely",
+      "normalized_text": "The test was extremely",
+      "position": {
+        "x": 36.56,
+        "y": 235.77,
+        "width": 38.93,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "She sings very 뾰이l.",
+      "normalized_text": "She sings very 뾰이l.",
+      "position": {
+        "x": 36.9,
+        "y": 241.02,
+        "width": 31.82,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "202 UNIT 13 • Adverbs",
+      "normalized_text": "202 UNIT 13 • Adverbs",
+      "position": {
+        "x": 9.65,
+        "y": 274.19,
+        "width": 35.55,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

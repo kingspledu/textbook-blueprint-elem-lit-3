@@ -1,731 +1,157 @@
 {
   "page_id": "PAGE_029",
-  "scan_index": 29,
-  "printed_page_number": 29,
-  "unit_id": "UNIT_001",
-  "day_number": 2,
-  "page_type": "drill",
-  "page_purpose": "Substitution drill practicing stating academic status and major ('I'm a/an ... major/student').",
-  "is_blank": false,
-  "running_header": "DAY · 2",
-  "running_footer": "UNIT · 1 | 29",
+  "page_number": 29,
+  "printed_page": 17,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_right",
+  "pedagogical_purpose": "Unit 2 right opener with continuation photo, caption, and Freewrite prompt.",
+  "layout_id": "TPL_UNIT_OPENER_RIGHT",
+  "source_image": "assets/original_pages/page_029.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.886
+  },
   "reading_order": [
     "BLOCK_001",
     "BLOCK_002",
     "BLOCK_003",
     "BLOCK_004",
     "BLOCK_005",
-    "BLOCK_006",
-    "BLOCK_007",
-    "BLOCK_008",
-    "BLOCK_009",
-    "BLOCK_010",
-    "BLOCK_011",
-    "BLOCK_012",
-    "BLOCK_013",
-    "BLOCK_014",
-    "BLOCK_015",
-    "BLOCK_016",
-    "BLOCK_017",
-    "BLOCK_018",
-    "BLOCK_019",
-    "BLOCK_020",
-    "BLOCK_021",
-    "BLOCK_022",
-    "BLOCK_023",
-    "BLOCK_024"
+    "BLOCK_006"
   ],
   "text_blocks": [
     {
       "block_id": "BLOCK_001",
-      "section_id": "SEC_000",
-      "component_type": "running_header",
-      "content_type": "metadata",
-      "speaker": null,
-      "original_text": "DAY · 2",
-      "normalized_text": "DAY · 2",
-      "position_pct": {
-        "x": 80,
-        "y": 5,
-        "w": 9,
-        "h": 2
-      },
-      "style_id": "STYLE_RUNNING_HEADER",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__RUNNING_HEADER_01",
-      "position_mm": {
-        "x": 145.6,
-        "y": 12.9,
-        "width": 16.4,
-        "height": 5.1,
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "Students work together",
+      "normalized_text": "Students work together",
+      "position": {
+        "x": 137.96,
+        "y": 213.94,
+        "width": 39.95,
+        "height": 3.22,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_002",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "example",
-      "speaker": null,
-      "original_text": "I’m a university student.\nI’m a college student.\nI’m an English education major.",
-      "normalized_text": "I'm a university student.\nI'm a college student.\nI'm an English education major.",
-      "position_pct": {
-        "x": 14,
-        "y": 14,
-        "w": 36,
-        "h": 7
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_01",
-      "position_mm": {
-        "x": 25.5,
-        "y": 36.0,
-        "width": 65.5,
-        "height": 18.0,
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "on a science class project",
+      "normalized_text": "on a science class project",
+      "position": {
+        "x": 137.96,
+        "y": 218.34,
+        "width": 43.84,
+        "height": 3.22,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_003",
-      "section_id": "SEC_001",
-      "component_type": "instruction",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "Continue",
-      "normalized_text": "Continue",
-      "position_pct": {
-        "x": 16,
-        "y": 24,
-        "w": 10,
-        "h": 2
-      },
-      "style_id": "STYLE_INSTRUCTION",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__INSTRUCTION_01",
-      "position_mm": {
-        "x": 29.1,
-        "y": 61.7,
-        "width": 18.2,
-        "height": 5.1,
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "in Bah『ain.",
+      "normalized_text": "in Bah『ain.",
+      "position": {
+        "x": 138.13,
+        "y": 222.74,
+        "width": 17.94,
+        "height": 2.71,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_004",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "1. (an) engineering",
-      "normalized_text": "1. (an) engineering",
-      "position_pct": {
-        "x": 12,
-        "y": 27,
-        "w": 23,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_01",
-      "position_mm": {
-        "x": 21.8,
-        "y": 69.4,
-        "width": 41.9,
-        "height": 5.1,
+      "component_type": "opener_label",
+      "content_type": "label",
+      "original_text": "FREEWRITE",
+      "normalized_text": "FREEWRITE",
+      "position": {
+        "x": 24.54,
+        "y": 243.05,
+        "width": 26.24,
+        "height": 3.39,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_005",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "I’m an engineering major.",
-      "normalized_text": "I'm an engineering major.",
-      "position_pct": {
-        "x": 57,
-        "y": 27,
-        "w": 28,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_01",
-      "position_mm": {
-        "x": 103.7,
-        "y": 69.4,
-        "width": 51.0,
-        "height": 5.1,
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "| Write about what makes a 900d classroom partner.",
+      "normalized_text": "| Write about what makes a 900d classroom partner.",
+      "position": {
+        "x": 56.2,
+        "y": 243.39,
+        "width": 87.85,
+        "height": 4.4,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_006",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "2. (an) art",
-      "normalized_text": "2. (an) art",
-      "position_pct": {
-        "x": 12,
-        "y": 31,
-        "w": 13,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_02",
-      "position_mm": {
-        "x": 21.8,
-        "y": 79.7,
-        "width": 23.7,
-        "height": 5.1,
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "17",
+      "normalized_text": "17",
+      "position": {
+        "x": 199.07,
+        "y": 275.54,
+        "width": 3.22,
+        "height": 2.37,
         "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_007",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "I’m an art major.",
-      "normalized_text": "I'm an art major.",
-      "position_pct": {
-        "x": 57,
-        "y": 31,
-        "w": 19,
-        "h": 2
       },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_02",
-      "position_mm": {
-        "x": 103.7,
-        "y": 79.7,
-        "width": 34.6,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_008",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "3. (an) economics",
-      "normalized_text": "3. (an) economics",
-      "position_pct": {
-        "x": 12,
-        "y": 36,
-        "w": 22,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_03",
-      "position_mm": {
-        "x": 21.8,
-        "y": 92.5,
-        "width": 40.0,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_009",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "I’m an economics major.",
-      "normalized_text": "I'm an economics major.",
-      "position_pct": {
-        "x": 57,
-        "y": 36,
-        "w": 27,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_03",
-      "position_mm": {
-        "x": 103.7,
-        "y": 92.5,
-        "width": 49.1,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_010",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "4. law",
-      "normalized_text": "4. law",
-      "position_pct": {
-        "x": 12,
-        "y": 41,
-        "w": 9,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_04",
-      "position_mm": {
-        "x": 21.8,
-        "y": 105.4,
-        "width": 16.4,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_011",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "I’m a law major.",
-      "normalized_text": "I'm a law major.",
-      "position_pct": {
-        "x": 57,
-        "y": 41,
-        "w": 18,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_04",
-      "position_mm": {
-        "x": 103.7,
-        "y": 105.4,
-        "width": 32.8,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_012",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "5. biology",
-      "normalized_text": "5. biology",
-      "position_pct": {
-        "x": 12,
-        "y": 45,
-        "w": 13,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_05",
-      "position_mm": {
-        "x": 21.8,
-        "y": 115.7,
-        "width": 23.7,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_013",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "I’m a biology major.",
-      "normalized_text": "I'm a biology major.",
-      "position_pct": {
-        "x": 57,
-        "y": 45,
-        "w": 22,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_05",
-      "position_mm": {
-        "x": 103.7,
-        "y": 115.7,
-        "width": 40.0,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_014",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "6. nursing",
-      "normalized_text": "6. nursing",
-      "position_pct": {
-        "x": 12,
-        "y": 50,
-        "w": 13,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_06",
-      "position_mm": {
-        "x": 21.8,
-        "y": 128.5,
-        "width": 23.7,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_015",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "I’m a nursing major.",
-      "normalized_text": "I'm a nursing major.",
-      "position_pct": {
-        "x": 57,
-        "y": 50,
-        "w": 22,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_06",
-      "position_mm": {
-        "x": 103.7,
-        "y": 128.5,
-        "width": 40.0,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_016",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "7. business management",
-      "normalized_text": "7. business management",
-      "position_pct": {
-        "x": 12,
-        "y": 54,
-        "w": 30,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_07",
-      "position_mm": {
-        "x": 21.8,
-        "y": 138.8,
-        "width": 54.6,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_017",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "I’m a business management\nmajor.",
-      "normalized_text": "I'm a business management major.",
-      "position_pct": {
-        "x": 57,
-        "y": 54,
-        "w": 31,
-        "h": 4
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_07",
-      "position_mm": {
-        "x": 103.7,
-        "y": 138.8,
-        "width": 56.4,
-        "height": 10.3,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_018",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "8. chemistry",
-      "normalized_text": "8. chemistry",
-      "position_pct": {
-        "x": 12,
-        "y": 62,
-        "w": 15,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_08",
-      "position_mm": {
-        "x": 21.8,
-        "y": 159.3,
-        "width": 27.3,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_019",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "I’m a chemistry major.",
-      "normalized_text": "I'm a chemistry major.",
-      "position_pct": {
-        "x": 57,
-        "y": 62,
-        "w": 25,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_08",
-      "position_mm": {
-        "x": 103.7,
-        "y": 159.3,
-        "width": 45.5,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_020",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "9. (an) undergraduate student",
-      "normalized_text": "9. (an) undergraduate student",
-      "position_pct": {
-        "x": 12,
-        "y": 67,
-        "w": 36,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_09",
-      "position_mm": {
-        "x": 21.8,
-        "y": 172.2,
-        "width": 65.5,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_021",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "I’m an undergraduate\nstudent.",
-      "normalized_text": "I'm an undergraduate student.",
-      "position_pct": {
-        "x": 57,
-        "y": 66,
-        "w": 25,
-        "h": 4
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_09",
-      "position_mm": {
-        "x": 103.7,
-        "y": 169.6,
-        "width": 45.5,
-        "height": 10.3,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_022",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "10. graduate",
-      "normalized_text": "10. graduate",
-      "position_pct": {
-        "x": 11,
-        "y": 74,
-        "w": 17,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_10",
-      "position_mm": {
-        "x": 20.0,
-        "y": 190.2,
-        "width": 30.9,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_023",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "I’m a graduate student.",
-      "normalized_text": "I'm a graduate student.",
-      "position_pct": {
-        "x": 57,
-        "y": 74,
-        "w": 27,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_10",
-      "position_mm": {
-        "x": 103.7,
-        "y": 190.2,
-        "width": 49.1,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_024",
-      "section_id": "SEC_999",
-      "component_type": "running_footer",
-      "content_type": "metadata",
-      "speaker": null,
-      "original_text": "UNIT · 1  29",
-      "normalized_text": "UNIT · 1 | 29",
-      "position_pct": {
-        "x": 78,
-        "y": 91,
-        "w": 15,
-        "h": 3
-      },
-      "style_id": "STYLE_FOOTER_PAGE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__RUNNING_FOOTER_01",
-      "position_mm": {
-        "x": 142.0,
-        "y": 233.9,
-        "width": 27.3,
-        "height": 7.7,
-        "unit": "mm"
-      }
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
     }
   ],
-  "visual_elements": [
+  "image_regions": [
     {
-      "element_id": "VIS_001",
-      "type": "rounded_box",
-      "description": "Rounded outline box framing the three substitution model sentences with a circular arrow bullet icon",
-      "position_pct": {
-        "x": 8,
-        "y": 13,
-        "w": 81,
-        "h": 9
-      },
-      "has_embedded_text": false,
-      "embedded_text": "",
-      "asset_id": "VIS_P029_01",
-      "position_mm": {
-        "x": 14.6,
-        "y": 33.4,
-        "width": 147.4,
-        "height": 23.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "element_id": "VIS_002",
-      "type": "icon",
-      "description": "Small stylized arrow bullet before 'Continue'",
-      "position_pct": {
-        "x": 11,
-        "y": 24,
-        "w": 3,
-        "h": 2
-      },
-      "has_embedded_text": false,
-      "embedded_text": "",
-      "asset_id": "VIS_P029_02",
-      "position_mm": {
-        "x": 20.0,
-        "y": 61.7,
-        "width": 5.5,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "element_id": "VIS_003",
-      "type": "badge",
-      "description": "Gray circular page number badge containing '29'",
-      "position_pct": {
-        "x": 88,
-        "y": 91,
-        "w": 5,
-        "h": 3
-      },
-      "has_embedded_text": true,
-      "embedded_text": "29",
-      "asset_id": "VIS_P029_03",
-      "position_mm": {
-        "x": 160.2,
-        "y": 233.9,
-        "width": 9.1,
-        "height": 7.7,
-        "unit": "mm"
-      }
+      "region_id": "IMG_029_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.9,
+      "height_mm": 297.04,
+      "coverage_ratio": 0.886
     }
-  ],
-  "handwritten_annotations": [],
-  "layout_notes": "Recto page continuing Day 2 Section 2 SUBSTITUTION. Rounded model box at top, 'Continue' prompt, and two-column numbered cue-and-response drill (items 1-10) with two-line wrapping on responses 7 and 9.",
-  "extraction_method": "gemini_direct_vision",
-  "raw_page_type": "substitution",
-  "layout_id": "LAYOUT_DRILL",
-  "source_asset": {
-    "asset_id": "ASSET_PAGE_029",
-    "image_path": "assets/original_pages/page_029.png",
-    "scan_width_pt": 674.0,
-    "scan_height_pt": 1000.0,
-    "scan_width_mm": 237.77,
-    "scan_height_mm": 352.78,
-    "rendered_px": [
-      1011,
-      1500
-    ],
-    "orientation": "portrait",
-    "canonical_trim_mm": {
-      "width": 182.0,
-      "height": 257.0
-    }
-  },
-  "canonical_reading_order_index": 28,
-  "is_duplicate_scan": false,
-  "duplicate_of_scan_index": null,
-  "is_swapped_scan": false
+  ]
 }

@@ -1,0 +1,50 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "assets": [
+    {
+      "asset_id": "SRC_PDF_PAGE_006",
+      "asset_layer": "source_assets",
+      "source_pdf_page": 6,
+      "printed_page_number": 46,
+      "asset_type": "original_page_scan",
+      "file_path": "assets/original_page_images/page_pdf_006.png",
+      "width": 1180,
+      "height": 1741,
+      "aspect_ratio": 0.678,
+      "caption": null,
+      "used_by_component": "PAGE_REFERENCE",
+      "usage_rights": "reference_only_do_not_redistribute",
+      "verification_status": "ai_visually_verified"
+    },
+    {
+      "asset_id": "SRC_PDF_PAGE_007",
+      "asset_layer": "source_assets",
+      "source_pdf_page": 7,
+      "printed_page_number": 47,
+      "asset_type": "original_page_scan",
+      "file_path": "assets/original_page_images/page_pdf_007.png",
+      "width": 1180,
+      "height": 1741,
+      "aspect_ratio": 0.678,
+      "caption": null,
+      "used_by_component": "PAGE_REFERENCE",
+      "usage_rights": "reference_only_do_not_redistribute",
+      "verification_status": "ai_visually_verified"
+    },
+    {
+      "asset_id": "SRC_P046_NAUTILUS",
+      "asset_layer": "source_assets",
+      "source_pdf_page": 6,
+      "printed_page_number": 46,
+      "asset_type": "photograph",
+      "file_path": "assets/photographs/SRC_P046_nautilus.png",
+      "width": 375,
+      "height": 240,
+      "aspect_ratio": 1.563,
+      "caption": "▲ 앵무조개",
+      "used_by_component": "C_IMAGE",
+      "usage_rights": "original_book_copyright_replace_for_new_edition",
+      "verification_status": "ai_visually_verified"
+    }
+  ]
+}

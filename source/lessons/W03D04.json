@@ -1,0 +1,181 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "lesson_id": "W03D04",
+  "week": 3,
+  "day": 4,
+  "title": {
+    "body_title": "위인전 「유일한」을 읽고",
+    "toc_title": "위인전 「유일한」을 읽고",
+    "title_mismatch": false
+  },
+  "genre": "감상문",
+  "subject": "국어",
+  "grade_term": "4-2",
+  "pages": {
+    "passage": 76,
+    "worksheet": 77,
+    "passage_pdf": 36,
+    "worksheet_pdf": 37
+  },
+  "passage_structure": {
+    "is_learning_guide_variant": false,
+    "paragraph_count": 4,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "책을 읽게 된 계기(위인전 「유일한」 선택)",
+        "verified_text": "교실 책장에 꽂혀 있는 도서 가운데 한 권을 꺼내 들었다. 유일한이라는 인물의 위인전이었는데, 이름이 낯설어서인지 호기심이 생겼다. 책의 뒤표지를 살펴보니 유일한에 대한 간단한 소개가 적혀 있었다. ‘독립운동가로, 교육 사업가로, 나눔을 실천한 *기업가 유일한’, 훌륭한 일을 많이 하신 분 같다는 생각에 책을 펼쳤다."
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "줄거리 1(독립운동가로서의 활동)",
+        "verified_text": "미국에서 힘들게 *유학 생활을 하던 유일한은 광복이 되기 전까지 독립운동가로서 우리나라의 독립을 위해 애썼다. 1919년에는 미국에서 열린 독립 선언 대회인 ‘한인자유대회’에 참여했고, 1930년대 후반에는 미국에 있는 독립운동가들과 함께 활발한 애국 운동을 벌였다. 또 독립운동에 쓰이는 돈을 마련하기 위해 힘썼다."
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "줄거리 2(기업가이자 교육 사업가로서의 활동)",
+        "verified_text": "그 후 유일한은 우리나라에 돌아와 성공한 기업가로, 훌륭한 교육 사업가로 사람들을 위해 많은 일을 했다. *제약 회사를 세워 좋은 약을 저렴한 값에 팔고, 자신이 번 돈을 모두 사회에 *기부했다. 기술을 배울 수 있는 학교를 세워 형편이 어려운 학생들에게 *장학금을 주는 등 교육을 위해서도 힘썼다."
+      },
+      {
+        "paragraph_number": 4,
+        "label": "4문단",
+        "role": "느낀 점과 다짐(나눔의 실천)",
+        "verified_text": "힘든 상황에서도 독립을 위해 애쓰고, 전 재산을 사회에 기부한 유일한의 모습을 보며 느낀 점이 많았다. ‘나라면 어렵게 모은 돈을 다른 사람들을 위해 모두 내놓을 수 있었을까?’라는 생각이 들었다. 그리고 앞으로 유일한의 훌륭한 점을 본받아 내가 가진 것을 나눌 수 있는 사람이 되어야겠다고 생각했다."
+      }
+    ],
+    "image_slots": [
+      {
+        "slot_id": "IMG_W03D04_01",
+        "asset_id": "SRC_P076_YUILHAN_STATUE",
+        "caption": "▲ 유일한 박사상",
+        "bbox": { "x": 0.366, "y": 0.602, "width": 0.354, "height": 0.158, "coordinate_system": "normalized_page" }
+      }
+    ],
+    "glossary_slots": [
+      { "term": "기업가", "definition": "회사를 이끌어 나가고 회사의 모든 일을 책임지고 운영하는 사람." },
+      { "term": "유학", "definition": "외국에 머물면서 공부함." },
+      { "term": "제약 회사", "definition": "약을 만드는 회사." },
+      { "term": "기부하다", "definition": "자선 사업이나 공공사업을 돕기 위하여 돈이나 물건 따위를 대가 없이 내놓다." },
+      { "term": "장학금", "definition": "성적은 우수하지만 경제적인 이유로 학업에 어려움을 겪는 학생에게 보조해 주는 돈." }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "「유일한」을 읽게 된 계기",
+        "keyword_is_blank": false,
+        "keyword_answer": "「유일한」을 읽게 된 계기",
+        "main_sentence_template": "‘독립운동가로, 교육 사업가로, 나눔을 실천한 기업가 유일한’, 훌륭한 일을 많이 하신 분 같다는 생각에 책을 펼쳤다.",
+        "main_sentence_blanks": [],
+        "main_sentence_full": "‘독립운동가로, 교육 사업가로, 나눔을 실천한 기업가 유일한’, 훌륭한 일을 많이 하신 분 같다는 생각에 책을 펼쳤다."
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "독립운동가, (        )",
+        "keyword_is_blank": true,
+        "keyword_answer": "유일한",
+        "keyword_full": "독립운동가, 유일한",
+        "main_sentence_template": "미국에서 힘들게 유학 생활을 하던 유일한은 광복이 되기 전까지 ________",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_2_1", "answer": "독립운동가로서 우리나라의 독립을 위해 애썼다." }],
+        "main_sentence_full": "미국에서 힘들게 유학 생활을 하던 유일한은 광복이 되기 전까지 독립운동가로서 우리나라의 독립을 위해 애썼다."
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "기업가이자 교육 사업가, 유일한",
+        "keyword_is_blank": false,
+        "keyword_answer": "기업가이자 교육 사업가, 유일한",
+        "main_sentence_template": "그 후 유일한은 우리나라에 돌아와 성공한 (        )로, 훌륭한 (        )로 사람들을 위해 많은 일을 했다.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_3_1", "answer": "기업가" },
+          { "blank_id": "B_CORE_3_2", "answer": "교육 사업가" }
+        ],
+        "main_sentence_full": "그 후 유일한은 우리나라에 돌아와 성공한 기업가로, 훌륭한 교육 사업가로 사람들을 위해 많은 일을 했다."
+      },
+      {
+        "paragraph_number": 4,
+        "keyword_display": "느낀 점",
+        "keyword_is_blank": false,
+        "keyword_answer": "느낀 점",
+        "main_sentence_template": "힘든 상황에서도 독립을 위해 애쓰고, 전 재산을 ________",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_4_1", "answer": "사회에 기부한 유일한의 모습을 보며 느낀 점이 많았다." }],
+        "main_sentence_full": "힘든 상황에서도 독립을 위해 애쓰고, 전 재산을 사회에 기부한 유일한의 모습을 보며 느낀 점이 많았다."
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "유일한",
+      "keyword_is_blank": false,
+      "keyword_answer": "유일한",
+      "main_sentence_prefix": "",
+      "main_sentence_suffix": ", 전 재산을 사회에 기부한 유일한의 모습을 보며 느낀 점이 많았다.",
+      "main_sentence_blank_lines": 1,
+      "main_sentence_blank_answer": "힘든 상황에서도 독립을 위해 애쓰고",
+      "main_sentence_full": "힘든 상황에서도 독립을 위해 애쓰고, 전 재산을 사회에 기부한 유일한의 모습을 보며 느낀 점이 많았다."
+    },
+    "summary_organizer": {
+      "type": "hierarchy_table",
+      "root_node": {
+        "node_id": "N_ROOT",
+        "syllable_blank": { "syllable_count": 3, "answer": "유일한" }
+      },
+      "columns": [
+        {
+          "column_id": "COL_1",
+          "label": "독립운동가",
+          "items": [
+            { "segments": [{ "type": "text", "value": "한인자유대회 참여." }] },
+            { "segments": [{ "type": "text", "value": "활발한 애국 운동." }] },
+            { "segments": [{ "type": "text", "value": "독립운동에 쓰이는 돈 마련." }] }
+          ]
+        },
+        {
+          "column_id": "COL_2",
+          "label": "기업가",
+          "items": [
+            { "segments": [{ "type": "text", "value": "제약 회사를 세움." }] },
+            {
+              "segments": [
+                { "type": "text", "value": "자신이 번 돈을 사회에 " },
+                { "type": "syllable_blank", "syllable_count": 2, "answer": "기부" },
+                { "type": "text", "value": "." }
+              ]
+            }
+          ]
+        },
+        {
+          "column_id": "COL_3",
+          "label": "교육 사업가",
+          "items": [
+            {
+              "segments": [
+                { "type": "syllable_blank", "syllable_count": 2, "answer": "학교" },
+                { "type": "text", "value": "를 세움." }
+              ]
+            },
+            { "segments": [{ "type": "text", "value": "학생들에게 장학금을 줌." }] }
+          ]
+        }
+      ]
+    },
+    "one_sentence_summary": {
+      "type": "free_write_with_prefix",
+      "prefix": "독립운동가, 기업가, 교육 사업가였던 유일한의 이야기를 읽고,",
+      "blank_lines": 3,
+      "blank_answer": "유일한의 훌륭한 점을 본받아 내가 가진 것을 나누는 사람이 되어야겠다고 생각했다.",
+      "answer": "독립운동가, 기업가, 교육 사업가였던 유일한의 이야기를 읽고, 유일한의 훌륭한 점을 본받아 내가 가진 것을 나누는 사람이 되어야겠다고 생각했다."
+    }
+  },
+  "answer_key_ref": "ANSWER_W03D04",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_36_37_67",
+    "notes": [
+      "3주차 4일차 감상문(국어 4-2). 내용 간추리기는 상단 주제 아래 3열 계층 표 형식.",
+      "정답과 해설 107쪽(PDF 67쪽)과 전 문항 대조 완료."
+    ]
+  }
+}

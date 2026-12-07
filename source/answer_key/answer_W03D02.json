@@ -1,0 +1,33 @@
+{
+  "answer_id": "ANSWER_W03D02",
+  "lesson_id": "W03D02",
+  "source_answer_pdf_page": 66,
+  "source_answer_printed_page": 106,
+  "passage_title": "대한민국에서 가장 높은 산은?",
+  "passage_printed_pages": [72, 73],
+  "core_content_answers": [
+    { "row": "1", "keyword_answer": "대한민국", "main_sentence_blank_answers": ["대한민국"] },
+    { "row": "2", "keyword_answer": "가장 높은 산, 가장 긴 강", "main_sentence_blank_answers": ["가장 긴 강은 낙동강이에요."] },
+    { "row": "3", "keyword_answer": "가장 넓은 도", "main_sentence_blank_answers": ["땅"] },
+    { "row": "4", "keyword_answer": "섬", "main_sentence_blank_answers": ["바다", "제주도"] },
+    { "row": "전체", "keyword_answer": "대한민국의 산, 강, 도, 섬", "main_sentence_blank_answers": ["가장 높은 산, 가장 긴 강, 가장 넓은 도, 가장 큰 섬은 어디인지 알아볼까요?"] }
+  ],
+  "summary_organizer_answers": [
+    { "slot": "branch_1_label", "answer": "산", "syllables": 1 },
+    { "slot": "branch_1_name", "answer": "한라산", "syllables": 3 },
+    { "slot": "branch_2_label", "answer": "강", "syllables": 1 },
+    { "slot": "branch_3_label", "answer": "도", "syllables": 1 },
+    { "slot": "branch_4_label", "answer": "섬", "syllables": 1 }
+  ],
+  "one_sentence_answer": {
+    "prefix": "대한민국에서 가장 높은 산은 한라산,",
+    "blank_answer": "가장 긴 강은 낙동강, 가장 넓은 도는 경상북도, 가장 큰 섬은 제주도이다.",
+    "full_sentence": "대한민국에서 가장 높은 산은 한라산, 가장 긴 강은 낙동강, 가장 넓은 도는 경상북도, 가장 큰 섬은 제주도이다."
+  },
+  "help_text": {
+    "전체 핵심": "이 글은 대한민국에서 가장 높은 산과 긴 강, 가장 넓은 도와 가장 큰 섬을 다루고 있습니다. 따라서 전체 핵심은 ‘대한민국의 산, 강, 도, 섬’입니다.",
+    "전체 중심 문장": "이 글의 중심 내용은 대한민국에서 가장 높은 산, 가장 긴 강, 가장 넓은 도, 가장 큰 섬에 대해 알아보는 것입니다. 따라서 이 내용을 알아보고자 하는 1문단의 마지막 문장이 전체 중심 문장입니다.",
+    "내용 간추리기": "대한민국의 가장 높은 산인 한라산, 가장 긴 강인 낙동강, 가장 넓은 도인 경상북도, 가장 큰 섬인 제주도로 이 글의 내용을 간추릴 수 있습니다.",
+    "한 문장 정리하기": "이 글의 주요 내용인 가장 높은 산, 가장 긴 강, 가장 넓은 도, 가장 큰 섬에 대해 한 문장으로 정리할 수 있습니다. 대한민국에서 가장 높은 산은 한라산은 이미 제시되어 있으므로, 빈 곳에는 가장 긴 강인 낙동강, 가장 넓은 도인 경상북도, 가장 큰 섬인 제주도로 정리되어야 합니다."
+  }
+}

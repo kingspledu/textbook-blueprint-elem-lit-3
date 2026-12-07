@@ -1,0 +1,64 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "break_id": "W03_BREAK",
+  "week": 3,
+  "pages": {
+    "activity": 80,
+    "activity_pdf": 40,
+    "answer": 108,
+    "answer_pdf": 68
+  },
+  "activity_title": "떠오르는 낱말을 찾아라!",
+  "activity_type": "image_association_word_choice",
+  "instructions": "세 개의 그림을 보고, 떠오르는 하나의 낱말을 보기에서 찾아 ○표 하세요.",
+  "items": [
+    {
+      "item_number": 1,
+      "image_clues": [
+        "눈 내리는 겨울 풍경(나무와 눈 쌓인 길)",
+        "흰색 물감 튜브",
+        "빨간 목도리를 두른 사람"
+      ],
+      "choices": ["루돌프", "눈사람", "썰매"],
+      "answer": "눈사람"
+    },
+    {
+      "item_number": 2,
+      "image_clues": [
+        "제주도(한라산, 귤, 해녀가 그려진 섬)",
+        "현무암(구멍이 뚫린 검은 돌)",
+        "모자를 쓴 할아버지"
+      ],
+      "choices": ["해녀", "화산", "돌하르방"],
+      "answer": "돌하르방"
+    },
+    {
+      "item_number": 3,
+      "image_clues": [
+        "팥알",
+        "붕어(물고기)",
+        "눈 내리는 겨울 집"
+      ],
+      "choices": ["붕어빵", "팥빙수", "군고구마"],
+      "answer": "붕어빵"
+    },
+    {
+      "item_number": 4,
+      "image_clues": [
+        "숫자 10 초가 꽂힌 생일 케이크",
+        "바다(파도와 돛단배)",
+        "김이 모락모락 나는 국 그릇"
+      ],
+      "choices": ["촛불", "미역국", "파도"],
+      "answer": "미역국"
+    }
+  ],
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_40_68",
+    "notes": [
+      "3주차 쉬어가기 80쪽(PDF 40쪽) 및 정답과 해설 108쪽(PDF 68쪽) 대조 완료."
+    ]
+  }
+}

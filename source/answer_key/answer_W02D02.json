@@ -1,0 +1,36 @@
+{
+  "answer_id": "ANSWER_W02D02",
+  "lesson_id": "W02D02",
+  "source_answer_pdf_page": 63,
+  "source_answer_printed_page": 103,
+  "passage_title": "신기한 빛, 엑스선의 사용",
+  "passage_printed_pages": [60, 61],
+  "core_content_answers": [
+    { "row": "1", "keyword_answer": "엑스선의 발견", "main_sentence_blank_answers": ["물체", "빛"] },
+    { "row": "2", "keyword_answer": "엑스선의 투과성", "main_sentence_blank_answers": ["투과성"] },
+    { "row": "3", "keyword_answer": "엑스선", "main_sentence_blank_answers": ["주변", "사용"] },
+    { "row": "전체", "keyword_answer": "엑스선의 사용", "main_sentence_blank_answers": ["투과성을 가진 엑스선은"] }
+  ],
+  "summary_organizer_answers": [
+    { "slot": "발견", "answer": "뢴트겐", "syllables": 3 },
+    { "slot": "사용_1_1", "answer": "아픈", "syllables": 2 },
+    { "slot": "사용_1_2", "answer": "곳", "syllables": 1 },
+    { "slot": "사용_2", "answer": "건물", "syllables": 2 },
+    { "slot": "사용_3", "answer": "검사", "syllables": 2 }
+  ],
+  "one_sentence_answer": {
+    "blanks": [
+      { "order": 1, "answer": "엑스선", "syllables": 3 },
+      { "order": 2, "answer": "눈", "syllables": 1 },
+      { "order": 3, "answer": "빛", "syllables": 1 },
+      { "order": 4, "answer": "다양한", "syllables": 3 }
+    ],
+    "full_sentence": "엑스선은 사람의 눈으로 볼 수 없는 물체의 속까지 훤히 들여다볼 수 있게 해 주는 빛으로, 우리 주변의 다양한 곳에서 사용되고 있다."
+  },
+  "help_text": {
+    "전체 핵심": "이 글은 다양한 곳에 쓰이는 엑스선에 대해 이야기하고 있습니다. 따라서 이 글의 전체 핵심은 ‘엑스선의 사용’입니다.",
+    "전체 중심 문장": "이 글의 중심 내용은 우리 주변의 다양한 곳에 사용되는 엑스선입니다. 따라서 이 내용을 담은 3문단의 첫 번째 문장이 이 글의 전체 중심 문장입니다.",
+    "내용 간추리기": "이 글은 엑스선을 소재로 하여, 엑스선의 의미와 발견, 다양한 사용에 대해 설명하고 있습니다. 따라서 이 글의 내용을 크게 엑스선의 의미, 발견, 사용으로 나눌 수 있고, 그에 따른 자세한 내용으로 간추릴 수 있습니다.",
+    "한 문장 정리하기": "엑스선의 특징과 전체 핵심 내용을 한 문장으로 간략하게 정리할 수 있습니다. 투과성을 지닌 엑스선은 다양한 곳에 사용된다고 하였으므로 빈 곳에는 각각 ‘엑스선’, ‘눈’, ‘빛’, ‘다양한’이 들어가야 합니다."
+  }
+}

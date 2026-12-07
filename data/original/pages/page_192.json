@@ -1,0 +1,1017 @@
+{
+  "page_id": "PAGE_192",
+  "page_number": 192,
+  "printed_page": 180,
+  "unit_id": "UNIT_012",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_intro",
+  "pedagogical_purpose": "Introduce Unit 12 core grammar rule (Word Order, Because, After/Before/When, If) with structured table and feature photo.",
+  "layout_id": "TPL_GRAMMAR_INTRO",
+  "source_image": "assets/original_pages/page_192.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.108
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039",
+    "BLOCK_040",
+    "BLOCK_041",
+    "BLOCK_042",
+    "BLOCK_043",
+    "BLOCK_044",
+    "BLOCK_045",
+    "BLOCK_046",
+    "BLOCK_047",
+    "BLOCK_048",
+    "BLOCK_049"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "GRAMMAR FOR WRITING",
+      "normalized_text": "GRAMMAR FOR WRITING",
+      "position": {
+        "x": 29.96,
+        "y": 22.51,
+        "width": 90.39,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Complex Sentences",
+      "normalized_text": "Complex Sentences",
+      "position": {
+        "x": 29.96,
+        "y": 38.08,
+        "width": 51.97,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln Unit 10, you learned how to write 101평er compound sentences by connectmg two simple",
+      "normalized_text": "ln Unit 10, you learned how to write 101평er compound sentences by connectmg two simple",
+      "position": {
+        "x": 29.79,
+        "y": 46.21,
+        "width": 147.61,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentences with a connector called a coordinating conjunction (and, but, SO). Complex sentences",
+      "normalized_text": "sentences with a connector called a coordinating conjunction (and, but, SO). Complex sentences",
+      "position": {
+        "x": 29.79,
+        "y": 51.45,
+        "width": 152.35,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "are another type Of longer sentence.",
+      "normalized_text": "are another type Of longer sentence.",
+      "position": {
+        "x": 29.79,
+        "y": 56.53,
+        "width": 57.38,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A complex sentence consists oftWO clauses: an independent clause and a dependent clause.",
+      "normalized_text": "A complex sentence consists oftWO clauses: an independent clause and a dependent clause.",
+      "position": {
+        "x": 29.62,
+        "y": 64.49,
+        "width": 148.28,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A clause is a group ofwords that includes a subject and a verb.",
+      "normalized_text": "A clause is a group ofwords that includes a subject and a verb.",
+      "position": {
+        "x": 29.62,
+        "y": 69.56,
+        "width": 101.56,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "INDEPENDENT CLAUSE",
+      "normalized_text": "INDEPENDENT CLAUSE",
+      "position": {
+        "x": 33.01,
+        "y": 78.7,
+        "width": 37.92,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "DEPENDENT CLAUSE",
+      "normalized_text": "DEPENDENT CLAUSE",
+      "position": {
+        "x": 111.21,
+        "y": 78.87,
+        "width": 34.02,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5",
+      "normalized_text": "5",
+      "position": {
+        "x": 35.55,
+        "y": 85.3,
+        "width": 1.35,
+        "height": 1.69,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Reem studied weekend",
+      "normalized_text": "Reem studied weekend",
+      "position": {
+        "x": 33.01,
+        "y": 89.03,
+        "width": 36.56,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "because she had a test 예 Monday.",
+      "normalized_text": "because she had a test 예 Monday.",
+      "position": {
+        "x": 111.21,
+        "y": 89.2,
+        "width": 48.58,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "An independent clause can be a sentence by itself. A dependent clause cannot be sentence; it",
+      "normalized_text": "An independent clause can be a sentence by itself. A dependent clause cannot be sentence; it",
+      "position": {
+        "x": 29.45,
+        "y": 101.04,
+        "width": 155.9,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "needs the independent clause to make sense. A dependent clause by itself is called a fragment•",
+      "normalized_text": "needs the independent clause to make sense. A dependent clause by itself is called a fragment•",
+      "position": {
+        "x": 29.62,
+        "y": 106.29,
+        "width": 151.84,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WOrdS because, after, befOre, 70,ben, and ifare C01111nen connectors used in complex sentences.",
+      "normalized_text": "WOrdS because, after, befOre, 70,ben, and ifare C01111nen connectors used in complex sentences.",
+      "position": {
+        "x": 37.24,
+        "y": 116.45,
+        "width": 146.76,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "They are called subordinating conjunctions. They go at the beginning of the dependent clause.",
+      "normalized_text": "They are called subordinating conjunctions. They go at the beginning of the dependent clause.",
+      "position": {
+        "x": 29.45,
+        "y": 121.35,
+        "width": 153.19,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SENTENCE",
+      "normalized_text": "SENTENCE",
+      "position": {
+        "x": 32.84,
+        "y": 132.69,
+        "width": 17.77,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "INDEPENDENT CLAIJSE",
+      "normalized_text": "INDEPENDENT CLAIJSE",
+      "position": {
+        "x": 82.44,
+        "y": 132.86,
+        "width": 37.92,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "DEPENDENT CLAUSE",
+      "normalized_text": "DEPENDENT CLAUSE",
+      "position": {
+        "x": 126.45,
+        "y": 132.86,
+        "width": 34.19,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "| failed the test because I did",
+      "normalized_text": "| failed the test because I did",
+      "position": {
+        "x": 32.84,
+        "y": 138.45,
+        "width": 40.96,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I failed the test",
+      "normalized_text": "I failed the test",
+      "position": {
+        "x": 82.44,
+        "y": 138.62,
+        "width": 20.48,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "because I did not study",
+      "normalized_text": "because I did not study",
+      "position": {
+        "x": 126.45,
+        "y": 138.62,
+        "width": 33.18,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "not study.",
+      "normalized_text": "not study.",
+      "position": {
+        "x": 32.84,
+        "y": 143.02,
+        "width": 13.03,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Joe watches TV after",
+      "normalized_text": "Joe watches TV after",
+      "position": {
+        "x": 32.67,
+        "y": 149.11,
+        "width": 30.13,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Joe watches TV",
+      "normalized_text": "Joe watches TV",
+      "position": {
+        "x": 82.27,
+        "y": 149.11,
+        "width": 22.17,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "after he finishes dinner",
+      "normalized_text": "after he finishes dinner",
+      "position": {
+        "x": 126.28,
+        "y": 149.28,
+        "width": 32.67,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "finishes dinner.",
+      "normalized_text": "finishes dinner.",
+      "position": {
+        "x": 37.07,
+        "y": 153.68,
+        "width": 20.65,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Many tourists change money",
+      "normalized_text": "Many tourists change money",
+      "position": {
+        "x": 32.84,
+        "y": 159.78,
+        "width": 39.78,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Many tourists",
+      "normalized_text": "Many tourists",
+      "position": {
+        "x": 82.44,
+        "y": 159.78,
+        "width": 18.45,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "before they travel tO another country",
+      "normalized_text": "before they travel tO another country",
+      "position": {
+        "x": 126.45,
+        "y": 162.14,
+        "width": 51.29,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "before they travel tO another",
+      "normalized_text": "before they travel tO another",
+      "position": {
+        "x": 32.67,
+        "y": 164.35,
+        "width": 40.29,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "change money",
+      "normalized_text": "change money",
+      "position": {
+        "x": 82.27,
+        "y": 164.51,
+        "width": 20.48,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "country.",
+      "normalized_text": "country.",
+      "position": {
+        "x": 32.67,
+        "y": 168.92,
+        "width": 10.5,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "People should be careful when",
+      "normalized_text": "People should be careful when",
+      "position": {
+        "x": 32.84,
+        "y": 175.01,
+        "width": 43.33,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "People sho니ld be careful",
+      "normalized_text": "People sho니ld be careful",
+      "position": {
+        "x": 82.44,
+        "y": 175.01,
+        "width": 34.19,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "when they use a knife",
+      "normalized_text": "when they use a knife",
+      "position": {
+        "x": 126.28,
+        "y": 175.18,
+        "width": 31.15,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "they use a knife.",
+      "normalized_text": "they use a knife.",
+      "position": {
+        "x": 32.5,
+        "y": 179.58,
+        "width": 22.68,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_037",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "We walk to class if the weather",
+      "normalized_text": "We walk to class if the weather",
+      "position": {
+        "x": 32.5,
+        "y": 185.67,
+        "width": 43.67,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_038",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "We walk tO class",
+      "normalized_text": "We walk tO class",
+      "position": {
+        "x": 82.1,
+        "y": 185.67,
+        "width": 23.19,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_039",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_040",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "if the weather is nice",
+      "normalized_text": "if the weather is nice",
+      "position": {
+        "x": 126.45,
+        "y": 185.84,
+        "width": 29.12,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_040",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_041",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "nlce.",
+      "normalized_text": "nlce.",
+      "position": {
+        "x": 35.72,
+        "y": 190.92,
+        "width": 6.26,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_041",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_042",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 1 ldentifying independent and dependent clauses",
+      "normalized_text": "ACTIVITY 1 ldentifying independent and dependent clauses",
+      "position": {
+        "x": 29.28,
+        "y": 205.81,
+        "width": 140.5,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_042",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_043",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Underline the dependent clause in each sentence. Circle the connectors.",
+      "normalized_text": "Underline the dependent clause in each sentence. Circle the connectors.",
+      "position": {
+        "x": 29.12,
+        "y": 213.94,
+        "width": 118.32,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_043",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_044",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. I want to bake a cake for is his birthday.",
+      "normalized_text": "1. I want to bake a cake for is his birthday.",
+      "position": {
+        "x": 31.15,
+        "y": 224.94,
+        "width": 108.84,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_044",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_045",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. I want to make a chocolate cake because chocolate is his favorite kind of cake.",
+      "normalized_text": "2. I want to make a chocolate cake because chocolate is his favorite kind of cake.",
+      "position": {
+        "x": 30.81,
+        "y": 235.43,
+        "width": 132.2,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_045",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_046",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. I need t0 go to the store before can make Lim's cake.",
+      "normalized_text": "3. I need t0 go to the store before can make Lim's cake.",
+      "position": {
+        "x": 30.81,
+        "y": 245.76,
+        "width": 93.78,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_046",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_047",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. 1 have to buy a 10t offlour and sugar ifl want to make very big cake•",
+      "normalized_text": "4. 1 have to buy a 10t offlour and sugar ifl want to make very big cake•",
+      "position": {
+        "x": 30.64,
+        "y": 256.25,
+        "width": 119.85,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_047",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_048",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "180",
+      "normalized_text": "180",
+      "position": {
+        "x": 8.97,
+        "y": 274.53,
+        "width": 5.08,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_049",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 12 • Complex Sentences",
+      "normalized_text": "UNIT 12 • Complex Sentences",
+      "position": {
+        "x": 18.11,
+        "y": 274.36,
+        "width": 42.66,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_192_01",
+      "type": "photo_or_illustration",
+      "x_mm": 29.45,
+      "y_mm": 130.66,
+      "width_mm": 156.92,
+      "height_mm": 64.32,
+      "coverage_ratio": 0.162
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><style>
+@page { size: 566.4pt 835.4pt; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Malgun Gothic', 'Noto Sans KR', sans-serif; color: #2E2E2E; background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { position: relative; width: 566.4pt; height: 835.4pt; overflow: hidden; page-break-after: always; background: #fff; }
+.folio { position: absolute; bottom: 22pt; font-size: 9.8pt; font-weight: 700; color: #555; }
+.folio-left { left: 54pt; }
+.folio-right { right: 54pt; }
+/* Week Divider */
+.page-week-divider { background: #7FA9E0; padding: 48pt 46pt; }
+.wd-hero { font-size: 110pt; font-weight: 900; color: #fff; text-align: right; margin-top: 130pt; letter-spacing: 6pt; }
+.wd-week-num { text-align: right; font-size: 28pt; font-weight: 800; color: #3D6298; margin-top: 110pt; margin-bottom: 14pt; }
+.wd-week-num span { font-size: 46pt; }
+.wd-table { width: 100%; border-collapse: collapse; background: #fff; font-size: 9pt; }
+.wd-table th { background: #5C89C7; color: #fff; padding: 6pt; border: 0.7pt solid #B8CEE9; }
+.wd-table td { padding: 7pt 8pt; border: 0.7pt solid #C8D9EE; text-align: center; }
+.wd-day { background: #C2D7F3; font-weight: 800; color: #2F568B; }
+.wd-content { text-align: left !important; }
+.wd-title { font-weight: 700; color: #333; }
+.wd-meta { font-size: 7.8pt; color: #5C7AA3; margin-top: 2pt; }
+/* Passage */
+.day-ribbon-wrap { position: absolute; left: 4pt; top: 52pt; width: 66pt; z-index: 3; }
+.day-ribbon { background: #6E9CD0; color: #fff; padding: 8pt 6pt 10pt 8pt; clip-path: polygon(0 0, 100% 0, 86% 24%, 100% 48%, 100% 100%, 0 100%); text-align: center; }
+.day-num-row { display: flex; align-items: baseline; justify-content: center; gap: 2pt; }
+.day-num { font-size: 23pt; font-weight: 800; line-height: 1; }
+.day-unit { font-size: 9.5pt; font-weight: 700; }
+.day-mode { font-size: 19pt; font-weight: 800; margin-top: 4pt; }
+.guide-badge { margin-top: 2pt; background: #F6DB7D; color: #7D5317; font-size: 8.5pt; font-weight: 700; text-align: center; padding: 3.5pt 2pt; }
+.passage-frame { position: absolute; left: 76pt; top: 52pt; width: 435pt; height: 610pt; padding: 12pt 20pt; }
+.guide-frame { background: #F2FAFF; border: 1.8pt solid #6E9CD0; }
+.meta-row { display: flex; justify-content: flex-end; margin-bottom: 6pt; }
+.meta-pill { background: #8EB2E5; color: #fff; font-size: 8.2pt; font-weight: 700; padding: 2.5pt 9pt; border-radius: 999pt; display: inline-flex; gap: 4pt; }
+.meta-subj { color: #1E3A63; }
+.passage-title { text-align: center; font-size: 16pt; font-weight: 800; color: #444; margin-bottom: 12pt; }
+.paragraphs { font-size: 10.8pt; line-height: 1.9; text-align: justify; word-break: keep-all; }
+.para { margin-bottom: 8pt; }
+.para-pill { display: inline-block; background: #87AFE0; color: #fff; font-size: 8pt; font-weight: 700; padding: 1.5pt 7pt; border-radius: 999pt; margin-right: 3pt; line-height: 1.2; }
+.image-slot { margin-top: 12pt; display: flex; flex-direction: column; align-items: center; }
+.passage-img-placeholder { width: 170pt; height: 95pt; background: #EBF4FC; border: 1pt dashed #7FA9E0; display: flex; align-items: center; justify-content: center; color: #4A6C94; font-size: 8.5pt; }
+.image-caption { margin-top: 3pt; font-size: 8.2pt; color: #555; }
+.glossary-wrap { position: absolute; left: 74pt; top: 706pt; width: 437pt; }
+.glossary-badge { display: inline-block; background: #C2AE87; color: #fff; font-size: 8pt; font-weight: 700; padding: 2pt 10pt; border-radius: 999pt; margin-bottom: 3pt; }
+.glossary-box { background: #FCFBF2; padding: 6pt 10pt; font-size: 8pt; line-height: 1.55; color: #444; }
+.gloss-term { color: #B34B3B; font-weight: 700; margin-right: 4pt; }
+/* Worksheet */
+.ws-top-bar { position: absolute; left: 44pt; top: 36pt; width: 448pt; display: flex; align-items: center; justify-content: space-between; }
+.ws-header-left { display: flex; align-items: center; gap: 8pt; }
+.mascot-badge { width: 22pt; height: 22pt; border-radius: 50%; background: #FFF1B8; border: 1.2pt solid #8C6D3F; display: flex; align-items: center; justify-content: center; font-size: 12pt; }
+.ws-prompt { font-size: 10pt; font-weight: 700; color: #555; border-bottom: 1pt solid #bbb; padding-bottom: 2pt; }
+.ws-date-pill { background: #F4EC9F; border-radius: 999pt; padding: 4pt 10pt; display: flex; align-items: center; gap: 4pt; font-size: 8.2pt; font-weight: 700; color: #6B5D27; }
+.date-input { display: inline-block; width: 30pt; height: 16pt; background: #fff; border-radius: 999pt; }
+.week-edge-tab { position: absolute; right: 0; top: 130pt; width: 40pt; height: 44pt; background: #C9CCF4; color: #4E5494; display: flex; align-items: baseline; justify-content: center; padding-top: 8pt; font-weight: 800; }
+.wk-num { font-size: 20pt; }
+.notebook-frame { position: absolute; left: 46pt; top: 72pt; width: 446pt; height: 702pt; border: 1.2pt solid #DCDCDC; padding: 0 16pt 12pt 20pt; background: #fff; }
+.notebook-rings { position: absolute; left: -10pt; top: 18pt; height: 660pt; display: flex; flex-direction: column; justify-content: space-between; }
+.nb-ring { width: 18pt; height: 7pt; border-radius: 999pt; border: 1.4pt solid #D2D2D2; background: #F6F6F6; }
+.sec-tab-row { margin-left: -23pt; }
+.sec-gap { margin-top: 14pt; }
+.sec-tab { display: inline-flex; align-items: center; gap: 6pt; background: #BDE4F7; color: #2B5E86; font-size: 9.5pt; font-weight: 800; padding: 3.5pt 14pt 3.5pt 0; clip-path: polygon(0 0, 100% 0, 92% 100%, 0 100%); }
+.sec-tab-bar { display: inline-block; width: 5pt; height: 16pt; background: #74B4DF; }
+.ws-table-title { text-align: center; font-size: 11.5pt; font-weight: 800; color: #444; margin: 5pt 0 6pt; }
+.core-table { width: 100%; border-collapse: collapse; font-size: 8.8pt; line-height: 1.5; }
+.core-table th { background: #ECF8CE; color: #4B6B2A; padding: 4.5pt; border-bottom: 1.2pt solid #B6D888; border-right: 0.7pt dashed #CDE0B1; }
+.core-table td { padding: 5.5pt 6pt; border-bottom: 0.7pt dashed #D5E2C4; border-right: 0.7pt dashed #D5E2C4; }
+.col-pnum { width: 9%; text-align: center; font-weight: 700; }
+.col-kw { width: 29%; text-align: center; }
+.col-ms { width: 62%; word-break: keep-all; }
+.write-line-inline { display: inline-block; width: 95pt; border-bottom: 0.9pt solid #999; }
+.write-line-full { height: 14pt; border-bottom: 0.9pt solid #999; margin-top: 3pt; }
+.organizer-tree { display: flex; align-items: center; margin-top: 8pt; }
+.org-root-node { width: 82pt; background: #DCF0BE; border-radius: 6pt; padding: 8pt 6pt; text-align: center; font-size: 9pt; font-weight: 700; color: #38521E; }
+.org-stem-h, .org-connector-h, .org-connector-h2 { width: 12pt; height: 1.2pt; background: #9BB386; }
+.org-branches-col { flex: 1; border-left: 1.2pt solid #9BB386; display: flex; flex-direction: column; gap: 7pt; }
+.org-branch-row, .org-generic-row { display: flex; align-items: center; gap: 6pt; }
+.org-generic { margin-top: 8pt; display: flex; flex-direction: column; gap: 6pt; }
+.org-pill-title { align-self: center; background: #DCF0BE; color: #38521E; font-weight: 700; font-size: 9pt; padding: 3pt 12pt; border-radius: 5pt; }
+.org-sub-node { width: 76pt; background: #DCF0BE; border-radius: 5pt; padding: 7pt 5pt; text-align: center; font-size: 8.8pt; font-weight: 700; color: #38521E; flex-shrink: 0; }
+.org-desc-box { flex: 1; background: #F7FBE9; border-radius: 5pt; padding: 6pt 9pt; font-size: 8.8pt; line-height: 1.6; }
+.syl-group { display: inline-flex; vertical-align: middle; margin: 0 2pt; }
+.syl-box { display: inline-block; width: 20pt; height: 20pt; background: #fff; border: 0.9pt solid #888; margin-left: -0.9pt; }
+.syl-box:first-child { margin-left: 0; }
+.one-sentence-box { margin-top: 8pt; background: #FDF1CE; border-radius: 7pt; padding: 10pt 12pt; }
+.one-sentence-text { font-size: 9.2pt; line-height: 2.15; word-break: keep-all; }
+/* Break */
+.page-break { background: #FFFBE7; padding: 48pt 54pt; }
+.break-pink-badge { position: absolute; left: 0; top: 0; width: 96pt; height: 96pt; background: #F5A3BC; color: #fff; font-size: 20pt; font-weight: 900; border-bottom-right-radius: 90pt; padding: 16pt 18pt; line-height: 1.15; }
+.break-title { margin-left: 72pt; margin-top: 20pt; font-size: 19pt; font-weight: 800; color: #444; }
+.break-instr { margin-top: 22pt; font-size: 10.5pt; color: #555; }
+.break-body-card { margin-top: 18pt; background: #fff; border: 1.2pt solid #F0D9A8; border-radius: 10pt; padding: 16pt; height: 590pt; overflow: hidden; }
+/* Answer */
+.page-answer { background: #fff; padding: 42pt 36pt; }
+.ans-top-badge { display: inline-block; background: #ED874E; color: #fff; font-size: 14pt; font-weight: 800; padding: 5pt 14pt; border-radius: 4pt; margin-bottom: 16pt; }
+.ans-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18pt; }
+.ans-col { border-top: 1.5pt solid #8EB2E5; padding-top: 10pt; }
+.ans-head { font-size: 10.5pt; font-weight: 800; color: #333; margin-bottom: 8pt; }
+.ans-lid { background: #6E9CD0; color: #fff; padding: 1.5pt 6pt; border-radius: 3pt; font-size: 8.5pt; margin-right: 4pt; }
+.ans-pg { font-size: 8pt; color: #777; font-weight: 400; float: right; }
+.ans-box { background: #FDF1CE; border-radius: 5pt; padding: 8pt 10pt; margin-bottom: 10pt; }
+.ans-sub { font-size: 8pt; font-weight: 700; color: #8A6D22; margin-bottom: 3pt; }
+.ans-sent { font-size: 9pt; line-height: 1.5; color: #333; }
+.ans-help-badge { display: inline-block; background: #7FA9C7; color: #fff; font-size: 8pt; font-weight: 700; padding: 2pt 8pt; border-radius: 999pt; margin-bottom: 6pt; }
+.ans-help-item { font-size: 8.4pt; line-height: 1.55; color: #444; margin-bottom: 7pt; }
+</style></head><body>
+    <div class="page page-week-divider">
+      <div class="wd-hero">실전</div>
+      <div class="wd-week-num"><span>1</span>주</div>
+      <table class="wd-table">
+        <thead>
+          <tr>
+            <th style="width:9%">일차</th>
+            <th style="width:41%">공부할 내용</th>
+            <th style="width:15%">쪽수</th>
+            <th style="width:17%">공부할 날</th>
+            <th style="width:18%">스스로 평가</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="wd-day">1</td>
+            <td class="wd-content">
+              <div class="wd-title">바닷속의 살아 있는 화석들</div>
+              <div class="wd-meta">| 설명문 | 과학 4-1</div>
+            </td>
+            <td class="wd-pages">46~47쪽</td>
+            <td class="wd-date">월 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 일</td>
+            <td class="wd-rate">😺 &nbsp; 😺 &nbsp; 😺</td>
+          </tr>
+        
+          <tr>
+            <td class="wd-day">2</td>
+            <td class="wd-content">
+              <div class="wd-title">키즈 마케팅과 실버 마케팅</div>
+              <div class="wd-meta">| 설명문 | 사회 4-2</div>
+            </td>
+            <td class="wd-pages">48~49쪽</td>
+            <td class="wd-date">월 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 일</td>
+            <td class="wd-rate">😺 &nbsp; 😺 &nbsp; 😺</td>
+          </tr>
+        
+          <tr>
+            <td class="wd-day">3</td>
+            <td class="wd-content">
+              <div class="wd-title">동화 「행복한 왕자」를 읽고</div>
+              <div class="wd-meta">| 감상문 | 국어 5-1</div>
+            </td>
+            <td class="wd-pages">50~51쪽</td>
+            <td class="wd-date">월 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 일</td>
+            <td class="wd-rate">😺 &nbsp; 😺 &nbsp; 😺</td>
+          </tr>
+        
+          <tr>
+            <td class="wd-day">4</td>
+            <td class="wd-content">
+              <div class="wd-title">화산이 폭발할 때 무엇이 나올까?</div>
+              <div class="wd-meta">| 설명문 | 과학 4-1</div>
+            </td>
+            <td class="wd-pages">52~53쪽</td>
+            <td class="wd-date">월 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 일</td>
+            <td class="wd-rate">😺 &nbsp; 😺 &nbsp; 😺</td>
+          </tr>
+        
+          <tr>
+            <td class="wd-day">5</td>
+            <td class="wd-content">
+              <div class="wd-title">세계화, 빛과 그림자</div>
+              <div class="wd-meta">| 대화문 | 사회 4-1</div>
+            </td>
+            <td class="wd-pages">54~55쪽</td>
+            <td class="wd-date">월 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 일</td>
+            <td class="wd-rate">😺 &nbsp; 😺 &nbsp; 😺</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="folio folio-right" style="color:#fff">45</div>
+    </div>
+    
+    <div class="page page-passage">
+      <div class="day-ribbon-wrap">
+        <div class="day-ribbon">
+          <div class="day-num-row"><span class="day-num">1</span><span class="day-unit">일차</span></div>
+          <div class="day-mode">실전</div>
+        </div>
+        <div class="guide-badge">학습 길잡이</div>
+      </div>
+      <div class="passage-frame guide-frame">
+        <div class="meta-row">
+          <div class="meta-pill"><span>설명문</span><span class="meta-sep">|</span><span class="meta-subj">과학 4-1</span></div>
+        </div>
+        <h1 class="passage-title">바닷속의 살아 있는 화석들</h1>
+        <div class="paragraphs"><p class="para"><span class="para-pill">1문단</span> 살아 있는 화석으로 불리는 생물들이 있다는 사실, 알고 있나요? 화석으로 발견되는 대부분의 생물들은 먼 옛날 멸종되어 지금은 살아 있는 모습을 볼 수 없어요. 하지만 화석 속 모습과 거의 같은 형태로 지금까지 살아 있는 생물을 ‘살아 있는 화석’이라고 해요.</p><p class="para"><span class="para-pill">2문단</span> 약 4억 년 전에 생겨난 투구게는 바닷속의 살아 있는 화석이라고 불려요. 단단한 껍데기와 칼처럼 길고 뾰족한 꼬리를 가졌는데, *투구와 비슷하게 생겼다고 해서 투구게라고 불리지요.</p><p class="para"><span class="para-pill">3문단</span> 또 다른 살아 있는 화석은 약 5억 년 전부터 살고 있는 동물, 앵무조개예요. 껍데기의 끝부분이 앵무새의 부리와 비슷하다고 해서 앵무조개라는 이름이 붙었으며, 오징어나 문어와 같은 *두족류이지요. 빙그르르 말려 있는 단단한 껍데기가 앵무조개의 연약한 몸을 보호해 주어요.</p><p class="para"><span class="para-pill">4문단</span> 약 5억 년 전에 생겨난 바다나리도 살아 있는 화석이에요. 나리꽃과 비슷하게 생겨서 바다나리라는 이름이 붙었지만, 사실은 불가사리와 같은 *극피동물에 속한답니다.</p></div>
+        
+        <div class="image-slot">
+          <div class="passage-img-placeholder">[이미지 슬롯: IMG_W01D01_01]</div>
+          <div class="image-caption">▲ 앵무조개</div>
+        </div>
+      </div>
+      <div class="glossary-wrap">
+        <div class="glossary-badge">낱말 풀이</div>
+        <div class="glossary-box"><div class="gloss-row"><span class="gloss-term">투구</span> 예전에, 군인이 싸울 때에 적의 화살이나 칼날로부터 머리를 보호하기 위하여 쓰던 쇠로 만든 모자.</div><div class="gloss-row"><span class="gloss-term">두족류</span> 몸이 연하며 머리에 다리가 달려 있는 동물의 종류를 이르는 말.</div><div class="gloss-row"><span class="gloss-term">극피동물</span> 성게, 불가사리와 같이 몸의 바깥쪽에 가시가 돋친 껍질을 가진 동물들을 이르는 말.</div></div>
+      </div>
+      <div class="folio folio-left">46</div>
+    </div>
+    
+    <div class="page page-worksheet">
+      <div class="ws-top-bar">
+        <div class="ws-header-left"><div class="mascot-badge">🐱</div><div class="ws-prompt">노트에 글의 내용을 정리하고 한 문장으로 요약해 봐!</div></div>
+        <div class="ws-date-pill"><span>공부한 날</span><span class="date-input"></span><span>월</span><span class="date-input"></span><span>일</span></div>
+      </div>
+      <div class="week-edge-tab"><span class="wk-num">1</span><span class="wk-unit">주</span></div>
+      <div class="notebook-frame">
+        <div class="notebook-rings"><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div></div>
+        <div class="sec-tab-row"><div class="sec-tab"><span class="sec-tab-bar"></span>중심 내용 찾기</div></div>
+        <div class="ws-table-title">바닷속의 살아 있는 화석들</div>
+        <table class="core-table"><thead><tr><th class="col-pnum">문단</th><th class="col-kw">핵심</th><th class="col-ms">중심 문장</th></tr></thead><tbody><tr><td class="col-pnum">1</td><td class="col-kw">살아 있는 화석</td><td class="col-ms">하지만 화석 속 모습과 거의 같은 형태로 지금까지 살아 있는 생물을 (        )이라고 해요.</td></tr><tr><td class="col-pnum">2</td><td class="col-kw">(        )</td><td class="col-ms">약 4억 년 전에 생겨난 투구게는 바닷속의 살아 있는 화석이라고 불려요.</td></tr><tr><td class="col-pnum">3</td><td class="col-kw">앵무조개</td><td class="col-ms">또 다른 살아 있는 화석은 약 5억 년 전부터 살고 있는 동물, (        )예요.</td></tr><tr><td class="col-pnum">4</td><td class="col-kw">(        )</td><td class="col-ms">약 5억 년 전에 생겨난 바다나리도 살아 있는 화석이에요.</td></tr><tr class="row-overall"><td class="col-pnum">전체</td><td class="col-kw">살아 있는 화석</td><td class="col-ms"><div>하지만 화석 속 모습과 거의 같은 형태로 지금까지 살아 있는 생물을 <span class="write-line-inline"></span></div><div class="write-line-full"></div></td></tr></tbody></table>
+        <div class="sec-tab-row sec-gap"><div class="sec-tab"><span class="sec-tab-bar"></span>내용 간추리기</div></div>
+        <div class="organizer-tree"><div class="org-root-node"><div class="org-root-text">바닷속<br>살아 있는</div><span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span></span></div><div class="org-stem-h"></div><div class="org-branches-col"><div class="org-branch-row"><div class="org-connector-h"></div><div class="org-sub-node">투구게</div><div class="org-connector-h2"></div><div class="org-desc-box"><span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span></span>와 비슷하게 생겼다.</div></div><div class="org-branch-row"><div class="org-connector-h"></div><div class="org-sub-node">앵무조개</div><div class="org-connector-h2"></div><div class="org-desc-box">껍데기 끝부분이 <span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span><span class="syl-box"></span></span>의<br>부리와 비슷하게 생겼다.</div></div><div class="org-branch-row"><div class="org-connector-h"></div><div class="org-sub-node">바다나리</div><div class="org-connector-h2"></div><div class="org-desc-box"><span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span><span class="syl-box"></span></span>과 비슷하게 생겼다.</div></div></div></div>
+        <div class="sec-tab-row sec-gap"><div class="sec-tab"><span class="sec-tab-bar"></span>한 문장 정리하기</div></div>
+        <div class="one-sentence-box"><div class="one-sentence-text">화석 속 <span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span></span>과 거의 같은 형태로 지금까지 살고 있는 바닷속의 살아 있는 화석<br>으로 투구게, <span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span><span class="syl-box"></span><span class="syl-box"></span></span>, 바다나리가 있다.</div></div>
+      </div>
+      <div class="folio folio-right">47</div>
+    </div>
+    
+    <div class="page page-passage">
+      <div class="day-ribbon-wrap">
+        <div class="day-ribbon">
+          <div class="day-num-row"><span class="day-num">2</span><span class="day-unit">일차</span></div>
+          <div class="day-mode">실전</div>
+        </div>
+        
+      </div>
+      <div class="passage-frame standard-frame">
+        <div class="meta-row">
+          <div class="meta-pill"><span>설명문</span><span class="meta-sep">|</span><span class="meta-subj">사회 4-2</span></div>
+        </div>
+        <h1 class="passage-title">키즈 마케팅과 실버 마케팅</h1>
+        <div class="paragraphs"><p class="para"><span class="para-pill">1문단</span> ‘마케팅’이라는 말을 들어 본 적 있나요? 마케팅이란 상품이나 *서비스를 *소비자에게 판매하는 과정에서 일어나는 모든 활동을 말해요. 만약 어떤 회사에서 장난감을 만든다면, 먼저 아이들이 좋아하는 장난감이 무엇인지 조사할 거예요. 조사 내용을 바탕으로 장난감이 만들어진 다음에는 소비자에게 장난감을 널리 알리는 홍보 활동을 해요. 이러한 모든 활동이 마케팅이에요.</p><p class="para"><span class="para-pill">2문단</span> 키즈 마케팅이나 실버 마케팅처럼 특정한 *연령대를 대상으로 마케팅을 하기도 해요. ‘키즈(Kids) 마케팅’은 어린이의 마음을 사로잡기 위한 마케팅을 말해요. 아기들을 위한 분유부터 장난감, 옷, 학용품 등 어린이와 관련된 다양한 물건을 판매하기 위한 키즈 마케팅을 하고 있지요. ‘실버(Silver) 마케팅’은 노인을 대상으로 하는 마케팅이에요. 건강과 관련된 운동용품이나 건강식품 외에도 노인 전문 시설이나 관광 상품 등 노인과 관련된 다양한 물건이나 서비스를 판매하는 데 실버 마케팅을 하고 있어요.</p><p class="para"><span class="para-pill">3문단</span> 키즈 마케팅과 실버 마케팅은 마케팅의 대상이 되는 연령대가 다르다는 차이점이 있지만, 소비자의 마음을 사로잡기 위해 다양한 노력을 한다는 공통점이 있어요. 키즈 마케팅은 어린이를, 실버 마케팅은 노인을 중요한 소비자로 보기 때문에 마케팅을 하는 제품이나 방식은 다르지만 물건이나 서비스를 많이 팔고자 하는 목적은 같지요.</p></div>
+        
+        <div class="image-slot">
+          <div class="passage-img-placeholder">[이미지 슬롯: IMG_W01D02_01]</div>
+          
+        </div>
+      </div>
+      <div class="glossary-wrap">
+        <div class="glossary-badge">낱말 풀이</div>
+        <div class="glossary-box"><div class="gloss-row"><span class="gloss-term">서비스</span> 다른 사람들에게 만족을 주기 위해 일하는 활동.</div><div class="gloss-row"><span class="gloss-term">소비자</span> 물건이나 서비스를 돈을 내고 구매하는 사람.</div><div class="gloss-row"><span class="gloss-term">연령대</span> 나이가 같거나 비슷한 나이의 사람들로 이루어지는 무리.</div></div>
+      </div>
+      <div class="folio folio-left">48</div>
+    </div>
+    
+    <div class="page page-worksheet">
+      <div class="ws-top-bar">
+        <div class="ws-header-left"><div class="mascot-badge">🐱</div><div class="ws-prompt">노트에 글의 내용을 정리하고 한 문장으로 요약해 봐!</div></div>
+        <div class="ws-date-pill"><span>공부한 날</span><span class="date-input"></span><span>월</span><span class="date-input"></span><span>일</span></div>
+      </div>
+      <div class="week-edge-tab"><span class="wk-num">1</span><span class="wk-unit">주</span></div>
+      <div class="notebook-frame">
+        <div class="notebook-rings"><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div></div>
+        <div class="sec-tab-row"><div class="sec-tab"><span class="sec-tab-bar"></span>중심 내용 찾기</div></div>
+        <div class="ws-table-title">키즈 마케팅과 실버 마케팅</div>
+        <table class="core-table"><thead><tr><th class="col-pnum">문단</th><th class="col-kw">핵심</th><th class="col-ms">중심 문장</th></tr></thead><tbody><tr><td class="col-pnum">1</td><td class="col-kw">(        )</td><td class="col-ms">마케팅이란 상품이나 서비스를 (        )에게 판매하는 과정에서 일어나는 모든 활동을 말해요.</td></tr><tr><td class="col-pnum">2</td><td class="col-kw">키즈 마케팅과
+실버 마케팅</td><td class="col-ms">키즈 마케팅이나 (        ) 마케팅처럼 특정한 연령대를 대상으로 마케팅을 하기도 해요.</td></tr><tr><td class="col-pnum">3</td><td class="col-kw">키즈 마케팅과
+실버 마케팅의
+차이점과 공통점</td><td class="col-ms">키즈 마케팅과 실버 마케팅은 마케팅의 대상이 되는 연령대가 다르다는 차이점이 있지만, (        )의 (        )을 사로잡기 위해 다양한 노력을 한다는 공통점이 있어요.</td></tr><tr class="row-overall"><td class="col-pnum">전체</td><td class="col-kw">키즈 마케팅과
+실버 마케팅</td><td class="col-ms"><div>키즈 마케팅과 실버 마케팅은 마케팅의 대상이 되는 연령대가 다르다는 차이점이 있지만, <span class="write-line-inline"></span></div><div class="write-line-full"></div></td></tr></tbody></table>
+        <div class="sec-tab-row sec-gap"><div class="sec-tab"><span class="sec-tab-bar"></span>내용 간추리기</div></div>
+        <div class="org-generic"><div class="org-generic-row"><div class="org-sub-node">키즈 마케팅</div><div class="org-desc-box"><span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span><span class="syl-box"></span></span> 대상 · 분유, 장난감, 옷, 학용품 등</div></div><div class="org-generic-row"><div class="org-sub-node">실버 마케팅</div><div class="org-desc-box"><span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span></span> 대상 · 운동용품, 건강식품 등</div></div></div>
+        <div class="sec-tab-row sec-gap"><div class="sec-tab"><span class="sec-tab-bar"></span>한 문장 정리하기</div></div>
+        <div class="one-sentence-box"><div class="one-sentence-text"><span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span><span class="syl-box"></span></span>이란 상품이나 서비스를 판매하는 과정에서 일어나는 모든 활동을<br>말하는데, 어린이 대상의 <span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span></span> 마케팅과 노인 대상의 <span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span></span> 마케팅처럼<br>특정한 연령대를 대상으로 하는 마케팅도 있다.</div></div>
+      </div>
+      <div class="folio folio-right">49</div>
+    </div>
+    
+    <div class="page page-passage">
+      <div class="day-ribbon-wrap">
+        <div class="day-ribbon">
+          <div class="day-num-row"><span class="day-num">3</span><span class="day-unit">일차</span></div>
+          <div class="day-mode">실전</div>
+        </div>
+        
+      </div>
+      <div class="passage-frame standard-frame">
+        <div class="meta-row">
+          <div class="meta-pill"><span>감상문</span><span class="meta-sep">|</span><span class="meta-subj">국어 5-1</span></div>
+        </div>
+        <h1 class="passage-title">동화 「행복한 왕자」를 읽고</h1>
+        <div class="paragraphs"><p class="para"><span class="para-pill">1문단</span> 책장에 꽂혀 있는 책들을 보다가 *오스카 와일드라는 작가의 동화들을 발견했다. 여러 동화 중 ‘행복한 왕자’라는 제목이 눈에 띄었다. 왕자는 무엇 때문에 행복한 것일까 궁금해진 까닭에 책을 읽어 보기로 했다.</p><p class="para"><span class="para-pill">2문단</span> 이 동화는 어느 추운 겨울, 광장에 서 있던 *동상인 ‘행복한 왕자’가 우연히 찾아온 제비의 도움을 받아 자신이 가진 모든 것을 가난한 사람들에게 나누어 준다는 이야기이다. 왕자의 부탁을 받은 제비는 먼저 왕자의 칼자루에 박힌 *루비를 아픈 아이에게 가져다준다. 그리고 왕자의 눈에 박힌 *사파이어는 글을 쓰는 청년과 성냥을 파는 아이에게 전해 준다. 마지막으로 왕자의 몸에 있는 금 조각들을 가난한 사람들에게 모두 나눠 준다. 초라해진 왕자의 곁에서 제비는 죽음을 맞이하고, 자신의 모든 것을 내어 준 왕자의 심장은 둘로 쪼개진다.</p><p class="para"><span class="para-pill">3문단</span> 「행복한 왕자」를 읽고 왕자와 제비를 통해 행복에 대해 다시 한번 생각해 보았다. 왕자는 자신이 가진 것을 전부 나누어 주고 초라한 모습이 되었지만, 사람들이 기뻐하는 모습을 보며 행복해했다. 또한 따뜻한 나라에 가지 못하고 죽음에 이른 제비도 왕자를 도우며 행복을 느꼈다. 나도 왕자와 제비처럼 가진 것을 나누고, 남을 도우며 행복을 느끼는 사람이 되어야겠다고 생각했다.</p></div>
+        
+        <div class="image-slot">
+          <div class="passage-img-placeholder">[이미지 슬롯: IMG_W01D03_01]</div>
+          
+        </div>
+      </div>
+      <div class="glossary-wrap">
+        <div class="glossary-badge">낱말 풀이</div>
+        <div class="glossary-box"><div class="gloss-row"><span class="gloss-term">오스카 와일드</span> 아일랜드의 시인이자 소설가.</div><div class="gloss-row"><span class="gloss-term">동상</span> 사람이나 동물의 모습으로 만든 기념물.</div><div class="gloss-row"><span class="gloss-term">루비</span> 붉은빛을 띤 단단한 보석.</div><div class="gloss-row"><span class="gloss-term">사파이어</span> 푸른빛을 띤 투명하고 단단한 보석.</div></div>
+      </div>
+      <div class="folio folio-left">50</div>
+    </div>
+    
+    <div class="page page-worksheet">
+      <div class="ws-top-bar">
+        <div class="ws-header-left"><div class="mascot-badge">🐱</div><div class="ws-prompt">노트에 글의 내용을 정리하고 한 문장으로 요약해 봐!</div></div>
+        <div class="ws-date-pill"><span>공부한 날</span><span class="date-input"></span><span>월</span><span class="date-input"></span><span>일</span></div>
+      </div>
+      <div class="week-edge-tab"><span class="wk-num">1</span><span class="wk-unit">주</span></div>
+      <div class="notebook-frame">
+        <div class="notebook-rings"><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div></div>
+        <div class="sec-tab-row"><div class="sec-tab"><span class="sec-tab-bar"></span>중심 내용 찾기</div></div>
+        <div class="ws-table-title">동화 「행복한 왕자」를 읽고</div>
+        <table class="core-table"><thead><tr><th class="col-pnum">문단</th><th class="col-kw">핵심</th><th class="col-ms">중심 문장</th></tr></thead><tbody><tr><td class="col-pnum">1</td><td class="col-kw">「행복한 왕자」를
+읽은 까닭</td><td class="col-ms">(        )는 무엇 때문에 (        ) 것일까 궁금해진 까닭에 책을 읽어 보기로 했다.</td></tr><tr><td class="col-pnum">2</td><td class="col-kw">「행복한 왕자」의
+줄거리</td><td class="col-ms">이 동화는 어느 추운 겨울, 광장에 서 있던 동상인 ‘행복한 왕자’가 우연히 찾아온 (        )의 도움을 받아 자신이 가진 모든 것을 (        ) 사람들에게 나누어 준다는 이야기이다.</td></tr><tr><td class="col-pnum">3</td><td class="col-kw">「행복한 왕자」를
+읽고 생각한 점</td><td class="col-ms">나도 (        )와 제비처럼 가진 것을 나누고, 남을 도우며 (        )을 느끼는 사람이 되어야겠다고 생각했다.</td></tr><tr class="row-overall"><td class="col-pnum">전체</td><td class="col-kw">「행복한 왕자」</td><td class="col-ms"><div> <span class="write-line-inline"></span></div><div class="write-line-full"></div></td></tr></tbody></table>
+        <div class="sec-tab-row sec-gap"><div class="sec-tab"><span class="sec-tab-bar"></span>내용 간추리기</div></div>
+        <div class="org-generic"><div class="org-pill-title">도식 유형: sequence_flow</div></div>
+        <div class="sec-tab-row sec-gap"><div class="sec-tab"><span class="sec-tab-bar"></span>한 문장 정리하기</div></div>
+        <div class="one-sentence-box"><div class="one-sentence-text">동화 「행복한 왕자」를 읽고 <span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span></span>와 <span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span></span>처럼 남을 도우며 행복을 느끼<br>는 사람이 되어야겠다고 생각했다.</div></div>
+      </div>
+      <div class="folio folio-right">51</div>
+    </div>
+    
+    <div class="page page-passage">
+      <div class="day-ribbon-wrap">
+        <div class="day-ribbon">
+          <div class="day-num-row"><span class="day-num">4</span><span class="day-unit">일차</span></div>
+          <div class="day-mode">실전</div>
+        </div>
+        
+      </div>
+      <div class="passage-frame standard-frame">
+        <div class="meta-row">
+          <div class="meta-pill"><span>설명문</span><span class="meta-sep">|</span><span class="meta-subj">과학 4-1</span></div>
+        </div>
+        <h1 class="passage-title">화산이 폭발할 때 무엇이 나올까?</h1>
+        <div class="paragraphs"><p class="para"><span class="para-pill">1문단</span> 펑! 화산이 폭발하는 모습을 텔레비전을 통해 본 적 있나요? 화산이 폭발할 때 *분화구에서는 화산 *분출물이 나와요. 보통 화산이 폭발할 때 나오는 물질로 용암을 떠올리지만, 액체, 기체, 고체 상태의 다양한 물질들이 나와요.</p><p class="para"><span class="para-pill">2문단</span> 화산이 폭발할 때 나오는 용암은 액체 상태의 화산 분출물이에요. 땅속에 있던 마그마가 땅을 뚫고 나온 것을 용암이라고 하는데, 분화구에서 매우 뜨거운 액체 상태로 뿜어져 나와 땅 위의 이곳저곳으로 흘러가지요.</p><p class="para"><span class="para-pill">3문단</span> 화산이 폭발할 때는 기체 상태인 화산 가스도 나와요. 마치 연기처럼 보이는 화산 가스는 화산 근처의 하늘을 뒤덮기도 하지요. 대부분 *수증기로 이루어졌지만, 그 밖의 여러 가지 다른 기체도 포함되어 있어요.</p><p class="para"><span class="para-pill">4문단</span> 화산재와 화산 암석 조각은 고체 상태의 화산 분출물이에요. 회색이나 갈색을 띠는 화산재는 용암의 부스러기로, *재와 비슷하게 생겼어요. 또한 그 알갱이가 아주 작기 때문에 마치 고운 밀가루처럼 부드럽지요. 화산 암석 조각은 진한 회색이고 대체로 둥근 모양이에요. 큰 조각, 작은 조각 등 크기가 다양하며 촉감은 거칠거칠하지요.</p></div>
+        
+        <div class="image-slot">
+          <div class="passage-img-placeholder">[이미지 슬롯: IMG_W01D04_01]</div>
+          <div class="image-caption">▲ 화산의 폭발</div>
+        </div>
+      </div>
+      <div class="glossary-wrap">
+        <div class="glossary-badge">낱말 풀이</div>
+        <div class="glossary-box"><div class="gloss-row"><span class="gloss-term">분화구</span> 화산에서 용암과 화산 가스 등이 나오는 구멍.</div><div class="gloss-row"><span class="gloss-term">분출물</span> 솟구쳐서 뿜어져 나오는 물질.</div><div class="gloss-row"><span class="gloss-term">수증기</span> 기체 상태로 되어 있는 물.</div><div class="gloss-row"><span class="gloss-term">재</span> 불에 타고 남는 가루 모양의 물질.</div></div>
+      </div>
+      <div class="folio folio-left">52</div>
+    </div>
+    
+    <div class="page page-worksheet">
+      <div class="ws-top-bar">
+        <div class="ws-header-left"><div class="mascot-badge">🐱</div><div class="ws-prompt">노트에 글의 내용을 정리하고 한 문장으로 요약해 봐!</div></div>
+        <div class="ws-date-pill"><span>공부한 날</span><span class="date-input"></span><span>월</span><span class="date-input"></span><span>일</span></div>
+      </div>
+      <div class="week-edge-tab"><span class="wk-num">1</span><span class="wk-unit">주</span></div>
+      <div class="notebook-frame">
+        <div class="notebook-rings"><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div></div>
+        <div class="sec-tab-row"><div class="sec-tab"><span class="sec-tab-bar"></span>중심 내용 찾기</div></div>
+        <div class="ws-table-title">화산이 폭발할 때 무엇이 나올까?</div>
+        <table class="core-table"><thead><tr><th class="col-pnum">문단</th><th class="col-kw">핵심</th><th class="col-ms">중심 문장</th></tr></thead><tbody><tr><td class="col-pnum">1</td><td class="col-kw">(        )</td><td class="col-ms">화산이 폭발할 때 분화구에서는 화산 분출물이 나와요.</td></tr><tr><td class="col-pnum">2</td><td class="col-kw">용암</td><td class="col-ms">화산이 폭발할 때 나오는 (        )은 액체 상태의 화산 분출물이에요.</td></tr><tr><td class="col-pnum">3</td><td class="col-kw">(        )</td><td class="col-ms">화산이 폭발할 때는 (        ) 상태인 화산 가스도 나와요.</td></tr><tr><td class="col-pnum">4</td><td class="col-kw">화산재와
+화산 암석 조각</td><td class="col-ms">화산재와 (        )은 고체 상태의 화산 분출물이에요.</td></tr><tr class="row-overall"><td class="col-pnum">전체</td><td class="col-kw">화산 분출물</td><td class="col-ms"><div>화산이 폭발할 때 <span class="write-line-inline"></span></div><div class="write-line-full"></div></td></tr></tbody></table>
+        <div class="sec-tab-row sec-gap"><div class="sec-tab"><span class="sec-tab-bar"></span>내용 간추리기</div></div>
+        <div class="organizer-tree"><div class="org-root-node"><div class="org-root-text">화산 분출물</div></div><div class="org-stem-h"></div><div class="org-branches-col"><div class="org-branch-row"><div class="org-connector-h"></div><div class="org-sub-node"></div><div class="org-connector-h2"></div><div class="org-desc-box"></div></div><div class="org-branch-row"><div class="org-connector-h"></div><div class="org-sub-node"></div><div class="org-connector-h2"></div><div class="org-desc-box"></div></div><div class="org-branch-row"><div class="org-connector-h"></div><div class="org-sub-node"></div><div class="org-connector-h2"></div><div class="org-desc-box"></div></div></div></div>
+        <div class="sec-tab-row sec-gap"><div class="sec-tab"><span class="sec-tab-bar"></span>한 문장 정리하기</div></div>
+        <div class="one-sentence-box"><div class="one-sentence-text"><span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span></span> <span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span><span class="syl-box"></span></span>에는 액체 상태인 <span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span></span>, 기체 상태인 화산 가<br>스, 고체 상태인 <span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span><span class="syl-box"></span></span>와 화산 암석 조각이 있다.</div></div>
+      </div>
+      <div class="folio folio-right">53</div>
+    </div>
+    
+    <div class="page page-passage">
+      <div class="day-ribbon-wrap">
+        <div class="day-ribbon">
+          <div class="day-num-row"><span class="day-num">5</span><span class="day-unit">일차</span></div>
+          <div class="day-mode">실전</div>
+        </div>
+        
+      </div>
+      <div class="passage-frame standard-frame">
+        <div class="meta-row">
+          <div class="meta-pill"><span>대화문</span><span class="meta-sep">|</span><span class="meta-subj">사회 4-1</span></div>
+        </div>
+        <h1 class="passage-title">세계화, 빛과 그림자</h1>
+        <div class="paragraphs"><p class="para"><span class="para-pill">1문단</span> [사회자] 오늘은 사회학과 교수님과 함께 ‘세계화의 빛과 그림자’에 대해 이야기를 나눠 보겠습니다. 교수님, 세계화란 무엇인가요?
+[교수] 세계화란 세계의 여러 나라가 가깝게 연결되어 정치, 경제, 사회, 문화, 환경 등 다양한 분야에서 서로 많은 영향을 주고받는 것을 말합니다. 옛날에는 다른 나라를 오고 가거나 다른 나라의 소식을 듣는 것이 쉽지 않았습니다. 그러나 교통과 *통신의 발달로 세계가 마치 하나의 마을처럼 가까워졌지요.</p><p class="para"><span class="para-pill">2문단</span> [사회자] 세계화로 전 세계가 가까워진 데에 따른 장점은 무엇인가요?
+[교수] 전 세계 사람들이 서로 얻을 수 있는 것들이 많아지고, 함께 문제를 해결할 수 있는 장점이 있습니다. 먼저 다른 나라의 물건을 쉽게 접할 수 있게 되었습니다. 또 나라 간의 문화를 쉽게 경험할 수 있기 때문에 우리의 문화를 다른 나라에 알리거나 다른 나라의 다양한 문화를 즐길 수 있게 되었지요. 그 밖에도 전쟁이나 질병, *인권, 환경 같은 다양한 분야의 문제를 해결하기 위해 여러 나라가 함께 노력한다는 점도 세계화의 장점이지요.</p><p class="para"><span class="para-pill">3문단</span> [사회자] 그렇다면 세계화에 따른 단점도 있을까요?
+[교수] 물론이죠. 각 나라 *고유의 문화가 점차 사라지기도 한다는 단점이 있습니다. 다시 말해, 다양한 문화가 널리 퍼지면서 각 나라의 전통 문화가 점차 사라진다는 것을 세계화의 단점이라고 볼 수 있겠죠.
+[사회자] 밝은 빛과 어두운 그림자가 존재하듯이 세계화에도 장점과 단점이 있군요. 지금까지 ‘세계화의 빛과 그림자’라는 주제로 교수님의 말씀을 들어 보았습니다. 감사합니다.</p></div>
+        
+      </div>
+      <div class="glossary-wrap">
+        <div class="glossary-badge">낱말 풀이</div>
+        <div class="glossary-box"><div class="gloss-row"><span class="gloss-term">통신</span> 우편이나 전화, 텔레비전, 라디오, 인터넷 등으로 정보나 의사를 전달함.</div><div class="gloss-row"><span class="gloss-term">인권</span> 사람으로서 당연히 누려야 할, 인간답게 살 권리.</div><div class="gloss-row"><span class="gloss-term">고유</span> 본래부터 가지고 있는 특별한 것.</div></div>
+      </div>
+      <div class="folio folio-left">54</div>
+    </div>
+    
+    <div class="page page-worksheet">
+      <div class="ws-top-bar">
+        <div class="ws-header-left"><div class="mascot-badge">🐱</div><div class="ws-prompt">노트에 글의 내용을 정리하고 한 문장으로 요약해 봐!</div></div>
+        <div class="ws-date-pill"><span>공부한 날</span><span class="date-input"></span><span>월</span><span class="date-input"></span><span>일</span></div>
+      </div>
+      <div class="week-edge-tab"><span class="wk-num">1</span><span class="wk-unit">주</span></div>
+      <div class="notebook-frame">
+        <div class="notebook-rings"><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div><div class="nb-ring"></div></div>
+        <div class="sec-tab-row"><div class="sec-tab"><span class="sec-tab-bar"></span>중심 내용 찾기</div></div>
+        <div class="ws-table-title">세계화, 빛과 그림자</div>
+        <table class="core-table"><thead><tr><th class="col-pnum">문단</th><th class="col-kw">핵심</th><th class="col-ms">중심 문장</th></tr></thead><tbody><tr><td class="col-pnum">1</td><td class="col-kw">(        )</td><td class="col-ms">세계화란 세계의 여러 나라가 가깝게 연결되어 정치, 경제, 사회, 문화, 환경 등 다양한 분야에서 서로 많은 (        )을 주고받는 것을 말합니다.</td></tr><tr><td class="col-pnum">2</td><td class="col-kw">세계화의 장점</td><td class="col-ms">전 세계 사람들이 서로 얻을 수 있는 것들이 많아지고, 함께 문제를 해결할 수 있는 (        )이 있습니다.</td></tr><tr><td class="col-pnum">3</td><td class="col-kw">세계화의 단점</td><td class="col-ms">각 나라 (        )의 (        )가 점차 사라지기도 한다는 단점이 있습니다.</td></tr><tr class="row-overall"><td class="col-pnum">전체</td><td class="col-kw">세계화의
+장점과 단점</td><td class="col-ms"><div>밝은 빛과 어두운 그림자가 존재하듯이 <span class="write-line-inline"></span></div><div class="write-line-full"></div></td></tr></tbody></table>
+        <div class="sec-tab-row sec-gap"><div class="sec-tab"><span class="sec-tab-bar"></span>내용 간추리기</div></div>
+        <div class="organizer-tree"><div class="org-root-node"><div class="org-root-text">세계화</div></div><div class="org-stem-h"></div><div class="org-branches-col"><div class="org-branch-row"><div class="org-connector-h"></div><div class="org-sub-node">장점</div><div class="org-connector-h2"></div><div class="org-desc-box"></div></div><div class="org-branch-row"><div class="org-connector-h"></div><div class="org-sub-node"></div><div class="org-connector-h2"></div><div class="org-desc-box"></div></div></div></div>
+        <div class="sec-tab-row sec-gap"><div class="sec-tab"><span class="sec-tab-bar"></span>한 문장 정리하기</div></div>
+        <div class="one-sentence-box"><div class="one-sentence-text"><span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span><span class="syl-box"></span></span>를 통해 다른 나라의 물건이나 문화를 쉽게 접하고 여러 나라가 함<br>께 다양한 분야의 문제를 해결하려 한다는 <span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span></span>이 있지만, 각 나라의 고유한<br><span class="syl-group"><span class="syl-box"></span><span class="syl-box"></span></span>가 사라질 수 있다는 단점도 있다.</div></div>
+      </div>
+      <div class="folio folio-right">55</div>
+    </div>
+    
+    <div class="page page-break">
+      <div class="break-pink-badge">쉬어<br>가기</div>
+      <h1 class="break-title">틀린 말을 찾아라!</h1>
+      <p class="break-instr">각각의 말풍선에서 맞춤법이 틀린 말을 찾아 ○표 하고, □ 안에 바르게 고쳐 쓰세요.</p>
+      <div class="break-body-card">
+        <div style="font-size:10pt;color:#666;margin-bottom:8pt;">활동 유형: <b>spelling_correction_scenes</b></div>
+        <pre style="white-space:pre-wrap;font-size:8.5pt;line-height:1.5;color:#444;font-family:inherit;">{
+  &quot;break_id&quot;: &quot;W01_BREAK&quot;,
+  &quot;week&quot;: 1,
+  &quot;section_label&quot;: &quot;쉬어가기&quot;,
+  &quot;activity_title&quot;: &quot;틀린 말을 찾아라!&quot;,
+  &quot;activity_type&quot;: &quot;spelling_correction_scenes&quot;,
+  &quot;instructions&quot;: &quot;각각의 말풍선에서 맞춤법이 틀린 말을 찾아 ○표 하고, □ 안에 바르게 고쳐 쓰세요.&quot;,
+  &quot;pages&quot;: {
+    &quot;activity&quot;: 56,
+    &quot;activity_pdf&quot;: 16,
+    &quot;answer&quot;: 102,
+    &quot;answer_pdf&quot;: 62
+  },
+  &quot;scenes&quot;: [
+    {
+      &quot;scene_number&quot;: 1,
+      &quot;scene_id&quot;: &quot;W01_BREAK_S1&quot;,
+      &quot;setting&quot;: &quot;담장 앞 길에서 두 아이가 대화하는 장면&quot;,
+      &quot;items&quot;: [
+        {
+          &quot;item_id&quot;: &quot;W01_BREAK_S1_L&quot;,
+          &quot;position&quot;: &quot;left&quot;,
+          &quot;speaker&quot;: &quot;여자아이&quot;,
+          &quot;is_example&quot;: true,
+          &quot;speech_text&quot;: &quot;너 무슨 일 있어? 머리도 부스스하고, 윗옷도 꺼꾸로 입은 것 같은데?&quot;,
+          &quot;wrong_word&quot;: &quot;꺼꾸로&quot;,
+          &quot;correct_word&quot;: &quot;거꾸로&quot;
+        },
+        {
+          &quot;item_id&quot;: &quot;W01_BREAK_S1_R&quot;,
+          &quot;position&quot;: &quot;right&quot;,
+          &quot;speaker&quot;: &quot;남자아이&quot;,
+          &quot;is_example&quot;: false,
+          &quot;speech_text&quot;: &quot;몸이 으슬으슬해서 왼종일 침대에 누워 있다 정신없이 나와서 그런가 봐.&quot;,
+          &quot;wrong_word&quot;: &quot;왼종일&quot;,
+          &quot;correct_word&quot;: &quot;온종일&quot;
+        }
+      ]
+    },
+    {
+      &quot;scene_number&quot;: 2,
+      &quot;scene_id&quot;: &quot;W01_BREAK_S2&quot;,
+      &quot;setting&quot;: &quot;부엌 싱크대 앞에서 아이와 엄마가 대화하는 장면&quot;,
+      &quot;items&quot;: [
+        {
+          &quot;item_id&quot;: &quot;W01_BREAK_S2_L&quot;,
+          &quot;position&quot;: &quot;left&quot;,
+          &quot;speaker&quot;: &quot;아이&quot;,
+          &quot;is_example&quot;: false,
+          &quot;speech_text&quot;: &quot;엄마, 서랍에서 새 수세미 꺼내 왔어요. 설겆이가 많네요. 제가 도와드릴까요?&quot;,
+          &quot;wrong_word&quot;: &quot;설겆이&quot;,
+          &quot;correct_word&quot;: &quot;설거지&quot;
+        },
+        {
+          &quot;item_id&quot;: &quot;W01_BREAK_S2_R&quot;,
+ </pre>
+      </div>
+      <div class="folio folio-left">56</div>
+    </div>
+    
+    <div class="page page-answer">
+      <div class="ans-top-badge">정답과 해설</div>
+      <div class="ans-grid">
+          <div class="ans-col">
+            <div class="ans-head"><span class="ans-lid">W01D01</span> 바닷속의 살아 있는 화석들 <span class="ans-pg">46~47쪽</span></div>
+            <div class="ans-box">
+              <div class="ans-sub">한 문장 정리하기 정답</div>
+              <div class="ans-sent">화석 속 모습과 거의 같은 형태로 지금까지 살고 있는 바닷속의 살아 있는 화석으로 투구게, 앵무조개, 바다나리가 있다.</div>
+            </div>
+            <div class="ans-help-badge">도움말</div>
+            <div class="ans-help-item"><b>• 전체 핵심</b><br>이 글은 투구게, 앵무조개, 바다나리를 예로 들어, 살아 있는 화석이 무엇인지 설명한 글이므로, 전체 핵심은 ‘살아 있는 화석’입니다.</div><div class="ans-help-item"><b>• 전체 중심 문장</b><br>이 글의 중심 내용은 살아 있는 화석이므로, 이 글의 전체 중심 문장은 1문단의 마지막 문장입니다.</div><div class="ans-help-item"><b>• 내용 간추리기</b><br>전체 주제인 ‘살아 있는 화석’, 작은 주제인 ‘투구게’, ‘앵무조개’, ‘바다나리’로 이 글의 내용을 간추릴 수 있습니다. 투구게의 모습이 투구와 닮았다는 내용은 2문단, 앵무조개의 껍데기가 앵무새의 부리와 닮았다는 내용은 3문단, 바다나리의 모습이 나리꽃과 닮았다는 내용은 4문단에서 찾을 수 있습니다.</div><div class="ans-help-item"><b>• 한 문장 정리하기</b><br>살아 있는 화석의 의미와 종류를 한 문장으로 정리할 수 있습니다. 따라서 빈칸에는 각각 ‘모습’, ‘앵무조개’가 들어가야 합니다.</div>
+          </div>
+        
+          <div class="ans-col">
+            <div class="ans-head"><span class="ans-lid">W01D02</span> 키즈 마케팅과 실버 마케팅 <span class="ans-pg">48~49쪽</span></div>
+            <div class="ans-box">
+              <div class="ans-sub">한 문장 정리하기 정답</div>
+              <div class="ans-sent">마케팅이란 상품이나 서비스를 판매하는 과정에서 일어나는 모든 활동을 말하는데, 어린이 대상의 키즈 마케팅과 노인 대상의 실버 마케팅처럼 특정한 연령대를 대상으로 하는 마케팅도 있다.</div>
+            </div>
+            <div class="ans-help-badge">도움말</div>
+            <div class="ans-help-item"><b>• 전체 핵심</b><br>이 글은 키즈 마케팅과 실버 마케팅의 공통점과 차이점에 대해 설명하고 있습니다. 따라서 ‘키즈 마케팅과 실버 마케팅’이 전체 핵심입니다.</div><div class="ans-help-item"><b>• 전체 중심 문장</b><br>이 글의 중심 내용은 키즈 마케팅과 실버 마케팅의 공통점과 차이점이므로, 이 글의 전체 중심 문장은 3문단의 첫 번째 문장입니다.</div><div class="ans-help-item"><b>• 내용 간추리기</b><br>비교하는 대상인 ‘키즈 마케팅’과 ‘실버 마케팅’의 공통점과 차이점을 정리하여 이 글의 내용을 간추릴 수 있습니다. 2문단에 키즈 마케팅은 어린이의 마음을 사로잡기 위한 마케팅이며, 실버 마케팅은 노인을 대상으로 하는 마케팅이라고 제시되어 있습니다.</div><div class="ans-help-item"><b>• 한 문장 정리하기</b><br>마케팅의 의미, 특정한 연령대를 대상으로 하는 키즈 마케팅과 실버 마케팅의 특징을 간추려 한 문장으로 정리할 수 있습니다. 따라서 빈칸에는 각각 ‘마케팅’, ‘키즈’, ‘실버’가 들어가야 합니다.</div>
+          </div>
+        </div>
+      <div class="folio folio-left">100 정답과 해설</div>
+    </div>
+    </body></html>

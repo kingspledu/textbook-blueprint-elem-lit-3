@@ -1,14 +1,24 @@
 {
   "page_id": "PAGE_033",
-  "scan_index": 33,
-  "printed_page_number": 33,
-  "unit_id": "UNIT_001",
-  "day_number": 2,
-  "page_type": "conversation",
-  "page_purpose": "Continuation of Section 3 Conversation questions 7-13 on family, age, occupation, and favorites",
-  "is_blank": false,
-  "running_header": "DAY · 2",
-  "running_footer": "UNIT · 1 | 33",
+  "page_number": 33,
+  "printed_page": 21,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 2.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_033.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.044
+  },
   "reading_order": [
     "BLOCK_001",
     "BLOCK_002",
@@ -18,260 +28,520 @@
     "BLOCK_006",
     "BLOCK_007",
     "BLOCK_008",
-    "BLOCK_009"
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026"
   ],
   "text_blocks": [
     {
       "block_id": "BLOCK_001",
-      "section_id": "SEC_001",
-      "component_type": "running_header",
-      "content_type": "navigation",
-      "speaker": null,
-      "original_text": "DAY · 2",
-      "normalized_text": "DAY · 2",
-      "position_pct": {
-        "x": 80,
-        "y": 5,
-        "w": 10,
-        "h": 2
-      },
-      "style_id": "STYLE_RUNNING_HEADER",
-      "confidence": "high",
-      "slot_id": "LAYOUT_CONVERSATION__RUNNING_HEADER_01",
-      "position_mm": {
-        "x": 145.6,
-        "y": 12.9,
-        "width": 18.2,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Common Mistakes",
+      "normalized_text": "Common Mistakes",
+      "position": {
+        "x": 23.7,
+        "y": 23.86,
+        "width": 41.98,
+        "height": 3.72,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_002",
-      "section_id": "SEC_002",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_pair",
-      "speaker": null,
-      "original_text": "7. How many are there in your family?\na) There are four: my parents, my sister and myself.\nb) I have a big family: my grandparents, my parents, my uncle, my aunt and myself.",
-      "normalized_text": "7. How many are there in your family?\na) There are four: my parents, my sister and myself.\nb) I have a big family: my grandparents, my parents, my uncle, my aunt and myself.",
-      "position_pct": {
-        "x": 15,
-        "y": 15,
-        "w": 71,
-        "h": 10
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_01",
-      "position_mm": {
-        "x": 27.3,
-        "y": 38.5,
-        "width": 129.2,
-        "height": 25.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "MISTAKE",
+      "normalized_text": "MISTAKE",
+      "position": {
+        "x": 27.08,
+        "y": 32.67,
+        "width": 14.22,
+        "height": 2.54,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_003",
-      "section_id": "SEC_002",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_pair",
-      "speaker": null,
-      "original_text": "8. How old are you?\na) I'm 25 years old.\nb) I'd rather not say.",
-      "normalized_text": "8. How old are you?\na) I'm 25 years old.\nb) I'd rather not say.",
-      "position_pct": {
-        "x": 15,
-        "y": 28,
-        "w": 27,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_02",
-      "position_mm": {
-        "x": 27.3,
-        "y": 72.0,
-        "width": 49.1,
-        "height": 20.6,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PROBLEM",
+      "normalized_text": "PROBLEM",
+      "position": {
+        "x": 79.05,
+        "y": 32.5,
+        "width": 15.57,
+        "height": 2.37,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_004",
-      "section_id": "SEC_002",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_pair",
-      "speaker": null,
-      "original_text": "9. Are you a student?\na) Yes, I'm studying engineering.\nb) No, I work for Samsung.",
-      "normalized_text": "9. Are you a student?\na) Yes, I'm studying engineering.\nb) No, I work for Samsung.",
-      "position_pct": {
-        "x": 15,
-        "y": 38,
-        "w": 40,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_03",
-      "position_mm": {
-        "x": 27.3,
-        "y": 97.7,
-        "width": 72.8,
-        "height": 20.6,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "CORRECT",
+      "normalized_text": "CORRECT",
+      "position": {
+        "x": 130.85,
+        "y": 32.16,
+        "width": 15.57,
+        "height": 2.54,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_005",
-      "section_id": "SEC_002",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_pair",
-      "speaker": null,
-      "original_text": "10. Do you have a job?\na) No, I don't. I have to study all the time.\nb) Yes, I work (part-time) at a restaurant¹.",
-      "normalized_text": "10. Do you have a job?\na) No, I don't. I have to study all the time.\nb) Yes, I work (part-time) at a restaurant¹.",
-      "position_pct": {
-        "x": 14,
-        "y": 49,
-        "w": 49,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_04",
-      "position_mm": {
-        "x": 25.5,
-        "y": 125.9,
-        "width": 89.2,
-        "height": 20.6,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Mary a 900d person.",
+      "normalized_text": "Mary a 900d person.",
+      "position": {
+        "x": 27.08,
+        "y": 38.93,
+        "width": 28.1,
+        "height": 3.39,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_006",
-      "section_id": "SEC_002",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_pair",
-      "speaker": null,
-      "original_text": "11. What's your favorite food?\na) My favorite food is ice cream².\nb) I love sweet potato pizza². It's my favorite.",
-      "normalized_text": "11. What's your favorite food?\na) My favorite food is ice cream².\nb) I love sweet potato pizza². It's my favorite.",
-      "position_pct": {
-        "x": 14,
-        "y": 59,
-        "w": 53,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_05",
-      "position_mm": {
-        "x": 25.5,
-        "y": 151.6,
-        "width": 96.5,
-        "height": 20.6,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "verb missing",
+      "normalized_text": "verb missing",
+      "position": {
+        "x": 79.05,
+        "y": 38.76,
+        "width": 17.1,
+        "height": 3.22,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_007",
-      "section_id": "SEC_002",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_pair",
-      "speaker": null,
-      "original_text": "12. What's your favorite restaurant?\na) My favorite restaurant is Outback Steakhouse³.\nb) I really like Smile. They have good soups and kimbap.",
-      "normalized_text": "12. What's your favorite restaurant?\na) My favorite restaurant is Outback Steakhouse³.\nb) I really like Smile. They have good soups and kimbap.",
-      "position_pct": {
-        "x": 14,
-        "y": 70,
-        "w": 66,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_06",
-      "position_mm": {
-        "x": 25.5,
-        "y": 179.9,
-        "width": 120.1,
-        "height": 20.6,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Mary is a 900d person.",
+      "normalized_text": "Mary is a 900d person.",
+      "position": {
+        "x": 131.02,
+        "y": 38.42,
+        "width": 31.15,
+        "height": 3.39,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_008",
-      "section_id": "SEC_002",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_pair",
-      "speaker": null,
-      "original_text": "13. What's your favorite TV program?\na) My favorite TV program is Batman.\nb) I like Mat Dae Mat. It's a show about fine food.",
-      "normalized_text": "13. What's your favorite TV program?\na) My favorite TV program is Batman.\nb) I like Mat Dae Mat. It's a show about fine food.",
-      "position_pct": {
-        "x": 14,
-        "y": 80,
-        "w": 58,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_07",
-      "position_mm": {
-        "x": 25.5,
-        "y": 205.6,
-        "width": 105.6,
-        "height": 20.6,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The boys is in the kitchen.",
+      "normalized_text": "The boys is in the kitchen.",
+      "position": {
+        "x": 26.91,
+        "y": 45.36,
+        "width": 35.89,
+        "height": 3.22,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_009",
-      "section_id": "SEC_003",
-      "component_type": "footer",
-      "content_type": "navigation",
-      "speaker": null,
-      "original_text": "UNIT · 1  33",
-      "normalized_text": "UNIT · 1 | 33",
-      "position_pct": {
-        "x": 78,
-        "y": 91,
-        "w": 16,
-        "h": 3
-      },
-      "style_id": "STYLE_FOOTER_PAGE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_CONVERSATION__FOOTER_01",
-      "position_mm": {
-        "x": 142.0,
-        "y": 233.9,
-        "width": 29.1,
-        "height": 7.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "wrong form Of be",
+      "normalized_text": "wrong form Of be",
+      "position": {
+        "x": 79.05,
+        "y": 45.02,
+        "width": 23.87,
+        "height": 3.39,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The boys are in the kitchen.",
+      "normalized_text": "The boys are in the kitchen.",
+      "position": {
+        "x": 130.85,
+        "y": 44.68,
+        "width": 38.26,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "That computer no iS expensive.",
+      "normalized_text": "That computer no iS expensive.",
+      "position": {
+        "x": 26.91,
+        "y": 51.79,
+        "width": 42.83,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "wrong negative",
+      "normalized_text": "wrong negative",
+      "position": {
+        "x": 79.05,
+        "y": 51.62,
+        "width": 21.16,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "That computer is not expenswe.",
+      "normalized_text": "That computer is not expenswe.",
+      "position": {
+        "x": 130.85,
+        "y": 51.28,
+        "width": 44.52,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 4 | ScrambIed sentences",
+      "normalized_text": "ACTIVITY 4 | ScrambIed sentences",
+      "position": {
+        "x": 23.7,
+        "y": 64.65,
+        "width": 79.22,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unscramble the words tO write sentences. Use correct capital letters and punctuation. Then",
+      "normalized_text": "Unscramble the words tO write sentences. Use correct capital letters and punctuation. Then",
+      "position": {
+        "x": 23.87,
+        "y": 72.78,
+        "width": 148.62,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "write what type ofinformation follows the verb be in each sentence.",
+      "normalized_text": "write what type ofinformation follows the verb be in each sentence.",
+      "position": {
+        "x": 23.7,
+        "y": 78.03,
+        "width": 109.86,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. cook a mother my is good",
+      "normalized_text": "1. cook a mother my is good",
+      "position": {
+        "x": 25.9,
+        "y": 89.37,
+        "width": 47.23,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My rnother is a 200d 000k.",
+      "normalized_text": "My rnother is a 200d 000k.",
+      "position": {
+        "x": 32.67,
+        "y": 97.49,
+        "width": 42.32,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "adJective 十 t10Ut-1",
+      "normalized_text": "adJective 十 t10Ut-1",
+      "position": {
+        "x": 126.79,
+        "y": 97.15,
+        "width": 26.58,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. are from my cousins california",
+      "normalized_text": "2. are from my cousins california",
+      "position": {
+        "x": 25.73,
+        "y": 109.85,
+        "width": 54.34,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. am swimmer i not excellent an",
+      "normalized_text": "3. am swimmer i not excellent an",
+      "position": {
+        "x": 25.9,
+        "y": 130.33,
+        "width": 55.01,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. our next tO india trip is month",
+      "normalized_text": "4. our next tO india trip is month",
+      "position": {
+        "x": 25.9,
+        "y": 150.97,
+        "width": 54.84,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. the math the table books are 011",
+      "normalized_text": "5. the math the table books are 011",
+      "position": {
+        "x": 26.07,
+        "y": 171.45,
+        "width": 56.88,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. michael 巒1 and rob are a boat",
+      "normalized_text": "6. michael 巒1 and rob are a boat",
+      "position": {
+        "x": 26.24,
+        "y": 191.93,
+        "width": 53.49,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. the questions are math easy",
+      "normalized_text": "7. the questions are math easy",
+      "position": {
+        "x": 26.24,
+        "y": 212.41,
+        "width": 50.27,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. football are sports and tennis",
+      "normalized_text": "8. football are sports and tennis",
+      "position": {
+        "x": 26.41,
+        "y": 232.89,
+        "width": 52.48,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     }
   ],
-  "visual_elements": [],
-  "handwritten_annotations": [],
-  "layout_notes": "Recto page continuing conversation questions 7-13. Superscripts 1, 2, 3 cross-reference the Additional Vocabulary categories on page 35. Underlined phrases: 7a 'four', 'parents', 'sister'; 7b 'big', 'grandparents', 'parents', 'uncle', 'aunt'; 8a '25'; 9a 'engineering'; 9b 'Samsung'; 10a 'study all the time'; 10b 'a restaurant'; 11a 'ice cream'; 11b 'sweet potato pizza'; 12a 'Outback Steakhouse'; 12b 'Smile', 'soups', 'kimbap'; 13a 'Batman' (italic); 13b 'Mat Dae Mat' (italic), 'fine food'.",
-  "extraction_method": "gemini_direct_vision",
-  "raw_page_type": "conversation",
-  "layout_id": "LAYOUT_CONVERSATION",
-  "source_asset": {
-    "asset_id": "ASSET_PAGE_033",
-    "image_path": "assets/original_pages/page_033.png",
-    "scan_width_pt": 670.0,
-    "scan_height_pt": 1000.0,
-    "scan_width_mm": 236.36,
-    "scan_height_mm": 352.78,
-    "rendered_px": [
-      1005,
-      1500
-    ],
-    "orientation": "portrait",
-    "canonical_trim_mm": {
-      "width": 182.0,
-      "height": 257.0
-    }
-  },
-  "canonical_reading_order_index": 32,
-  "is_duplicate_scan": false,
-  "duplicate_of_scan_index": null,
-  "is_swapped_scan": false
+  "image_regions": []
 }

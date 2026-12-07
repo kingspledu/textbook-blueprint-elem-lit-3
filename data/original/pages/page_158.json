@@ -1,0 +1,877 @@
+{
+  "page_id": "PAGE_158",
+  "page_number": 158,
+  "printed_page": 146,
+  "unit_id": "UNIT_010",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_intro",
+  "pedagogical_purpose": "Introduce Unit 10 core grammar rule (Simple vs. Compound Sentences, Commas with And) with structured table and feature photo.",
+  "layout_id": "TPL_GRAMMAR_INTRO",
+  "source_image": "assets/original_pages/page_158.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.351
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039",
+    "BLOCK_040",
+    "BLOCK_041",
+    "BLOCK_042"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "GRAMMAR FOR WRITING",
+      "normalized_text": "GRAMMAR FOR WRITING",
+      "position": {
+        "x": 30.3,
+        "y": 22.17,
+        "width": 90.22,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Simple and Compound Sentences",
+      "normalized_text": "Simple and Compound Sentences",
+      "position": {
+        "x": 30.13,
+        "y": 37.74,
+        "width": 88.87,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SimpIe Sentences",
+      "normalized_text": "SimpIe Sentences",
+      "position": {
+        "x": 29.96,
+        "y": 46.88,
+        "width": 41.13,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln I_Jnit 1, you learned that a sentence iS a group ofwords that has at least 011e subject, one verb,",
+      "normalized_text": "ln I_Jnit 1, you learned that a sentence iS a group ofwords that has at least 011e subject, one verb,",
+      "position": {
+        "x": 29.96,
+        "y": 54.33,
+        "width": 154.21,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and a complete idea. A simple sentence has 011e subject-verb combination. It can have more",
+      "normalized_text": "and a complete idea. A simple sentence has 011e subject-verb combination. It can have more",
+      "position": {
+        "x": 30.13,
+        "y": 59.41,
+        "width": 149.13,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "than one noun aS the subject and/or more than one verb.",
+      "normalized_text": "than one noun aS the subject and/or more than one verb.",
+      "position": {
+        "x": 29.96,
+        "y": 64.65,
+        "width": 91.58,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SUBJECT",
+      "normalized_text": "SUBJECT",
+      "position": {
+        "x": 33.18,
+        "y": 75.15,
+        "width": 14.9,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "VERB + OTHER INFORMATION",
+      "normalized_text": "VERB + OTHER INFORMATION",
+      "position": {
+        "x": 107.15,
+        "y": 75.15,
+        "width": 47.9,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Whales",
+      "normalized_text": "Whales",
+      "position": {
+        "x": 33.18,
+        "y": 81.07,
+        "width": 11.0,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "are mammals.",
+      "normalized_text": "are mammals.",
+      "position": {
+        "x": 107.15,
+        "y": 81.07,
+        "width": 19.47,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Whales and elephants",
+      "normalized_text": "Whales and elephants",
+      "position": {
+        "x": 33.18,
+        "y": 87.0,
+        "width": 32.84,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "are mammals.",
+      "normalized_text": "are mammals.",
+      "position": {
+        "x": 107.15,
+        "y": 87.0,
+        "width": 19.47,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Whales",
+      "normalized_text": "Whales",
+      "position": {
+        "x": 33.18,
+        "y": 93.09,
+        "width": 11.0,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "are warm-blooded and feed their babies milk.",
+      "normalized_text": "are warm-blooded and feed their babies milk.",
+      "position": {
+        "x": 107.15,
+        "y": 93.09,
+        "width": 63.14,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Whales and elephants",
+      "normalized_text": "Whales and elephants",
+      "position": {
+        "x": 33.18,
+        "y": 99.18,
+        "width": 32.84,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "are warm-blooded and feed their babies milk.",
+      "normalized_text": "are warm-blooded and feed their babies milk.",
+      "position": {
+        "x": 107.15,
+        "y": 99.18,
+        "width": 63.31,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Compound sentences",
+      "normalized_text": "Compound sentences",
+      "position": {
+        "x": 29.96,
+        "y": 111.71,
+        "width": 49.6,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "14n7, but, and are connectors, alSO called coordinating conjunctions. They can connect tWO",
+      "normalized_text": "14n7, but, and are connectors, alSO called coordinating conjunctions. They can connect tWO",
+      "position": {
+        "x": 29.62,
+        "y": 119.15,
+        "width": 150.15,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "simple sentences tO make a COmpound I_Jse a COmma connector in a",
+      "normalized_text": "simple sentences tO make a COmpound I_Jse a COmma connector in a",
+      "position": {
+        "x": 29.96,
+        "y": 124.23,
+        "width": 155.22,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "compound sentence. DO not start a sentence With but, or SO.",
+      "normalized_text": "compound sentence. DO not start a sentence With but, or SO.",
+      "position": {
+        "x": 29.96,
+        "y": 129.31,
+        "width": 103.6,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "COMPOUND SENTENCES",
+      "normalized_text": "COMPOUND SENTENCES",
+      "position": {
+        "x": 88.53,
+        "y": 140.65,
+        "width": 41.13,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SIMPLE SENTENCE 1",
+      "normalized_text": "SIMPLE SENTENCE 1",
+      "position": {
+        "x": 33.18,
+        "y": 146.91,
+        "width": 31.32,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "CONNECTOR",
+      "normalized_text": "CONNECTOR",
+      "position": {
+        "x": 89.72,
+        "y": 146.91,
+        "width": 20.48,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SIMPLE SENTENCE 2",
+      "normalized_text": "SIMPLE SENTENCE 2",
+      "position": {
+        "x": 125.26,
+        "y": 146.91,
+        "width": 31.82,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "are mammals",
+      "normalized_text": "are mammals",
+      "position": {
+        "x": 44.35,
+        "y": 152.84,
+        "width": 18.45,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": ",and",
+      "normalized_text": ",and",
+      "position": {
+        "x": 89.72,
+        "y": 152.84,
+        "width": 7.28,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "snakes are reptiles.",
+      "normalized_text": "snakes are reptiles.",
+      "position": {
+        "x": 125.26,
+        "y": 152.84,
+        "width": 26.75,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "are mammals",
+      "normalized_text": "are mammals",
+      "position": {
+        "x": 44.35,
+        "y": 158.76,
+        "width": 18.45,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "but",
+      "normalized_text": "but",
+      "position": {
+        "x": 91.58,
+        "y": 158.93,
+        "width": 4.91,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sharks are a type Of fish.",
+      "normalized_text": "sharks are a type Of fish.",
+      "position": {
+        "x": 125.26,
+        "y": 158.76,
+        "width": 34.02,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sharks are a type of fish",
+      "normalized_text": "Sharks are a type of fish",
+      "position": {
+        "x": 33.18,
+        "y": 164.85,
+        "width": 33.69,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": ", SO",
+      "normalized_text": ", SO",
+      "position": {
+        "x": 89.72,
+        "y": 165.53,
+        "width": 5.42,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "they dO not breathe air.",
+      "normalized_text": "they dO not breathe air.",
+      "position": {
+        "x": 125.26,
+        "y": 164.85,
+        "width": 31.82,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "And, but, and 59 ShOW the relationship between the tWO simple sentences in a compound",
+      "normalized_text": "And, but, and 59 ShOW the relationship between the tWO simple sentences in a compound",
+      "position": {
+        "x": 29.45,
+        "y": 176.19,
+        "width": 142.87,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentence.",
+      "normalized_text": "sentence.",
+      "position": {
+        "x": 29.96,
+        "y": 182.29,
+        "width": 14.56,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• and tO add information",
+      "normalized_text": "• and tO add information",
+      "position": {
+        "x": 34.02,
+        "y": 186.86,
+        "width": 40.63,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• but to add different or opposite information",
+      "normalized_text": "• but to add different or opposite information",
+      "position": {
+        "x": 34.02,
+        "y": 192.27,
+        "width": 74.14,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_037",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• SO tO shOW a result",
+      "normalized_text": "• SO tO shOW a result",
+      "position": {
+        "x": 34.02,
+        "y": 197.86,
+        "width": 32.16,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_038",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A mother humpback whale and",
+      "normalized_text": "A mother humpback whale and",
+      "position": {
+        "x": 145.75,
+        "y": 210.04,
+        "width": 52.48,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_039",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_040",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "her calf",
+      "normalized_text": "her calf",
+      "position": {
+        "x": 145.91,
+        "y": 214.44,
+        "width": 12.7,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_040",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_041",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "146",
+      "normalized_text": "146",
+      "position": {
+        "x": 9.65,
+        "y": 274.36,
+        "width": 5.08,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_042",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 10 • Simple and Compound Sentences",
+      "normalized_text": "UNIT 10 • Simple and Compound Sentences",
+      "position": {
+        "x": 18.79,
+        "y": 274.19,
+        "width": 62.46,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_158_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 206.66,
+      "width_mm": 209.9,
+      "height_mm": 79.55,
+      "coverage_ratio": 0.268
+    }
+  ]
+}

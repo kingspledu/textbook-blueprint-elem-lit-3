@@ -1,0 +1,68 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "title": "초등 문해력 한 문장 정리의 힘",
+  "edition_label": "기본편 3권",
+  "target_grade_label": "초등 4~5학년",
+  "publisher_brand": "메가스터디BOOKS",
+  "source_pdf": {
+    "filename": "초등문해력 한문장 정리의힘 기본편 3권-45페이지부터.pdf",
+    "absolute_path": "c:\\Users\\고보민\\Downloads\\초등문해력 한문장 정리의힘 기본편 3권-45페이지부터.pdf",
+    "total_pdf_pages": 71,
+    "pdf_type": "scanned_image_pdf",
+    "extractable_text_layer": false,
+    "canvas_size_pt": {
+      "width_pt": 566.4,
+      "height_pt": 835.4,
+      "approx_width_mm": 199.8,
+      "approx_height_mm": 294.7,
+      "aspect_ratio": 0.678,
+      "source": "scanned_pdf_canvas",
+      "trim_size_verified": false
+    }
+  },
+  "coverage": {
+    "available_ranges": [
+      { "section": "COVER", "pdf_pages": [1, 1], "printed_pages": null },
+      { "section": "TABLE_OF_CONTENTS", "pdf_pages": [2, 3], "printed_pages": null },
+      { "section": "INTRODUCTION", "pdf_pages": [4, 4], "printed_pages": [8, 8] },
+      { "section": "PRACTICE_WEEKS_1_TO_4", "pdf_pages": [5, 52], "printed_pages": [45, 92] },
+      { "section": "ANSWER_COVER", "pdf_pages": [53, 53], "printed_pages": [93, 93], "printed_page_estimated": true },
+      { "section": "ANSWER_EXPLANATION", "pdf_pages": [54, 71], "printed_pages": [94, 111] }
+    ],
+    "missing_ranges": [
+      {
+        "section": "FRONT_MATTER_AND_BASICS",
+        "printed_pages": [1, 7],
+        "status": "not_available_in_pdf",
+        "notes": "표지·차례 외 1~7쪽 앞부분 미포함"
+      },
+      {
+        "section": "PRE_PRACTICE_BODY",
+        "printed_pages": [9, 44],
+        "status": "not_available_in_pdf",
+        "notes": "차례에 표시된 11~42쪽 본문 및 전후 페이지가 현재 PDF에 누락됨. 임의 복원 금지."
+      }
+    ]
+  },
+  "known_discrepancies": [
+    {
+      "lesson_id": "W02D03",
+      "printed_page_number": 62,
+      "toc_title": "소중한 국가유산, 보물과 국보",
+      "body_title": "소중한 문화유산, 보물과 국보",
+      "resolution": "preserve_both_use_body_title_for_reproduction"
+    },
+    {
+      "lesson_id": "W01D01",
+      "printed_page_number": 46,
+      "pdf_page_index": 6,
+      "issue": "노란 형광펜·원형·밑줄·붉은 설명 표기가 인쇄 디자인인지 개인 필기인지 추가 확인 필요",
+      "resolution": "separated_into_annotation_layer"
+    }
+  ],
+  "rights_and_separation_policy": {
+    "source_data_read_only": true,
+    "mix_source_and_generated": false,
+    "reuse_original_characters_or_trademarks_without_license": false
+  }
+}

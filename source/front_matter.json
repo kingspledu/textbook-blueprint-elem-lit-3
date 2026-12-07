@@ -1,0 +1,44 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "cover": {
+    "pdf_page_index": 1,
+    "title": "초등 문해력 한 문장 정리의 힘",
+    "edition": "기본편 3권",
+    "target_grade": "초등 4~5학년",
+    "publisher_brand": "메가스터디BOOKS",
+    "sub_bullets": [
+      "초등 국어 · 과학 · 사회 교과 연계 지문 수록",
+      "서술형 평가 대비 쓰기 유형 문제 강화"
+    ],
+    "scan_note": "좌측 상단 필기 흔적은 인쇄 디자인이 아닌 스캔 주석으로 분리"
+  },
+  "table_of_contents": {
+    "pdf_pages": [2, 3],
+    "missing_sections_in_pdf": [
+      { "section": "기초 — 중심 낱말 찾기", "printed_range": [11, 15], "count": 6 },
+      { "section": "기초 — 중심 문장 찾기", "printed_range": [17, 21], "count": 6 },
+      { "section": "기초 — 내용 간추리기 + 쉬어가기", "printed_range": [23, 30], "count": 7 },
+      { "section": "연습", "printed_range": [32, 42], "count": 6 }
+    ],
+    "available_sections_in_pdf": ["실전 1주 (46~56)", "실전 2주 (58~68)", "실전 3주 (70~80)", "실전 4주 (82~92)"]
+  },
+  "introduction": {
+    "pdf_page_index": 4,
+    "printed_page_number": 8,
+    "title": "초등학생인데 노트 정리를 왜 해야 하냐고?",
+    "panels": [
+      { "panel": 1, "speech": ["오늘도 열심히!", "아까 배웠는데, 뭐였더라?"], "caption": "우린 왜 시간이 흐르면 열심히 들었던 수업 내용도 잊어버리는 걸까?" },
+      { "panel": 2, "speech": ["시간이 흘러갈수록 기억은 점점 희미해진다고!"], "caption": "배운 지식을 의식적으로 떠올리지 않으면, 누구라도 기억한 내용의 반 이상을 잊어버린다고 해." },
+      { "panel": 3, "speech": ["공부 잘하는 방법을 찾아봐야지!"], "caption": "배웠던 내용을 잊고 싶지 않다면, 스스로 정리하는 과정이 꼭 필요해." },
+      { "panel": 4, "speech": ["저만의 공부 비법은 노트 정리죠!", "우아! 드디어 찾았다, 공부 비법!"], "caption": "방법이 있냐고? 그럼! 이 책을 마지막까지 풀다 보면 상위 1% 친구들의 공부 비법을 익힐 수 있어!" }
+    ]
+  },
+  "answer_cover": {
+    "pdf_page_index": 53,
+    "printed_page_number_estimated": 93,
+    "title": "초등 문해력 한 문장 정리의 힘",
+    "subtitle": "정답과 해설",
+    "edition": "3권",
+    "target_grade": "초등 4~5학년"
+  }
+}

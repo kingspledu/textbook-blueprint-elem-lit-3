@@ -1,0 +1,137 @@
+{
+  "page_id": "PAGE_105",
+  "page_number": 105,
+  "printed_page": 93,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_right",
+  "pedagogical_purpose": "Unit 7 right opener with continuation photo, caption, and Freewrite prompt.",
+  "layout_id": "TPL_UNIT_OPENER_RIGHT",
+  "source_image": "assets/original_pages/page_105.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.883
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "Painting class at a café in",
+      "normalized_text": "Painting class at a café in",
+      "position": {
+        "x": 127.63,
+        "y": 34.36,
+        "width": 43.0,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "Shanghai, China",
+      "normalized_text": "Shanghai, China",
+      "position": {
+        "x": 127.46,
+        "y": 38.76,
+        "width": 27.42,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "-74卜별호",
+      "normalized_text": "-74卜별호",
+      "position": {
+        "x": 3.39,
+        "y": 137.94,
+        "width": 201.27,
+        "height": 96.14,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "opener_label",
+      "content_type": "label",
+      "original_text": "FREEWRITE | Write about an activity that you dO regularly.",
+      "normalized_text": "FREEWRITE | Write about an activity that you dO regularly.",
+      "position": {
+        "x": 24.88,
+        "y": 241.36,
+        "width": 107.15,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "93",
+      "normalized_text": "93",
+      "position": {
+        "x": 198.9,
+        "y": 274.02,
+        "width": 3.55,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_105_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.9,
+      "height_mm": 297.04,
+      "coverage_ratio": 0.883
+    }
+  ]
+}

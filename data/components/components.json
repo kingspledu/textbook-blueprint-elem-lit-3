@@ -1,175 +1,216 @@
 {
   "schema_version": "1.0.0",
+  "book_id": "BOOK_001",
   "components": [
     {
-      "component_id": "CMP_UNIT_HEADER",
-      "name": "Unit Divider Banner",
-      "fixed": [
-        "Centered horizontal band",
-        "Series title + UNIT label + muted numeral"
+      "component_id": "COMP_UNIT_OPENER_LEFT",
+      "name": "Unit Opener (Left Page)",
+      "category": "opener",
+      "description": "Full-bleed photographic left opener featuring Unit number + vertical bar + serif Unit title at top-left, and dark translucent OBJECTIVES band at bottom.",
+      "fixed_properties": {
+        "full_bleed": true,
+        "overlay_color": "rgba(54, 42, 30, 0.88)",
+        "objective_count": 3,
+        "page_number_position": "bottom-left"
+      },
+      "variable_slots": [
+        { "slot_name": "unit_number", "data_type": "integer", "max_chars": 2, "required": true },
+        { "slot_name": "unit_title", "data_type": "string", "max_chars": 40, "required": true },
+        { "slot_name": "hero_photo_left", "data_type": "image_asset", "max_chars": 200, "required": true },
+        { "slot_name": "objectives", "data_type": "string_list[3]", "max_chars": 180, "required": true }
       ],
-      "variable": [
-        "unit_number"
-      ]
+      "style_ids": ["STYLE_UNIT_NUMBER", "STYLE_UNIT_TITLE", "STYLE_OBJECTIVES", "STYLE_PAGE_NUMBER"]
     },
     {
-      "component_id": "CMP_DAY_BADGE",
-      "name": "Day Opener Teal Badge",
-      "fixed": [
-        "Top-left teal square (#84BFBE)",
-        "UNIT · N header + white Day M"
+      "component_id": "COMP_UNIT_OPENER_RIGHT",
+      "name": "Unit Opener Freewrite (Right Page)",
+      "category": "opener",
+      "description": "Continuation of full-bleed photographic spread with white photo caption and dark translucent FREEWRITE prompt band at bottom.",
+      "fixed_properties": {
+        "full_bleed": true,
+        "overlay_color": "rgba(54, 42, 30, 0.88)",
+        "label_text": "FREEWRITE",
+        "page_number_position": "bottom-right"
+      },
+      "variable_slots": [
+        { "slot_name": "hero_photo_right", "data_type": "image_asset", "max_chars": 200, "required": true },
+        { "slot_name": "photo_caption", "data_type": "string", "max_chars": 90, "required": true },
+        { "slot_name": "freewrite_prompt", "data_type": "string", "max_chars": 140, "required": true }
       ],
-      "variable": [
-        "unit_number",
-        "day_number"
-      ]
+      "style_ids": ["STYLE_CAPTION", "STYLE_OBJECTIVES", "STYLE_PAGE_NUMBER"]
     },
     {
-      "component_id": "CMP_WORD_OF_LIFE",
-      "name": "The Word of Life Quote Block",
-      "fixed": [
-        "Positioned right of Day Badge",
-        "Teal label + 2-3 line quote + reference"
+      "component_id": "COMP_SECTION_HEADER",
+      "name": "Major Section Header",
+      "category": "header",
+      "description": "Teal top accent band (#3B6E8C) followed by uppercase wide-tracked section title (GRAMMAR FOR WRITING, BUILDING BETTER VOCABULARY AND SPELLING, BUILDING BETTER SENTENCES WITH VOCABULARY, WRITING) and thin bottom rule.",
+      "fixed_properties": {
+        "top_band_height_mm": 4.5,
+        "top_band_color": "#3B6E8C",
+        "rule_color": "#B8C5CE",
+        "allowed_titles": [
+          "GRAMMAR FOR WRITING",
+          "BUILDING BETTER VOCABULARY AND SPELLING",
+          "BUILDING BETTER SENTENCES WITH VOCABULARY",
+          "WRITING"
+        ]
+      },
+      "variable_slots": [
+        { "slot_name": "section_title", "data_type": "enum_string", "max_chars": 55, "required": true }
       ],
-      "variable": [
-        "quote_text",
-        "quote_source"
-      ]
+      "style_ids": ["STYLE_SECTION_TITLE"]
     },
     {
-      "component_id": "CMP_ESSENTIAL_EXPRESSIONS",
-      "name": "Today's Essential Expressions",
-      "fixed": [
-        "Teal section title",
-        "2 to 5 bulleted target patterns"
+      "component_id": "COMP_GRAMMAR_EXPLANATION",
+      "name": "Grammar Rule Explanation Block",
+      "category": "grammar",
+      "description": "Teal subsection heading followed by concise serif rule explanation, optional bulleted key points, and bolded key grammar terms.",
+      "fixed_properties": {
+        "heading_color": "#3B6E8C",
+        "body_font": "serif_primary",
+        "max_bullets": 4
+      },
+      "variable_slots": [
+        { "slot_name": "subsection_title", "data_type": "string", "max_chars": 60, "required": true },
+        { "slot_name": "intro_text", "data_type": "string", "max_chars": 240, "required": true },
+        { "slot_name": "bullet_points", "data_type": "string_list", "max_chars": 360, "required": false },
+        { "slot_name": "closing_note", "data_type": "string", "max_chars": 260, "required": false }
       ],
-      "variable": [
-        "expressions[]"
-      ]
+      "style_ids": ["STYLE_SUBSECTION_TITLE", "STYLE_GRAMMAR_BODY"]
     },
     {
-      "component_id": "CMP_KEYWORDS_GRID",
-      "name": "Today's Key Words (10-Item Grid)",
-      "fixed": [
-        "Teal section title",
-        "2-column layout (32% bold bulleted word / 68% example sentence)",
-        "EXACTLY 10 alphabetical words"
+      "component_id": "COMP_GRAMMAR_TABLE",
+      "name": "Grammar Reference Table",
+      "category": "grammar",
+      "description": "Structured 2- to 4-column table with solid teal header row (#3B6E8C, white uppercase text) and white bordered data rows highlighting target structures in bold.",
+      "fixed_properties": {
+        "header_bg": "#3B6E8C",
+        "header_text": "#FFFFFF",
+        "border_color": "#9AAAB5",
+        "column_count_range": [2, 4]
+      },
+      "variable_slots": [
+        { "slot_name": "headers", "data_type": "string_list", "max_chars": 120, "required": true },
+        { "slot_name": "rows", "data_type": "table_rows", "max_chars": 1200, "required": true }
       ],
-      "variable": [
-        "items[10]{word, example_sentence}"
-      ]
+      "style_ids": ["STYLE_TABLE_HEADER", "STYLE_TABLE_CELL"]
     },
     {
-      "component_id": "CMP_SECTION_HEADER",
-      "name": "Section Header & Subtitle",
-      "fixed": [
-        "Teal vertical bar or teal large numeral + ALL CAPS title + horizontal rule + italic subtitle"
+      "component_id": "COMP_ACTIVITY_HEADER",
+      "name": "Numbered Activity Header",
+      "category": "activity",
+      "description": "Taupe-colored 'ACTIVITY N | Activity Title' bar followed by serif imperative directions.",
+      "fixed_properties": {
+        "label_color": "#7D6E6B",
+        "separator": "|"
+      },
+      "variable_slots": [
+        { "slot_name": "activity_number", "data_type": "integer", "max_chars": 2, "required": true },
+        { "slot_name": "activity_title", "data_type": "string", "max_chars": 60, "required": true },
+        { "slot_name": "directions", "data_type": "string", "max_chars": 280, "required": true }
       ],
-      "variable": [
-        "section_number",
-        "section_title",
-        "subtitle"
-      ]
+      "style_ids": ["STYLE_ACTIVITY_HEADER", "STYLE_INSTRUCTION"]
     },
     {
-      "component_id": "CMP_DIALOGUE_BOX",
-      "name": "Dialogue Card",
-      "fixed": [
-        "Setting line with arrow icon",
-        "Top grayscale scene illustration (w:80%, h:24%)",
-        "Rounded teal-bordered card with circular arrow badge",
-        "2-column Speaker: Utterance layout (10-14 turns)"
+      "component_id": "COMP_VOCAB_GRID",
+      "name": "Words to Know Checkbox Grid",
+      "category": "vocabulary",
+      "description": "Boxed 3-column phonetic vocabulary list with left teal-green accent rule, square checkboxes, spelling pattern group headers, and sage-green AW badges.",
+      "fixed_properties": {
+        "columns": 3,
+        "box_title": "WORDS TO KNOW",
+        "left_accent_mm": 1.2,
+        "checkbox_style": "square_outline",
+        "aw_badge_color": "#6B8E78"
+      },
+      "variable_slots": [
+        { "slot_name": "sound_focus", "data_type": "string", "max_chars": 50, "required": true },
+        { "slot_name": "anchor_word_image", "data_type": "image_asset", "max_chars": 200, "required": true },
+        { "slot_name": "word_groups", "data_type": "grouped_word_list", "max_chars": 1200, "required": true }
       ],
-      "variable": [
-        "setting",
-        "illustration_brief",
-        "turns[10..14]{speaker, utterance}"
-      ]
+      "style_ids": ["STYLE_SUBSECTION_TITLE", "STYLE_VOCAB_WORD"]
     },
     {
-      "component_id": "CMP_DRILL_SUBSTITUTION",
-      "name": "Substitution / Repetition / Response Drill",
-      "fixed": [
-        "Instruction arrow line",
-        "Model pattern (T/S or example sentence)",
-        "Numbered cues 1..N (6-20 items)"
+      "component_id": "COMP_SCRAMBLED_SENTENCES",
+      "name": "Scrambled Sentences Exercise",
+      "category": "exercise",
+      "description": "Numbered list (5-8 items) of slash-separated word/phrase prompts each followed by a full-width horizontal writing line.",
+      "fixed_properties": {
+        "delimiter": " / ",
+        "writing_line_color": "#9A9A9A",
+        "typical_item_count": 5
+      },
+      "variable_slots": [
+        { "slot_name": "items", "data_type": "numbered_prompt_list", "max_chars": 800, "required": true }
       ],
-      "variable": [
-        "instruction",
-        "model",
-        "cues[]"
-      ]
+      "style_ids": ["STYLE_EXERCISE_ITEM"]
     },
     {
-      "component_id": "CMP_FUNCTIONAL_QUESTION",
-      "name": "Functional Question Module",
-      "fixed": [
-        "Functional Question number & topic title",
-        "Question + 3-5 answer structures",
-        "Practice prompts"
+      "component_id": "COMP_ERROR_CORRECTION",
+      "name": "Finding and Correcting Mistakes Exercise",
+      "category": "exercise",
+      "description": "Numbered sentences with deliberate errors and error count in parentheses e.g. (2), first item pre-solved in blue italic handwriting, followed by writing lines.",
+      "fixed_properties": {
+        "show_error_count": true,
+        "first_item_is_model": true,
+        "model_color": "#2C82A0",
+        "typical_item_count": 6
+      },
+      "variable_slots": [
+        { "slot_name": "model_item", "data_type": "object", "max_chars": 220, "required": true },
+        { "slot_name": "items", "data_type": "numbered_error_list", "max_chars": 900, "required": true }
       ],
-      "variable": [
-        "fq_number",
-        "topic",
-        "question",
-        "answers[]",
-        "prompts[]"
-      ]
+      "style_ids": ["STYLE_EXERCISE_ITEM", "STYLE_MODEL_ANSWER"]
     },
     {
-      "component_id": "CMP_CONVERSATION_ACTIVITY",
-      "name": "Guided Conversation / Role-Play",
-      "fixed": [
-        "Section header + italicized role-play prompt + numbered cues or pairs"
+      "component_id": "COMP_WORD_BANK_PARAGRAPH",
+      "name": "Word Bank + Cloze Paragraph Writing",
+      "category": "writing",
+      "description": "Framed 4-column alphabetical word bank box above a centered-title cloze paragraph with numbered blanks (1-8) and bottom contextual photograph.",
+      "fixed_properties": {
+        "word_bank_columns": 4,
+        "blank_count": 8,
+        "title_align": "center"
+      },
+      "variable_slots": [
+        { "slot_name": "word_bank", "data_type": "string_list[8]", "max_chars": 160, "required": true },
+        { "slot_name": "paragraph_title", "data_type": "string", "max_chars": 45, "required": true },
+        { "slot_name": "cloze_paragraph", "data_type": "string", "max_chars": 700, "required": true },
+        { "slot_name": "photo_asset", "data_type": "image_asset", "max_chars": 200, "required": true },
+        { "slot_name": "photo_caption", "data_type": "string", "max_chars": 80, "required": true }
       ],
-      "variable": [
-        "scenario",
-        "prompts[]"
-      ]
+      "style_ids": ["STYLE_VOCAB_WORD", "STYLE_GRAMMAR_BODY", "STYLE_CAPTION"]
     },
     {
-      "component_id": "CMP_REVIEW_KEYWORDS",
-      "name": "This Week's Key Words Rollup",
-      "fixed": [
-        "4 Day sub-headers with circular arrow icon",
-        "10 comma-separated alphabetical words per Day"
+      "component_id": "COMP_FEATURE_PHOTO",
+      "name": "Editorial Feature Photo with Caption",
+      "category": "media",
+      "description": "Wide National Geographic editorial photograph anchored at bottom or mid-page with bold white/dark overlay caption.",
+      "fixed_properties": {
+        "width_mm": 210.0,
+        "caption_weight": 700
+      },
+      "variable_slots": [
+        { "slot_name": "image_asset", "data_type": "image_asset", "max_chars": 200, "required": true },
+        { "slot_name": "caption", "data_type": "string", "max_chars": 120, "required": true }
       ],
-      "variable": [
-        "days[4]{day_number, words[10]}"
-      ]
+      "style_ids": ["STYLE_CAPTION"]
     },
     {
-      "component_id": "CMP_REVIEW_INTERVIEW",
-      "name": "Q & A: Interview",
-      "fixed": [
-        "Numbered personal questions synthesizing unit grammar"
+      "component_id": "COMP_RUNNING_FOOTER",
+      "name": "Running Footer & Folio",
+      "category": "navigation",
+      "description": "Even pages display '[page]  UNIT N • Unit Title' at bottom-left; odd pages display 'Unit Section  [page]' or '[page]' at bottom-right.",
+      "fixed_properties": {
+        "y_mm": 282.0,
+        "even_align": "left",
+        "odd_align": "right"
+      },
+      "variable_slots": [
+        { "slot_name": "printed_page", "data_type": "string", "max_chars": 6, "required": true },
+        { "slot_name": "running_label", "data_type": "string", "max_chars": 50, "required": false }
       ],
-      "variable": [
-        "questions[]"
-      ]
-    },
-    {
-      "component_id": "CMP_STOPWATCH",
-      "name": "Stopwatch Fluency Activity",
-      "fixed": [
-        "Timed speaking challenge instructions + cue prompts + time record slots"
-      ],
-      "variable": [
-        "instructions",
-        "cues[]"
-      ]
-    },
-    {
-      "component_id": "CMP_PAGE_FOOTER",
-      "name": "Running Footer & Folio Badge",
-      "fixed": [
-        "Gray circular badge with white page number + 'UNIT · N'",
-        "Alternates outer-left (even) / outer-right (odd)"
-      ],
-      "variable": [
-        "page_number",
-        "unit_number"
-      ]
+      "style_ids": ["STYLE_FOOTER", "STYLE_PAGE_NUMBER"]
     }
   ]
 }

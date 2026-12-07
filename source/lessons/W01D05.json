@@ -1,0 +1,162 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "lesson_id": "W01D05",
+  "week": 1,
+  "day": 5,
+  "title": {
+    "body_title": "세계화, 빛과 그림자",
+    "toc_title": "세계화, 빛과 그림자",
+    "title_mismatch": false
+  },
+  "genre": "대화문",
+  "subject": "사회",
+  "grade_term": "4-1",
+  "pages": {
+    "passage": 54,
+    "worksheet": 55,
+    "passage_pdf": 14,
+    "worksheet_pdf": 15
+  },
+  "passage_structure": {
+    "is_learning_guide_variant": false,
+    "paragraph_count": 3,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "세계화의 뜻과 배경",
+        "verified_text": "[사회자] 오늘은 사회학과 교수님과 함께 ‘세계화의 빛과 그림자’에 대해 이야기를 나눠 보겠습니다. 교수님, 세계화란 무엇인가요?\n[교수] 세계화란 세계의 여러 나라가 가깝게 연결되어 정치, 경제, 사회, 문화, 환경 등 다양한 분야에서 서로 많은 영향을 주고받는 것을 말합니다. 옛날에는 다른 나라를 오고 가거나 다른 나라의 소식을 듣는 것이 쉽지 않았습니다. 그러나 교통과 *통신의 발달로 세계가 마치 하나의 마을처럼 가까워졌지요."
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "세계화의 장점",
+        "verified_text": "[사회자] 세계화로 전 세계가 가까워진 데에 따른 장점은 무엇인가요?\n[교수] 전 세계 사람들이 서로 얻을 수 있는 것들이 많아지고, 함께 문제를 해결할 수 있는 장점이 있습니다. 먼저 다른 나라의 물건을 쉽게 접할 수 있게 되었습니다. 또 나라 간의 문화를 쉽게 경험할 수 있기 때문에 우리의 문화를 다른 나라에 알리거나 다른 나라의 다양한 문화를 즐길 수 있게 되었지요. 그 밖에도 전쟁이나 질병, *인권, 환경 같은 다양한 분야의 문제를 해결하기 위해 여러 나라가 함께 노력한다는 점도 세계화의 장점이지요."
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "세계화의 단점과 마무리",
+        "verified_text": "[사회자] 그렇다면 세계화에 따른 단점도 있을까요?\n[교수] 물론이죠. 각 나라 *고유의 문화가 점차 사라지기도 한다는 단점이 있습니다. 다시 말해, 다양한 문화가 널리 퍼지면서 각 나라의 전통 문화가 점차 사라진다는 것을 세계화의 단점이라고 볼 수 있겠죠.\n[사회자] 밝은 빛과 어두운 그림자가 존재하듯이 세계화에도 장점과 단점이 있군요. 지금까지 ‘세계화의 빛과 그림자’라는 주제로 교수님의 말씀을 들어 보았습니다. 감사합니다."
+      }
+    ],
+    "image_slots": [],
+    "glossary_slots": [
+      { "term": "통신", "definition": "우편이나 전화, 텔레비전, 라디오, 인터넷 등으로 정보나 의사를 전달함." },
+      { "term": "인권", "definition": "사람으로서 당연히 누려야 할, 인간답게 살 권리." },
+      { "term": "고유", "definition": "본래부터 가지고 있는 특별한 것." }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "(        )",
+        "keyword_is_blank": true,
+        "keyword_answer": "세계화",
+        "main_sentence_template": "세계화란 세계의 여러 나라가 가깝게 연결되어 정치, 경제, 사회, 문화, 환경 등 다양한 분야에서 서로 많은 (        )을 주고받는 것을 말합니다.",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_1_1", "answer": "영향" }],
+        "main_sentence_full": "세계화란 세계의 여러 나라가 가깝게 연결되어 정치, 경제, 사회, 문화, 환경 등 다양한 분야에서 서로 많은 영향을 주고받는 것을 말합니다."
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "세계화의 장점",
+        "keyword_is_blank": false,
+        "keyword_answer": "세계화의 장점",
+        "main_sentence_template": "전 세계 사람들이 서로 얻을 수 있는 것들이 많아지고, 함께 문제를 해결할 수 있는 (        )이 있습니다.",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_2_1", "answer": "장점" }],
+        "main_sentence_full": "전 세계 사람들이 서로 얻을 수 있는 것들이 많아지고, 함께 문제를 해결할 수 있는 장점이 있습니다."
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "세계화의 단점",
+        "keyword_is_blank": false,
+        "keyword_answer": "세계화의 단점",
+        "main_sentence_template": "각 나라 (        )의 (        )가 점차 사라지기도 한다는 단점이 있습니다.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_3_1", "answer": "고유" },
+          { "blank_id": "B_CORE_3_2", "answer": "문화" }
+        ],
+        "main_sentence_full": "각 나라 고유의 문화가 점차 사라지기도 한다는 단점이 있습니다."
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "세계화의\n장점과 단점",
+      "keyword_is_blank": false,
+      "keyword_answer": "세계화의 장점과 단점",
+      "main_sentence_prefix": "밝은 빛과 어두운 그림자가 존재하듯이",
+      "main_sentence_blank_lines": 2,
+      "main_sentence_blank_answer": "세계화에도 장점과 단점이 있군요.",
+      "main_sentence_full": "밝은 빛과 어두운 그림자가 존재하듯이 세계화에도 장점과 단점이 있군요."
+    },
+    "summary_organizer": {
+      "type": "classification_tree",
+      "orientation": "left_to_right",
+      "root_node": {
+        "node_id": "N_ROOT",
+        "label": "세계화"
+      },
+      "branches": [
+        {
+          "branch_id": "BR_1",
+          "label": "장점",
+          "label_is_blank": false,
+          "items": [
+            {
+              "segments": [
+                { "type": "text", "value": "다른 나라의 " },
+                { "type": "syllable_blank", "syllable_count": 2, "answer": "물건" },
+                { "type": "text", "value": "을 쉽게 접할 수 있다." }
+              ]
+            },
+            {
+              "segments": [
+                { "type": "text", "value": "우리 문화를 알리거나 다양한 문화를 즐길 수 있다." }
+              ]
+            },
+            {
+              "segments": [
+                { "type": "text", "value": "문제를 해결하기 위해 여러 나라가 함께 노력한다." }
+              ]
+            }
+          ]
+        },
+        {
+          "branch_id": "BR_2",
+          "label_is_blank": true,
+          "label_blank": { "syllable_count": 2, "answer": "단점" },
+          "items": [
+            {
+              "segments": [
+                { "type": "text", "value": "각 나라 고유의 문화가 점차 " },
+                { "type": "syllable_blank", "syllable_count": 4, "answer": "사라진다" },
+                { "type": "text", "value": "." }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "one_sentence_summary": {
+      "segments": [
+        { "type": "syllable_blank", "syllable_count": 3, "answer": "세계화" },
+        { "type": "text", "value": "를 통해 다른 나라의 물건이나 문화를 쉽게 접하고 여러 나라가 함\n께 다양한 분야의 문제를 해결하려 한다는 " },
+        { "type": "syllable_blank", "syllable_count": 2, "answer": "장점" },
+        { "type": "text", "value": "이 있지만, 각 나라의 고유한\n" },
+        { "type": "syllable_blank", "syllable_count": 2, "answer": "문화" },
+        { "type": "text", "value": "가 사라질 수 있다는 단점도 있다." }
+      ],
+      "answer": "세계화를 통해 다른 나라의 물건이나 문화를 쉽게 접하고 여러 나라가 함께 다양한 분야의 문제를 해결하려 한다는 장점이 있지만, 각 나라의 고유한 문화가 사라질 수 있다는 단점도 있다."
+    }
+  },
+  "answer_key_ref": "ANSWER_W01D05",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_14_15_62",
+    "notes": [
+      "본문 54쪽(PDF 14쪽), 노트 정리 55쪽(PDF 15쪽) 시각 검수 완료.",
+      "정답과 해설 102쪽(PDF 62쪽)과 전 문항 대조 완료."
+    ]
+  }
+}

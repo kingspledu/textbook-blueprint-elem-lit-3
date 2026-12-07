@@ -1,0 +1,197 @@
+{
+  "page_id": "PAGE_209",
+  "page_number": 209,
+  "printed_page": 197,
+  "unit_id": "UNIT_013",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_right",
+  "pedagogical_purpose": "Unit 13 right opener with continuation photo, caption, and Freewrite prompt.",
+  "layout_id": "TPL_UNIT_OPENER_RIGHT",
+  "source_image": "assets/original_pages/page_209.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.912
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "Neighbo『s talk on",
+      "normalized_text": "Neighbo『s talk on",
+      "position": {
+        "x": 19.3,
+        "y": 41.97,
+        "width": 30.13,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "their balconies in",
+      "normalized_text": "their balconies in",
+      "position": {
+        "x": 19.13,
+        "y": 46.38,
+        "width": 29.45,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "Havana, Cuba.",
+      "normalized_text": "Havana, Cuba.",
+      "position": {
+        "x": 19.3,
+        "y": 50.78,
+        "width": 24.21,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "-별표가",
+      "normalized_text": "-별표가",
+      "position": {
+        "x": 14.9,
+        "y": 70.41,
+        "width": 190.94,
+        "height": 50.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "쬐가칼”",
+      "normalized_text": "쬐가칼”",
+      "position": {
+        "x": 190.94,
+        "y": 139.13,
+        "width": 15.57,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "•쓰;구7 ,",
+      "normalized_text": "•쓰;구7 ,",
+      "position": {
+        "x": 65.68,
+        "y": 207.5,
+        "width": 13.37,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "opener_label",
+      "content_type": "label",
+      "original_text": "FREEWRITE",
+      "normalized_text": "FREEWRITE",
+      "position": {
+        "x": 25.9,
+        "y": 241.52,
+        "width": 26.07,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "| Write about things you talk about with your neighbors.",
+      "normalized_text": "| Write about things you talk about with your neighbors.",
+      "position": {
+        "x": 57.55,
+        "y": 242.03,
+        "width": 92.59,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_209_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.9,
+      "height_mm": 297.04,
+      "coverage_ratio": 0.912
+    }
+  ]
+}

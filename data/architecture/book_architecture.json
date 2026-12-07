@@ -1,104 +1,289 @@
 {
-  "book_id": "SDA_YTCSE_L1_NE",
-  "macro_structure": [
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_001",
+  "book_title": "Great Writing Foundations (5th Edition)",
+  "total_pages": 256,
+  "pagination_rule": "pdf_page = printed_page + 12 (for pages 14-256)",
+  "macro_sections": [
     {
-      "section": "Front Matter",
-      "unit_id": "FRONT_MATTER",
-      "scan_range": "001-009",
-      "printed_range": "Unnumbered",
-      "purpose": "Cover, inside cover, Korean foreword (인사말), English Preface, Greetings, How to Study Dialogues (EN/KO), Suggestions (EN/KO)"
+      "id": "FRONT_MATTER",
+      "label": "Front Matter",
+      "pdf_range": [
+        1,
+        13
+      ],
+      "page_count": 13
     },
     {
-      "section": "Table of Contents",
-      "unit_id": "CONTENTS",
-      "scan_range": "010-016",
-      "printed_range": "Unnumbered",
-      "purpose": "Full 7-unit + Appendix syllabus overview (Unit 4 TOC missing in scan; Unit 5 TOC duplicated)"
+      "id": "CORE_UNITS",
+      "label": "14 Instructional Units",
+      "pdf_range": [
+        14,
+        237
+      ],
+      "page_count": 224
     },
     {
-      "section": "Unit 1",
-      "unit_id": "UNIT_001",
-      "scan_range": "017-057",
-      "printed_range": "19-57",
-      "days": "Day 1 - Day 5",
-      "purpose": "Introductions, Classroom English, Self-Introductions, Be-Verb & Adjectives, Singular/Plural, Functional Questions 1-8, Review Day 5"
+      "id": "WRITERS_HANDBOOK",
+      "label": "Writer's Handbook",
+      "pdf_range": [
+        238,
+        253
+      ],
+      "page_count": 16
     },
     {
-      "section": "Unit 2",
-      "unit_id": "UNIT_002",
-      "scan_range": "058-100",
-      "printed_range": "60-100",
-      "days": "Day 6 - Day 10",
-      "purpose": "A Beautiful Day Dialogue, Nationalities & Occupations, Chart 1/2/3 Drills, Be-Verb Q&A, Functional Questions 9-12, Review Day 10"
-    },
-    {
-      "section": "Unit 3 (Opener)",
-      "unit_id": "UNIT_003",
-      "scan_range": "101-101",
-      "printed_range": "Unnumbered",
-      "purpose": "Unit 3 divider page marking boundary of PDF volume 1"
+      "id": "INDEX",
+      "label": "Index",
+      "pdf_range": [
+        254,
+        256
+      ],
+      "page_count": 3
     }
   ],
-  "unit_pattern": {
-    "total_days_per_unit": 5,
-    "pages_per_unit_avg": 40,
-    "standard_day_sequence": [
-      {
-        "day_offset": 1,
-        "role": "Unit Opener + Introductions/Dialogue + Controlled Substitution Drills + Guided Conversation"
-      },
-      {
-        "day_offset": 2,
-        "role": "Day Opener + Dialogue (or Core Pattern) + Substitution/Repetition Drills + Conversation"
-      },
-      {
-        "day_offset": 3,
-        "role": "Day Opener + Controlled Drills (Substitution / Chart / Response) + Functional Questions"
-      },
-      {
-        "day_offset": 4,
-        "role": "Day Opener + Expansion Drills (Contrary Adjectives / Plural / Q&A) + Functional Questions"
-      },
-      {
-        "day_offset": 5,
-        "role": "REVIEW DAY: (1) This Week's Essential Expressions, (2) This Week's Key Words, (3) Q&A Interview, (4) Stopwatch"
-      }
-    ]
-  },
+  "units": [
+    {
+      "unit_id": "UNIT_001",
+      "unit_number": 1,
+      "title": "Sentences",
+      "pdf_range": [
+        14,
+        27
+      ],
+      "printed_range": [
+        2,
+        15
+      ],
+      "page_count": 14,
+      "phonics": "a in cat",
+      "grammar_focus": "What Is a Sentence?"
+    },
+    {
+      "unit_id": "UNIT_002",
+      "unit_number": 2,
+      "title": "The Simple Present of Be",
+      "pdf_range": [
+        28,
+        41
+      ],
+      "printed_range": [
+        16,
+        29
+      ],
+      "page_count": 14,
+      "phonics": "e in bed",
+      "grammar_focus": "The Verb Be: Affirmative, Negative, Patterns"
+    },
+    {
+      "unit_id": "UNIT_003",
+      "unit_number": 3,
+      "title": "The Simple Present",
+      "pdf_range": [
+        42,
+        59
+      ],
+      "printed_range": [
+        30,
+        47
+      ],
+      "page_count": 18,
+      "phonics": "i in fish",
+      "grammar_focus": "Simple Present Affirmative, -s Form, Irregular, Negative"
+    },
+    {
+      "unit_id": "UNIT_004",
+      "unit_number": 4,
+      "title": "Nouns",
+      "pdf_range": [
+        60,
+        73
+      ],
+      "printed_range": [
+        48,
+        61
+      ],
+      "page_count": 14,
+      "phonics": "o in hot",
+      "grammar_focus": "What Is a Noun?, Singular/Plural, Proper Nouns"
+    },
+    {
+      "unit_id": "UNIT_005",
+      "unit_number": 5,
+      "title": "Pronouns",
+      "pdf_range": [
+        74,
+        85
+      ],
+      "printed_range": [
+        62,
+        73
+      ],
+      "page_count": 12,
+      "phonics": "u in cup",
+      "grammar_focus": "What Is a Pronoun?"
+    },
+    {
+      "unit_id": "UNIT_006",
+      "unit_number": 6,
+      "title": "Adjectives",
+      "pdf_range": [
+        86,
+        103
+      ],
+      "printed_range": [
+        74,
+        91
+      ],
+      "page_count": 18,
+      "phonics": "a in cake",
+      "grammar_focus": "Descriptive, Possessive, Demonstrative, Nouns as Adjectives"
+    },
+    {
+      "unit_id": "UNIT_007",
+      "unit_number": 7,
+      "title": "The Conjunction And",
+      "pdf_range": [
+        104,
+        119
+      ],
+      "printed_range": [
+        92,
+        107
+      ],
+      "page_count": 16,
+      "phonics": "e in eat",
+      "grammar_focus": "The Conjunction And, Using And in a List"
+    },
+    {
+      "unit_id": "UNIT_008",
+      "unit_number": 8,
+      "title": "Articles",
+      "pdf_range": [
+        120,
+        137
+      ],
+      "printed_range": [
+        108,
+        125
+      ],
+      "page_count": 18,
+      "phonics": "i in rice",
+      "grammar_focus": "Count/Non-Count, A/An, The, Zero Article with Places"
+    },
+    {
+      "unit_id": "UNIT_009",
+      "unit_number": 9,
+      "title": "Prepositions",
+      "pdf_range": [
+        138,
+        155
+      ],
+      "printed_range": [
+        126,
+        143
+      ],
+      "page_count": 18,
+      "phonics": "o in hello",
+      "grammar_focus": "Prepositional Phrases of Time & Place, Combinations"
+    },
+    {
+      "unit_id": "UNIT_010",
+      "unit_number": 10,
+      "title": "Simple and Compound Sentences",
+      "pdf_range": [
+        156,
+        171
+      ],
+      "printed_range": [
+        144,
+        159
+      ],
+      "page_count": 16,
+      "phonics": "oo in school",
+      "grammar_focus": "Simple vs. Compound Sentences, Commas with And"
+    },
+    {
+      "unit_id": "UNIT_011",
+      "unit_number": 11,
+      "title": "The Simple Past",
+      "pdf_range": [
+        172,
+        189
+      ],
+      "printed_range": [
+        160,
+        177
+      ],
+      "page_count": 18,
+      "phonics": "aw in straw",
+      "grammar_focus": "Simple Past Affirmative, Time Phrases, Irregular, Negative"
+    },
+    {
+      "unit_id": "UNIT_012",
+      "unit_number": 12,
+      "title": "Complex Sentences",
+      "pdf_range": [
+        190,
+        207
+      ],
+      "printed_range": [
+        178,
+        195
+      ],
+      "page_count": 18,
+      "phonics": "u in wood",
+      "grammar_focus": "Word Order, Because, After/Before/When, If"
+    },
+    {
+      "unit_id": "UNIT_013",
+      "unit_number": 13,
+      "title": "Adverbs",
+      "pdf_range": [
+        208,
+        223
+      ],
+      "printed_range": [
+        196,
+        211
+      ],
+      "page_count": 16,
+      "phonics": "ow in flower",
+      "grammar_focus": "Place, Time, Manner, Frequency, Degree Adverbs"
+    },
+    {
+      "unit_id": "UNIT_014",
+      "unit_number": 14,
+      "title": "The Present Progressive",
+      "pdf_range": [
+        224,
+        237
+      ],
+      "printed_range": [
+        212,
+        225
+      ],
+      "page_count": 14,
+      "phonics": "oy in boy",
+      "grammar_focus": "Present Progressive, -ing Spelling, Present Time Phrases"
+    }
+  ],
   "page_type_distribution": {
-    "drill": 33,
-    "conversation": 16,
-    "functional_questions": 13,
-    "front_matter": 8,
-    "day_opener": 8,
-    "table_of_contents": 7,
-    "unit_divider": 3,
-    "review_day": 3,
-    "blank": 2,
-    "dialogue": 2,
-    "review_interview": 2,
-    "stopwatch": 2,
-    "cover": 1,
-    "review_keywords": 1
-  },
-  "fixed_vs_variable_contract": {
-    "fixed_elements": [
-      "Total page count & exact page sequence per unit (Unit Divider + Blank Verso + 5 Days)",
-      "JIS B5 trim size (182 x 257 mm) & asymmetric recto/verso footer placement",
-      "Teal/Mint brand palette (#539892, #59A9A2, #97D3D2) & typographic hierarchy",
-      "Day Opener structure: Teal Day Badge + Word of Life + 2-5 Essential Expressions + 10 Alphabetical Key Words with 1 example each",
-      "Dialogue page structure: Section Header + Italic Subtitle + Setting line + Grayscale Illustration + Rounded Teal Dialogue Box (10-14 turns)",
-      "Drill page structure: Numbered Section Header + Instruction + Model Box + Numbered Cues (6-20 items)",
-      "Review Day 5/10 exact 4-part sequence: Essential Expressions -> Key Words -> Q&A Interview -> Stopwatch"
-    ],
-    "variable_elements": [
-      "Unit theme & communicative situation (e.g., Travel, Business, Campus Life, Healthcare)",
-      "Character names, nationalities, occupations, and dialogue settings",
-      "10 Key Words per Day (40 per Unit) and their matching example sentences",
-      "Target sentence patterns & substitution drill cues",
-      "Illustration subjects (keeping exact bounding box dimensions and grayscale style)",
-      "Conversation role-play prompts & interview questions",
-      "Inspirational quote ('The Word of Life' or customizable motto slot)"
-    ]
+    "cover_title": 1,
+    "copyright_credits": 2,
+    "table_of_contents": 4,
+    "preface_overview": 6,
+    "unit_opener_left": 14,
+    "unit_opener_right": 14,
+    "grammar_intro": 14,
+    "grammar_activity": 71,
+    "vocabulary_grid": 14,
+    "vocabulary_activity": 40,
+    "sentences_workshop": 14,
+    "sentences_activity": 19,
+    "writing_cloze": 14,
+    "writing_production": 10,
+    "handbook_reference": 16,
+    "index_page": 3
   }
 }

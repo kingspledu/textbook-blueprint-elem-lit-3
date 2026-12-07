@@ -1,14 +1,24 @@
 {
   "page_id": "PAGE_078",
-  "scan_index": 78,
-  "printed_page_number": 78,
-  "unit_id": "UNIT_002",
-  "day_number": 7,
-  "page_type": "conversation",
-  "page_purpose": "Day 7 Conversation practice for Functional Question 15 (Frequency, items 11-15)",
-  "is_blank": false,
-  "running_header": "DAY · 7",
-  "running_footer": "78 | UNIT · 2",
+  "page_number": 78,
+  "printed_page": 66,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 5.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_078.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.042
+  },
   "reading_order": [
     "BLOCK_001",
     "BLOCK_002",
@@ -17,278 +27,421 @@
     "BLOCK_005",
     "BLOCK_006",
     "BLOCK_007",
-    "BLOCK_008"
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021"
   ],
   "text_blocks": [
     {
       "block_id": "BLOCK_001",
-      "section_id": "SEC_001",
-      "component_type": "running_header",
-      "content_type": "navigation",
-      "speaker": null,
-      "original_text": "DAY · 7",
-      "normalized_text": "DAY · 7",
-      "position_pct": {
-        "x": 10,
-        "y": 5,
-        "w": 9,
-        "h": 2
-      },
-      "style_id": "STYLE_RUNNING_HEADER",
-      "confidence": "high",
-      "slot_id": "LAYOUT_CONVERSATION__RUNNING_HEADER_01",
-      "position_mm": {
-        "x": 18.2,
-        "y": 12.9,
-        "width": 16.4,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. My car is in the shop. (needs repair)",
+      "normalized_text": "5. My car is in the shop. (needs repair)",
+      "position": {
+        "x": 30.64,
+        "y": 25.73,
+        "width": 66.02,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_002",
-      "section_id": "SEC_002",
-      "component_type": "section_subtitle",
-      "content_type": "heading",
-      "speaker": null,
-      "original_text": "Functional Question 15 : Frequency",
-      "normalized_text": "Functional Question 15 : Frequency",
-      "position_pct": {
-        "x": 20,
-        "y": 16,
-        "w": 55,
-        "h": 3
-      },
-      "style_id": "STYLE_SECTION_SUBTITLE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_CONVERSATION__SECTION_SUBTITLE_01",
-      "position_mm": {
-        "x": 36.4,
-        "y": 41.1,
-        "width": 100.1,
-        "height": 7.7,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. My glasses are missing. (are not on the table)",
+      "normalized_text": "6. My glasses are missing. (are not on the table)",
+      "position": {
+        "x": 30.64,
+        "y": 41.13,
+        "width": 77.7,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_003",
-      "section_id": "SEC_002",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_pair",
-      "speaker": null,
-      "original_text": "11. How often do you go out to eat?\na) I go out to eat three times a week.\nb) I eat out almost every day.",
-      "normalized_text": "11. How often do you go out to eat?\na) I go out to eat three times a week.\nb) I eat out almost every day.",
-      "position_pct": {
-        "x": 17,
-        "y": 21,
-        "w": 45,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_01",
-      "position_mm": {
-        "x": 30.9,
-        "y": 54.0,
-        "width": 81.9,
-        "height": 20.6,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. My friends like chocolate. (this chocolate cake is for)",
+      "normalized_text": "7. My friends like chocolate. (this chocolate cake is for)",
+      "position": {
+        "x": 30.47,
+        "y": 56.53,
+        "width": 90.56,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_004",
-      "section_id": "SEC_002",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_pair",
-      "speaker": null,
-      "original_text": "12. How often do you take a shower?\na) I take a shower once a day.\nb) I shower at least four times a week.",
-      "normalized_text": "12. How often do you take a shower?\na) I take a shower once a day.\nb) I shower at least four times a week.",
-      "position_pct": {
-        "x": 17,
-        "y": 33,
-        "w": 46,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_02",
-      "position_mm": {
-        "x": 30.9,
-        "y": 84.8,
-        "width": 83.7,
-        "height": 20.6,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. 1 like ice cream. (is delicious)",
+      "normalized_text": "8. 1 like ice cream. (is delicious)",
+      "position": {
+        "x": 30.47,
+        "y": 71.93,
+        "width": 52.14,
+        "height": 3.89,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_005",
-      "section_id": "SEC_002",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_pair",
-      "speaker": null,
-      "original_text": "13. How often do you play sports?\na) I play soccer once a week.\nb) I almost never play sports.",
-      "normalized_text": "13. How often do you play sports?\na) I play soccer once a week.\nb) I almost never play sports.",
-      "position_pct": {
-        "x": 17,
-        "y": 45,
-        "w": 40,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_03",
-      "position_mm": {
-        "x": 30.9,
-        "y": 115.7,
-        "width": 72.8,
-        "height": 20.6,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. That computer is expensive. (you do not need)",
+      "normalized_text": "9. That computer is expensive. (you do not need)",
+      "position": {
+        "x": 30.47,
+        "y": 87.33,
+        "width": 80.24,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_006",
-      "section_id": "SEC_002",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_pair",
-      "speaker": null,
-      "original_text": "14. How often will we have parties in class?\na) We'll have a party once a month.\nb) I don't know. I hope we'll have them often.",
-      "normalized_text": "14. How often will we have parties in class?\na) We'll have a party once a month.\nb) I don't know. I hope we'll have them often.",
-      "position_pct": {
-        "x": 17,
-        "y": 57,
-        "w": 52,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_04",
-      "position_mm": {
-        "x": 30.9,
-        "y": 146.5,
-        "width": 94.6,
-        "height": 20.6,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. Lucas needs this check. (please take it to)",
+      "normalized_text": "10. Lucas needs this check. (please take it to)",
+      "position": {
+        "x": 28.95,
+        "y": 102.74,
+        "width": 73.63,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_007",
-      "section_id": "SEC_002",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_pair",
-      "speaker": null,
-      "original_text": "15. How often does your family travel?\na) We travel once a year. We take a trip every summer.\nb) We travel quite often. We take lots of short trips together.",
-      "normalized_text": "15. How often does your family travel?\na) We travel once a year. We take a trip every summer.\nb) We travel quite often. We take lots of short trips together.",
-      "position_pct": {
-        "x": 17,
-        "y": 68,
-        "w": 66,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_CONVERSATION__CONVERSATION_PROMPT_05",
-      "position_mm": {
-        "x": 30.9,
-        "y": 174.8,
-        "width": 120.1,
-        "height": 20.6,
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 4 Writing sentences",
+      "normalized_text": "ACTIVITY 4 Writing sentences",
+      "position": {
+        "x": 28.78,
+        "y": 123.05,
+        "width": 70.59,
+        "height": 5.25,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_008",
-      "section_id": "SEC_003",
-      "component_type": "footer",
-      "content_type": "navigation",
-      "speaker": null,
-      "original_text": "78  UNIT · 2",
-      "normalized_text": "78 | UNIT · 2",
-      "position_pct": {
-        "x": 8,
-        "y": 90,
-        "w": 15,
-        "h": 3
-      },
-      "style_id": "STYLE_FOOTER_PAGE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_CONVERSATION__FOOTER_01",
-      "position_mm": {
-        "x": 14.6,
-        "y": 231.3,
-        "width": 27.3,
-        "height": 7.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Divide the line ofwords intO tWO sentences. Use correct capital letters and punctuation.",
+      "normalized_text": "Divide the line ofwords intO tWO sentences. Use correct capital letters and punctuation.",
+      "position": {
+        "x": 28.78,
+        "y": 131.34,
+        "width": 142.53,
+        "height": 4.23,
         "unit": "mm"
-      }
-    }
-  ],
-  "visual_elements": [
-    {
-      "element_id": "VIS_001",
-      "type": "icon",
-      "description": "Teal circle icon containing a right-pointing arrow before 'Functional Question 15 : Frequency'",
-      "position_pct": {
-        "x": 17,
-        "y": 17,
-        "w": 2,
-        "h": 2
       },
-      "has_embedded_text": false,
-      "embedded_text": "",
-      "asset_id": "VIS_P078_01",
-      "position_mm": {
-        "x": 30.9,
-        "y": 43.7,
-        "width": 3.6,
-        "height": 5.1,
-        "unit": "mm"
-      }
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
-      "element_id": "VIS_002",
-      "type": "scan_artifact",
-      "description": "Person's fingertips holding the bottom-right edge of the page during scanning",
-      "position_pct": {
-        "x": 63,
-        "y": 90,
-        "w": 37,
-        "h": 10
-      },
-      "has_embedded_text": false,
-      "embedded_text": "",
-      "asset_id": "VIS_P078_02",
-      "position_mm": {
-        "x": 114.7,
-        "y": 231.3,
-        "width": 67.3,
-        "height": 25.7,
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Underline the subject pronouns. DoubIe underline any object pronouns.",
+      "normalized_text": "Underline the subject pronouns. DoubIe underline any object pronouns.",
+      "position": {
+        "x": 28.61,
+        "y": 136.08,
+        "width": 118.15,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. jia is from china she speaks chinese",
+      "normalized_text": "1. jia is from china she speaks chinese",
+      "position": {
+        "x": 30.64,
+        "y": 147.08,
+        "width": 62.12,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Jia is from China. ~ 5匹aks Chinese.",
+      "normalized_text": "Jia is from China. ~ 5匹aks Chinese.",
+      "position": {
+        "x": 37.24,
+        "y": 153.51,
+        "width": 61.79,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. the teacher wants tO talk tO juliO and me he needs tO talk tO us SO()11",
+      "normalized_text": "2. the teacher wants tO talk tO juliO and me he needs tO talk tO us SO()11",
+      "position": {
+        "x": 30.3,
+        "y": 162.48,
+        "width": 114.94,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The teacher wants tO talk 龜0 Julio and me. 1터e needs to talk to 500t1.",
+      "normalized_text": "The teacher wants tO talk 龜0 Julio and me. 1터e needs to talk to 500t1.",
+      "position": {
+        "x": 37.07,
+        "y": 168.58,
+        "width": 116.29,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. the woman bakes bread for the neighbors she loves to bake it for them",
+      "normalized_text": "3. the woman bakes bread for the neighbors she loves to bake it for them",
+      "position": {
+        "x": 30.3,
+        "y": 177.89,
+        "width": 119.34,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. this math class has twenty students in it they are from five countries",
+      "normalized_text": "4. this math class has twenty students in it they are from five countries",
+      "position": {
+        "x": 30.13,
+        "y": 193.29,
+        "width": 115.78,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. my friends and i play soccer every saturday we are pretty good at it",
+      "normalized_text": "5. my friends and i play soccer every saturday we are pretty good at it",
+      "position": {
+        "x": 30.13,
+        "y": 208.69,
+        "width": 113.41,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. two of the students come from japan they are brothers",
+      "normalized_text": "6. two of the students come from japan they are brothers",
+      "position": {
+        "x": 30.13,
+        "y": 223.92,
+        "width": 93.44,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. emily and i study english at smith college we like it very much",
+      "normalized_text": "7. emily and i study english at smith college we like it very much",
+      "position": {
+        "x": 30.13,
+        "y": 239.32,
+        "width": 106.47,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. carlos speaks spanish and english well they are easy for him",
+      "normalized_text": "8. carlos speaks spanish and english well they are easy for him",
+      "position": {
+        "x": 30.13,
+        "y": 254.73,
+        "width": 101.9,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "66",
+      "normalized_text": "66",
+      "position": {
+        "x": 8.13,
+        "y": 277.91,
+        "width": 3.55,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 5 • Pronouns",
+      "normalized_text": "UNIT 5 • Pronouns",
+      "position": {
+        "x": 15.74,
+        "y": 277.91,
+        "width": 26.24,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
     }
   ],
-  "handwritten_annotations": [],
-  "layout_notes": "Verso page slightly tilted counterclockwise, continuing Day 7 Conversation with Functional Question 15 (items 11-15). Underlined customizable phrases: 11a 'three times a week'; 11b 'almost every day'; 12a 'once a day'; 12b 'four times a week'; 13a 'soccer', 'once a week'; 13b 'almost never'; 14a 'once a month'; 15a 'once a year'; 15b 'quite often'. Bold phrases in questions: 11 'How often do'; 12 'How often do'; 13 'How often do'; 14 'How often will'; 15 'How often does'.",
-  "extraction_method": "gemini_direct_vision",
-  "raw_page_type": "conversation",
-  "layout_id": "LAYOUT_CONVERSATION",
-  "source_asset": {
-    "asset_id": "ASSET_PAGE_078",
-    "image_path": "assets/original_pages/page_078.png",
-    "scan_width_pt": 636.0,
-    "scan_height_pt": 1000.0,
-    "scan_width_mm": 224.37,
-    "scan_height_mm": 352.78,
-    "rendered_px": [
-      954,
-      1500
-    ],
-    "orientation": "portrait",
-    "canonical_trim_mm": {
-      "width": 182.0,
-      "height": 257.0
-    }
-  },
-  "canonical_reading_order_index": 76,
-  "is_duplicate_scan": false,
-  "duplicate_of_scan_index": null,
-  "is_swapped_scan": false
+  "image_regions": []
 }

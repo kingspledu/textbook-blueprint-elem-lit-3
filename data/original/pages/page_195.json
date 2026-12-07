@@ -1,0 +1,297 @@
+{
+  "page_id": "PAGE_195",
+  "page_number": 195,
+  "printed_page": 183,
+  "unit_id": "UNIT_012",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 12.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_195.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.294
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 4 Writing complex sentences With reason clauses",
+      "normalized_text": "ACTIVITY 4 Writing complex sentences With reason clauses",
+      "position": {
+        "x": 26.58,
+        "y": 22.34,
+        "width": 139.48,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Combine the tWO simple sentences with because tO make tWO complex sentences. Use pronouns",
+      "normalized_text": "Combine the tWO simple sentences with because tO make tWO complex sentences. Use pronouns",
+      "position": {
+        "x": 26.75,
+        "y": 30.3,
+        "width": 153.53,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "t0 avoid repeating a noun. Be careful with punctuation. FoIIow the examples.",
+      "normalized_text": "t0 avoid repeating a noun. Be careful with punctuation. FoIIow the examples.",
+      "position": {
+        "x": 26.58,
+        "y": 35.2,
+        "width": 124.92,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. My sister will study tonight. She has a test tomorrow.",
+      "normalized_text": "1. My sister will study tonight. She has a test tomorrow.",
+      "position": {
+        "x": 28.44,
+        "y": 46.21,
+        "width": 91.07,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My sister study tonight because 5橓e has a test tornorrow.",
+      "normalized_text": "My sister study tonight because 5橓e has a test tornorrow.",
+      "position": {
+        "x": 34.19,
+        "y": 53.31,
+        "width": 101.9,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Because my sister has a test tO다10貳0빟/v,, 51기e will study tonight.",
+      "normalized_text": "Because my sister has a test tO다10貳0빟/v,, 51기e will study tonight.",
+      "position": {
+        "x": 34.02,
+        "y": 60.93,
+        "width": 103.26,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. You need an umbrella. lt is raming now.",
+      "normalized_text": "2. You need an umbrella. lt is raming now.",
+      "position": {
+        "x": 27.93,
+        "y": 72.27,
+        "width": 69.57,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. The class understood the professor easily. She spoke clearly.",
+      "normalized_text": "3. The class understood the professor easily. She spoke clearly.",
+      "position": {
+        "x": 27.59,
+        "y": 98.34,
+        "width": 101.4,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. 1 am going t0 take my car to the repair shop. lt is making a noise.",
+      "normalized_text": "4. 1 am going t0 take my car to the repair shop. lt is making a noise.",
+      "position": {
+        "x": 27.25,
+        "y": 124.4,
+        "width": 110.87,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Many lrish families moved to America in the 1800s. Life in lreland was difficult.",
+      "normalized_text": "5. Many lrish families moved to America in the 1800s. Life in lreland was difficult.",
+      "position": {
+        "x": 26.91,
+        "y": 150.3,
+        "width": 136.44,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. The word get is difficult to use correctly. The word get has many different meanings•",
+      "normalized_text": "6. The word get is difficult to use correctly. The word get has many different meanings•",
+      "position": {
+        "x": 26.75,
+        "y": 176.36,
+        "width": 141.17,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Cottages in Donegal, lreland",
+      "normalized_text": "Cottages in Donegal, lreland",
+      "position": {
+        "x": 24.71,
+        "y": 209.37,
+        "width": 48.24,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "~國-젤",
+      "normalized_text": "~國-젤",
+      "position": {
+        "x": 77.36,
+        "y": 235.43,
+        "width": 40.8,
+        "height": 7.45,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_195_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 204.46,
+      "width_mm": 209.9,
+      "height_mm": 82.93,
+      "coverage_ratio": 0.279
+    }
+  ]
+}

@@ -1,14 +1,24 @@
 {
   "page_id": "PAGE_008",
-  "scan_index": 8,
-  "printed_page_number": null,
+  "page_number": 8,
+  "printed_page": "viii",
   "unit_id": "FRONT_MATTER",
-  "day_number": null,
-  "page_type": "front_matter",
-  "page_purpose": "English classroom and practice suggestions (items A-H) for students.",
-  "is_blank": false,
-  "running_header": null,
-  "running_footer": null,
+  "section_id": "SEC_FRONT",
+  "page_type": "preface_overview",
+  "pedagogical_purpose": "Series pedagogy overview and instructional guide for teachers and learners.",
+  "layout_id": "TPL_FRONT_MATTER",
+  "source_image": "assets/original_pages/page_008.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.298
+  },
   "reading_order": [
     "BLOCK_001",
     "BLOCK_002",
@@ -18,282 +28,577 @@
     "BLOCK_006",
     "BLOCK_007",
     "BLOCK_008",
-    "BLOCK_009"
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027"
   ],
   "text_blocks": [
     {
       "block_id": "BLOCK_001",
-      "section_id": "SEC_001",
-      "component_type": "boxed_heading",
+      "component_type": "subsection_title",
       "content_type": "heading",
-      "speaker": null,
-      "original_text": "Suggestions",
-      "normalized_text": "Suggestions",
-      "position_pct": {
-        "x": 13,
-        "y": 5,
-        "w": 38,
-        "h": 5
-      },
-      "style_id": "STYLE_BOXED_HEADING",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FRONT_MATTER__BOXED_HEADING_01",
-      "position_mm": {
-        "x": 23.7,
-        "y": 12.9,
-        "width": 69.2,
-        "height": 12.9,
+      "original_text": "GREAT WRITING MAKES",
+      "normalized_text": "GREAT WRITING MAKES",
+      "position": {
+        "x": 28.95,
+        "y": 22.17,
+        "width": 112.57,
+        "height": 6.94,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_002",
-      "section_id": "SEC_001",
-      "component_type": "instruction_item",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "A Imitate your teacher as closely as you can.",
-      "normalized_text": "A Imitate your teacher as closely as you can.",
-      "position_pct": {
-        "x": 15,
-        "y": 15,
-        "w": 45,
-        "h": 3
-      },
-      "style_id": "STYLE_INSTRUCTION",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FRONT_MATTER__INSTRUCTION_ITEM_01",
-      "position_mm": {
-        "x": 27.3,
-        "y": 38.5,
-        "width": 81.9,
-        "height": 7.7,
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "GREAT WRITERS",
+      "normalized_text": "GREAT WRITERS",
+      "position": {
+        "x": 28.95,
+        "y": 32.84,
+        "width": 78.37,
+        "height": 6.94,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_003",
-      "section_id": "SEC_001",
-      "component_type": "instruction_item",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "B Do not open your book in class until your teacher asks you to.",
-      "normalized_text": "B Do not open your book in class until your teacher asks you to.",
-      "position_pct": {
-        "x": 15,
-        "y": 21,
-        "w": 62,
-        "h": 3
-      },
-      "style_id": "STYLE_INSTRUCTION",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FRONT_MATTER__INSTRUCTION_ITEM_02",
-      "position_mm": {
-        "x": 27.3,
-        "y": 54.0,
-        "width": 112.8,
-        "height": 7.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lhe new edition of Great Writing Foundations provides clear explanations, writing models",
+      "normalized_text": "lhe new edition of Great Writing Foundations provides clear explanations, writing models",
+      "position": {
+        "x": 28.44,
+        "y": 45.7,
+        "width": 150.48,
+        "height": 4.57,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_004",
-      "section_id": "SEC_001",
-      "component_type": "instruction_item",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "C Repeat in chorus when the whole class practices.\nRespond silently during individual practice when it is not your turn.",
-      "normalized_text": "C Repeat in chorus when the whole class practices. Respond silently during individual practice when it is not your turn.",
-      "position_pct": {
-        "x": 15,
-        "y": 27,
-        "w": 66,
-        "h": 5
-      },
-      "style_id": "STYLE_INSTRUCTION",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FRONT_MATTER__INSTRUCTION_ITEM_03",
-      "position_mm": {
-        "x": 27.3,
-        "y": 69.4,
-        "width": 120.1,
-        "height": 12.9,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and focused practice t0 help students write great sentences and paragraphs•",
+      "normalized_text": "and focused practice t0 help students write great sentences and paragraphs•",
+      "position": {
+        "x": 28.61,
+        "y": 51.11,
+        "width": 126.11,
+        "height": 4.4,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_005",
-      "section_id": "SEC_001",
-      "component_type": "instruction_item",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "D Participate actively and try to speak as much as possible.",
-      "normalized_text": "D Participate actively and try to speak as much as possible.",
-      "position_pct": {
-        "x": 15,
-        "y": 35,
-        "w": 58,
-        "h": 3
-      },
-      "style_id": "STYLE_INSTRUCTION",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FRONT_MATTER__INSTRUCTION_ITEM_04",
-      "position_mm": {
-        "x": 27.3,
-        "y": 89.9,
-        "width": 105.6,
-        "height": 7.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "National",
+      "normalized_text": "National",
+      "position": {
+        "x": 160.81,
+        "y": 60.42,
+        "width": 10.83,
+        "height": 2.54,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_006",
-      "section_id": "SEC_001",
-      "component_type": "instruction_item",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "E Be sure to preview and review each day's lesson and do your workbook\nassignment. In particular, try to memorize the dialogue at a normal\nspeed with exact pronunciation and tone.",
-      "normalized_text": "E Be sure to preview and review each day's lesson and do your workbook assignment. In particular, try to memorize the dialogue at a normal speed with exact pronunciation and tone.",
-      "position_pct": {
-        "x": 15,
-        "y": 41,
-        "w": 72,
-        "h": 7
-      },
-      "style_id": "STYLE_INSTRUCTION",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FRONT_MATTER__INSTRUCTION_ITEM_05",
-      "position_mm": {
-        "x": 27.3,
-        "y": 105.4,
-        "width": 131.0,
-        "height": 18.0,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2 1 The SimpIe Present ofBe",
+      "normalized_text": "2 1 The SimpIe Present ofBe",
+      "position": {
+        "x": 37.41,
+        "y": 63.98,
+        "width": 41.47,
+        "height": 4.57,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_007",
-      "section_id": "SEC_001",
-      "component_type": "instruction_item",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "F Pay attention in class.",
-      "normalized_text": "F Pay attention in class.",
-      "position_pct": {
-        "x": 15,
-        "y": 51,
-        "w": 26,
-        "h": 3
-      },
-      "style_id": "STYLE_INSTRUCTION",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FRONT_MATTER__INSTRUCTION_ITEM_06",
-      "position_mm": {
-        "x": 27.3,
-        "y": 131.1,
-        "width": 47.3,
-        "height": 7.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Geographic",
+      "normalized_text": "Geographic",
+      "position": {
+        "x": 160.81,
+        "y": 64.32,
+        "width": 16.08,
+        "height": 3.22,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_008",
-      "section_id": "SEC_001",
-      "component_type": "instruction_item",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "G Charts & Pictures is separate from the text, but they are often used\ntogether. Practice by looking at the pictures with your textbook closed.",
-      "normalized_text": "G Charts & Pictures is separate from the text, but they are often used together. Practice by looking at the pictures with your textbook closed.",
-      "position_pct": {
-        "x": 15,
-        "y": 56,
-        "w": 73,
-        "h": 6
-      },
-      "style_id": "STYLE_INSTRUCTION",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FRONT_MATTER__INSTRUCTION_ITEM_07",
-      "position_mm": {
-        "x": 27.3,
-        "y": 143.9,
-        "width": 132.9,
-        "height": 15.4,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "images and",
+      "normalized_text": "images and",
+      "position": {
+        "x": 160.98,
+        "y": 68.21,
+        "width": 15.23,
+        "height": 3.22,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_009",
-      "section_id": "SEC_001",
-      "component_type": "instruction_item",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "H Practice at least half an hour every day, even on days when you do not\nhave class.",
-      "normalized_text": "H Practice at least half an hour every day, even on days when you do not have class.",
-      "position_pct": {
-        "x": 15,
-        "y": 64,
-        "w": 72,
-        "h": 5
-      },
-      "style_id": "STYLE_INSTRUCTION",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FRONT_MATTER__INSTRUCTION_ITEM_08",
-      "position_mm": {
-        "x": 27.3,
-        "y": 164.5,
-        "width": 131.0,
-        "height": 12.9,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "content spark",
+      "normalized_text": "content spark",
+      "position": {
+        "x": 160.81,
+        "y": 72.27,
+        "width": 18.45,
+        "height": 3.05,
         "unit": "mm"
-      }
-    }
-  ],
-  "visual_elements": [
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
     {
-      "element_id": "VIS_001",
-      "type": "graphic",
-      "description": "Vertical light-teal margin bar on the left and circular teal letter badges A through H.",
-      "position_pct": {
-        "x": 7,
-        "y": 11,
-        "w": 12,
-        "h": 81
-      },
-      "has_embedded_text": true,
-      "embedded_text": "A B C D E F G H",
-      "asset_id": "VIS_P008_01",
-      "position_mm": {
-        "x": 12.7,
-        "y": 28.3,
-        "width": 21.8,
-        "height": 208.2,
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "students'",
+      "normalized_text": "students'",
+      "position": {
+        "x": 160.81,
+        "y": 75.99,
+        "width": 12.19,
+        "height": 2.54,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lmaglnatlons",
+      "normalized_text": "lmaglnatlons",
+      "position": {
+        "x": 160.98,
+        "y": 80.23,
+        "width": 16.76,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and inspire",
+      "normalized_text": "and inspire",
+      "position": {
+        "x": 160.81,
+        "y": 83.78,
+        "width": 14.73,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "their writing.",
+      "normalized_text": "their writing.",
+      "position": {
+        "x": 160.81,
+        "y": 87.67,
+        "width": 16.42,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4",
+      "normalized_text": "4",
+      "position": {
+        "x": 40.96,
+        "y": 94.1,
+        "width": 2.71,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Each unit includes:",
+      "normalized_text": "Each unit includes:",
+      "position": {
+        "x": 27.93,
+        "y": 157.91,
+        "width": 48.75,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PART 1 : Grammar forWriting teaches the grammar beginning-level students need to build",
+      "normalized_text": "PART 1 : Grammar forWriting teaches the grammar beginning-level students need to build",
+      "position": {
+        "x": 27.76,
+        "y": 169.08,
+        "width": 158.78,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "better sentences in English.",
+      "normalized_text": "better sentences in English.",
+      "position": {
+        "x": 27.42,
+        "y": 174.5,
+        "width": 46.72,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Common Mistakes",
+      "normalized_text": "Common Mistakes",
+      "position": {
+        "x": 156.41,
+        "y": 182.29,
+        "width": 27.76,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "6 RAMMAR FOR WRITING",
+      "normalized_text": "6 RAMMAR FOR WRITING",
+      "position": {
+        "x": 36.22,
+        "y": 185.5,
+        "width": 26.41,
+        "height": 1.52,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "feature helps students tO",
+      "normalized_text": "feature helps students tO",
+      "position": {
+        "x": 156.24,
+        "y": 186.35,
+        "width": 32.33,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "`•까1| ls “ SentcnCe?",
+      "normalized_text": "`•까1| ls “ SentcnCe?",
+      "position": {
+        "x": 36.22,
+        "y": 189.9,
+        "width": 15.91,
+        "height": 1.35,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "notice errors SO they can",
+      "normalized_text": "notice errors SO they can",
+      "position": {
+        "x": 156.41,
+        "y": 190.07,
+        "width": 31.99,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "avoid them in their own",
+      "normalized_text": "avoid them in their own",
+      "position": {
+        "x": 156.24,
+        "y": 193.96,
+        "width": 30.13,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "writing.",
+      "normalized_text": "writing.",
+      "position": {
+        "x": 156.24,
+        "y": 197.86,
+        "width": 9.31,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": ", | ldentifving “에구 lattem",
+      "normalized_text": ", | ldentifving “에구 lattem",
+      "position": {
+        "x": 104.95,
+        "y": 201.07,
+        "width": 18.79,
+        "height": 1.69,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1",
+      "normalized_text": "1",
+      "position": {
+        "x": 77.53,
+        "y": 260.31,
+        "width": 1.35,
+        "height": 2.03,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "viii",
+      "normalized_text": "viii",
+      "position": {
+        "x": 12.36,
+        "y": 271.48,
+        "width": 4.74,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
     }
   ],
-  "handwritten_annotations": [],
-  "layout_notes": "Single-column suggestions page matching page 6 styling, with boxed 'S' in 'Suggestions', vertical teal bar on the left, and circular badges A-H. Two fingers holding the page down appear at the bottom edge.",
-  "extraction_method": "gemini_direct_vision",
-  "raw_page_type": "front_matter",
-  "layout_id": "LAYOUT_FRONT_MATTER",
-  "source_asset": {
-    "asset_id": "ASSET_PAGE_008",
-    "image_path": "assets/original_pages/page_008.png",
-    "scan_width_pt": 637.0,
-    "scan_height_pt": 1000.0,
-    "scan_width_mm": 224.72,
-    "scan_height_mm": 352.78,
-    "rendered_px": [
-      956,
-      1500
-    ],
-    "orientation": "portrait",
-    "canonical_trim_mm": {
-      "width": 182.0,
-      "height": 257.0
+  "image_regions": [
+    {
+      "region_id": "IMG_008_04",
+      "type": "photo_or_illustration",
+      "x_mm": 28.95,
+      "y_mm": 21.66,
+      "width_mm": 78.37,
+      "height_mm": 32.5,
+      "coverage_ratio": 0.041
+    },
+    {
+      "region_id": "IMG_008_03",
+      "type": "photo_or_illustration",
+      "x_mm": 28.44,
+      "y_mm": 60.25,
+      "width_mm": 148.79,
+      "height_mm": 83.27,
+      "coverage_ratio": 0.199
+    },
+    {
+      "region_id": "IMG_008_02",
+      "type": "photo_or_illustration",
+      "x_mm": 27.42,
+      "y_mm": 168.41,
+      "width_mm": 66.19,
+      "height_mm": 22.68,
+      "coverage_ratio": 0.024
+    },
+    {
+      "region_id": "IMG_008_01",
+      "type": "photo_or_illustration",
+      "x_mm": 27.42,
+      "y_mm": 223.58,
+      "width_mm": 62.8,
+      "height_mm": 38.76,
+      "coverage_ratio": 0.039
     }
-  },
-  "canonical_reading_order_index": 8,
-  "is_duplicate_scan": false,
-  "duplicate_of_scan_index": null,
-  "is_swapped_scan": false
+  ]
 }

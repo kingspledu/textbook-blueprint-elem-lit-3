@@ -1,0 +1,466 @@
+{
+  "page_id": "PAGE_144",
+  "page_number": 144,
+  "printed_page": 132,
+  "unit_id": "UNIT_009",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 9.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_144.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.234
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 7 Writing about locations",
+      "normalized_text": "ACTIVITY 7 Writing about locations",
+      "position": {
+        "x": 28.44,
+        "y": 22.17,
+        "width": 82.27,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Use the prepositions in parentheses tO write sentences that tell the locations ofthe businesses",
+      "normalized_text": "Use the prepositions in parentheses tO write sentences that tell the locations ofthe businesses",
+      "position": {
+        "x": 28.44,
+        "y": 30.47,
+        "width": 151.67,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "on the map. FoIIow the example.",
+      "normalized_text": "on the map. FoIIow the example.",
+      "position": {
+        "x": 28.61,
+        "y": 35.37,
+        "width": 52.81,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1기킨W03",
+      "normalized_text": "1기킨W03",
+      "position": {
+        "x": 143.38,
+        "y": 50.78,
+        "width": 5.92,
+        "height": 1.69,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "GOLD",
+      "normalized_text": "GOLD",
+      "position": {
+        "x": 59.92,
+        "y": 55.35,
+        "width": 6.94,
+        "height": 1.69,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "snoes Less",
+      "normalized_text": "snoes Less",
+      "position": {
+        "x": 124.42,
+        "y": 56.36,
+        "width": 13.03,
+        "height": 2.03,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Pine Street",
+      "normalized_text": "Pine Street",
+      "position": {
+        "x": 96.82,
+        "y": 70.41,
+        "width": 15.74,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "pOST OFF!CE",
+      "normalized_text": "pOST OFF!CE",
+      "position": {
+        "x": 133.9,
+        "y": 98.17,
+        "width": 11.85,
+        "height": 2.03,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "•~새(파te다ORE",
+      "normalized_text": "•~새(파te다ORE",
+      "position": {
+        "x": 105.46,
+        "y": 104.26,
+        "width": 19.13,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Maple Street",
+      "normalized_text": "Maple Street",
+      "position": {
+        "x": 98.01,
+        "y": 121.69,
+        "width": 17.27,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Tim's Bookstore (on)",
+      "normalized_text": "1. Tim's Bookstore (on)",
+      "position": {
+        "x": 30.3,
+        "y": 133.2,
+        "width": 39.44,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Tim's 300k5忉re is on MapIe 3treet.",
+      "normalized_text": "Tim's 300k5忉re is on MapIe 3treet.",
+      "position": {
+        "x": 37.41,
+        "y": 139.97,
+        "width": 58.57,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Pretty Flowers (at)",
+      "normalized_text": "2. Pretty Flowers (at)",
+      "position": {
+        "x": 30.13,
+        "y": 150.8,
+        "width": 35.72,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Salsa Mexican Restaurant and Antoni0's ltalian Restaurant (010",
+      "normalized_text": "3. Salsa Mexican Restaurant and Antoni0's ltalian Restaurant (010",
+      "position": {
+        "x": 30.13,
+        "y": 168.41,
+        "width": 109.18,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. FunToys (on)",
+      "normalized_text": "4. FunToys (on)",
+      "position": {
+        "x": 29.96,
+        "y": 185.67,
+        "width": 28.1,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. First City Bank (at)",
+      "normalized_text": "5. First City Bank (at)",
+      "position": {
+        "x": 29.96,
+        "y": 203.27,
+        "width": 37.58,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. Shoes for Less (at)",
+      "normalized_text": "6. Shoes for Less (at)",
+      "position": {
+        "x": 29.96,
+        "y": 220.71,
+        "width": 35.72,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. Tim's Bookstore, Pretty Flowers, and First City Bank (이0",
+      "normalized_text": "7. Tim's Bookstore, Pretty Flowers, and First City Bank (이0",
+      "position": {
+        "x": 29.96,
+        "y": 238.31,
+        "width": 100.04,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. Old Time Bread (at)",
+      "normalized_text": "8. Old Time Bread (at)",
+      "position": {
+        "x": 29.96,
+        "y": 255.74,
+        "width": 38.93,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "132",
+      "normalized_text": "132",
+      "position": {
+        "x": 8.13,
+        "y": 275.04,
+        "width": 5.08,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 9 • Prepositions",
+      "normalized_text": "UNIT 9 • Prepositions",
+      "position": {
+        "x": 17.27,
+        "y": 274.87,
+        "width": 30.3,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_144_02",
+      "type": "photo_or_illustration",
+      "x_mm": 56.71,
+      "y_mm": 42.31,
+      "width_mm": 101.4,
+      "height_mm": 25.9,
+      "coverage_ratio": 0.042
+    },
+    {
+      "region_id": "IMG_144_01",
+      "type": "photo_or_illustration",
+      "x_mm": 35.21,
+      "y_mm": 70.41,
+      "width_mm": 146.25,
+      "height_mm": 52.13,
+      "coverage_ratio": 0.122
+    }
+  ]
+}

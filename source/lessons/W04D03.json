@@ -1,0 +1,194 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "lesson_id": "W04D03",
+  "week": 4,
+  "day": 3,
+  "title": {
+    "body_title": "독일까, 약일까? 곰팡이의 두 얼굴",
+    "toc_title": "독일까, 약일까? 곰팡이의 두 얼굴",
+    "title_mismatch": false
+  },
+  "genre": "설명문",
+  "subject": "과학",
+  "grade_term": "4-1",
+  "pages": {
+    "passage": 86,
+    "worksheet": 87,
+    "passage_pdf": 46,
+    "worksheet_pdf": 47
+  },
+  "passage_structure": {
+    "is_learning_guide_variant": false,
+    "paragraph_count": 4,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "도입(우리 주변 어디에나 생길 수 있는 곰팡이)",
+        "verified_text": "지구 곳곳에는 수많은 *미생물들이 살고 있어요. 그중 삼분의 일(1/3) 정도가 곰팡이라는 사실, 알고 있나요? 어둡고 습한 곳에서 자라는 균인 곰팡이는 우리 주변 어디에나 생길 수 있어요. 우리가 먹는 음식, 입는 옷, 살고 있는 집, 게다가 우리 몸까지 곰팡이가 생기지 않는 곳을 찾기 힘들 정도예요."
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "설명 1(독이 되는 곰팡이의 특징과 피해)",
+        "verified_text": "곰팡이에는 음식을 상하게 하고, 우리 몸에 여러 가지 질병을 일으키는 독이 되는 곰팡이가 있어요. 여름철에 음식을 냉장고에 보관하지 않고 밖에 오래 두면 곰팡이가 피어요. 곰팡이가 핀 음식은 맛이 상하고 좋지 않은 냄새가 나서 먹을 수 없게 되지요. 또 곰팡이는 손이나 발의 피부에 무좀과 같은 피부병을 일으키고, 우리 몸이 약해졌을 때 몸속에 들어와 *염증을 일으켜 생명을 위험하게 만들기도 해요."
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "설명 2(약이 되는 곰팡이의 특징과 쓰임)",
+        "verified_text": "그렇다고 모든 곰팡이가 해로운 것은 아니에요. 우리에게 약이 되는 곰팡이도 있어요. 곰팡이는 죽은 동식물이나 배설물을 *분해해 흙으로 돌려보내는 일을 해요. 또 우리 몸의 나쁜 세균을 없애 주는 *항생제의 재료가 되지요. 우리나라 전통 음식인 된장이나 간장, 고추장의 재료가 되는 메주도 곰팡이를 이용해 만든 거예요."
+      },
+      {
+        "paragraph_number": 4,
+        "label": "4문단",
+        "role": "마무리(곰팡이를 대하는 올바른 태도)",
+        "verified_text": "주위를 둘러보세요. 우리 주변에 있는 다양한 곰팡이를 찾을 수 있나요? 여러 곰팡이들 중, 독이 되는 곰팡이로부터 스스로를 지키고, 약이 되는 곰팡이는 잘 이용할 수 있어야 한답니다."
+      }
+    ],
+    "image_slots": [
+      {
+        "slot_id": "IMG_W04D03_01",
+        "asset_id": "SRC_P086_MOLD_TANGERINE",
+        "caption": "▲ 귤에 핀 곰팡이",
+        "bbox": {
+          "x": 0.366,
+          "y": 0.602,
+          "width": 0.317,
+          "height": 0.138,
+          "coordinate_system": "normalized_page"
+        }
+      }
+    ],
+    "glossary_slots": [
+      {
+        "term": "미생물",
+        "definition": "눈으로 볼 수 없는 아주 작은 생물."
+      },
+      {
+        "term": "염증",
+        "definition": "세균 감염으로 몸의 어느 부분이 붉게 붓거나 아프고 열이 나는 증상."
+      },
+      {
+        "term": "분해",
+        "definition": "여러 부분이 결합되어 이루어진 것을 낱낱으로 나눔."
+      },
+      {
+        "term": "항생제",
+        "definition": "다른 미생물이 자라는 것을 막거나 없애는 물질."
+      }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "곰팡이",
+        "keyword_is_blank": false,
+        "keyword_answer": "곰팡이",
+        "main_sentence_template": "어둡고 습한 곳에서 자라는 (        )인 곰팡이는 우리 주변 어디에나 생길 수 있어요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_1_1", "answer": "균" }
+        ],
+        "main_sentence_full": "어둡고 습한 곳에서 자라는 균인 곰팡이는 우리 주변 어디에나 생길 수 있어요."
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "(    )이 되는 곰팡이",
+        "keyword_is_blank": true,
+        "keyword_answer": "독",
+        "keyword_full": "독이 되는 곰팡이",
+        "main_sentence_template": "곰팡이에는 음식을 상하게 하고, 우리 몸에 여러 가지 (        )을 일으키는 독이 되는 곰팡이가 있어요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_2_1", "answer": "질병" }
+        ],
+        "main_sentence_full": "곰팡이에는 음식을 상하게 하고, 우리 몸에 여러 가지 질병을 일으키는 독이 되는 곰팡이가 있어요."
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "(    )이 되는 곰팡이",
+        "keyword_is_blank": true,
+        "keyword_answer": "약",
+        "keyword_full": "약이 되는 곰팡이",
+        "main_sentence_template": "________________________ 있어요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_3_1", "answer": "우리에게 약이 되는 곰팡이도" }
+        ],
+        "main_sentence_full": "우리에게 약이 되는 곰팡이도 있어요."
+      },
+      {
+        "paragraph_number": 4,
+        "keyword_display": "(        )",
+        "keyword_is_blank": true,
+        "keyword_answer": "곰팡이",
+        "main_sentence_template": "여러 곰팡이들 중, ________________________ 약이 되는 곰팡이는 잘 이용할 수 있어야 한답니다.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_4_1", "answer": "독이 되는 곰팡이로부터 스스로를 지키고," }
+        ],
+        "main_sentence_full": "여러 곰팡이들 중, 독이 되는 곰팡이로부터 스스로를 지키고, 약이 되는 곰팡이는 잘 이용할 수 있어야 한답니다."
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "곰팡이",
+      "keyword_is_blank": false,
+      "keyword_answer": "곰팡이",
+      "main_sentence_prefix": "여러 곰팡이들 중, 독이 되는 곰팡이로부터 스스로를 지키고,",
+      "main_sentence_blank_lines": 2,
+      "main_sentence_blank_answer": "약이 되는 곰팡이는 잘 이용할 수 있어야 한답니다.",
+      "main_sentence_full": "여러 곰팡이들 중, 독이 되는 곰팡이로부터 스스로를 지키고, 약이 되는 곰팡이는 잘 이용할 수 있어야 한답니다."
+    },
+    "summary_organizer": {
+      "type": "two_column_contrast",
+      "left": {
+        "node_id": "N_LEFT",
+        "header": "독이 되는 곰팡이",
+        "bullets": [
+          {
+            "segments": [
+              { "type": "syllable_blank", "syllable_count": 2, "answer": "음식" },
+              { "type": "text", "value": "을 상하게 한다." }
+            ]
+          },
+          {
+            "segments": [
+              { "type": "text", "value": "우리 몸에 " },
+              { "type": "syllable_blank", "syllable_count": 2, "answer": "질병" },
+              { "type": "text", "value": "을 일으킨다." }
+            ]
+          }
+        ]
+      },
+      "right": {
+        "node_id": "N_RIGHT",
+        "header": "약이 되는 곰팡이",
+        "bullets": [
+          { "segments": [{ "type": "text", "value": "죽은 동식물이나 배설물을 분해한다." }] },
+          {
+            "segments": [
+              { "type": "text", "value": "항생제의 " },
+              { "type": "syllable_blank", "syllable_count": 2, "answer": "재료" },
+              { "type": "text", "value": "가 된다." }
+            ]
+          },
+          { "segments": [{ "type": "text", "value": "메주를 만드는 데 이용된다." }] }
+        ]
+      }
+    },
+    "one_sentence_summary": {
+      "type": "line_completion",
+      "prefix": "곰팡이는 ",
+      "blank_lines": 3,
+      "blank_answer": "우리 주변 어디에나 생길 수 있는데, 독이 되는 곰팡이로부터 스스로를 지킬 수 있어야 하고, 약이 되는 곰팡이는 잘 이용할 수 있어야 한다.",
+      "answer": "곰팡이는 우리 주변 어디에나 생길 수 있는데, 독이 되는 곰팡이로부터 스스로를 지킬 수 있어야 하고, 약이 되는 곰팡이는 잘 이용할 수 있어야 한다."
+    }
+  },
+  "answer_key_ref": "ANSWER_W04D03",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_46_47_70",
+    "notes": [
+      "책 86~87쪽(PDF 46~47쪽) 및 정답과 해설 110쪽(PDF 70쪽) 직접 시각 확인 및 대조 완료."
+    ]
+  }
+}

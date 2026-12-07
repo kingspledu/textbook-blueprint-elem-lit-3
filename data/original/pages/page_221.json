@@ -1,0 +1,337 @@
+{
+  "page_id": "PAGE_221",
+  "page_number": 221,
+  "printed_page": 209,
+  "unit_id": "UNIT_013",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_activity",
+  "pedagogical_purpose": "Guided sentence writing using Unit 13 vocabulary.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_221.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.301
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 15 Finding and correcting mistakes",
+      "normalized_text": "ACTIVITY 15 Finding and correcting mistakes",
+      "position": {
+        "x": 25.9,
+        "y": 24.03,
+        "width": 105.63,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Circ1e the mistake(s) in each sentence. The number in parentheses ( ) is the number ofmistakes",
+      "normalized_text": "Circ1e the mistake(s) in each sentence. The number in parentheses ( ) is the number ofmistakes",
+      "position": {
+        "x": 26.24,
+        "y": 31.99,
+        "width": 154.89,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that sentence. write the sentences correctly.",
+      "normalized_text": "that sentence. write the sentences correctly.",
+      "position": {
+        "x": 30.3,
+        "y": 37.07,
+        "width": 80.07,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Fatima is from Saudi Arabia, and she speaks English very good. (1)",
+      "normalized_text": "1. Fatima is from Saudi Arabia, and she speaks English very good. (1)",
+      "position": {
+        "x": 27.93,
+        "y": 48.07,
+        "width": 113.41,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. She takes three years ofEnglish in high school, and now she takes English classes at very",
+      "normalized_text": "2. She takes three years ofEnglish in high school, and now she takes English classes at very",
+      "position": {
+        "x": 27.59,
+        "y": 63.47,
+        "width": 149.3,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "good university. (2)",
+      "normalized_text": "good university. (2)",
+      "position": {
+        "x": 33.01,
+        "y": 68.55,
+        "width": 30.98,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Lucas and Thomas is from the Netherlands, and we speak English well. (2)",
+      "normalized_text": "3. Lucas and Thomas is from the Netherlands, and we speak English well. (2)",
+      "position": {
+        "x": 27.42,
+        "y": 94.27,
+        "width": 126.79,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Students in the NetherIands study English for very 1이평 time, so many ofthem speak",
+      "normalized_text": "4. Students in the NetherIands study English for very 1이평 time, so many ofthem speak",
+      "position": {
+        "x": 27.42,
+        "y": 109.68,
+        "width": 143.71,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "English extremely well. (1)",
+      "normalized_text": "English extremely well. (1)",
+      "position": {
+        "x": 33.01,
+        "y": 114.75,
+        "width": 43.16,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. *하0k0 is from Japan, and she is wants to improve his English conversation ability. (2)",
+      "normalized_text": "5. *하0k0 is from Japan, and she is wants to improve his English conversation ability. (2)",
+      "position": {
+        "x": 27.25,
+        "y": 140.48,
+        "width": 143.04,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. Students in Japan did 1叡)t have many chances t0 use their English but many sd1001s want to",
+      "normalized_text": "6. Students in Japan did 1叡)t have many chances t0 use their English but many sd1001s want to",
+      "position": {
+        "x": 27.25,
+        "y": 155.88,
+        "width": 154.21,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "change this situation. (2)",
+      "normalized_text": "change this situation. (2)",
+      "position": {
+        "x": 32.67,
+        "y": 160.96,
+        "width": 39.95,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "English långuage classes foiadults",
+      "normalized_text": "English långuage classes foiadults",
+      "position": {
+        "x": 131.86,
+        "y": 190.24,
+        "width": 59.75,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "at The British Council in Du i, UAE",
+      "normalized_text": "at The British Council in Du i, UAE",
+      "position": {
+        "x": 131.86,
+        "y": 195.15,
+        "width": 60.43,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "209",
+      "normalized_text": "209",
+      "position": {
+        "x": 196.87,
+        "y": 276.56,
+        "width": 5.42,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_221_01",
+      "type": "photo_or_illustration",
+      "x_mm": 24.88,
+      "y_mm": 187.19,
+      "width_mm": 185.02,
+      "height_mm": 100.54,
+      "coverage_ratio": 0.298
+    }
+  ]
+}

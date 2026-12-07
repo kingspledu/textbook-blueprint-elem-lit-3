@@ -1,0 +1,197 @@
+{
+  "page_id": "PAGE_172",
+  "page_number": 172,
+  "printed_page": 160,
+  "unit_id": "UNIT_011",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_left",
+  "pedagogical_purpose": "Unit 11 left opener with hero photo and 3 core learning objectives.",
+  "layout_id": "TPL_UNIT_OPENER_LEFT",
+  "source_image": "assets/original_pages/page_172.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.748
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "111",
+      "normalized_text": "111",
+      "position": {
+        "x": 27.59,
+        "y": 21.66,
+        "width": 15.91,
+        "height": 18.45,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "The",
+      "normalized_text": "The",
+      "position": {
+        "x": 46.72,
+        "y": 24.88,
+        "width": 19.81,
+        "height": 9.14,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "ple Past",
+      "normalized_text": "ple Past",
+      "position": {
+        "x": 89.38,
+        "y": 25.22,
+        "width": 37.24,
+        "height": 12.19,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "1",
+      "normalized_text": "1",
+      "position": {
+        "x": 76.85,
+        "y": 28.77,
+        "width": 2.71,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "opener_label",
+      "content_type": "label",
+      "original_text": "OBJECTIVES • Write sentences with the simple past",
+      "normalized_text": "OBJECTIVES • Write sentences with the simple past",
+      "position": {
+        "x": 27.25,
+        "y": 241.19,
+        "width": 105.46,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "• Spell common words with the sound Of aw in straw",
+      "normalized_text": "• Spell common words with the sound Of aw in straw",
+      "position": {
+        "x": 63.14,
+        "y": 247.11,
+        "width": 96.82,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "• Write about an important personal event in the past",
+      "normalized_text": "• Write about an important personal event in the past",
+      "position": {
+        "x": 63.14,
+        "y": 252.86,
+        "width": 95.3,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "160",
+      "normalized_text": "160",
+      "position": {
+        "x": 7.62,
+        "y": 274.02,
+        "width": 5.08,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_172_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.9,
+      "height_mm": 297.04,
+      "coverage_ratio": 0.748
+    }
+  ]
+}

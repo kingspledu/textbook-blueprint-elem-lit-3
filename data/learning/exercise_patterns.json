@@ -1,36 +1,15 @@
 {
-  "patterns": [
-    {
-      "type": "INTRODUCTIONS",
-      "structure": "2 cartoon scenes with speech bubbles + partner practice prompt"
-    },
-    {
-      "type": "DIALOGUE",
-      "structure": "Setting + Illustration + 10-14 alternating turns"
-    },
-    {
-      "type": "SUBSTITUTION",
-      "structure": "Model sentence + 6-20 numbered cue words/phrases for oral substitution"
-    },
-    {
-      "type": "REPETITION",
-      "structure": "Chart/Map visual cues + model sentences for choral repetition"
-    },
-    {
-      "type": "Q & A DRILL",
-      "structure": "Teacher/Student paired Q&A transformation cues"
-    },
-    {
-      "type": "RESPONSE DRILL",
-      "structure": "Prompt statement/question requiring patterned affirmative/negative response"
-    },
-    {
-      "type": "CONVERSATION",
-      "structure": "Guided role-play or Functional Questions (1-12) with model Q&A"
-    },
-    {
-      "type": "REVIEW: INTERVIEW & STOPWATCH",
-      "structure": "Open-ended partner interview + timed fluency speed drill"
-    }
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_001",
+  "exercise_patterns": [
+    { "pattern_id": "EX_IDENTIFY", "name": "Identification & Circling", "section": "Grammar for Writing", "item_count": "6-10", "response_mode": "underline_or_circle" },
+    { "pattern_id": "EX_FILL_BLANK", "name": "Fill-in-the-Blank Grammar Drill", "section": "Grammar for Writing", "item_count": "6-10", "response_mode": "inline_blank" },
+    { "pattern_id": "EX_VOCAB_CHECK", "name": "Which Words Do You Know?", "section": "Building Better Vocabulary and Spelling", "item_count": "30-40 words", "response_mode": "checkbox_grid" },
+    { "pattern_id": "EX_SPELLING_MATCH", "name": "Spelling Pattern & Photo Match", "section": "Building Better Vocabulary and Spelling", "item_count": "6-12", "response_mode": "write_word_under_photo" },
+    { "pattern_id": "EX_SCRAMBLED", "name": "Scrambled Sentences", "section": "Building Better Sentences with Vocabulary", "item_count": "5-6", "response_mode": "full_line_rewrite" },
+    { "pattern_id": "EX_ERROR_FIX", "name": "Finding and Correcting Mistakes", "section": "Building Better Sentences with Vocabulary", "item_count": "6", "response_mode": "circle_and_rewrite_with_model" },
+    { "pattern_id": "EX_WRITE_ORIGINAL", "name": "Writing Sentences with Vocabulary", "section": "Building Better Sentences with Vocabulary", "item_count": "5-6", "response_mode": "open_sentence_writing" },
+    { "pattern_id": "EX_CLOZE_PARA", "name": "Completing a Paragraph (Word Bank)", "section": "Writing", "item_count": "8 blanks", "response_mode": "word_bank_cloze" },
+    { "pattern_id": "EX_GUIDED_WRITE", "name": "Guided Writing & Peer Editing", "section": "Writing", "item_count": "1 paragraph + 4-item checklist", "response_mode": "original_paragraph" }
   ]
 }

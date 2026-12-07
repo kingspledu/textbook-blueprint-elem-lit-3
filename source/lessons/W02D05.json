@@ -1,0 +1,174 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "lesson_id": "W02D05",
+  "week": 2,
+  "day": 5,
+  "title": {
+    "body_title": "바다를 살려야 해!",
+    "toc_title": "바다를 살려야 해!",
+    "title_mismatch": false
+  },
+  "genre": "생활문",
+  "subject": "과학",
+  "grade_term": "5-2",
+  "pages": {
+    "passage": 66,
+    "worksheet": 67,
+    "passage_pdf": 26,
+    "worksheet_pdf": 27
+  },
+  "passage_structure": {
+    "paragraph_count": 3,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "기름 유출 사고 뉴스 시청과 기름 유출의 의미",
+        "verified_text": "텔레비전에서 기름 *유출 사고를 다룬 뉴스가 나오고 있었다.\n“큰일이네. 이번 기름 유출 사고는 좀 심각한데.”\n아빠가 걱정스러운 얼굴로 말씀하셨다.\n“아빠, 기름 유출이 뭐예요?”\n“기름 유출이란 배에서 기름이 흘러나와 바다로 퍼지는 것을 말한단다.”"
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "기름 유출로 인한 피해",
+        "verified_text": "아빠의 말이 잘 이해되지 않아 물었다.\n“그런데 기름 유출이 왜 큰일이에요?”\n“기름이 유출되면 바다에 사는 생물들뿐만 아니라, 어민들, 더 나아가서는 우리 모두가 피해를 입게 된단다. 바다에 퍼진 기름은 *독성이 있어서 바다 생물들에게 매우 해롭지. 또한, 바다의 윗부분을 덮어 버린 기름은 햇빛과 산소가 바닷속으로 들어가는 것을 막아 바다에 사는 생물들을 죽게 만든단다. 결국 바다가 오염되면서 물고기를 잡으며 사는 어민들도 피해를 입고, 해산물을 먹는 우리도 피해를 입는 거란다.”"
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "기름 제거 방법과 글쓴이의 바람",
+        "verified_text": "기름 유출이 엄청난 피해를 가져온다는 이야기를 듣고 나도 아빠처럼 표정이 심각해졌다.\n“정말 큰일이네요. 그럼 어떻게 해야 하는 거예요?”\n“기름이 유출되면 피해를 막기 위해 가능한 빨리 바닷물에서 기름을 *제거해야 해. 기름을 제거하는 방법에는 여러 가지가 있는데, 다양한 것을 이용해 기름을 빨아들이거나 기계를 사용해 바닷물에서 기름을 분리하기도 한단다.”\n나는 아빠의 말씀을 들으며 바다가 빨리 깨끗해졌으면 좋겠다고 생각했다."
+      }
+    ],
+    "image_slots": [
+      {
+        "slot_id": "IMG_W02D05_01",
+        "asset_id": "SRC_P066_OIL_SPILL_NEWS",
+        "caption": "아빠와 아이가 텔레비전 기름 유출 뉴스 속보를 보는 삽화"
+      }
+    ],
+    "glossary_slots": [
+      { "term": "유출", "definition": "밖으로 흘러 나가거나 흘려 내보냄." },
+      { "term": "독성", "definition": "독이 있는 성분." },
+      { "term": "제거", "definition": "없애 버림." }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "기름 유출 사고",
+        "keyword_is_blank": false,
+        "keyword_answer": "기름 유출 사고",
+        "main_sentence_template": "“기름 유출이란 배에서 (        )이 흘러나와 바다로 퍼지는 것을 말한단다.”",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_1_1", "answer": "기름" }
+        ],
+        "main_sentence_full": "“기름 유출이란 배에서 기름이 흘러나와 바다로 퍼지는 것을 말한단다.”"
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "기름 (        ) 피해",
+        "keyword_is_blank": true,
+        "keyword_answer": "유출",
+        "keyword_full": "기름 유출 피해",
+        "main_sentence_template": "“기름이 유출되면 바다에 사는 (        )들뿐만 아니라, 어민들, 더 나아가서는 우리 모두가 (        )를 입게 된단다.”",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_2_1", "answer": "생물" },
+          { "blank_id": "B_CORE_2_2", "answer": "피해" }
+        ],
+        "main_sentence_full": "“기름이 유출되면 바다에 사는 생물들뿐만 아니라, 어민들, 더 나아가서는 우리 모두가 피해를 입게 된단다.”"
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "기름 제거 방법",
+        "keyword_is_blank": false,
+        "keyword_answer": "기름 제거 방법",
+        "main_sentence_template": "“기름이 (        )되면 피해를 막기 위해 가능한 빨리 바닷물에서 기름을 (        )해야 해.”",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_3_1", "answer": "유출" },
+          { "blank_id": "B_CORE_3_2", "answer": "제거" }
+        ],
+        "main_sentence_full": "“기름이 유출되면 피해를 막기 위해 가능한 빨리 바닷물에서 기름을 제거해야 해.”"
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "기름 유출 사고",
+      "keyword_is_blank": false,
+      "keyword_answer": "기름 유출 사고",
+      "main_sentence_prefix": "나는 아빠의 말씀을 들으며",
+      "main_sentence_blank_lines": 2,
+      "main_sentence_blank_answer": "바다가 빨리 깨끗해졌으면 좋겠다고 생각했다.",
+      "main_sentence_full": "나는 아빠의 말씀을 들으며 바다가 빨리 깨끗해졌으면 좋겠다고 생각했다."
+    },
+    "summary_organizer": {
+      "type": "cause_and_effect_flow",
+      "title": "기름 유출 사고",
+      "steps": [
+        {
+          "step_id": "STEP_1",
+          "items": [
+            {
+              "segments": [
+                { "type": "text", "value": "• 바다에 퍼진 기름은 " },
+                { "type": "syllable_blank", "syllable_count": 2, "answer": "독성" },
+                { "type": "text", "value": "이 있다." }
+              ]
+            },
+            {
+              "segments": [
+                { "type": "text", "value": "• 기름이 바다의 윗부분을 덮어 " },
+                { "type": "syllable_blank", "syllable_count": 2, "answer": "햇빛" },
+                { "type": "text", "value": "과 " },
+                { "type": "syllable_blank", "syllable_count": 2, "answer": "산소" },
+                { "type": "text", "value": "를 막는다." }
+              ]
+            }
+          ]
+        },
+        {
+          "step_id": "STEP_2",
+          "items": [
+            {
+              "segments": [
+                { "type": "text", "value": "바다 생물들을 죽게 만든다." }
+              ]
+            }
+          ]
+        },
+        {
+          "step_id": "STEP_3",
+          "items": [
+            {
+              "segments": [
+                { "type": "syllable_blank", "syllable_count": 2, "answer": "어민" },
+                { "type": "text", "value": "과 우리 모두에게 피해를 입힌다." }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "one_sentence_summary": {
+      "segments": [
+        { "type": "text", "value": "기름이 " },
+        { "type": "line_blank", "answer": "유출" },
+        { "type": "text", "value": "되면 바다 생물과 어민들, 우리 모두가 " },
+        { "type": "line_blank", "answer": "피해" },
+        { "type": "text", "value": "를 입기 때문에\n가능한 빨리 기름이 제거되어 " },
+        { "type": "line_blank", "answer": "바다" },
+        { "type": "text", "value": "가 깨끗해졌으면 좋겠다고 생각했다." }
+      ],
+      "answer": "기름이 유출되면 바다 생물과 어민들, 우리 모두가 피해를 입기 때문에 가능한 빨리 기름이 제거되어 바다가 깨끗해졌으면 좋겠다고 생각했다."
+    }
+  },
+  "answer_key_ref": "ANSWER_W02D05",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_26_27_65",
+    "notes": [
+      "대화 형식의 생활문으로 각 문단 내 줄바꿈과 큰따옴표 대화를 원문 그대로 보존함.",
+      "정답과 해설 105쪽(PDF 65쪽)과 전 문항 대조 완료."
+    ]
+  }
+}

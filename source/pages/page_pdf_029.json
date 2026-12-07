@@ -1,0 +1,28 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "page_id": "PRINTED_069",
+  "pdf_page_index": 29,
+  "printed_page_number": 69,
+  "page_type": "WEEK_DIVIDER",
+  "week_id": "W03",
+  "lesson_id": null,
+  "template_id": "TPL_WEEK_DIVIDER",
+  "page_size": {
+    "width_pt": 566.4,
+    "height_pt": 835.4,
+    "source": "scanned_pdf_canvas"
+  },
+  "sections": [],
+  "layout": {
+    "coordinate_system": "normalized_page",
+    "blocks": []
+  },
+  "source_image": {
+    "asset_id": "SRC_PDF_PAGE_029",
+    "file_path": "assets/original_page_images/page_pdf_029.png"
+  },
+  "verification": {
+    "ocr_status": "direct_vision_extracted",
+    "visual_review_status": "ai_visually_verified"
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "page_id": "PAGE_220",
+  "page_number": 220,
+  "printed_page": 208,
+  "unit_id": "UNIT_013",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_workshop",
+  "pedagogical_purpose": "Synthesize grammar and vocabulary via scrambled sentences and error correction.",
+  "layout_id": "TPL_SENTENCES_WORKSHOP",
+  "source_image": "assets/original_pages/page_220.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.284
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "BUILDING BETTER SENTENCES",
+      "normalized_text": "BUILDING BETTER SENTENCES",
+      "position": {
+        "x": 29.12,
+        "y": 23.36,
+        "width": 113.75,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WITH VOCABULARY",
+      "normalized_text": "WITH VOCABULARY",
+      "position": {
+        "x": 28.78,
+        "y": 30.47,
+        "width": 71.6,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 14 ScrambIed sentences",
+      "normalized_text": "ACTIVITY 14 ScrambIed sentences",
+      "position": {
+        "x": 28.61,
+        "y": 46.21,
+        "width": 81.76,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unscramble the words and phrases tO write correct sentences. If there is a comma, it must Stay",
+      "normalized_text": "Unscramble the words and phrases tO write correct sentences. If there is a comma, it must Stay",
+      "position": {
+        "x": 28.61,
+        "y": 54.5,
+        "width": 153.02,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "with its word as shown. DO not add any commas. Use correct capital letters and punctuation.",
+      "normalized_text": "with its word as shown. DO not add any commas. Use correct capital letters and punctuation.",
+      "position": {
+        "x": 28.44,
+        "y": 59.24,
+        "width": 150.99,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. a/ hokkaido / is / in / island / northernjapan / large",
+      "normalized_text": "1. a/ hokkaido / is / in / island / northernjapan / large",
+      "position": {
+        "x": 30.47,
+        "y": 70.41,
+        "width": 89.88,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2• capital / ofhokkaido / is / sapporo / the",
+      "normalized_text": "2• capital / ofhokkaido / is / sapporo / the",
+      "position": {
+        "x": 30.3,
+        "y": 85.81,
+        "width": 69.57,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. because / pe叩le / visit / see / the snow and ice / they / want to / hokkaido / in the winter",
+      "normalized_text": "3. because / pe叩le / visit / see / the snow and ice / they / want to / hokkaido / in the winter",
+      "position": {
+        "x": 30.13,
+        "y": 101.21,
+        "width": 150.32,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. because / hokkaido / has / very 101뾩 winters / so far north, / is / it",
+      "normalized_text": "4. because / hokkaido / has / very 101뾩 winters / so far north, / is / it",
+      "position": {
+        "x": 30.13,
+        "y": 116.62,
+        "width": 111.55,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. is / around -8 degrees / celsius / in january, / the temperature",
+      "normalized_text": "5. is / around -8 degrees / celsius / in january, / the temperature",
+      "position": {
+        "x": 30.13,
+        "y": 132.02,
+        "width": 104.27,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. snow festival / every / there is / a/ february",
+      "normalized_text": "6. snow festival / every / there is / a/ february",
+      "position": {
+        "x": 30.13,
+        "y": 147.42,
+        "width": 75.83,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. sculptures / with / the snow and ice / build / huge / people",
+      "normalized_text": "7. sculptures / with / the snow and ice / build / huge / people",
+      "position": {
+        "x": 30.13,
+        "y": 162.65,
+        "width": 100.21,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. the / sapporo / is / very / snow festival / p叩ular",
+      "normalized_text": "8. the / sapporo / is / very / snow festival / p叩ular",
+      "position": {
+        "x": 29.96,
+        "y": 178.05,
+        "width": 83.28,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Dinosaurs carved in snow",
+      "normalized_text": "Dinosaurs carved in snow",
+      "position": {
+        "x": 130.68,
+        "y": 201.92,
+        "width": 43.33,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the Sapporo Snow Festival",
+      "normalized_text": "the Sapporo Snow Festival",
+      "position": {
+        "x": 130.34,
+        "y": 206.32,
+        "width": 45.7,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "&凸4-",
+      "normalized_text": "&凸4-",
+      "position": {
+        "x": 135.25,
+        "y": 271.99,
+        "width": 44.18,
+        "height": 15.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "208",
+      "normalized_text": "208",
+      "position": {
+        "x": 7.96,
+        "y": 275.54,
+        "width": 5.42,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "IT",
+      "normalized_text": "IT",
+      "position": {
+        "x": 22.34,
+        "y": 275.54,
+        "width": 2.54,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_220_02",
+      "type": "photo_or_illustration",
+      "x_mm": 28.78,
+      "y_mm": 18.28,
+      "width_mm": 181.12,
+      "height_mm": 20.99,
+      "coverage_ratio": 0.061
+    },
+    {
+      "region_id": "IMG_220_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 196.84,
+      "width_mm": 185.69,
+      "height_mm": 90.21,
+      "coverage_ratio": 0.269
+    }
+  ]
+}

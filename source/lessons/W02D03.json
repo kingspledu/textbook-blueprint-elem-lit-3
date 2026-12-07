@@ -1,0 +1,168 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "lesson_id": "W02D03",
+  "week": 2,
+  "day": 3,
+  "title": {
+    "body_title": "소중한 문화유산, 보물과 국보",
+    "toc_title": "소중한 국가유산, 보물과 국보",
+    "title_mismatch": true,
+    "review_note": "목차에는 '소중한 국가유산, 보물과 국보'로 표기되어 있으나 본문(62쪽), 학습지(63쪽), 정답과 해설(104쪽)에는 모두 '소중한 문화유산, 보물과 국보'로 표기됨."
+  },
+  "genre": "설명문",
+  "subject": "사회",
+  "grade_term": "4-1",
+  "pages": {
+    "passage": 62,
+    "worksheet": 63,
+    "passage_pdf": 22,
+    "worksheet_pdf": 23
+  },
+  "passage_structure": {
+    "paragraph_count": 4,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "보물과 국보의 공통 목적과 문제 제기",
+        "verified_text": "흥인지문과 숭례문은 서로 비슷해 보이는데 왜 하나는 보물이고 다른 하나는 국보일까요? 보물과 국보는 어떻게 정해질까요? 보물과 국보는 모두 우리나라의 *문화유산 중에서 더 잘 관리하고 보존하기 위해 정해진 것이에요. 그렇다면 둘의 차이점은 무엇일까요?"
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "보물의 정의와 지정 현황",
+        "verified_text": "먼저 ‘보물’이란 우리나라의 유형 문화유산 중에서 특별히 소중하게 아껴야 할 것을 정해 나라에서 법으로 보호하는 문화유산을 말해요. 흥인지문을 비롯해 *보신각종 등 현재 2200점이 넘는 문화유산이 보물로 지정되어 있어요."
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "국보의 정의와 지정 현황",
+        "verified_text": "‘국보’는 보물에 해당하는 문화유산 중, 특별히 뛰어나고 중요한 것들을 뽑아 정한 거예요. 만든 지 오래되었거나 *제작 기술이 뛰어나서 비슷한 것이 없고 가치가 큰 것들이 국보로 지정되지요. 그래서 국보는 보물에 비해 그 수가 적어요. 서울의 숭례문을 비롯해 *원각사지 십층 석탑 등 300점이 넘는 문화유산이 국보로 지정되어 있어요."
+      },
+      {
+        "paragraph_number": 4,
+        "label": "4문단",
+        "role": "보물과 국보의 분류 기준 변화와 소중한 가치",
+        "verified_text": "보물과 국보가 엄격한 기준에 따라 나뉘는 것은 아니에요. 과거에는 보물이나 국보에 ‘제1호’, ‘제2호’와 같은 번호를 붙여 분류하기도 했지만, 지금은 번호를 붙이지 않아요. 정해진 순서나 번호에 상관없이 높은 가치를 인정받기 때문이지요. 따라서 보물과 국보 모두 아끼고 보존해야 할 우리나라의 소중한 문화유산이랍니다."
+      }
+    ],
+    "image_slots": [
+      {
+        "slot_id": "IMG_W02D03_01",
+        "asset_id": "SRC_P062_SUNGNEMUN",
+        "caption": "▲ 국보, 서울 숭례문"
+      }
+    ],
+    "glossary_slots": [
+      { "term": "문화유산", "definition": "국가유산 중에서 눈으로 볼 수 있고 손으로 만질 수 있는 것." },
+      { "term": "보신각종", "definition": "서울 종로에 위치한 보신각 안에 있는 종." },
+      { "term": "제작", "definition": "재료를 가지고 새로운 물건이나 예술 작품을 만듦." },
+      { "term": "원각사지 십층 석탑", "definition": "서울 종로 탑골 공원 안에 있는 조선 시대의 탑." }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "보물과 국보",
+        "keyword_is_blank": false,
+        "keyword_answer": "보물과 국보",
+        "main_sentence_template": "보물과 국보는 모두 우리나라의 ________ 중에서 더 잘 관리하고 보존하기 위해 정해진 것이에요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_1_1", "answer": "문화유산" }
+        ],
+        "main_sentence_full": "보물과 국보는 모두 우리나라의 문화유산 중에서 더 잘 관리하고 보존하기 위해 정해진 것이에요."
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "보물",
+        "keyword_is_blank": false,
+        "keyword_answer": "보물",
+        "main_sentence_template": "먼저 ‘보물’이란 우리나라의 문화유산 중에서 특별히 소중하게 아껴야 할 것을 정해 나라에서 법으로 (        )하는 (        )을 말해요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_2_1", "answer": "보호" },
+          { "blank_id": "B_CORE_2_2", "answer": "문화유산" }
+        ],
+        "main_sentence_full": "먼저 ‘보물’이란 우리나라의 문화유산 중에서 특별히 소중하게 아껴야 할 것을 정해 나라에서 법으로 보호하는 문화유산을 말해요."
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "(        )",
+        "keyword_is_blank": true,
+        "keyword_answer": "국보",
+        "main_sentence_template": "‘국보’는 (        )에 해당하는 문화유산 중, 특별히 뛰어나고 중요한 것들을 뽑아 정한 거예요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_3_1", "answer": "보물" }
+        ],
+        "main_sentence_full": "‘국보’는 보물에 해당하는 문화유산 중, 특별히 뛰어나고 중요한 것들을 뽑아 정한 거예요."
+      },
+      {
+        "paragraph_number": 4,
+        "keyword_display": "보물과 국보",
+        "keyword_is_blank": false,
+        "keyword_answer": "보물과 국보",
+        "main_sentence_template": "보물과 국보가 엄격한 (        )에 따라 나뉘는 것은 아니에요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_4_1", "answer": "기준" }
+        ],
+        "main_sentence_full": "보물과 국보가 엄격한 기준에 따라 나뉘는 것은 아니에요."
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "보물과 국보",
+      "keyword_is_blank": false,
+      "keyword_answer": "보물과 국보",
+      "main_sentence_prefix": "따라서 보물과 국보 모두",
+      "main_sentence_blank_lines": 2,
+      "main_sentence_blank_answer": "아끼고 보존해야 할 우리나라의 소중한 문화유산이랍니다.",
+      "main_sentence_full": "따라서 보물과 국보 모두 아끼고 보존해야 할 우리나라의 소중한 문화유산이랍니다."
+    },
+    "summary_organizer": {
+      "type": "venn_diagram",
+      "left": {
+        "label": "보물",
+        "segments": [
+          { "type": "text", "value": "문화유산 중에서 특별히 소중하게 아껴야 할 것을 정해\n" },
+          { "type": "syllable_blank", "syllable_count": 2, "answer": "나라" },
+          { "type": "text", "value": "에서 " },
+          { "type": "syllable_blank", "syllable_count": 1, "answer": "법" },
+          { "type": "text", "value": "으로\n보호하는 문화유산" }
+        ]
+      },
+      "center": {
+        "segments": [
+          { "type": "text", "value": "우리나라의\n소중한\n문화유산" }
+        ]
+      },
+      "right": {
+        "label": "국보",
+        "segments": [
+          { "type": "syllable_blank", "syllable_count": 2, "answer": "보물" },
+          { "type": "text", "value": "에 해당하는\n문화유산 중 특별히 뛰어나고 중요한 것을 뽑아 정한 문화유산" }
+        ]
+      }
+    },
+    "one_sentence_summary": {
+      "segments": [
+        { "type": "line_blank", "answer": "보물" },
+        { "type": "text", "value": "이란 문화유산 중 특별히 소중하게 아껴야 할 것을 법으로 보호하는 문화\n유산이고, " },
+        { "type": "line_blank", "answer": "국보" },
+        { "type": "text", "value": "는 보물에 해당하는 문화유산 중 특별히 뛰어나고 중요한 것들\n을 뽑아 정한 것으로, 모두 우리나라의 " },
+        { "type": "line_blank", "answer": "소중한" },
+        { "type": "text", "value": " 문화유산이다." }
+      ],
+      "answer": "보물이란 문화유산 중 특별히 소중하게 아껴야 할 것을 법으로 보호하는 문화유산이고, 국보는 보물에 해당하는 문화유산 중 특별히 뛰어나고 중요한 것들을 뽑아 정한 것으로, 모두 우리나라의 소중한 문화유산이다."
+    }
+  },
+  "answer_key_ref": "ANSWER_W02D03",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_22_23_64",
+    "notes": [
+      "목차 제목('소중한 국가유산, 보물과 국보')과 본문 제목('소중한 문화유산, 보물과 국보') 불일치(title_mismatch=true) 보존.",
+      "정답과 해설 104쪽 도움말에는 '공통점에 해당하는 빈칸에는 문화유산이 들어가야 합니다'라고 서술되어 있으나, 실제 63쪽 학습지 및 104쪽 도식에서는 가운데 '우리나라의 소중한 문화유산'에 빈칸 없이 완성 텍스트로 인쇄됨.",
+      "정답과 해설 104쪽(PDF 64쪽)과 전 문항 대조 완료."
+    ]
+  }
+}

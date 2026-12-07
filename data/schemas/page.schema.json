@@ -1,142 +1,85 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "TextbookBlueprintPage",
+  "$id": "https://textbook-blueprint.local/schemas/page.schema.json",
+  "title": "Single Page Blueprint Schema",
   "type": "object",
   "required": [
     "page_id",
-    "scan_index",
+    "page_number",
     "unit_id",
     "page_type",
     "layout_id",
-    "is_blank",
+    "dimensions",
     "reading_order",
     "text_blocks",
-    "source_asset",
-    "extraction_method"
+    "image_regions"
   ],
   "properties": {
-    "page_id": {
-      "type": "string",
-      "pattern": "^PAGE_[0-9]{3}$"
-    },
-    "scan_index": {
-      "type": "integer",
-      "minimum": 1,
-      "maximum": 101
-    },
-    "printed_page_number": {
-      "type": [
-        "integer",
-        "null"
-      ]
-    },
-    "canonical_reading_order_index": {
-      "type": [
-        "integer",
-        "null"
-      ]
-    },
-    "unit_id": {
-      "type": "string",
-      "enum": [
-        "FRONT_MATTER",
-        "CONTENTS",
-        "UNIT_001",
-        "UNIT_002",
-        "UNIT_003",
-        "BLANK"
-      ]
-    },
-    "day_number": {
-      "type": [
-        "integer",
-        "null"
-      ]
-    },
-    "page_type": {
-      "type": "string"
-    },
-    "layout_id": {
-      "type": "string"
-    },
-    "is_blank": {
-      "type": "boolean"
-    },
-    "reading_order": {
-      "type": "array",
-      "items": {
-        "type": "string"
+    "page_id": { "type": "string", "pattern": "^PAGE_[0-9]{3}$" },
+    "page_number": { "type": "integer", "minimum": 1 },
+    "printed_page": { "type": ["string", "integer", "null"] },
+    "unit_id": { "type": "string" },
+    "section_id": { "type": ["string", "null"] },
+    "page_type": { "type": "string" },
+    "pedagogical_purpose": { "type": "string" },
+    "layout_id": { "type": "string" },
+    "source_image": { "type": "string" },
+    "dimensions": {
+      "type": "object",
+      "required": ["width_mm", "height_mm"],
+      "properties": {
+        "width_mm": { "type": "number" },
+        "height_mm": { "type": "number" },
+        "width_pt": { "type": "number" },
+        "height_pt": { "type": "number" }
       }
     },
+    "reading_order": { "type": "array", "items": { "type": "string" } },
     "text_blocks": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": [
-          "block_id",
-          "component_type",
-          "content_type",
-          "original_text",
-          "normalized_text",
-          "style_id",
-          "position_mm",
-          "slot_id"
-        ],
+        "required": ["block_id", "component_type", "content_type", "original_text", "normalized_text", "position", "style_id"],
         "properties": {
-          "block_id": {
-            "type": "string"
-          },
-          "slot_id": {
-            "type": "string"
-          },
-          "component_type": {
-            "type": "string"
-          },
-          "content_type": {
-            "type": "string"
-          },
-          "original_text": {
-            "type": "string"
-          },
-          "normalized_text": {
-            "type": "string"
-          },
-          "style_id": {
-            "type": "string"
-          },
-          "position_mm": {
+          "block_id": { "type": "string" },
+          "component_type": { "type": "string" },
+          "content_type": { "type": "string" },
+          "original_text": { "type": "string" },
+          "normalized_text": { "type": "string" },
+          "position": {
             "type": "object",
-            "required": [
-              "x",
-              "y",
-              "width",
-              "height",
-              "unit"
-            ],
+            "required": ["x", "y", "width", "height", "unit"],
             "properties": {
-              "x": {
-                "type": "number"
-              },
-              "y": {
-                "type": "number"
-              },
-              "width": {
-                "type": "number"
-              },
-              "height": {
-                "type": "number"
-              },
-              "unit": {
-                "type": "string",
-                "const": "mm"
-              }
+              "x": { "type": "number" },
+              "y": { "type": "number" },
+              "width": { "type": "number" },
+              "height": { "type": "number" },
+              "unit": { "type": "string" }
             }
-          }
+          },
+          "style_id": { "type": "string" },
+          "slot_id": { "type": ["string", "null"] },
+          "is_fixed": { "type": "boolean" },
+          "ocr_corrected": { "type": "boolean" },
+          "confidence": { "type": "number" }
         }
       }
     },
-    "extraction_method": {
-      "type": "string"
+    "image_regions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["region_id", "type", "x_mm", "y_mm", "width_mm", "height_mm"],
+        "properties": {
+          "region_id": { "type": "string" },
+          "type": { "type": "string" },
+          "x_mm": { "type": "number" },
+          "y_mm": { "type": "number" },
+          "width_mm": { "type": "number" },
+          "height_mm": { "type": "number" },
+          "coverage_ratio": { "type": "number" }
+        }
+      }
     }
   }
 }

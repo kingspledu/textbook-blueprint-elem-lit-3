@@ -3,50 +3,53 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TEXTBOOK BLUEPRINT — AI 교재 역설계 및 동일 판본 레퍼런스 시스템</title>
-  <link rel="stylesheet" href="templates/styles/portal.css" />
-  <link rel="stylesheet" href="templates/styles/edition.css" />
+  <title>TEXTBOOK BLUEPRINT — 초등 문해력 한 문장 정리의 힘 기본편 3권 AI 레퍼런스</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%232563eb'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>한</text></svg>" />
+  <link rel="stylesheet" href="site/styles.css" />
 </head>
 <body>
-  <aside class="sidebar">
-    <div class="brand">
-      <div class="brand-badge">SDA Level 1 · Blueprint</div>
-      <h1>TEXTBOOK BLUEPRINT</h1>
-      <p>You Too Can Speak English (101p)</p>
-    </div>
-    <ul class="nav-list" id="nav-list">
-      <li class="nav-item active" data-tab="overview"><span class="nav-num">01</span>Overview</li>
-      <li class="nav-item" data-tab="original"><span class="nav-num">02</span>Original Textbook</li>
-      <li class="nav-item" data-tab="json"><span class="nav-num">03</span>JSON Reference</li>
-      <li class="nav-item" data-tab="architecture"><span class="nav-num">04</span>Book Architecture</li>
-      <li class="nav-item" data-tab="blueprint"><span class="nav-num">05</span>Page Blueprint</li>
-      <li class="nav-item" data-tab="design"><span class="nav-num">06</span>Design System</li>
-      <li class="nav-item" data-tab="components"><span class="nav-num">07</span>Component Library</li>
-      <li class="nav-item" data-tab="learning"><span class="nav-num">08</span>Learning Structure</li>
-      <li class="nav-item" data-tab="rules"><span class="nav-num">09</span>Content Gen Rules</li>
-      <li class="nav-item" data-tab="ai-docs"><span class="nav-num">10</span>AI Instructions</li>
-      <li class="nav-item" data-tab="preview"><span class="nav-num">11</span>Live Preview</li>
-      <li class="nav-item" data-tab="validation"><span class="nav-num">12</span>Validation</li>
-      <li class="nav-item" data-tab="export"><span class="nav-num">13</span>Export</li>
-    </ul>
-  </aside>
-
-  <div class="main">
-    <header class="topbar">
-      <h2 id="page-title">01. Overview</h2>
-      <div class="topbar-meta">
-        <span class="pill pass" id="status-pill">Loading datasets…</span>
-        <span id="meta-summary">JIS B5 (182×257mm) · Gemini Direct Vision</span>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">TEXTBOOK BLUEPRINT</div>
+        <h1>한 문장 정리의 힘</h1>
+        <p>기본편 3권 · 초등 4~5학년 · AI 재현 레퍼런스</p>
       </div>
-    </header>
-    <main class="content" id="app-content">
-      <div class="card">데이터베이스를 불러오는 중입니다…</div>
+      <nav class="nav" id="sidebarNav">
+        <button class="nav-item active" data-view="overview"><span>01</span> Overview</button>
+        <button class="nav-item" data-view="source-pdf"><span>02</span> Source PDF (71p)</button>
+        <button class="nav-item" data-view="architecture"><span>03</span> Book Architecture</button>
+        <button class="nav-item" data-view="lessons"><span>04</span> Lesson Library (20)</button>
+        <button class="nav-item" data-view="blueprint"><span>05</span> Page Blueprint</button>
+        <button class="nav-item" data-view="components"><span>06</span> Component Library (23)</button>
+        <button class="nav-item" data-view="design"><span>07</span> Design System</button>
+        <button class="nav-item" data-view="original-json"><span>08</span> Original Text JSON</button>
+        <button class="nav-item" data-view="answers"><span>09</span> Answer Key</button>
+        <button class="nav-item" data-view="generation"><span>10</span> Content Generation</button>
+        <button class="nav-item" data-view="preview"><span>11</span> Live Preview</button>
+        <button class="nav-item" data-view="validation"><span>12</span> Validation</button>
+        <button class="nav-item" data-view="export"><span>13</span> Export &amp; AI Links</button>
+      </nav>
+      <div class="sidebar-footer">
+        <div>판면 규격: <b>566.4 × 835.4pt</b></div>
+        <div>검증 상태: <span class="pill-pass" id="navStatus">111/111 PASS</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div id="viewTitle" class="view-title">01. Overview</div>
+        <div class="topbar-actions">
+          <a class="btn btn-sm" href="AI_MASTER_REFERENCE.md" target="_blank">AI_MASTER_REFERENCE.md</a>
+          <a class="btn btn-sm btn-primary" href="source/original_textbook_master.json" download>Master JSON 다운로드</a>
+        </div>
+      </header>
+      <section id="contentArea" class="content">
+        <div class="loading">데이터를 불러오는 중입니다...</div>
+      </section>
     </main>
   </div>
 
-  <!-- Hidden print stage for exact JIS B5 PDF printing -->
-  <div id="print-stage" style="display:none;"></div>
-
-  <script type="module" src="engine/app.js"></script>
+  <script src="site/app.js"></script>
 </body>
 </html>

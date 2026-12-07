@@ -1,14 +1,24 @@
 {
   "page_id": "PAGE_047",
-  "scan_index": 47,
-  "printed_page_number": 47,
-  "unit_id": "UNIT_001",
-  "day_number": 4,
-  "page_type": "drill",
-  "page_purpose": "Substitution Drill 2 (Singular and Plural) for Day 4 practicing singular/plural subjects with 'is'/'are' and adjectives.",
-  "is_blank": false,
-  "running_header": "DAY · 4",
-  "running_footer": "UNIT · 1 47",
+  "page_number": 47,
+  "printed_page": 35,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 3.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_047.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.344
+  },
   "reading_order": [
     "BLOCK_001",
     "BLOCK_002",
@@ -44,958 +54,684 @@
     "BLOCK_032",
     "BLOCK_033",
     "BLOCK_034",
-    "BLOCK_035",
-    "BLOCK_036"
+    "BLOCK_035"
   ],
   "text_blocks": [
     {
       "block_id": "BLOCK_001",
-      "section_id": "SEC_001",
-      "component_type": "running_header",
-      "content_type": "header",
-      "speaker": null,
-      "original_text": "DAY · 4",
-      "normalized_text": "DAY · 4",
-      "position_pct": {
-        "x": 80,
-        "y": 5,
-        "w": 10,
-        "h": 2
-      },
-      "style_id": "STYLE_RUNNING_HEADER",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__RUNNING_HEADER_01",
-      "position_mm": {
-        "x": 145.6,
-        "y": 12.9,
-        "width": 18.2,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Spelling the 조 Form",
+      "normalized_text": "Spelling the 조 Form",
+      "position": {
+        "x": 27.25,
+        "y": 23.86,
+        "width": 52.14,
+        "height": 5.75,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_002",
-      "section_id": "SEC_001",
-      "component_type": "section_header",
-      "content_type": "heading",
-      "speaker": null,
-      "original_text": "2 SUBSTITUTION",
-      "normalized_text": "2 SUBSTITUTION",
-      "position_pct": {
-        "x": 7,
-        "y": 8,
-        "w": 30,
-        "h": 4
-      },
-      "style_id": "STYLE_SECTION_HEADER",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__SECTION_HEADER_01",
-      "position_mm": {
-        "x": 12.7,
-        "y": 20.6,
-        "width": 54.6,
-        "height": 10.3,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The spelling ofthe -5 form depends 011 the £111a1 letters of the verb.",
+      "normalized_text": "The spelling ofthe -5 form depends 011 the £111a1 letters of the verb.",
+      "position": {
+        "x": 26.91,
+        "y": 31.99,
+        "width": 107.49,
+        "height": 4.57,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_003",
-      "section_id": "SEC_001",
-      "component_type": "section_subtitle",
-      "content_type": "subheading",
-      "speaker": null,
-      "original_text": "Singular and Plural",
-      "normalized_text": "Singular and Plural",
-      "position_pct": {
-        "x": 14,
-        "y": 11,
-        "w": 19,
-        "h": 2
-      },
-      "style_id": "STYLE_SECTION_SUBTITLE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__SECTION_SUBTITLE_01",
-      "position_mm": {
-        "x": 25.5,
-        "y": 28.3,
-        "width": 34.6,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "For verbs that end in 55, 5/2, ch, and %, add es.",
+      "normalized_text": "For verbs that end in 55, 5/2, ch, and %, add es.",
+      "position": {
+        "x": 27.08,
+        "y": 39.1,
+        "width": 73.3,
+        "height": 3.89,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_004",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "model",
-      "speaker": null,
-      "original_text": "The class is useful.\nThe classes are useful.\nThe classes are important.",
-      "normalized_text": "The class is useful.\nThe classes are useful.\nThe classes are important.",
-      "position_pct": {
-        "x": 10,
-        "y": 14,
-        "w": 32,
-        "h": 7
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_01",
-      "position_mm": {
-        "x": 18.2,
-        "y": 36.0,
-        "width": 58.2,
-        "height": 18.0,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The mailman passes ou「 house every day.",
+      "normalized_text": "The mailman passes ou「 house every day.",
+      "position": {
+        "x": 34.02,
+        "y": 45.36,
+        "width": 67.54,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_005",
-      "section_id": "SEC_001",
-      "component_type": "instruction",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "Continue",
-      "normalized_text": "Continue",
-      "position_pct": {
-        "x": 10,
-        "y": 23,
-        "w": 14,
-        "h": 2
-      },
-      "style_id": "STYLE_INSTRUCTION",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__INSTRUCTION_01",
-      "position_mm": {
-        "x": 18.2,
-        "y": 59.1,
-        "width": 25.5,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My neighbor washes her car on the weekends.",
+      "normalized_text": "My neighbor washes her car on the weekends.",
+      "position": {
+        "x": 34.19,
+        "y": 50.44,
+        "width": 75.83,
+        "height": 3.89,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_006",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "1. is",
-      "normalized_text": "1. is",
-      "position_pct": {
-        "x": 12,
-        "y": 26,
-        "w": 7,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_01",
-      "position_mm": {
-        "x": 21.8,
-        "y": 66.8,
-        "width": 12.7,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Our family always watches TV night.",
+      "normalized_text": "Our family always watches TV night.",
+      "position": {
+        "x": 34.02,
+        "y": 55.68,
+        "width": 62.97,
+        "height": 4.06,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_007",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "The class is important.",
-      "normalized_text": "The class is important.",
-      "position_pct": {
-        "x": 47,
-        "y": 26,
-        "w": 26,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_02",
-      "position_mm": {
-        "x": 85.5,
-        "y": 66.8,
-        "width": 47.3,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The teacher quizzes the students often.",
+      "normalized_text": "The teacher quizzes the students often.",
+      "position": {
+        "x": 33.85,
+        "y": 60.76,
+        "width": 64.83,
+        "height": 3.55,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_008",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "2. necessary",
-      "normalized_text": "2. necessary",
-      "position_pct": {
-        "x": 12,
-        "y": 30,
-        "w": 16,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_02",
-      "position_mm": {
-        "x": 21.8,
-        "y": 77.1,
-        "width": 29.1,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The chef mixes the ingredients.",
+      "normalized_text": "The chef mixes the ingredients.",
+      "position": {
+        "x": 33.85,
+        "y": 65.84,
+        "width": 51.46,
+        "height": 4.06,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_009",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "The class is necessary.",
-      "normalized_text": "The class is necessary.",
-      "position_pct": {
-        "x": 47,
-        "y": 30,
-        "w": 27,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_03",
-      "position_mm": {
-        "x": 85.5,
-        "y": 77.1,
-        "width": 49.1,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "For verbs that end in a vowel + y (p/ay, say), add 3.",
+      "normalized_text": "For verbs that end in a vowel + y (p/ay, say), add 3.",
+      "position": {
+        "x": 26.75,
+        "y": 74.81,
+        "width": 79.9,
+        "height": 4.57,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_010",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "3. (question)",
-      "normalized_text": "3. (question)",
-      "position_pct": {
-        "x": 12,
-        "y": 34,
-        "w": 17,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_03",
-      "position_mm": {
-        "x": 21.8,
-        "y": 87.4,
-        "width": 30.9,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My brother plays baseball the weekends.",
+      "normalized_text": "My brother plays baseball the weekends.",
+      "position": {
+        "x": 34.02,
+        "y": 81.24,
+        "width": 70.76,
+        "height": 3.72,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_011",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "Is the class necessary?",
-      "normalized_text": "Is the class necessary?",
-      "position_pct": {
-        "x": 47,
-        "y": 34,
-        "w": 26,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_04",
-      "position_mm": {
-        "x": 85.5,
-        "y": 87.4,
-        "width": 47.3,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The professor says many interesting things.",
+      "normalized_text": "The professor says many interesting things.",
+      "position": {
+        "x": 33.69,
+        "y": 86.32,
+        "width": 70.59,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_012",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "4. it",
-      "normalized_text": "4. it",
-      "position_pct": {
-        "x": 12,
-        "y": 39,
-        "w": 7,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_04",
-      "position_mm": {
-        "x": 21.8,
-        "y": 100.2,
-        "width": 12.7,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "For verbs that end in a consonant + Y (cry, try), change the y t0 i and add es.",
+      "normalized_text": "For verbs that end in a consonant + Y (cry, try), change the y t0 i and add es.",
+      "position": {
+        "x": 26.75,
+        "y": 95.12,
+        "width": 121.37,
+        "height": 4.74,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_013",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "Is it necessary?",
-      "normalized_text": "Is it necessary?",
-      "position_pct": {
-        "x": 48,
-        "y": 39,
-        "w": 18,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_05",
-      "position_mm": {
-        "x": 87.4,
-        "y": 100.2,
-        "width": 32.8,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The baby cries a IOt.",
+      "normalized_text": "The baby cries a IOt.",
+      "position": {
+        "x": 33.69,
+        "y": 101.55,
+        "width": 33.01,
+        "height": 3.72,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_014",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "5. the books",
-      "normalized_text": "5. the books",
-      "position_pct": {
-        "x": 12,
-        "y": 43,
-        "w": 16,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_05",
-      "position_mm": {
-        "x": 21.8,
-        "y": 110.5,
-        "width": 29.1,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The team always tries tO win.",
+      "normalized_text": "The team always tries tO win.",
+      "position": {
+        "x": 33.69,
+        "y": 106.63,
+        "width": 47.06,
+        "height": 3.89,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_015",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "Are the books necessary?",
-      "normalized_text": "Are the books necessary?",
-      "position_pct": {
-        "x": 47,
-        "y": 43,
-        "w": 28,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_06",
-      "position_mm": {
-        "x": 85.5,
-        "y": 110.5,
-        "width": 51.0,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Common Mistakes",
+      "normalized_text": "Common Mistakes",
+      "position": {
+        "x": 26.58,
+        "y": 116.62,
+        "width": 42.15,
+        "height": 3.72,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_016",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "6. useful",
-      "normalized_text": "6. useful",
-      "position_pct": {
-        "x": 12,
-        "y": 47,
-        "w": 12,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_06",
-      "position_mm": {
-        "x": 21.8,
-        "y": 120.8,
-        "width": 21.8,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "MISTAKE",
+      "normalized_text": "MISTAKE",
+      "position": {
+        "x": 29.96,
+        "y": 125.08,
+        "width": 14.22,
+        "height": 2.54,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_017",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "Are the books useful?",
-      "normalized_text": "Are the books useful?",
-      "position_pct": {
-        "x": 47,
-        "y": 47,
-        "w": 24,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_07",
-      "position_mm": {
-        "x": 85.5,
-        "y": 120.8,
-        "width": 43.7,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PROBLEM",
+      "normalized_text": "PROBLEM",
+      "position": {
+        "x": 82.1,
+        "y": 125.42,
+        "width": 15.57,
+        "height": 2.54,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_018",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "7. (statement)",
-      "normalized_text": "7. (statement)",
-      "position_pct": {
-        "x": 12,
-        "y": 51,
-        "w": 18,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_07",
-      "position_mm": {
-        "x": 21.8,
-        "y": 131.1,
-        "width": 32.8,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "CORRECT",
+      "normalized_text": "CORRECT",
+      "position": {
+        "x": 118.49,
+        "y": 125.59,
+        "width": 15.57,
+        "height": 2.54,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_019",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "The books are useful.",
-      "normalized_text": "The books are useful.",
-      "position_pct": {
-        "x": 47,
-        "y": 51,
-        "w": 25,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_08",
-      "position_mm": {
-        "x": 85.5,
-        "y": 131.1,
-        "width": 45.5,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ed and Linda in Texas.",
+      "normalized_text": "Ed and Linda in Texas.",
+      "position": {
+        "x": 29.79,
+        "y": 131.51,
+        "width": 30.81,
+        "height": 2.71,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_020",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "8. they",
-      "normalized_text": "8. they",
-      "position_pct": {
-        "x": 12,
-        "y": 55,
-        "w": 10,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_08",
-      "position_mm": {
-        "x": 21.8,
-        "y": 141.4,
-        "width": 18.2,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "verb missing",
+      "normalized_text": "verb missing",
+      "position": {
+        "x": 81.93,
+        "y": 131.85,
+        "width": 17.1,
+        "height": 3.39,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_021",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "They're useful.",
-      "normalized_text": "They're useful.",
-      "position_pct": {
-        "x": 48,
-        "y": 55,
-        "w": 17,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_09",
-      "position_mm": {
-        "x": 87.4,
-        "y": 141.4,
-        "width": 30.9,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ed and Linda live in Texas.",
+      "normalized_text": "Ed and Linda live in Texas.",
+      "position": {
+        "x": 118.66,
+        "y": 132.02,
+        "width": 36.56,
+        "height": 2.71,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_022",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "9. it",
-      "normalized_text": "9. it",
-      "position_pct": {
-        "x": 12,
-        "y": 59,
-        "w": 7,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_09",
-      "position_mm": {
-        "x": 21.8,
-        "y": 151.6,
-        "width": 12.7,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ed work in a big office.",
+      "normalized_text": "Ed work in a big office.",
+      "position": {
+        "x": 29.79,
+        "y": 137.94,
+        "width": 31.48,
+        "height": 3.22,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_023",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "It's useful.",
-      "normalized_text": "It's useful.",
-      "position_pct": {
-        "x": 48,
-        "y": 59,
-        "w": 12,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_10",
-      "position_mm": {
-        "x": 87.4,
-        "y": 151.6,
-        "width": 21.8,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "—S ending missing",
+      "normalized_text": "—S ending missing",
+      "position": {
+        "x": 81.93,
+        "y": 138.28,
+        "width": 24.38,
+        "height": 3.39,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_024",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "10. interesting",
-      "normalized_text": "10. interesting",
-      "position_pct": {
-        "x": 11,
-        "y": 63,
-        "w": 18,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_10",
-      "position_mm": {
-        "x": 20.0,
-        "y": 161.9,
-        "width": 32.8,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ed works in a big office.",
+      "normalized_text": "Ed works in a big office.",
+      "position": {
+        "x": 118.66,
+        "y": 138.28,
+        "width": 33.69,
+        "height": 3.55,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_025",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "It's interesting.",
-      "normalized_text": "It's interesting.",
-      "position_pct": {
-        "x": 48,
-        "y": 63,
-        "w": 17,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_11",
-      "position_mm": {
-        "x": 87.4,
-        "y": 161.9,
-        "width": 30.9,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ed is wakes up at 6 a.m.",
+      "normalized_text": "Ed is wakes up at 6 a.m.",
+      "position": {
+        "x": 29.79,
+        "y": 143.7,
+        "width": 33.35,
+        "height": 3.39,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_026",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "11. the lessons",
-      "normalized_text": "11. the lessons",
-      "position_pct": {
-        "x": 11,
-        "y": 67,
-        "w": 19,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_11",
-      "position_mm": {
-        "x": 20.0,
-        "y": 172.2,
-        "width": 34.6,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "extra verb",
+      "normalized_text": "extra verb",
+      "position": {
+        "x": 81.93,
+        "y": 146.4,
+        "width": 13.54,
+        "height": 2.54,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_027",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "The lessons are interesting.",
-      "normalized_text": "The lessons are interesting.",
-      "position_pct": {
-        "x": 48,
-        "y": 67,
-        "w": 31,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_12",
-      "position_mm": {
-        "x": 87.4,
-        "y": 172.2,
-        "width": 56.4,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ed wakes up at 6 a.m. every day.",
+      "normalized_text": "Ed wakes up at 6 a.m. every day.",
+      "position": {
+        "x": 118.49,
+        "y": 146.57,
+        "width": 45.87,
+        "height": 3.39,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_028",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "12. (negative)",
-      "normalized_text": "12. (negative)",
-      "position_pct": {
-        "x": 11,
-        "y": 71,
-        "w": 18,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_12",
-      "position_mm": {
-        "x": 20.0,
-        "y": 182.5,
-        "width": 32.8,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "every day•",
+      "normalized_text": "every day•",
+      "position": {
+        "x": 29.62,
+        "y": 148.27,
+        "width": 13.37,
+        "height": 3.39,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_029",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "The lessons aren't interesting.",
-      "normalized_text": "The lessons aren't interesting.",
-      "position_pct": {
-        "x": 48,
-        "y": 71,
-        "w": 34,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_13",
-      "position_mm": {
-        "x": 87.4,
-        "y": 182.5,
-        "width": 61.9,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ed trys tO sleep seven hours",
+      "normalized_text": "Ed trys tO sleep seven hours",
+      "position": {
+        "x": 29.79,
+        "y": 153.68,
+        "width": 38.93,
+        "height": 3.39,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_030",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "13. easy",
-      "normalized_text": "13. easy",
-      "position_pct": {
-        "x": 11,
-        "y": 75,
-        "w": 12,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_13",
-      "position_mm": {
-        "x": 20.0,
-        "y": 192.8,
-        "width": 21.8,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "spelling Of the verb",
+      "normalized_text": "spelling Of the verb",
+      "position": {
+        "x": 81.76,
+        "y": 156.22,
+        "width": 26.41,
+        "height": 3.39,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_031",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "The lessons aren't easy.",
-      "normalized_text": "The lessons aren't easy.",
-      "position_pct": {
-        "x": 48,
-        "y": 75,
-        "w": 28,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_14",
-      "position_mm": {
-        "x": 87.4,
-        "y": 192.8,
-        "width": 51.0,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ed tries tO sleep seven hours every night.",
+      "normalized_text": "Ed tries tO sleep seven hours every night.",
+      "position": {
+        "x": 118.49,
+        "y": 156.39,
+        "width": 57.21,
+        "height": 3.55,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_032",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "14. the exercises",
-      "normalized_text": "14. the exercises",
-      "position_pct": {
-        "x": 11,
-        "y": 79,
-        "w": 21,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_14",
-      "position_mm": {
-        "x": 20.0,
-        "y": 203.0,
-        "width": 38.2,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "every night.",
+      "normalized_text": "every night.",
+      "position": {
+        "x": 29.62,
+        "y": 158.25,
+        "width": 15.74,
+        "height": 3.39,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_033",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "The exercises aren't easy.",
-      "normalized_text": "The exercises aren't easy.",
-      "position_pct": {
-        "x": 48,
-        "y": 79,
-        "w": 29,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_15",
-      "position_mm": {
-        "x": 87.4,
-        "y": 203.0,
-        "width": 52.8,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Dallas, Texas",
+      "normalized_text": "Dallas, Texas",
+      "position": {
+        "x": 31.82,
+        "y": 181.95,
+        "width": 21.84,
+        "height": 3.22,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_034",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "15. difficult",
-      "normalized_text": "15. difficult",
-      "position_pct": {
-        "x": 11,
-        "y": 83,
-        "w": 15,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_15",
-      "position_mm": {
-        "x": 20.0,
-        "y": 213.3,
-        "width": 27.3,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "우.",
+      "normalized_text": "우.",
+      "position": {
+        "x": 126.62,
+        "y": 240.85,
+        "width": 2.54,
+        "height": 1.69,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_035",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "The exercises aren't difficult.",
-      "normalized_text": "The exercises aren't difficult.",
-      "position_pct": {
-        "x": 48,
-        "y": 83,
-        "w": 32,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_16",
-      "position_mm": {
-        "x": 87.4,
-        "y": 213.3,
-        "width": 58.2,
-        "height": 5.1,
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "35",
+      "normalized_text": "35",
+      "position": {
+        "x": 199.41,
+        "y": 277.07,
+        "width": 3.55,
+        "height": 2.2,
         "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_036",
-      "section_id": "SEC_001",
-      "component_type": "footer_page",
-      "content_type": "footer",
-      "speaker": null,
-      "original_text": "UNIT · 1 47",
-      "normalized_text": "UNIT · 1 47",
-      "position_pct": {
-        "x": 77,
-        "y": 91,
-        "w": 15,
-        "h": 3
       },
-      "style_id": "STYLE_FOOTER_PAGE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__FOOTER_PAGE_01",
-      "position_mm": {
-        "x": 140.1,
-        "y": 233.9,
-        "width": 27.3,
-        "height": 7.7,
-        "unit": "mm"
-      }
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
     }
   ],
-  "visual_elements": [
+  "image_regions": [
     {
-      "element_id": "VIS_001",
-      "type": "icon",
-      "description": "Large teal numeral '2' beside SUBSTITUTION heading and teal circular arrow icon inside the rounded model box.",
-      "position_pct": {
-        "x": 7,
-        "y": 8,
-        "w": 7,
-        "h": 8
-      },
-      "has_embedded_text": true,
-      "embedded_text": "2",
-      "asset_id": "VIS_P047_01",
-      "position_mm": {
-        "x": 12.7,
-        "y": 20.6,
-        "width": 12.7,
-        "height": 20.6,
-        "unit": "mm"
-      }
+      "region_id": "IMG_047_01",
+      "type": "photo_or_illustration",
+      "x_mm": 25.56,
+      "y_mm": 196.16,
+      "width_mm": 184.34,
+      "height_mm": 92.41,
+      "coverage_ratio": 0.273
     }
-  ],
-  "handwritten_annotations": [],
-  "layout_notes": "Substitution drill 2 page with numeral '2', rounded model box, 'Continue' cue, and 15 two-column cue/response items.",
-  "extraction_method": "gemini_direct_vision",
-  "raw_page_type": "drill",
-  "layout_id": "LAYOUT_DRILL",
-  "source_asset": {
-    "asset_id": "ASSET_PAGE_047",
-    "image_path": "assets/original_pages/page_047.png",
-    "scan_width_pt": 650.0,
-    "scan_height_pt": 1000.0,
-    "scan_width_mm": 229.31,
-    "scan_height_mm": 352.78,
-    "rendered_px": [
-      975,
-      1500
-    ],
-    "orientation": "portrait",
-    "canonical_trim_mm": {
-      "width": 182.0,
-      "height": 257.0
-    }
-  },
-  "canonical_reading_order_index": 45,
-  "is_duplicate_scan": false,
-  "duplicate_of_scan_index": null,
-  "is_swapped_scan": false
+  ]
 }

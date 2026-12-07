@@ -1,14 +1,24 @@
 {
   "page_id": "PAGE_100",
-  "scan_index": 100,
-  "printed_page_number": 100,
-  "unit_id": "UNIT_002",
-  "day_number": 10,
-  "page_type": "stopwatch",
-  "page_purpose": "Day 10 Section 4 Stopwatch reading fluency speed challenge with 10 unit review sentences and timing benchmarks.",
-  "is_blank": false,
-  "running_header": "DAY · 10",
-  "running_footer": "100 UNIT · 2",
+  "page_number": 100,
+  "printed_page": 88,
+  "unit_id": "UNIT_006",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_workshop",
+  "pedagogical_purpose": "Synthesize grammar and vocabulary via scrambled sentences and error correction.",
+  "layout_id": "TPL_SENTENCES_WORKSHOP",
+  "source_image": "assets/original_pages/page_100.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.034
+  },
   "reading_order": [
     "BLOCK_001",
     "BLOCK_002",
@@ -26,555 +36,342 @@
     "BLOCK_014",
     "BLOCK_015",
     "BLOCK_016",
-    "BLOCK_017",
-    "BLOCK_018",
-    "BLOCK_019"
+    "BLOCK_017"
   ],
   "text_blocks": [
     {
       "block_id": "BLOCK_001",
-      "section_id": "SEC_001",
-      "component_type": "running_header",
-      "content_type": "header",
-      "speaker": null,
-      "original_text": "DAY · 10",
-      "normalized_text": "DAY · 10",
-      "position_pct": {
-        "x": 10,
-        "y": 5,
-        "w": 10,
-        "h": 2
-      },
-      "style_id": "STYLE_RUNNING_HEADER",
-      "confidence": "high",
-      "slot_id": "LAYOUT_STOPWATCH__RUNNING_HEADER_01",
-      "position_mm": {
-        "x": 18.2,
-        "y": 12.9,
-        "width": 18.2,
-        "height": 5.1,
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "BUILDING BETTER SENTENCES",
+      "normalized_text": "BUILDING BETTER SENTENCES",
+      "position": {
+        "x": 29.45,
+        "y": 23.53,
+        "width": 113.75,
+        "height": 5.42,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_002",
-      "section_id": "SEC_001",
-      "component_type": "section_header",
-      "content_type": "heading",
-      "speaker": null,
-      "original_text": "STOPWATCH",
-      "normalized_text": "STOPWATCH",
-      "position_pct": {
-        "x": 20,
-        "y": 8,
-        "w": 21,
-        "h": 3
-      },
-      "style_id": "STYLE_SECTION_HEADER",
-      "confidence": "high",
-      "slot_id": "LAYOUT_STOPWATCH__SECTION_HEADER_01",
-      "position_mm": {
-        "x": 36.4,
-        "y": 20.6,
-        "width": 38.2,
-        "height": 7.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WITH VOCABULARY",
+      "normalized_text": "WITH VOCABULARY",
+      "position": {
+        "x": 29.12,
+        "y": 30.63,
+        "width": 71.43,
+        "height": 5.42,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_003",
-      "section_id": "SEC_001",
-      "component_type": "instruction",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "How clearly and quickly can you read the following sentences aloud?",
-      "normalized_text": "How clearly and quickly can you read the following sentences aloud?",
-      "position_pct": {
-        "x": 14,
-        "y": 15,
-        "w": 77,
-        "h": 4
-      },
-      "style_id": "STYLE_INSTRUCTION",
-      "confidence": "high",
-      "slot_id": "LAYOUT_STOPWATCH__INSTRUCTION_01",
-      "position_mm": {
-        "x": 25.5,
-        "y": 38.5,
-        "width": 140.1,
-        "height": 10.3,
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 14 Scrambled sentences",
+      "normalized_text": "ACTIVITY 14 Scrambled sentences",
+      "position": {
+        "x": 28.95,
+        "y": 46.38,
+        "width": 81.76,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_004",
-      "section_id": "SEC_001",
-      "component_type": "section_subtitle",
-      "content_type": "subheading",
-      "speaker": null,
-      "original_text": "Challenge yourself!",
-      "normalized_text": "Challenge yourself!",
-      "position_pct": {
-        "x": 20,
-        "y": 22,
-        "w": 27,
-        "h": 3
-      },
-      "style_id": "STYLE_SECTION_SUBTITLE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_STOPWATCH__SECTION_SUBTITLE_01",
-      "position_mm": {
-        "x": 36.4,
-        "y": 56.5,
-        "width": 49.1,
-        "height": 7.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unscramb1e the words tO write sentences. Sometimes more than one answer IS possible.",
+      "normalized_text": "Unscramb1e the words tO write sentences. Sometimes more than one answer IS possible.",
+      "position": {
+        "x": 29.12,
+        "y": 54.5,
+        "width": 142.19,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_005",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "sentence_item",
-      "speaker": null,
-      "original_text": "1. It's a beautiful day, isn't it?",
-      "normalized_text": "1. It's a beautiful day, isn't it?",
-      "position_pct": {
-        "x": 19,
-        "y": 26,
-        "w": 35,
-        "h": 3
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_STOPWATCH__DRILL_MODEL_01",
-      "position_mm": {
-        "x": 34.6,
-        "y": 66.8,
-        "width": 63.7,
-        "height": 7.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "correct capital letters and punctuation.",
+      "normalized_text": "correct capital letters and punctuation.",
+      "position": {
+        "x": 29.12,
+        "y": 59.58,
+        "width": 63.14,
+        "height": 4.06,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_006",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "sentence_item",
-      "speaker": null,
-      "original_text": "2. It sure is, eh? I love this weather.",
-      "normalized_text": "2. It sure is, eh? I love this weather.",
-      "position_pct": {
-        "x": 19,
-        "y": 30,
-        "w": 42,
-        "h": 3
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_STOPWATCH__DRILL_MODEL_02",
-      "position_mm": {
-        "x": 34.6,
-        "y": 77.1,
-        "width": 76.4,
-        "height": 7.7,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. two yellow cats black 011 that are taxi",
+      "normalized_text": "1. two yellow cats black 011 that are taxi",
+      "position": {
+        "x": 30.98,
+        "y": 70.58,
+        "width": 64.83,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_007",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "sentence_item",
-      "speaker": null,
-      "original_text": "3. It's sunny today.",
-      "normalized_text": "3. It's sunny today.",
-      "position_pct": {
-        "x": 19,
-        "y": 34,
-        "w": 22,
-        "h": 3
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_STOPWATCH__DRILL_MODEL_03",
-      "position_mm": {
-        "x": 34.6,
-        "y": 87.4,
-        "width": 40.0,
-        "height": 7.7,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. chicken sandwich is this delicious",
+      "normalized_text": "2. chicken sandwich is this delicious",
+      "position": {
+        "x": 30.81,
+        "y": 85.98,
+        "width": 59.92,
+        "height": 3.22,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_008",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "sentence_item",
-      "speaker": null,
-      "original_text": "4. Ann is from England. She's British.",
-      "normalized_text": "4. Ann is from England. She's British.",
-      "position_pct": {
-        "x": 19,
-        "y": 38,
-        "w": 43,
-        "h": 3
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_STOPWATCH__DRILL_MODEL_04",
-      "position_mm": {
-        "x": 34.6,
-        "y": 97.7,
-        "width": 78.3,
-        "height": 7.7,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. two has big houses our family",
+      "normalized_text": "3. two has big houses our family",
+      "position": {
+        "x": 30.81,
+        "y": 101.38,
+        "width": 53.66,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_009",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "sentence_item",
-      "speaker": null,
-      "original_text": "5. Is Sally from Canada?",
-      "normalized_text": "5. Is Sally from Canada?",
-      "position_pct": {
-        "x": 18,
-        "y": 42,
-        "w": 29,
-        "h": 3
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_STOPWATCH__DRILL_MODEL_05",
-      "position_mm": {
-        "x": 32.8,
-        "y": 107.9,
-        "width": 52.8,
-        "height": 7.7,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. my three difficult can big sister understand languages",
+      "normalized_text": "4. my three difficult can big sister understand languages",
+      "position": {
+        "x": 30.81,
+        "y": 116.78,
+        "width": 91.58,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_010",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "sentence_item",
-      "speaker": null,
-      "original_text": "6. Yes, she's Canadian. She's from Vancouver.",
-      "normalized_text": "6. Yes, she's Canadian. She's from Vancouver.",
-      "position_pct": {
-        "x": 18,
-        "y": 46,
-        "w": 52,
-        "h": 3
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_STOPWATCH__DRILL_MODEL_06",
-      "position_mm": {
-        "x": 32.8,
-        "y": 118.2,
-        "width": 94.6,
-        "height": 7.7,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. like this jim lem훼1 and his friends drink",
+      "normalized_text": "5. like this jim lem훼1 and his friends drink",
+      "position": {
+        "x": 30.98,
+        "y": 132.19,
+        "width": 70.76,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_011",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "sentence_item",
-      "speaker": null,
-      "original_text": "7. How's the weather there?",
-      "normalized_text": "7. How's the weather there?",
-      "position_pct": {
-        "x": 18,
-        "y": 50,
-        "w": 33,
-        "h": 3
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_STOPWATCH__DRILL_MODEL_07",
-      "position_mm": {
-        "x": 32.8,
-        "y": 128.5,
-        "width": 60.1,
-        "height": 7.7,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. languages people ⅱ1 many speak two morocco",
+      "normalized_text": "6. languages people ⅱ1 many speak two morocco",
+      "position": {
+        "x": 30.98,
+        "y": 147.59,
+        "width": 79.22,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_012",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "sentence_item",
-      "speaker": null,
-      "original_text": "8. Terrible. It's hot, humid and cloudy.",
-      "normalized_text": "8. Terrible. It's hot, humid and cloudy.",
-      "position_pct": {
-        "x": 18,
-        "y": 54,
-        "w": 46,
-        "h": 3
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_STOPWATCH__DRILL_MODEL_08",
-      "position_mm": {
-        "x": 32.8,
-        "y": 138.8,
-        "width": 83.7,
-        "height": 7.7,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. your is difficult last name",
+      "normalized_text": "7. your is difficult last name",
+      "position": {
+        "x": 30.98,
+        "y": 162.99,
+        "width": 46.21,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_013",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "sentence_item",
-      "speaker": null,
-      "original_text": "9. Are you a poor skier?",
-      "normalized_text": "9. Are you a poor skier?",
-      "position_pct": {
-        "x": 18,
-        "y": 58,
-        "w": 29,
-        "h": 3
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_STOPWATCH__DRILL_MODEL_09",
-      "position_mm": {
-        "x": 32.8,
-        "y": 149.1,
-        "width": 52.8,
-        "height": 7.7,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. has three his watch new hands",
+      "normalized_text": "8. has three his watch new hands",
+      "position": {
+        "x": 30.98,
+        "y": 178.39,
+        "width": 54.84,
+        "height": 3.05,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_014",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "sentence_item",
-      "speaker": null,
-      "original_text": "10. No, I'm not a poor skier. I'm a good skier.",
-      "normalized_text": "10. No, I'm not a poor skier. I'm a good skier.",
-      "position_pct": {
-        "x": 18,
-        "y": 62,
-        "w": 55,
-        "h": 3
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_STOPWATCH__DRILL_MODEL_10",
-      "position_mm": {
-        "x": 32.8,
-        "y": 159.3,
-        "width": 100.1,
-        "height": 7.7,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. chinese and the red yellow flag is",
+      "normalized_text": "9. chinese and the red yellow flag is",
+      "position": {
+        "x": 30.98,
+        "y": 193.63,
+        "width": 58.74,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_015",
-      "section_id": "SEC_002",
-      "component_type": "benchmark_item",
-      "content_type": "legend",
-      "speaker": null,
-      "original_text": "* Excellent : 18 seconds",
-      "normalized_text": "* Excellent: 18 seconds",
-      "position_pct": {
-        "x": 15,
-        "y": 71,
-        "w": 28,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_BOLD",
-      "confidence": "high",
-      "slot_id": "LAYOUT_STOPWATCH__BENCHMARK_ITEM_01",
-      "position_mm": {
-        "x": 27.3,
-        "y": 182.5,
-        "width": 51.0,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. for lettuce those please use fresh salads",
+      "normalized_text": "10. for lettuce those please use fresh salads",
+      "position": {
+        "x": 29.45,
+        "y": 209.03,
+        "width": 69.74,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_016",
-      "section_id": "SEC_002",
-      "component_type": "benchmark_item",
-      "content_type": "legend",
-      "speaker": null,
-      "original_text": "* Good : 22 seconds",
-      "normalized_text": "* Good: 22 seconds",
-      "position_pct": {
-        "x": 50,
-        "y": 71,
-        "w": 24,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_BOLD",
-      "confidence": "high",
-      "slot_id": "LAYOUT_STOPWATCH__BENCHMARK_ITEM_02",
-      "position_mm": {
-        "x": 91.0,
-        "y": 182.5,
-        "width": 43.7,
-        "height": 5.1,
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "88",
+      "normalized_text": "88",
+      "position": {
+        "x": 9.14,
+        "y": 275.88,
+        "width": 3.39,
+        "height": 2.37,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_017",
-      "section_id": "SEC_002",
-      "component_type": "benchmark_item",
-      "content_type": "legend",
-      "speaker": null,
-      "original_text": "* Average : 25 seconds",
-      "normalized_text": "* Average: 25 seconds",
-      "position_pct": {
-        "x": 15,
-        "y": 74,
-        "w": 27,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_BOLD",
-      "confidence": "high",
-      "slot_id": "LAYOUT_STOPWATCH__BENCHMARK_ITEM_03",
-      "position_mm": {
-        "x": 27.3,
-        "y": 190.2,
-        "width": 49.1,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_018",
-      "section_id": "SEC_002",
-      "component_type": "benchmark_item",
-      "content_type": "legend",
-      "speaker": null,
-      "original_text": "* Below Average : 28 seconds",
-      "normalized_text": "* Below Average: 28 seconds",
-      "position_pct": {
-        "x": 50,
-        "y": 74,
-        "w": 35,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_BOLD",
-      "confidence": "high",
-      "slot_id": "LAYOUT_STOPWATCH__BENCHMARK_ITEM_04",
-      "position_mm": {
-        "x": 91.0,
-        "y": 190.2,
-        "width": 63.7,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_019",
-      "section_id": "SEC_002",
-      "component_type": "footer_page",
+      "component_type": "running_footer",
       "content_type": "footer",
-      "speaker": null,
-      "original_text": "100 UNIT · 2",
-      "normalized_text": "100 UNIT · 2",
-      "position_pct": {
-        "x": 9,
-        "y": 91,
-        "w": 14,
-        "h": 3
-      },
-      "style_id": "STYLE_FOOTER_PAGE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_STOPWATCH__FOOTER_PAGE_01",
-      "position_mm": {
-        "x": 16.4,
-        "y": 233.9,
-        "width": 25.5,
-        "height": 7.7,
+      "original_text": "UNIT 6 • Adjectives",
+      "normalized_text": "UNIT 6 • Adjectives",
+      "position": {
+        "x": 16.76,
+        "y": 275.71,
+        "width": 27.25,
+        "height": 3.05,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
     }
   ],
-  "visual_elements": [
+  "image_regions": [
     {
-      "element_id": "VIS_001",
-      "type": "icon",
-      "description": "Circular teal stopwatch icon beside a horizontal teal banner containing white 'STOPWATCH' text.",
-      "position_pct": {
-        "x": 10,
-        "y": 7,
-        "w": 85,
-        "h": 7
-      },
-      "has_embedded_text": true,
-      "embedded_text": "STOPWATCH",
-      "asset_id": "VIS_P100_01",
-      "position_mm": {
-        "x": 18.2,
-        "y": 18.0,
-        "width": 154.7,
-        "height": 18.0,
-        "unit": "mm"
-      }
-    },
-    {
-      "element_id": "VIS_002",
-      "type": "rounded_box",
-      "description": "Rounded outline box with solid teal top header strip containing the white question prompt, and a teal circle-arrow icon beside 'Challenge yourself!'.",
-      "position_pct": {
-        "x": 11,
-        "y": 14,
-        "w": 84,
-        "h": 54
-      },
-      "has_embedded_text": true,
-      "embedded_text": "How clearly and quickly can you read the following sentences aloud?",
-      "asset_id": "VIS_P100_02",
-      "position_mm": {
-        "x": 20.0,
-        "y": 36.0,
-        "width": 152.9,
-        "height": 138.8,
-        "unit": "mm"
-      }
+      "region_id": "IMG_100_01",
+      "type": "photo_or_illustration",
+      "x_mm": 28.95,
+      "y_mm": 18.28,
+      "width_mm": 180.95,
+      "height_mm": 21.33,
+      "coverage_ratio": 0.062
     }
-  ],
-  "handwritten_annotations": [],
-  "layout_notes": "Verso Stopwatch fluency activity page ending Unit 2 (Day 10), featuring top stopwatch banner, teal-headed rounded box with 10 numbered sentences, and four timing rating benchmarks below. Scanner's fingers visible at bottom-right edge.",
-  "extraction_method": "gemini_direct_vision",
-  "raw_page_type": "stopwatch",
-  "layout_id": "LAYOUT_STOPWATCH",
-  "source_asset": {
-    "asset_id": "ASSET_PAGE_100",
-    "image_path": "assets/original_pages/page_100.png",
-    "scan_width_pt": 623.0,
-    "scan_height_pt": 1000.0,
-    "scan_width_mm": 219.78,
-    "scan_height_mm": 352.78,
-    "rendered_px": [
-      935,
-      1500
-    ],
-    "orientation": "portrait",
-    "canonical_trim_mm": {
-      "width": 182.0,
-      "height": 257.0
-    }
-  },
-  "canonical_reading_order_index": 98,
-  "is_duplicate_scan": false,
-  "duplicate_of_scan_index": null,
-  "is_swapped_scan": false
+  ]
 }

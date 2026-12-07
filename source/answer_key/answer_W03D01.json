@@ -1,0 +1,33 @@
+{
+  "answer_id": "ANSWER_W03D01",
+  "lesson_id": "W03D01",
+  "source_answer_pdf_page": 66,
+  "source_answer_printed_page": 106,
+  "passage_title": "문화유산의 도시, 경주를 다녀와서",
+  "passage_printed_pages": [70, 71],
+  "core_content_answers": [
+    { "row": "1", "keyword_answer": "경주", "main_sentence_blank_answers": ["신라의 역사"] },
+    { "row": "2", "keyword_answer": "경주 여행 첫째 날", "main_sentence_blank_answers": ["유적지들을 찾았다."] },
+    { "row": "3", "keyword_answer": "경주 여행 둘째 날", "main_sentence_blank_answers": ["경주의 대표적인 유적지들을"] },
+    { "row": "4", "keyword_answer": "경주 여행 마지막 날", "main_sentence_blank_answers": [] },
+    { "row": "전체", "keyword_answer": "경주 여행", "main_sentence_blank_answers": ["도시의 찬란한 역사와 문화가 살아 숨 쉬는 경주 여행을 마치며,"] }
+  ],
+  "summary_organizer_answers": [
+    { "slot": "branch_1_첫째 날", "answer": "첨성대", "syllables": 3 },
+    { "slot": "branch_2_둘째 날", "answer": "불국사", "syllables": 3 },
+    { "slot": "branch_3_마지막 날_1", "answer": "국립", "syllables": 2 },
+    { "slot": "branch_3_마지막 날_2", "answer": "경주", "syllables": 2 },
+    { "slot": "branch_3_마지막 날_3", "answer": "박물관", "syllables": 3 }
+  ],
+  "one_sentence_answer": {
+    "prefix": "경주 여행 첫째 날에 반월성, 첨성대, 대릉원을,",
+    "blank_answer": "둘째 날에 석굴암, 불국사, 문무 대왕릉을 찾은 다음, 마지막 날에 국립 경주 박물관을 관람한 우리 가족은 다시 경주를 찾기로 약속했다.",
+    "full_sentence": "경주 여행 첫째 날에 반월성, 첨성대, 대릉원을, 둘째 날에 석굴암, 불국사, 문무 대왕릉을 찾은 다음, 마지막 날에 국립 경주 박물관을 관람한 우리 가족은 다시 경주를 찾기로 약속했다."
+  },
+  "help_text": {
+    "전체 핵심": "이 글은 가족과 함께 떠난 경주 여행의 과정을 담은 기행문입니다. 따라서 이 글의 전체 핵심은 ‘경주 여행’입니다.",
+    "전체 중심 문장": "이 글의 중심 내용은 3일간의 경주 여행을 통한 여행 소감입니다. 그러므로 전체 중심 문장은 4문단의 마지막 문장입니다.",
+    "내용 간추리기": "첫째 날, 둘째 날, 마지막 날의 여행 일정으로 글의 내용을 간추릴 수 있습니다. 첫째 날 반월성에 갔다가 첨성대와 대릉원에 갔던 내용을 2문단에서 찾을 수 있으며, 둘째 날 석굴암과 불국사, 문무 대왕릉에 갔던 내용을 3문단에서, 마지막 날 국립 경주 박물관에 갔던 내용을 4문단에서 찾을 수 있습니다.",
+    "한 문장 정리하기": "3주차부터는 중요한 내용을 한 문장으로 정리하는 훈련이 시작됩니다. 이 글은 기행문으로 글쓴이의 여행 과정이 담겨 있으며, 이 내용을 한 문장으로 정리할 수 있습니다. 첫째 날의 여행 과정은 제시되어 있으므로, 빈 곳에는 둘째 날과 셋째 날의 여행 과정과 함께 글쓴이의 여행 소감을 간략하게 정리합니다."
+  }
+}

@@ -1,58 +1,19 @@
 {
-  "palette_name": "SDA Teal & Slate Editorial System",
-  "measured_from_scans": true,
-  "tokens": {
-    "brand.teal.dark": {
-      "hex": "#539892",
-      "usage": "Dialogue icons, section vertical bars, headings, Review Day badges"
-    },
-    "brand.teal.primary": {
-      "hex": "#59A9A2",
-      "usage": "Primary accent, boxed initial letters, numbered section numerals"
-    },
-    "brand.teal.cover": {
-      "hex": "#6FB0AE",
-      "usage": "Cover title typography and cover horizontal ribbon"
-    },
-    "brand.teal.badge": {
-      "hex": "#84BFBE",
-      "usage": "Day Opener header block background (UNIT · N / Day M)"
-    },
-    "brand.teal.tint": {
-      "hex": "#CFE9E8",
-      "usage": "Contents day banner stripe, subtle vertical margin bar"
-    },
-    "brand.teal.soft_bg": {
-      "hex": "#EFF8F7",
-      "usage": "Optional callout / digital preview highlight"
-    },
-    "brand.coral.unit_accent": {
-      "hex": "#E8B4B8",
-      "usage": "Faint coral numeral accent on Unit Divider pages"
-    },
-    "neutral.ink": {
-      "hex": "#1E2426",
-      "usage": "Primary English & Korean body text"
-    },
-    "neutral.charcoal": {
-      "hex": "#343D40",
-      "usage": "Section headers (ALL CAPS) and bold speaker names"
-    },
-    "neutral.slate": {
-      "hex": "#5A6569",
-      "usage": "Italic subtitles, setting lines, running headers"
-    },
-    "neutral.footer_circle": {
-      "hex": "#7A8285",
-      "usage": "Circular page number badge fill (white numeral inside)"
-    },
-    "neutral.border": {
-      "hex": "#8FB8B4",
-      "usage": "Rounded dialogue card border (1pt) and horizontal section rules"
-    },
-    "neutral.paper": {
-      "hex": "#FFFFFF",
-      "usage": "Page canvas background"
-    }
-  }
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_001",
+  "palette": [
+    { "token": "brand_teal_primary", "hex": "#3B6E8C", "rgb": [59, 110, 140], "role": "Primary section headers, top accent band, grammar table headers, TOC unit numbers" },
+    { "token": "brand_teal_dark", "hex": "#1F5E78", "rgb": [31, 94, 120], "role": "Cover title typography, high-contrast emphasis" },
+    { "token": "brand_blue_accent", "hex": "#3D6EB5", "rgb": [61, 110, 181], "role": "Level badge (Foundations) on cover/title page" },
+    { "token": "brand_taupe_activity", "hex": "#7D6E6B", "rgb": [125, 110, 107], "role": "ACTIVITY N | labels and titles" },
+    { "token": "brand_aw_badge", "hex": "#6B8E78", "rgb": [107, 142, 120], "role": "Academic Word List (AW) pill badge in vocabulary boxes" },
+    { "token": "brand_handwriting_blue", "hex": "#2C82A0", "rgb": [44, 130, 160], "role": "Model answer handwriting text in exercises" },
+    { "token": "brand_opener_overlay", "hex": "#362A1E", "alpha": 0.88, "role": "Unit opener OBJECTIVES and FREEWRITE bottom band" },
+    { "token": "ngl_yellow", "hex": "#FFCC00", "rgb": [255, 204, 0], "role": "Publisher brand emblem border" },
+    { "token": "text_primary", "hex": "#2B2B2B", "rgb": [43, 43, 43], "role": "All primary body copy, sentences, vocabulary words" },
+    { "token": "text_secondary", "hex": "#595959", "rgb": [89, 89, 89], "role": "Running footers, footnotes, subtle labels" },
+    { "token": "border_light", "hex": "#B8C5CE", "rgb": [184, 197, 206], "role": "Section divider rules, box outlines" },
+    { "token": "writing_line", "hex": "#9A9A9A", "rgb": [154, 154, 154], "role": "Student fill-in and sentence writing lines" },
+    { "token": "surface_page", "hex": "#FFFFFF", "rgb": [255, 255, 255], "role": "Standard instructional page background" }
+  ]
 }

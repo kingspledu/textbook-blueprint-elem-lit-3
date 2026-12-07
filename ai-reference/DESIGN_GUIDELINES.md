@@ -1,27 +1,23 @@
-# DESIGN GUIDELINES — SDA TEAL & SLATE EDITORIAL SYSTEM
+# DESIGN GUIDELINES — Visual System Specification
 
-## 1. Measured Color Palette (`data/design/colors.json`)
+## 1. Color System (Exact Hex Tokens)
+- **Primary Section Teal**: `#3B6E8C` — Top accent bar, major section titles, grammar table headers, TOC unit numbers
+- **Deep Teal**: `#1F5E78` — Main display title
+- **Activity Taupe**: `#7D6E6B` — `ACTIVITY N |` labels and activity titles
+- **Academic Word Badge**: `#6B8E78` — Small uppercase `AW` pill badge with white text
+- **Model Handwriting Blue**: `#2C82A0` — Italic model answers in error-correction and writing activities
+- **Opener Overlay Band**: `rgba(54, 42, 30, 0.88)` — Bottom full-bleed band on opener spreads
+- **Primary Body Ink**: `#2B2B2B`
+- **Secondary Ink**: `#595959`
+- **Hairline Rules & Borders**: `#B8C5CE` (sections/boxes), `#9AAAB5` (tables), `#9A9A9A` (student writing lines)
 
-| Token | Hex | Usage |
-|---|---|---|
-| `brand.teal.dark` | `#539892` | Dialogue arrow badges, vertical bars, headings, Review Day headers |
-| `brand.teal.primary` | `#59A9A2` | Primary brand accent, boxed initial letters, section numerals |
-| `brand.teal.cover` | `#6FB0AE` | Cover title & horizontal ribbon |
-| `brand.teal.badge` | `#84BFBE` | Day Opener square badge fill |
-| `brand.teal.tint` | `#CFE9E8` | TOC day stripe, subtle margin accent |
-| `neutral.ink` | `#1E2426` | Primary English & Korean body text |
-| `neutral.charcoal` | `#343D40` | Section headers (ALL CAPS) & bold speakers |
-| `neutral.slate` | `#5A6569` | Italic subtitles, setting lines, captions |
-| `neutral.footer_circle` | `#7A8285` | Circular folio number badge fill |
-| `neutral.border` | `#8FB8B4` | 1pt horizontal rules & rounded dialogue card border |
+## 2. Typography Pairing
+- **Structural Sans** (`Inter` / `Helvetica Neue` / `Avenir Next`): Section headers (`18pt`, uppercase, `+0.06em` tracking), subsection headings (`13.5pt`), activity headers (`10.5pt` bold + `11.5pt` regular), table headers (`8.5pt` bold white), vocabulary grid (`9.5pt`), footers (`8pt`).
+- **Instructional Serif** (`Source Serif 4` / `Georgia`): Grammar prose, activity directions, exercise prompts, and cloze paragraphs (`10.5pt`, line-height `1.45`).
 
-## 2. Typography (`data/design/typography.json`)
-- **Display / Headers (EN)**: Century Gothic (fallback: Poppins, Montserrat, sans-serif)
-- **Body / Drills / Dialogues (EN)**: Helvetica Neue (fallback: Arial, Inter, sans-serif) — `10.5 pt`, line-height `1.55–1.65`
-- **Body (KO)**: Noto Sans KR / Malgun Gothic — `10 pt`, line-height `1.70`
-
-## 3. Grid & Recto/Verso Folio Rules (`data/design/grid_system.json`)
-- **Trim**: `182 × 257 mm` (JIS B5)
-- **Margins**: Top `18 mm`, Bottom `18 mm`, Inner `20 mm`, Outer `16 mm`
-- **Even Pages (Verso)**: Footer at bottom-left `[Circle Page#] UNIT · N`
-- **Odd Pages (Recto)**: Footer at bottom-right `UNIT · N [Circle Page#]`
+## 3. Spacing & Alignment Rules
+- Page margins: `25 mm` left/right, `20 mm` top, `18 mm` bottom (`160 mm` active measure).
+- Section top bar sits at `y = 8 mm`, height `4.5 mm`, spanning full bleed or `x = 25–210 mm`.
+- Even-page footer: `[page]   UNIT N • Unit Title` flush left at `y = 282 mm`.
+- Odd-page footer: `[page]` flush right at `y = 282 mm`.
+- Never use drop shadows, rounded cards, or gradients on instructional pages—maintain crisp editorial print flatness.

@@ -1,25 +1,38 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "ComponentLibrary",
+  "$id": "https://textbook-blueprint.local/schemas/component.schema.json",
+  "title": "Component Library Schema",
   "type": "object",
-  "required": [
-    "schema_version",
-    "components"
-  ],
+  "required": ["schema_version", "components"],
   "properties": {
-    "schema_version": {
-      "type": "string"
-    },
+    "schema_version": { "type": "string" },
     "components": {
       "type": "array",
+      "minItems": 1,
       "items": {
         "type": "object",
-        "required": [
-          "component_id",
-          "name",
-          "fixed",
-          "variable"
-        ]
+        "required": ["component_id", "name", "category", "fixed_properties", "variable_slots", "style_ids"],
+        "properties": {
+          "component_id": { "type": "string" },
+          "name": { "type": "string" },
+          "category": { "type": "string" },
+          "description": { "type": "string" },
+          "fixed_properties": { "type": "object" },
+          "variable_slots": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["slot_name", "data_type", "max_chars"],
+              "properties": {
+                "slot_name": { "type": "string" },
+                "data_type": { "type": "string" },
+                "max_chars": { "type": "integer" },
+                "required": { "type": "boolean" }
+              }
+            }
+          },
+          "style_ids": { "type": "array", "items": { "type": "string" } }
+        }
       }
     }
   }

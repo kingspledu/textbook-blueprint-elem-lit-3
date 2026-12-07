@@ -1,14 +1,24 @@
 {
   "page_id": "PAGE_022",
-  "scan_index": 22,
-  "printed_page_number": 22,
+  "page_number": 22,
+  "printed_page": 10,
   "unit_id": "UNIT_001",
-  "day_number": 1,
-  "page_type": "drill",
-  "page_purpose": "Substitution drill practicing polite classroom requests starting with 'Please'.",
-  "is_blank": false,
-  "running_header": "DAY · 1",
-  "running_footer": "22 | UNIT · 1",
+  "section_id": "SEC_VOCAB",
+  "page_type": "vocabulary_activity",
+  "pedagogical_purpose": "Spelling pattern drills and vocabulary contextualization for Unit 1.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_022.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.114
+  },
   "reading_order": [
     "BLOCK_001",
     "BLOCK_002",
@@ -21,732 +31,274 @@
     "BLOCK_009",
     "BLOCK_010",
     "BLOCK_011",
-    "BLOCK_012",
-    "BLOCK_013",
-    "BLOCK_014",
-    "BLOCK_015",
-    "BLOCK_016",
-    "BLOCK_017",
-    "BLOCK_018",
-    "BLOCK_019",
-    "BLOCK_020",
-    "BLOCK_021",
-    "BLOCK_022",
-    "BLOCK_023",
-    "BLOCK_024"
+    "BLOCK_012"
   ],
   "text_blocks": [
     {
       "block_id": "BLOCK_001",
-      "section_id": "SEC_000",
-      "component_type": "running_header",
-      "content_type": "metadata",
-      "speaker": null,
-      "original_text": "DAY · 1",
-      "normalized_text": "DAY · 1",
-      "position_pct": {
-        "x": 10,
-        "y": 5,
-        "w": 8,
-        "h": 2
-      },
-      "style_id": "STYLE_RUNNING_HEADER",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__RUNNING_HEADER_01",
-      "position_mm": {
-        "x": 18.2,
-        "y": 12.9,
-        "width": 14.6,
-        "height": 5.1,
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 7 | Matching",
+      "normalized_text": "ACTIVITY 7 | Matching",
+      "position": {
+        "x": 29.62,
+        "y": 22.0,
+        "width": 49.26,
+        "height": 5.92,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_002",
-      "section_id": "SEC_001",
-      "component_type": "drill_model",
-      "content_type": "example",
-      "speaker": null,
-      "original_text": "Please raise your hand.\nPlease stand up.\nPlease be quiet.",
-      "normalized_text": "Please raise your hand.\nPlease stand up.\nPlease be quiet.",
-      "position_pct": {
-        "x": 17,
-        "y": 14,
-        "w": 24,
-        "h": 7
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_01",
-      "position_mm": {
-        "x": 30.9,
-        "y": 36.0,
-        "width": 43.7,
-        "height": 18.0,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Match each picture with a word from the Words to K110`v list.",
+      "normalized_text": "Match each picture with a word from the Words to K110`v list.",
+      "position": {
+        "x": 29.79,
+        "y": 30.8,
+        "width": 100.04,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_003",
-      "section_id": "SEC_001",
-      "component_type": "instruction",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "Continue",
-      "normalized_text": "Continue",
-      "position_pct": {
-        "x": 18,
-        "y": 24,
-        "w": 10,
-        "h": 2
-      },
-      "style_id": "STYLE_INSTRUCTION",
-      "confidence": "medium",
-      "slot_id": "LAYOUT_DRILL__INSTRUCTION_01",
-      "position_mm": {
-        "x": 32.8,
-        "y": 61.7,
-        "width": 18.2,
-        "height": 5.1,
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 8 1 SpelIing words with the sound 0f a in cat",
+      "normalized_text": "ACTIVITY 8 1 SpelIing words with the sound 0f a in cat",
+      "position": {
+        "x": 28.95,
+        "y": 203.78,
+        "width": 125.6,
+        "height": 5.92,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_004",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "1. get into groups of three",
-      "normalized_text": "1. get into groups of three",
-      "position_pct": {
-        "x": 15,
-        "y": 27,
-        "w": 32,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_01",
-      "position_mm": {
-        "x": 27.3,
-        "y": 69.4,
-        "width": 58.2,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Fi11 in the missing letters to spell words with the sound ofa in “표. Then copy each word.",
+      "normalized_text": "Fi11 in the missing letters to spell words with the sound ofa in “표. Then copy each word.",
+      "position": {
+        "x": 28.95,
+        "y": 212.58,
+        "width": 144.05,
+        "height": 4.57,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_005",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "Please get into groups of three.",
-      "normalized_text": "Please get into groups of three.",
-      "position_pct": {
-        "x": 55,
-        "y": 25,
-        "w": 36,
-        "h": 3
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_01",
-      "position_mm": {
-        "x": 100.1,
-        "y": 64.2,
-        "width": 65.5,
-        "height": 7.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ve",
+      "normalized_text": "Ve",
+      "position": {
+        "x": 128.14,
+        "y": 225.28,
+        "width": 3.55,
+        "height": 1.86,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_006",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "2. share one copy",
-      "normalized_text": "2. share one copy",
-      "position_pct": {
-        "x": 15,
-        "y": 32,
-        "w": 24,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_02",
-      "position_mm": {
-        "x": 27.3,
-        "y": 82.2,
-        "width": 43.7,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "nguages",
+      "normalized_text": "nguages",
+      "position": {
+        "x": 47.57,
+        "y": 235.26,
+        "width": 12.86,
+        "height": 3.05,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_007",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "Please share one copy.",
-      "normalized_text": "Please share one copy.",
-      "position_pct": {
-        "x": 56,
-        "y": 30,
-        "w": 27,
-        "h": 3
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_02",
-      "position_mm": {
-        "x": 101.9,
-        "y": 77.1,
-        "width": 49.1,
-        "height": 7.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "nd",
+      "normalized_text": "nd",
+      "position": {
+        "x": 125.26,
+        "y": 234.42,
+        "width": 4.06,
+        "height": 3.05,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_008",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "3. pass them around",
-      "normalized_text": "3. pass them around",
-      "position_pct": {
-        "x": 15,
-        "y": 37,
-        "w": 27,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_03",
-      "position_mm": {
-        "x": 27.3,
-        "y": 95.1,
-        "width": 49.1,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "fter",
+      "normalized_text": "fter",
+      "position": {
+        "x": 45.37,
+        "y": 244.4,
+        "width": 5.76,
+        "height": 3.22,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_009",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "Please pass them around.",
-      "normalized_text": "Please pass them around.",
-      "position_pct": {
-        "x": 56,
-        "y": 35,
-        "w": 29,
-        "h": 3
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_03",
-      "position_mm": {
-        "x": 101.9,
-        "y": 89.9,
-        "width": 52.8,
-        "height": 7.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ppen",
+      "normalized_text": "ppen",
+      "position": {
+        "x": 48.41,
+        "y": 256.08,
+        "width": 8.13,
+        "height": 3.05,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_010",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "4. come closer",
-      "normalized_text": "4. come closer",
-      "position_pct": {
-        "x": 15,
-        "y": 42,
-        "w": 19,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_04",
-      "position_mm": {
-        "x": 27.3,
-        "y": 107.9,
-        "width": 34.6,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "nimal",
+      "normalized_text": "nimal",
+      "position": {
+        "x": 125.26,
+        "y": 255.23,
+        "width": 9.14,
+        "height": 3.05,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_011",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "Please come closer.",
-      "normalized_text": "Please come closer.",
-      "position_pct": {
-        "x": 56,
-        "y": 40,
-        "w": 22,
-        "h": 3
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_04",
-      "position_mm": {
-        "x": 101.9,
-        "y": 102.8,
-        "width": 40.0,
-        "height": 7.7,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. fl",
+      "normalized_text": "10. fl",
+      "position": {
+        "x": 108.84,
+        "y": 265.56,
+        "width": 9.14,
+        "height": 3.05,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_012",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "5. have a seat",
-      "normalized_text": "5. have a seat",
-      "position_pct": {
-        "x": 15,
-        "y": 47,
-        "w": 17,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_05",
-      "position_mm": {
-        "x": 27.3,
-        "y": 120.8,
-        "width": 30.9,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_013",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "Please have a seat.",
-      "normalized_text": "Please have a seat.",
-      "position_pct": {
-        "x": 57,
-        "y": 46,
-        "w": 21,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_05",
-      "position_mm": {
-        "x": 103.7,
-        "y": 118.2,
-        "width": 38.2,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_014",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "6. practice with your partner",
-      "normalized_text": "6. practice with your partner",
-      "position_pct": {
-        "x": 15,
-        "y": 52,
-        "w": 34,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_06",
-      "position_mm": {
-        "x": 27.3,
-        "y": 133.6,
-        "width": 61.9,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_015",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "Please practice with your partner.",
-      "normalized_text": "Please practice with your partner.",
-      "position_pct": {
-        "x": 57,
-        "y": 50,
-        "w": 36,
-        "h": 3
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_06",
-      "position_mm": {
-        "x": 103.7,
-        "y": 128.5,
-        "width": 65.5,
-        "height": 7.7,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_016",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "7. sit face-to-face",
-      "normalized_text": "7. sit face-to-face",
-      "position_pct": {
-        "x": 15,
-        "y": 57,
-        "w": 22,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_07",
-      "position_mm": {
-        "x": 27.3,
-        "y": 146.5,
-        "width": 40.0,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_017",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "Please sit face-to-face.",
-      "normalized_text": "Please sit face-to-face.",
-      "position_pct": {
-        "x": 57,
-        "y": 56,
-        "w": 25,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_07",
-      "position_mm": {
-        "x": 103.7,
-        "y": 143.9,
-        "width": 45.5,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_018",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "8. write in your book",
-      "normalized_text": "8. write in your book",
-      "position_pct": {
-        "x": 15,
-        "y": 62,
-        "w": 26,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_08",
-      "position_mm": {
-        "x": 27.3,
-        "y": 159.3,
-        "width": 47.3,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_019",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "Please write in your book.",
-      "normalized_text": "Please write in your book.",
-      "position_pct": {
-        "x": 57,
-        "y": 61,
-        "w": 28,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_08",
-      "position_mm": {
-        "x": 103.7,
-        "y": 156.8,
-        "width": 51.0,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_020",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "9. close your books",
-      "normalized_text": "9. close your books",
-      "position_pct": {
-        "x": 15,
-        "y": 67,
-        "w": 25,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_09",
-      "position_mm": {
-        "x": 27.3,
-        "y": 172.2,
-        "width": 45.5,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_021",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "Please close your books.",
-      "normalized_text": "Please close your books.",
-      "position_pct": {
-        "x": 57,
-        "y": 66,
-        "w": 26,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_09",
-      "position_mm": {
-        "x": 103.7,
-        "y": 169.6,
-        "width": 47.3,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_022",
-      "section_id": "SEC_001",
-      "component_type": "drill_cue",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "10. go upstairs",
-      "normalized_text": "10. go upstairs",
-      "position_pct": {
-        "x": 14,
-        "y": 72,
-        "w": 20,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_10",
-      "position_mm": {
-        "x": 25.5,
-        "y": 185.0,
-        "width": 36.4,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_023",
-      "section_id": "SEC_001",
-      "component_type": "drill_response",
-      "content_type": "drill_item",
-      "speaker": null,
-      "original_text": "Please go upstairs.",
-      "normalized_text": "Please go upstairs.",
-      "position_pct": {
-        "x": 58,
-        "y": 71,
-        "w": 21,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_10",
-      "position_mm": {
-        "x": 105.6,
-        "y": 182.5,
-        "width": 38.2,
-        "height": 5.1,
-        "unit": "mm"
-      }
-    },
-    {
-      "block_id": "BLOCK_024",
-      "section_id": "SEC_999",
       "component_type": "running_footer",
-      "content_type": "metadata",
-      "speaker": null,
-      "original_text": "22  UNIT · 1",
-      "normalized_text": "22 | UNIT · 1",
-      "position_pct": {
-        "x": 10,
-        "y": 91,
-        "w": 15,
-        "h": 3
-      },
-      "style_id": "STYLE_FOOTER_PAGE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__RUNNING_FOOTER_01",
-      "position_mm": {
-        "x": 18.2,
-        "y": 233.9,
-        "width": 27.3,
-        "height": 7.7,
+      "content_type": "footer",
+      "original_text": "10 UNIT 1 • Sentences",
+      "normalized_text": "10 UNIT 1 • Sentences",
+      "position": {
+        "x": 8.63,
+        "y": 274.7,
+        "width": 35.04,
+        "height": 2.37,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
     }
   ],
-  "visual_elements": [
+  "image_regions": [
     {
-      "element_id": "VIS_001",
-      "type": "rounded_box",
-      "description": "Rounded outline box framing the three substitution model sentences with a circular arrow bullet icon",
-      "position_pct": {
-        "x": 11,
-        "y": 13,
-        "w": 81,
-        "h": 9
-      },
-      "has_embedded_text": false,
-      "embedded_text": "",
-      "asset_id": "VIS_P022_01",
-      "position_mm": {
-        "x": 20.0,
-        "y": 33.4,
-        "width": 147.4,
-        "height": 23.1,
-        "unit": "mm"
-      }
+      "region_id": "IMG_022_04",
+      "type": "photo_or_illustration",
+      "x_mm": 118.66,
+      "y_mm": 45.36,
+      "width_mm": 43.0,
+      "height_mm": 30.97,
+      "coverage_ratio": 0.021
     },
     {
-      "element_id": "VIS_002",
-      "type": "icon",
-      "description": "Small stylized arrow bullet before 'Continue' (faint in scan)",
-      "position_pct": {
-        "x": 13,
-        "y": 24,
-        "w": 3,
-        "h": 2
-      },
-      "has_embedded_text": false,
-      "embedded_text": "",
-      "asset_id": "VIS_P022_02",
-      "position_mm": {
-        "x": 23.7,
-        "y": 61.7,
-        "width": 5.5,
-        "height": 5.1,
-        "unit": "mm"
-      }
+      "region_id": "IMG_022_03",
+      "type": "photo_or_illustration",
+      "x_mm": 126.11,
+      "y_mm": 94.27,
+      "width_mm": 28.1,
+      "height_mm": 40.45,
+      "coverage_ratio": 0.018
     },
     {
-      "element_id": "VIS_003",
-      "type": "badge",
-      "description": "Gray circular page number badge containing '22'",
-      "position_pct": {
-        "x": 10,
-        "y": 91,
-        "w": 5,
-        "h": 3
-      },
-      "has_embedded_text": true,
-      "embedded_text": "22",
-      "asset_id": "VIS_P022_03",
-      "position_mm": {
-        "x": 18.2,
-        "y": 233.9,
-        "width": 9.1,
-        "height": 7.7,
-        "unit": "mm"
-      }
+      "region_id": "IMG_022_02",
+      "type": "photo_or_illustration",
+      "x_mm": 44.18,
+      "y_mm": 97.83,
+      "width_mm": 34.36,
+      "height_mm": 33.34,
+      "coverage_ratio": 0.018
     },
     {
-      "element_id": "VIS_004",
-      "type": "scan_artifact",
-      "description": "Fingers holding the bottom edge of the page during scanning",
-      "position_pct": {
-        "x": 19,
-        "y": 94,
-        "w": 60,
-        "h": 6
-      },
-      "has_embedded_text": false,
-      "embedded_text": "",
-      "asset_id": "VIS_P022_04",
-      "position_mm": {
-        "x": 34.6,
-        "y": 241.6,
-        "width": 109.2,
-        "height": 15.4,
-        "unit": "mm"
-      }
+      "region_id": "IMG_022_01",
+      "type": "photo_or_illustration",
+      "x_mm": 37.41,
+      "y_mm": 147.93,
+      "width_mm": 56.54,
+      "height_mm": 40.28,
+      "coverage_ratio": 0.037
     }
-  ],
-  "handwritten_annotations": [],
-  "layout_notes": "Verso page continuing Section 2 SUBSTITUTION. Rounded model box at top, faded 'Continue' prompt, and two-column numbered cue-and-response drill (items 1-10) with slight page curvature toward the spine.",
-  "extraction_method": "gemini_direct_vision",
-  "raw_page_type": "substitution",
-  "layout_id": "LAYOUT_DRILL",
-  "source_asset": {
-    "asset_id": "ASSET_PAGE_022",
-    "image_path": "assets/original_pages/page_022.png",
-    "scan_width_pt": 634.0,
-    "scan_height_pt": 1000.0,
-    "scan_width_mm": 223.66,
-    "scan_height_mm": 352.78,
-    "rendered_px": [
-      951,
-      1500
-    ],
-    "orientation": "portrait",
-    "canonical_trim_mm": {
-      "width": 182.0,
-      "height": 257.0
-    }
-  },
-  "canonical_reading_order_index": 21,
-  "is_duplicate_scan": false,
-  "duplicate_of_scan_index": null,
-  "is_swapped_scan": false
+  ]
 }

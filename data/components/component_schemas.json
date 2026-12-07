@@ -1,31 +1,33 @@
 {
   "schema_version": "1.0.0",
-  "slot_constraints": {
-    "CMP_KEYWORDS_GRID": {
-      "min_items": 10,
-      "max_items": 10,
-      "alphabetical": true,
-      "max_example_chars": 75
+  "component_slot_contracts": {
+    "COMP_UNIT_OPENER_LEFT": {
+      "required": ["unit_number", "unit_title", "objectives"],
+      "constraints": { "objectives_exact_count": 3, "unit_title_max_words": 6 }
     },
-    "CMP_ESSENTIAL_EXPRESSIONS": {
-      "min_items": 2,
-      "max_items": 5,
-      "max_item_chars": 85
+    "COMP_UNIT_OPENER_RIGHT": {
+      "required": ["photo_caption", "freewrite_prompt"],
+      "constraints": { "freewrite_prompt_max_words": 20 }
     },
-    "CMP_DIALOGUE_BOX": {
-      "min_turns": 10,
-      "max_turns": 14,
-      "max_turn_chars": 110
+    "COMP_GRAMMAR_TABLE": {
+      "required": ["headers", "rows"],
+      "constraints": { "min_cols": 2, "max_cols": 4, "min_rows": 2, "max_rows": 8 }
     },
-    "CMP_DRILL_SUBSTITUTION": {
-      "min_cues": 6,
-      "max_cues": 20,
-      "max_cue_chars": 90
+    "COMP_VOCAB_GRID": {
+      "required": ["sound_focus", "word_groups"],
+      "constraints": { "min_words": 24, "max_words": 45, "columns": 3 }
     },
-    "CMP_REVIEW_KEYWORDS": {
-      "days_count": 4,
-      "words_per_day": 10,
-      "must_match_day_openers": true
+    "COMP_SCRAMBLED_SENTENCES": {
+      "required": ["items"],
+      "constraints": { "min_items": 4, "max_items": 8 }
+    },
+    "COMP_ERROR_CORRECTION": {
+      "required": ["model_item", "items"],
+      "constraints": { "min_items": 5, "max_items": 8, "require_error_count_parens": true }
+    },
+    "COMP_WORD_BANK_PARAGRAPH": {
+      "required": ["word_bank", "paragraph_title", "cloze_paragraph"],
+      "constraints": { "word_bank_count_matches_blanks": true, "exact_blanks": 8 }
     }
   }
 }

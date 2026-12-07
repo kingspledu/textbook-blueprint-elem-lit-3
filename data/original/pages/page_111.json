@@ -1,0 +1,317 @@
+{
+  "page_id": "PAGE_111",
+  "page_number": 111,
+  "printed_page": 99,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 7.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_111.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.259
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 7 Editing",
+      "normalized_text": "ACTIVITY 7 Editing",
+      "position": {
+        "x": 26.41,
+        "y": 46.21,
+        "width": 44.01,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Add commas tO these sentences where necessary. Then COPY the sentences with correct capital",
+      "normalized_text": "Add commas tO these sentences where necessary. Then COPY the sentences with correct capital",
+      "position": {
+        "x": 26.41,
+        "y": 53.82,
+        "width": 152.85,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "COmmaS, and periods.",
+      "normalized_text": "COmmaS, and periods.",
+      "position": {
+        "x": 38.76,
+        "y": 59.24,
+        "width": 35.38,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. the main citles ln canada are toronto montreal and vancouver",
+      "normalized_text": "1. the main citles ln canada are toronto montreal and vancouver",
+      "position": {
+        "x": 28.44,
+        "y": 70.07,
+        "width": 103.93,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. toronto vancouver and montreal have very busy airports",
+      "normalized_text": "2. toronto vancouver and montreal have very busy airports",
+      "position": {
+        "x": 28.27,
+        "y": 88.52,
+        "width": 95.13,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. the two official languages in canada are english and french",
+      "normalized_text": "3. the two official languages in canada are english and french",
+      "position": {
+        "x": 28.44,
+        "y": 106.63,
+        "width": 99.7,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. many people live ⅱ1 ontario quebec british columbia and alberta",
+      "normalized_text": "4. many people live ⅱ1 ontario quebec british columbia and alberta",
+      "position": {
+        "x": 28.44,
+        "y": 124.74,
+        "width": 108.5,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. canada touches the atlantic ocean the pacific ocean and the arctic ocean",
+      "normalized_text": "5. canada touches the atlantic ocean the pacific ocean and the arctic ocean",
+      "position": {
+        "x": 28.61,
+        "y": 143.02,
+        "width": 120.86,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. the flag 0f canada is red and white",
+      "normalized_text": "6. the flag 0f canada is red and white",
+      "position": {
+        "x": 28.61,
+        "y": 161.47,
+        "width": 61.11,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. four common names for girls in canada are emily emma olivia and s叩hia",
+      "normalized_text": "7. four common names for girls in canada are emily emma olivia and s叩hia",
+      "position": {
+        "x": 28.78,
+        "y": 179.24,
+        "width": 124.25,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. four common names for boys in canada are liam ethan jackson and jacob",
+      "normalized_text": "8. four common names for boys in canada are liam ethan jackson and jacob",
+      "position": {
+        "x": 28.78,
+        "y": 197.35,
+        "width": 123.06,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "City Of Toronto skyline",
+      "normalized_text": "City Of Toronto skyline",
+      "position": {
+        "x": 146.25,
+        "y": 218.17,
+        "width": 37.58,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "“수•i하,",
+      "normalized_text": "“수•i하,",
+      "position": {
+        "x": 11.34,
+        "y": 239.16,
+        "width": 8.13,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "99",
+      "normalized_text": "99",
+      "position": {
+        "x": 201.27,
+        "y": 274.7,
+        "width": 3.39,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_111_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 214.78,
+      "width_mm": 209.9,
+      "height_mm": 71.93,
+      "coverage_ratio": 0.242
+    }
+  ]
+}

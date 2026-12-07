@@ -1,0 +1,33 @@
+{
+  "answer_id": "ANSWER_W01D03",
+  "lesson_id": "W01D03",
+  "source_answer_pdf_page": 61,
+  "source_answer_printed_page": 101,
+  "passage_title": "동화 「행복한 왕자」를 읽고",
+  "passage_printed_pages": [50, 51],
+  "core_content_answers": [
+    { "row": "1", "keyword_answer": "「행복한 왕자」를 읽은 까닭", "main_sentence_blank_answers": ["왕자", "행복한"] },
+    { "row": "2", "keyword_answer": "「행복한 왕자」의 줄거리", "main_sentence_blank_answers": ["제비", "가난한"] },
+    { "row": "3", "keyword_answer": "「행복한 왕자」를 읽고 생각한 점", "main_sentence_blank_answers": ["왕자", "행복"] },
+    { "row": "전체", "keyword_answer": "「행복한 왕자」", "main_sentence_blank_answers": ["나도 왕자와 제비처럼 가진 것을 나누고,"] }
+  ],
+  "summary_organizer_answers": [
+    { "slot": "step_1", "answer": "제비", "syllables": 2 },
+    { "slot": "step_2", "answer": "루비", "syllables": 2 },
+    { "slot": "step_5", "answer": "제비", "syllables": 2 },
+    { "slot": "step_6", "answer": "심장", "syllables": 2 }
+  ],
+  "one_sentence_answer": {
+    "blanks": [
+      { "order": 1, "answer": "왕자", "syllables": 2 },
+      { "order": 2, "answer": "제비", "syllables": 2 }
+    ],
+    "full_sentence": "동화 「행복한 왕자」를 읽고 왕자와 제비처럼 남을 도우며 행복을 느끼는 사람이 되어야겠다고 생각했다."
+  },
+  "help_text": {
+    "전체 핵심": "이 글은 동화 「행복한 왕자」의 줄거리와 동화를 읽고 난 뒤의 느낀 점이 주요 내용입니다. 따라서 이 글의 전체 핵심은 ‘「행복한 왕자」’입니다.",
+    "전체 중심 문장": "이 글은 감상문으로, 중심 내용은 동화 「행복한 왕자」를 읽고 난 뒤의 느낀 점입니다. 따라서 글쓴이의 느낀 점이 가장 잘 드러난 3문단의 마지막 문장이 이 글의 전체 중심 문장입니다.",
+    "내용 간추리기": "글쓴이가 읽은 동화 「행복한 왕자」의 줄거리를 이야기의 흐름대로 간추릴 수 있습니다. 줄거리는 2문단에 제시되어 있으며, 빈칸에는 순서대로 ‘제비’, ‘루비’, ‘제비’, ‘심장’이 들어가야 합니다.",
+    "한 문장 정리하기": "이 글은 감상문이므로 동화 「행복한 왕자」를 읽고 난 뒤의 글쓴이의 느낀 점이 드러나도록 한 문장으로 정리할 수 있습니다. 3문단에서 이야기의 두 주인공인 왕자와 제비를 보며 남을 돕는 것에 대한 행복을 느끼는 사람이 되어야겠다고 했으므로 빈칸에는 각각 ‘왕자’, ‘제비’가 들어가야 합니다."
+  }
+}

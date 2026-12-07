@@ -1,0 +1,2343 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "total_lesson_answers": 20,
+  "total_break_answers": 4,
+  "lesson_answers": {
+    "W01D01": {
+      "answer_id": "ANSWER_W01D01",
+      "lesson_id": "W01D01",
+      "source_answer_pdf_page": 60,
+      "source_answer_printed_page": 100,
+      "passage_title": "바닷속의 살아 있는 화석들",
+      "passage_printed_pages": [
+        46,
+        47
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "살아 있는 화석",
+          "main_sentence_blank_answers": [
+            "‘살아 있는 화석’"
+          ]
+        },
+        {
+          "row": "2",
+          "keyword_answer": "투구게",
+          "main_sentence_blank_answers": []
+        },
+        {
+          "row": "3",
+          "keyword_answer": "앵무조개",
+          "main_sentence_blank_answers": [
+            "앵무조개"
+          ]
+        },
+        {
+          "row": "4",
+          "keyword_answer": "바다나리",
+          "main_sentence_blank_answers": []
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "살아 있는 화석",
+          "main_sentence_blank_answers": [
+            "‘살아 있는 화석’이라고 해요."
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "root",
+          "answer": "화석",
+          "syllables": 2
+        },
+        {
+          "slot": "branch_1_투구게",
+          "answer": "투구",
+          "syllables": 2
+        },
+        {
+          "slot": "branch_2_앵무조개",
+          "answer": "앵무새",
+          "syllables": 3
+        },
+        {
+          "slot": "branch_3_바다나리",
+          "answer": "나리꽃",
+          "syllables": 3
+        }
+      ],
+      "one_sentence_answer": {
+        "blanks": [
+          {
+            "order": 1,
+            "answer": "모습",
+            "syllables": 2
+          },
+          {
+            "order": 2,
+            "answer": "앵무조개",
+            "syllables": 4
+          }
+        ],
+        "full_sentence": "화석 속 모습과 거의 같은 형태로 지금까지 살고 있는 바닷속의 살아 있는 화석으로 투구게, 앵무조개, 바다나리가 있다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 투구게, 앵무조개, 바다나리를 예로 들어, 살아 있는 화석이 무엇인지 설명한 글이므로, 전체 핵심은 ‘살아 있는 화석’입니다.",
+        "전체 중심 문장": "이 글의 중심 내용은 살아 있는 화석이므로, 이 글의 전체 중심 문장은 1문단의 마지막 문장입니다.",
+        "내용 간추리기": "전체 주제인 ‘살아 있는 화석’, 작은 주제인 ‘투구게’, ‘앵무조개’, ‘바다나리’로 이 글의 내용을 간추릴 수 있습니다. 투구게의 모습이 투구와 닮았다는 내용은 2문단, 앵무조개의 껍데기가 앵무새의 부리와 닮았다는 내용은 3문단, 바다나리의 모습이 나리꽃과 닮았다는 내용은 4문단에서 찾을 수 있습니다.",
+        "한 문장 정리하기": "살아 있는 화석의 의미와 종류를 한 문장으로 정리할 수 있습니다. 따라서 빈칸에는 각각 ‘모습’, ‘앵무조개’가 들어가야 합니다."
+      }
+    },
+    "W01D02": {
+      "answer_id": "ANSWER_W01D02",
+      "lesson_id": "W01D02",
+      "source_answer_pdf_page": 60,
+      "source_answer_printed_page": 100,
+      "passage_title": "키즈 마케팅과 실버 마케팅",
+      "passage_printed_pages": [
+        48,
+        49
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "마케팅",
+          "main_sentence_blank_answers": [
+            "소비자"
+          ]
+        },
+        {
+          "row": "2",
+          "keyword_answer": "키즈 마케팅과 실버 마케팅",
+          "main_sentence_blank_answers": [
+            "실버"
+          ]
+        },
+        {
+          "row": "3",
+          "keyword_answer": "키즈 마케팅과 실버 마케팅의 차이점과 공통점",
+          "main_sentence_blank_answers": [
+            "소비자",
+            "마음"
+          ]
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "키즈 마케팅과 실버 마케팅",
+          "main_sentence_blank_answers": [
+            "소비자의 마음을 사로잡기 위해 다양한 노력을 한다는 공통점이 있어요."
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "left_키즈_마케팅_대상",
+          "answer": "어린이",
+          "syllables": 3
+        },
+        {
+          "slot": "right_실버_마케팅_대상",
+          "answer": "노인",
+          "syllables": 2
+        }
+      ],
+      "one_sentence_answer": {
+        "blanks": [
+          {
+            "order": 1,
+            "answer": "마케팅",
+            "syllables": 3
+          },
+          {
+            "order": 2,
+            "answer": "키즈",
+            "syllables": 2
+          },
+          {
+            "order": 3,
+            "answer": "실버",
+            "syllables": 2
+          }
+        ],
+        "full_sentence": "마케팅이란 상품이나 서비스를 판매하는 과정에서 일어나는 모든 활동을 말하는데, 어린이 대상의 키즈 마케팅과 노인 대상의 실버 마케팅처럼 특정한 연령대를 대상으로 하는 마케팅도 있다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 키즈 마케팅과 실버 마케팅의 공통점과 차이점에 대해 설명하고 있습니다. 따라서 ‘키즈 마케팅과 실버 마케팅’이 전체 핵심입니다.",
+        "전체 중심 문장": "이 글의 중심 내용은 키즈 마케팅과 실버 마케팅의 공통점과 차이점이므로, 이 글의 전체 중심 문장은 3문단의 첫 번째 문장입니다.",
+        "내용 간추리기": "비교하는 대상인 ‘키즈 마케팅’과 ‘실버 마케팅’의 공통점과 차이점을 정리하여 이 글의 내용을 간추릴 수 있습니다. 2문단에 키즈 마케팅은 어린이의 마음을 사로잡기 위한 마케팅이며, 실버 마케팅은 노인을 대상으로 하는 마케팅이라고 제시되어 있습니다.",
+        "한 문장 정리하기": "마케팅의 의미, 특정한 연령대를 대상으로 하는 키즈 마케팅과 실버 마케팅의 특징을 간추려 한 문장으로 정리할 수 있습니다. 따라서 빈칸에는 각각 ‘마케팅’, ‘키즈’, ‘실버’가 들어가야 합니다."
+      }
+    },
+    "W01D03": {
+      "answer_id": "ANSWER_W01D03",
+      "lesson_id": "W01D03",
+      "source_answer_pdf_page": 61,
+      "source_answer_printed_page": 101,
+      "passage_title": "동화 「행복한 왕자」를 읽고",
+      "passage_printed_pages": [
+        50,
+        51
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "「행복한 왕자」를 읽은 까닭",
+          "main_sentence_blank_answers": [
+            "왕자",
+            "행복한"
+          ]
+        },
+        {
+          "row": "2",
+          "keyword_answer": "「행복한 왕자」의 줄거리",
+          "main_sentence_blank_answers": [
+            "제비",
+            "가난한"
+          ]
+        },
+        {
+          "row": "3",
+          "keyword_answer": "「행복한 왕자」를 읽고 생각한 점",
+          "main_sentence_blank_answers": [
+            "왕자",
+            "행복"
+          ]
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "「행복한 왕자」",
+          "main_sentence_blank_answers": [
+            "나도 왕자와 제비처럼 가진 것을 나누고,"
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "step_1",
+          "answer": "제비",
+          "syllables": 2
+        },
+        {
+          "slot": "step_2",
+          "answer": "루비",
+          "syllables": 2
+        },
+        {
+          "slot": "step_5",
+          "answer": "제비",
+          "syllables": 2
+        },
+        {
+          "slot": "step_6",
+          "answer": "심장",
+          "syllables": 2
+        }
+      ],
+      "one_sentence_answer": {
+        "blanks": [
+          {
+            "order": 1,
+            "answer": "왕자",
+            "syllables": 2
+          },
+          {
+            "order": 2,
+            "answer": "제비",
+            "syllables": 2
+          }
+        ],
+        "full_sentence": "동화 「행복한 왕자」를 읽고 왕자와 제비처럼 남을 도우며 행복을 느끼는 사람이 되어야겠다고 생각했다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 동화 「행복한 왕자」의 줄거리와 동화를 읽고 난 뒤의 느낀 점이 주요 내용입니다. 따라서 이 글의 전체 핵심은 ‘「행복한 왕자」’입니다.",
+        "전체 중심 문장": "이 글은 감상문으로, 중심 내용은 동화 「행복한 왕자」를 읽고 난 뒤의 느낀 점입니다. 따라서 글쓴이의 느낀 점이 가장 잘 드러난 3문단의 마지막 문장이 이 글의 전체 중심 문장입니다.",
+        "내용 간추리기": "글쓴이가 읽은 동화 「행복한 왕자」의 줄거리를 이야기의 흐름대로 간추릴 수 있습니다. 줄거리는 2문단에 제시되어 있으며, 빈칸에는 순서대로 ‘제비’, ‘루비’, ‘제비’, ‘심장’이 들어가야 합니다.",
+        "한 문장 정리하기": "이 글은 감상문이므로 동화 「행복한 왕자」를 읽고 난 뒤의 글쓴이의 느낀 점이 드러나도록 한 문장으로 정리할 수 있습니다. 3문단에서 이야기의 두 주인공인 왕자와 제비를 보며 남을 돕는 것에 대한 행복을 느끼는 사람이 되어야겠다고 했으므로 빈칸에는 각각 ‘왕자’, ‘제비’가 들어가야 합니다."
+      }
+    },
+    "W01D04": {
+      "answer_id": "ANSWER_W01D04",
+      "lesson_id": "W01D04",
+      "source_answer_pdf_page": 61,
+      "source_answer_printed_page": 101,
+      "passage_title": "화산이 폭발할 때 무엇이 나올까?",
+      "passage_printed_pages": [
+        52,
+        53
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "화산 분출물",
+          "main_sentence_blank_answers": []
+        },
+        {
+          "row": "2",
+          "keyword_answer": "용암",
+          "main_sentence_blank_answers": [
+            "용암"
+          ]
+        },
+        {
+          "row": "3",
+          "keyword_answer": "화산 가스",
+          "main_sentence_blank_answers": [
+            "기체"
+          ]
+        },
+        {
+          "row": "4",
+          "keyword_answer": "화산재와 화산 암석 조각",
+          "main_sentence_blank_answers": [
+            "화산 암석 조각"
+          ]
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "화산 분출물",
+          "main_sentence_blank_answers": [
+            "분화구에서는 화산 분출물이 나와요."
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "branch_1_상태",
+          "answer": "액체",
+          "syllables": 2
+        },
+        {
+          "slot": "branch_2_상태",
+          "answer": "기체",
+          "syllables": 2
+        },
+        {
+          "slot": "branch_3_상태",
+          "answer": "고체",
+          "syllables": 2
+        }
+      ],
+      "one_sentence_answer": {
+        "blanks": [
+          {
+            "order": 1,
+            "answer": "화산 분출물",
+            "syllables": 5
+          },
+          {
+            "order": 2,
+            "answer": "용암",
+            "syllables": 2
+          },
+          {
+            "order": 3,
+            "answer": "화산재",
+            "syllables": 3
+          }
+        ],
+        "full_sentence": "화산 분출물에는 액체 상태인 용암, 기체 상태인 화산 가스, 고체 상태인 화산재와 화산 암석 조각이 있다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 용암, 화산 가스, 화산재, 화산 암석 조각을 예로 들어 화산 분출물을 설명하고 있습니다. 따라서 전체 핵심은 ‘화산 분출물’입니다.",
+        "전체 중심 문장": "이 글의 중심 내용은 화산이 폭발할 때 나오는 화산 분출물입니다. 따라서 이 글의 전체 중심 문장은 1문단의 두 번째 문장입니다.",
+        "내용 간추리기": "전체 주제인 ‘화산 분출물’과 작은 주제인 액체 상태의 ‘용암’, 기체 상태의 ‘화산 가스’, 고체 상태의 ‘화산재’와 ‘화산 암석 조각’으로 내용을 간추릴 수 있습니다.",
+        "한 문장 정리하기": "각 문단의 핵심을 연결하여 한 문장으로 정리할 수 있습니다. 즉, 화산 분출물에는 액체, 기체, 고체 상태의 다양한 종류가 있다는 내용으로 요약할 수 있으므로, 빈칸에는 각각 ‘화산 분출물’, ‘용암’, ‘화산재’가 들어가야 합니다."
+      }
+    },
+    "W01D05": {
+      "answer_id": "ANSWER_W01D05",
+      "lesson_id": "W01D05",
+      "source_answer_pdf_page": 62,
+      "source_answer_printed_page": 102,
+      "passage_title": "세계화, 빛과 그림자",
+      "passage_printed_pages": [
+        54,
+        55
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "세계화",
+          "main_sentence_blank_answers": [
+            "영향"
+          ]
+        },
+        {
+          "row": "2",
+          "keyword_answer": "세계화의 장점",
+          "main_sentence_blank_answers": [
+            "장점"
+          ]
+        },
+        {
+          "row": "3",
+          "keyword_answer": "세계화의 단점",
+          "main_sentence_blank_answers": [
+            "고유",
+            "문화"
+          ]
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "세계화의 장점과 단점",
+          "main_sentence_blank_answers": [
+            "세계화에도 장점과 단점이 있군요."
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "branch_1_장점_1",
+          "answer": "물건",
+          "syllables": 2
+        },
+        {
+          "slot": "branch_2_라벨",
+          "answer": "단점",
+          "syllables": 2
+        },
+        {
+          "slot": "branch_2_내용",
+          "answer": "사라진다",
+          "syllables": 4
+        }
+      ],
+      "one_sentence_answer": {
+        "blanks": [
+          {
+            "order": 1,
+            "answer": "세계화",
+            "syllables": 3
+          },
+          {
+            "order": 2,
+            "answer": "장점",
+            "syllables": 2
+          },
+          {
+            "order": 3,
+            "answer": "문화",
+            "syllables": 2
+          }
+        ],
+        "full_sentence": "세계화를 통해 다른 나라의 물건이나 문화를 쉽게 접하고 여러 나라가 함께 다양한 분야의 문제를 해결하려 한다는 장점이 있지만, 각 나라의 고유한 문화가 사라질 수 있다는 단점도 있다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 대화문으로 세계화의 장점과 단점에 대해 이야기하고 있습니다. 따라서 전체 핵심은 ‘세계화의 장점과 단점’입니다.",
+        "전체 중심 문장": "2문단에서는 세계화의 장점에 대해, 3문단에서는 세계화의 단점에 대해 이야기하고 있습니다. 이를 통해 빛과 그림자가 존재하듯이 세계화에도 장점과 단점이 있다는 내용을 중심 내용으로 드러내고 있습니다. 따라서 전체 중심 문장은 3문단의 다섯 번째 문장입니다.",
+        "내용 간추리기": "세계화의 장점과 단점으로 내용을 간추릴 수 있습니다. 다른 나라의 물건을 쉽게 접할 수 있다는 장점은 2문단에, 각 나라 고유의 문화가 사라진다는 단점은 3문단에 제시되어 있습니다.",
+        "한 문장 정리하기": "사회자와 교수의 대화를 통해 세계화의 장점과 단점에 대해 알 수 있는 글입니다. ‘내용 간추리기’의 내용을 바탕으로 세계화의 장점과 단점을 한 문장으로 요약할 수 있습니다. 따라서 빈칸에는 각각 ‘세계화’, ‘장점’, ‘문화’가 들어가야 합니다."
+      }
+    },
+    "W02D01": {
+      "answer_id": "ANSWER_W02D01",
+      "lesson_id": "W02D01",
+      "source_answer_pdf_page": 63,
+      "source_answer_printed_page": 103,
+      "passage_title": "세계가 인정한 한글의 우수성",
+      "passage_printed_pages": [
+        58,
+        59
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "한글",
+          "main_sentence_blank_answers": [
+            "사람",
+            "시기"
+          ]
+        },
+        {
+          "row": "2",
+          "keyword_answer": "한글의 우수성",
+          "main_sentence_blank_answers": [
+            "세계"
+          ]
+        },
+        {
+          "row": "3",
+          "keyword_answer": "세계적으로 인정받는 한글",
+          "main_sentence_blank_answers": [
+            "가치",
+            "인정받고"
+          ]
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "한글",
+          "main_sentence_blank_answers": [
+            "우수한 문자로 평가받고 있다."
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "step_1",
+          "answer": "신문",
+          "syllables": 2
+        },
+        {
+          "slot": "step_3",
+          "answer": "훈민정음",
+          "syllables": 4
+        }
+      ],
+      "one_sentence_answer": {
+        "blanks": [
+          {
+            "order": 1,
+            "answer": "한글",
+            "syllables": 2
+          },
+          {
+            "order": 2,
+            "answer": "세계",
+            "syllables": 2
+          },
+          {
+            "order": 3,
+            "answer": "가치",
+            "syllables": 2
+          }
+        ],
+        "full_sentence": "우수한 문자로 평가받는 한글은 1889년에 미국의 신문을 통해 세계에 처음 알려진 이후 지금까지 중요한 가치를 인정받고 있다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 기사문으로 세계적으로 인정받는 한글의 우수성에 대해 이야기하고 있습니다. 따라서 이 글의 전체 핵심은 ‘한글의 우수성’입니다.",
+        "전체 중심 문장": "이 글의 중심 내용은 세계 곳곳에서 우수한 문자로 평가받는 한글의 우수성입니다. 따라서 한글의 우수성에 대한 내용들을 모두 포함하는 1문단의 마지막 문장이 이 글의 전체 중심 문장입니다.",
+        "내용 간추리기": "세계적으로 인정받은 한글의 우수성에 대한 내용을 시간의 흐름에 따라 간추릴 수 있습니다. 한글의 우수성에 대한 자세한 내용은 2~3문단에 제시되어 있습니다. 따라서 빈칸에는 각각 ‘신문’, ‘훈민정음’이 들어가야 합니다.",
+        "한 문장 정리하기": "글의 핵심과 중심 문장을 연결하여 한 문장으로 정리할 수 있습니다. 따라서 빈 곳에는 순서대로 ‘한글’, ‘세계’, ‘가치’가 들어가야 합니다."
+      }
+    },
+    "W02D02": {
+      "answer_id": "ANSWER_W02D02",
+      "lesson_id": "W02D02",
+      "source_answer_pdf_page": 63,
+      "source_answer_printed_page": 103,
+      "passage_title": "신기한 빛, 엑스선의 사용",
+      "passage_printed_pages": [
+        60,
+        61
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "엑스선의 발견",
+          "main_sentence_blank_answers": [
+            "물체",
+            "빛"
+          ]
+        },
+        {
+          "row": "2",
+          "keyword_answer": "엑스선의 투과성",
+          "main_sentence_blank_answers": [
+            "투과성"
+          ]
+        },
+        {
+          "row": "3",
+          "keyword_answer": "엑스선",
+          "main_sentence_blank_answers": [
+            "주변",
+            "사용"
+          ]
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "엑스선의 사용",
+          "main_sentence_blank_answers": [
+            "투과성을 가진 엑스선은"
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "발견",
+          "answer": "뢴트겐",
+          "syllables": 3
+        },
+        {
+          "slot": "사용_1_1",
+          "answer": "아픈",
+          "syllables": 2
+        },
+        {
+          "slot": "사용_1_2",
+          "answer": "곳",
+          "syllables": 1
+        },
+        {
+          "slot": "사용_2",
+          "answer": "건물",
+          "syllables": 2
+        },
+        {
+          "slot": "사용_3",
+          "answer": "검사",
+          "syllables": 2
+        }
+      ],
+      "one_sentence_answer": {
+        "blanks": [
+          {
+            "order": 1,
+            "answer": "엑스선",
+            "syllables": 3
+          },
+          {
+            "order": 2,
+            "answer": "눈",
+            "syllables": 1
+          },
+          {
+            "order": 3,
+            "answer": "빛",
+            "syllables": 1
+          },
+          {
+            "order": 4,
+            "answer": "다양한",
+            "syllables": 3
+          }
+        ],
+        "full_sentence": "엑스선은 사람의 눈으로 볼 수 없는 물체의 속까지 훤히 들여다볼 수 있게 해 주는 빛으로, 우리 주변의 다양한 곳에서 사용되고 있다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 다양한 곳에 쓰이는 엑스선에 대해 이야기하고 있습니다. 따라서 이 글의 전체 핵심은 ‘엑스선의 사용’입니다.",
+        "전체 중심 문장": "이 글의 중심 내용은 우리 주변의 다양한 곳에 사용되는 엑스선입니다. 따라서 이 내용을 담은 3문단의 첫 번째 문장이 이 글의 전체 중심 문장입니다.",
+        "내용 간추리기": "이 글은 엑스선을 소재로 하여, 엑스선의 의미와 발견, 다양한 사용에 대해 설명하고 있습니다. 따라서 이 글의 내용을 크게 엑스선의 의미, 발견, 사용으로 나눌 수 있고, 그에 따른 자세한 내용으로 간추릴 수 있습니다.",
+        "한 문장 정리하기": "엑스선의 특징과 전체 핵심 내용을 한 문장으로 간략하게 정리할 수 있습니다. 투과성을 지닌 엑스선은 다양한 곳에 사용된다고 하였으므로 빈 곳에는 각각 ‘엑스선’, ‘눈’, ‘빛’, ‘다양한’이 들어가야 합니다."
+      }
+    },
+    "W02D03": {
+      "answer_id": "ANSWER_W02D03",
+      "lesson_id": "W02D03",
+      "source_answer_pdf_page": 64,
+      "source_answer_printed_page": 104,
+      "passage_title": "소중한 문화유산, 보물과 국보",
+      "passage_printed_pages": [
+        62,
+        63
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "보물과 국보",
+          "main_sentence_blank_answers": [
+            "문화유산"
+          ]
+        },
+        {
+          "row": "2",
+          "keyword_answer": "보물",
+          "main_sentence_blank_answers": [
+            "보호",
+            "문화유산"
+          ]
+        },
+        {
+          "row": "3",
+          "keyword_answer": "국보",
+          "main_sentence_blank_answers": [
+            "보물"
+          ]
+        },
+        {
+          "row": "4",
+          "keyword_answer": "보물과 국보",
+          "main_sentence_blank_answers": [
+            "기준"
+          ]
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "보물과 국보",
+          "main_sentence_blank_answers": [
+            "아끼고 보존해야 할 우리나라의 소중한 문화유산이랍니다."
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "left_보물_1",
+          "answer": "나라",
+          "syllables": 2
+        },
+        {
+          "slot": "left_보물_2",
+          "answer": "법",
+          "syllables": 1
+        },
+        {
+          "slot": "right_국보_1",
+          "answer": "보물",
+          "syllables": 2
+        }
+      ],
+      "one_sentence_answer": {
+        "blanks": [
+          {
+            "order": 1,
+            "answer": "보물",
+            "syllables": 2
+          },
+          {
+            "order": 2,
+            "answer": "국보",
+            "syllables": 2
+          },
+          {
+            "order": 3,
+            "answer": "소중한",
+            "syllables": 3
+          }
+        ],
+        "full_sentence": "보물이란 문화유산 중 특별히 소중하게 아껴야 할 것을 법으로 보호하는 문화유산이고, 국보는 보물에 해당하는 문화유산 중 특별히 뛰어나고 중요한 것들을 뽑아 정한 것으로, 모두 우리나라의 소중한 문화유산이다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 우리나라의 소중한 문화유산인 보물과 국보에 대해 이야기하고 있습니다. 따라서 이 글의 전체 핵심은 ‘보물과 국보’입니다.",
+        "전체 중심 문장": "이 글의 중심 내용은 우리나라의 소중한 문화유산인 보물과 국보이므로 전체 중심 문장은 4문단의 마지막 문장입니다.",
+        "내용 간추리기": "보물과 국보의 공통점과 차이점으로 내용을 간추릴 수 있습니다. 차이점은 보물과 국보의 의미, 공통점은 우리나라의 소중한 문화유산입니다. 따라서 보물에 해당하는 빈칸에는 ‘나라’와 ‘법’, 국보에 해당하는 빈칸에는 ‘보물’, 공통점에 해당하는 빈칸에는 ‘문화유산’이 들어가야 합니다.",
+        "한 문장 정리하기": "우리나라의 소중한 문화유산인 보물과 국보에 대해 한 문장으로 정리할 수 있습니다. 보물에 대한 내용은 2문단에, 국보에 대한 내용은 3문단에, 두 가지의 공통점은 4문단에 제시됩니다. 따라서 빈 곳에는 각각 ‘보물’, ‘국보’, ‘소중한’이 들어가야 합니다."
+      }
+    },
+    "W02D04": {
+      "answer_id": "ANSWER_W02D04",
+      "lesson_id": "W02D04",
+      "source_answer_pdf_page": 64,
+      "source_answer_printed_page": 104,
+      "passage_title": "같은 낱말인데 뜻이 다르다고?",
+      "passage_printed_pages": [
+        64,
+        65
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "동음이의어",
+          "main_sentence_blank_answers": [
+            "소리",
+            "뜻"
+          ]
+        },
+        {
+          "row": "2",
+          "keyword_answer": "다의어",
+          "main_sentence_blank_answers": [
+            "비슷한"
+          ]
+        },
+        {
+          "row": "3",
+          "keyword_answer": "동음이의어와 다의어의 공통점과 차이점",
+          "main_sentence_blank_answers": [
+            "공통점과 차이점"
+          ]
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "동음이의어와 다의어",
+          "main_sentence_blank_answers": [
+            "동음이의어와 다의어는 서로 비슷해 보이지만"
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "left_동음이의어",
+          "answer": "없다",
+          "syllables": 2
+        },
+        {
+          "slot": "right_label",
+          "answer": "다의어",
+          "syllables": 3
+        },
+        {
+          "slot": "right_다의어",
+          "answer": "있다",
+          "syllables": 2
+        }
+      ],
+      "one_sentence_answer": {
+        "blanks": [
+          {
+            "order": 1,
+            "answer": "동음이의어",
+            "syllables": 5
+          },
+          {
+            "order": 2,
+            "answer": "다의어",
+            "syllables": 3
+          }
+        ],
+        "full_sentence": "소리는 같지만 뜻이 다른 각각의 낱말을 동음이의어, 여러 가지 비슷한 뜻을 가지고 있는 하나의 낱말을 다의어라고 한다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 동음이의어와 다의어의 공통점과 차이점을 설명하고 있습니다. 따라서 이 글의 전체 핵심은 ‘동음이의어와 다의어’입니다.",
+        "전체 중심 문장": "이 글의 중심 내용은 동음이의어와 다의어의 공통점과 차이점이므로 전체 중심 문장은 3문단의 첫 번째 문장입니다.",
+        "내용 간추리기": "동음이의어와 다의어의 공통점과 차이점으로 이 글의 내용을 간추릴 수 있습니다. 3문단에 공통점과 차이점에 대한 내용이 있으며, 빈칸에는 각각 ‘없다’, ‘다의어’, ‘있다’가 들어가야 합니다.",
+        "한 문장 정리하기": "이 글의 주요 내용은 비슷한 듯 다른 동음이의어와 다의어에 대해 알아보는 것입니다. 따라서 글의 내용을 한 문장으로 정리한다면, 동음이의어와 다의어의 의미를 적어 차이점을 드러낼 수 있는 내용으로 요약할 수 있습니다. 빈 곳에는 순서대로 ‘동음이의어’, ‘다의어’가 들어가야 합니다."
+      }
+    },
+    "W02D05": {
+      "answer_id": "ANSWER_W02D05",
+      "lesson_id": "W02D05",
+      "source_answer_pdf_page": 65,
+      "source_answer_printed_page": 105,
+      "passage_title": "바다를 살려야 해!",
+      "passage_printed_pages": [
+        66,
+        67
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "기름 유출 사고",
+          "main_sentence_blank_answers": [
+            "기름"
+          ]
+        },
+        {
+          "row": "2",
+          "keyword_answer": "유출",
+          "main_sentence_blank_answers": [
+            "생물",
+            "피해"
+          ]
+        },
+        {
+          "row": "3",
+          "keyword_answer": "기름 제거 방법",
+          "main_sentence_blank_answers": [
+            "유출",
+            "제거"
+          ]
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "기름 유출 사고",
+          "main_sentence_blank_answers": [
+            "바다가 빨리 깨끗해졌으면 좋겠다고 생각했다."
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "step_1_1",
+          "answer": "독성",
+          "syllables": 2
+        },
+        {
+          "slot": "step_1_2",
+          "answer": "햇빛",
+          "syllables": 2
+        },
+        {
+          "slot": "step_1_3",
+          "answer": "산소",
+          "syllables": 2
+        },
+        {
+          "slot": "step_3_1",
+          "answer": "어민",
+          "syllables": 2
+        }
+      ],
+      "one_sentence_answer": {
+        "blanks": [
+          {
+            "order": 1,
+            "answer": "유출",
+            "syllables": 2
+          },
+          {
+            "order": 2,
+            "answer": "피해",
+            "syllables": 2
+          },
+          {
+            "order": 3,
+            "answer": "바다",
+            "syllables": 2
+          }
+        ],
+        "full_sentence": "기름이 유출되면 바다 생물과 어민들, 우리 모두가 피해를 입기 때문에 가능한 빨리 기름이 제거되어 바다가 깨끗해졌으면 좋겠다고 생각했다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 대화문으로 기름 유출 사고에 대해 다루고 있습니다. 따라서 이 글의 전체 핵심은 ‘기름 유출 사고’입니다.",
+        "전체 중심 문장": "이 글의 중심 내용은 기름 유출 사고와 피해에 대한 글쓴이의 느낀 점이라고 할 수 있습니다. 따라서 3문단의 마지막 문장이 이 글의 전체 중심 문장입니다.",
+        "내용 간추리기": "기름 유출이 일으키는 피해의 과정을 간략하게 간추릴 수 있습니다. 독성이 있는 기름은 햇빛과 산소를 막아 바다 생물들을 죽게 만들고, 더 나아가 어민, 우리 모두에게 피해를 입힌다고 하였습니다.",
+        "한 문장 정리하기": "글쓴이는 기름 유출 사고 소식을 접하며, 바다 생물과 우리 모두에게 피해를 주는 기름이 빨리 제거되었으면 좋겠다는 이야기로 마무리하고 있습니다. 따라서 글쓴이의 느낀 점을 바탕으로 이 글의 내용을 한 문장으로 정리할 수 있으며, 빈 곳에는 순서대로 ‘유출’, ‘피해’, ‘바다’가 들어가야 합니다."
+      }
+    },
+    "W03D01": {
+      "answer_id": "ANSWER_W03D01",
+      "lesson_id": "W03D01",
+      "source_answer_pdf_page": 66,
+      "source_answer_printed_page": 106,
+      "passage_title": "문화유산의 도시, 경주를 다녀와서",
+      "passage_printed_pages": [
+        70,
+        71
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "경주",
+          "main_sentence_blank_answers": [
+            "신라의 역사"
+          ]
+        },
+        {
+          "row": "2",
+          "keyword_answer": "경주 여행 첫째 날",
+          "main_sentence_blank_answers": [
+            "유적지들을 찾았다."
+          ]
+        },
+        {
+          "row": "3",
+          "keyword_answer": "경주 여행 둘째 날",
+          "main_sentence_blank_answers": [
+            "경주의 대표적인 유적지들을"
+          ]
+        },
+        {
+          "row": "4",
+          "keyword_answer": "경주 여행 마지막 날",
+          "main_sentence_blank_answers": []
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "경주 여행",
+          "main_sentence_blank_answers": [
+            "도시의 찬란한 역사와 문화가 살아 숨 쉬는 경주 여행을 마치며,"
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "branch_1_첫째 날",
+          "answer": "첨성대",
+          "syllables": 3
+        },
+        {
+          "slot": "branch_2_둘째 날",
+          "answer": "불국사",
+          "syllables": 3
+        },
+        {
+          "slot": "branch_3_마지막 날_1",
+          "answer": "국립",
+          "syllables": 2
+        },
+        {
+          "slot": "branch_3_마지막 날_2",
+          "answer": "경주",
+          "syllables": 2
+        },
+        {
+          "slot": "branch_3_마지막 날_3",
+          "answer": "박물관",
+          "syllables": 3
+        }
+      ],
+      "one_sentence_answer": {
+        "prefix": "경주 여행 첫째 날에 반월성, 첨성대, 대릉원을,",
+        "blank_answer": "둘째 날에 석굴암, 불국사, 문무 대왕릉을 찾은 다음, 마지막 날에 국립 경주 박물관을 관람한 우리 가족은 다시 경주를 찾기로 약속했다.",
+        "full_sentence": "경주 여행 첫째 날에 반월성, 첨성대, 대릉원을, 둘째 날에 석굴암, 불국사, 문무 대왕릉을 찾은 다음, 마지막 날에 국립 경주 박물관을 관람한 우리 가족은 다시 경주를 찾기로 약속했다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 가족과 함께 떠난 경주 여행의 과정을 담은 기행문입니다. 따라서 이 글의 전체 핵심은 ‘경주 여행’입니다.",
+        "전체 중심 문장": "이 글의 중심 내용은 3일간의 경주 여행을 통한 여행 소감입니다. 그러므로 전체 중심 문장은 4문단의 마지막 문장입니다.",
+        "내용 간추리기": "첫째 날, 둘째 날, 마지막 날의 여행 일정으로 글의 내용을 간추릴 수 있습니다. 첫째 날 반월성에 갔다가 첨성대와 대릉원에 갔던 내용을 2문단에서 찾을 수 있으며, 둘째 날 석굴암과 불국사, 문무 대왕릉에 갔던 내용을 3문단에서, 마지막 날 국립 경주 박물관에 갔던 내용을 4문단에서 찾을 수 있습니다.",
+        "한 문장 정리하기": "3주차부터는 중요한 내용을 한 문장으로 정리하는 훈련이 시작됩니다. 이 글은 기행문으로 글쓴이의 여행 과정이 담겨 있으며, 이 내용을 한 문장으로 정리할 수 있습니다. 첫째 날의 여행 과정은 제시되어 있으므로, 빈 곳에는 둘째 날과 셋째 날의 여행 과정과 함께 글쓴이의 여행 소감을 간략하게 정리합니다."
+      }
+    },
+    "W03D02": {
+      "answer_id": "ANSWER_W03D02",
+      "lesson_id": "W03D02",
+      "source_answer_pdf_page": 66,
+      "source_answer_printed_page": 106,
+      "passage_title": "대한민국에서 가장 높은 산은?",
+      "passage_printed_pages": [
+        72,
+        73
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "대한민국",
+          "main_sentence_blank_answers": [
+            "대한민국"
+          ]
+        },
+        {
+          "row": "2",
+          "keyword_answer": "가장 높은 산, 가장 긴 강",
+          "main_sentence_blank_answers": [
+            "가장 긴 강은 낙동강이에요."
+          ]
+        },
+        {
+          "row": "3",
+          "keyword_answer": "가장 넓은 도",
+          "main_sentence_blank_answers": [
+            "땅"
+          ]
+        },
+        {
+          "row": "4",
+          "keyword_answer": "섬",
+          "main_sentence_blank_answers": [
+            "바다",
+            "제주도"
+          ]
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "대한민국의 산, 강, 도, 섬",
+          "main_sentence_blank_answers": [
+            "가장 높은 산, 가장 긴 강, 가장 넓은 도, 가장 큰 섬은 어디인지 알아볼까요?"
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "branch_1_label",
+          "answer": "산",
+          "syllables": 1
+        },
+        {
+          "slot": "branch_1_name",
+          "answer": "한라산",
+          "syllables": 3
+        },
+        {
+          "slot": "branch_2_label",
+          "answer": "강",
+          "syllables": 1
+        },
+        {
+          "slot": "branch_3_label",
+          "answer": "도",
+          "syllables": 1
+        },
+        {
+          "slot": "branch_4_label",
+          "answer": "섬",
+          "syllables": 1
+        }
+      ],
+      "one_sentence_answer": {
+        "prefix": "대한민국에서 가장 높은 산은 한라산,",
+        "blank_answer": "가장 긴 강은 낙동강, 가장 넓은 도는 경상북도, 가장 큰 섬은 제주도이다.",
+        "full_sentence": "대한민국에서 가장 높은 산은 한라산, 가장 긴 강은 낙동강, 가장 넓은 도는 경상북도, 가장 큰 섬은 제주도이다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 대한민국에서 가장 높은 산과 긴 강, 가장 넓은 도와 가장 큰 섬을 다루고 있습니다. 따라서 전체 핵심은 ‘대한민국의 산, 강, 도, 섬’입니다.",
+        "전체 중심 문장": "이 글의 중심 내용은 대한민국에서 가장 높은 산, 가장 긴 강, 가장 넓은 도, 가장 큰 섬에 대해 알아보는 것입니다. 따라서 이 내용을 알아보고자 하는 1문단의 마지막 문장이 전체 중심 문장입니다.",
+        "내용 간추리기": "대한민국의 가장 높은 산인 한라산, 가장 긴 강인 낙동강, 가장 넓은 도인 경상북도, 가장 큰 섬인 제주도로 이 글의 내용을 간추릴 수 있습니다.",
+        "한 문장 정리하기": "이 글의 주요 내용인 가장 높은 산, 가장 긴 강, 가장 넓은 도, 가장 큰 섬에 대해 한 문장으로 정리할 수 있습니다. 대한민국에서 가장 높은 산은 한라산은 이미 제시되어 있으므로, 빈 곳에는 가장 긴 강인 낙동강, 가장 넓은 도인 경상북도, 가장 큰 섬인 제주도로 정리되어야 합니다."
+      }
+    },
+    "W03D03": {
+      "answer_id": "ANSWER_W03D03",
+      "lesson_id": "W03D03",
+      "source_answer_pdf_page": 67,
+      "source_answer_printed_page": 107,
+      "passage_title": "반짝반짝, 별과 행성의 구별",
+      "passage_printed_pages": [
+        74,
+        75
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "별과 행성",
+          "main_sentence_blank_answers": [
+            "행성"
+          ]
+        },
+        {
+          "row": "2",
+          "keyword_answer": "행성",
+          "main_sentence_blank_answers": [
+            "빛",
+            "태양 빛을 반사하기 때문에 별처럼 보이는 것이지요."
+          ]
+        },
+        {
+          "row": "3",
+          "keyword_answer": "별과 행성",
+          "main_sentence_blank_answers": [
+            "별과 행성",
+            "관측",
+            "변화"
+          ]
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "별과 행성",
+          "main_sentence_blank_answers": [
+            "나타나는 위치의 변화로 구별할 수 있어요."
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "left_별_item_2",
+          "answer": "행성",
+          "syllables": 2
+        },
+        {
+          "slot": "right_행성_item_2",
+          "answer": "별",
+          "syllables": 1
+        },
+        {
+          "slot": "right_행성_item_3",
+          "answer": "변하는",
+          "syllables": 3
+        }
+      ],
+      "one_sentence_answer": {
+        "prefix": "별과 행성은 밤하늘에서 모두 반짝이지만,",
+        "blank_answer": "별은 스스로 빛을 내고 행성은 스스로 빛을 내지 못하며, 여러 날 동안 관측하여 나타나는 위치의 변화로 구별할 수 있다.",
+        "full_sentence": "별과 행성은 밤하늘에서 모두 반짝이지만, 별은 스스로 빛을 내고 행성은 스스로 빛을 내지 못하며, 여러 날 동안 관측하여 나타나는 위치의 변화로 구별할 수 있다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 반짝이는 별과 행성을 구별하는 방법에 대해 다루고 있습니다. 따라서 이 글의 전체 핵심은 ‘별과 행성’입니다.",
+        "전체 중심 문장": "이 글의 중심 내용은 밤하늘에 반짝이는 천체인 별과 행성의 구별이므로 3문단의 마지막 문장이 전체 중심 문장입니다.",
+        "내용 간추리기": "별과 행성의 공통점과 차이점으로 이 글의 내용을 간추릴 수 있습니다. 별과 행성의 공통점은 둘 다 천체라는 것으로 2문단에 제시되어 있으며, 차이점은 2~3문단에 제시되어 있습니다.",
+        "한 문장 정리하기": "이 글의 주요 내용인 별과 행성의 구별 방법을 한 문장으로 정리할 수 있습니다. 빈 곳에는 여러 날 동안 관측해 나타나는 위치의 변화로 별과 행성을 구별할 수 있다는 내용이 정리되어야 합니다. 예시 정답 외에도 구별 방법과 함께 차이점에 대한 추가 내용이 함께 제시되었을 경우에도 정답으로 처리합니다."
+      }
+    },
+    "W03D04": {
+      "answer_id": "ANSWER_W03D04",
+      "lesson_id": "W03D04",
+      "source_answer_pdf_page": 67,
+      "source_answer_printed_page": 107,
+      "passage_title": "위인전 「유일한」을 읽고",
+      "passage_printed_pages": [
+        76,
+        77
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "「유일한」을 읽게 된 계기",
+          "main_sentence_blank_answers": []
+        },
+        {
+          "row": "2",
+          "keyword_answer": "유일한",
+          "main_sentence_blank_answers": [
+            "독립운동가로서 우리나라의 독립을 위해 애썼다."
+          ]
+        },
+        {
+          "row": "3",
+          "keyword_answer": "기업가이자 교육 사업가, 유일한",
+          "main_sentence_blank_answers": [
+            "기업가",
+            "교육 사업가"
+          ]
+        },
+        {
+          "row": "4",
+          "keyword_answer": "느낀 점",
+          "main_sentence_blank_answers": [
+            "사회에 기부한 유일한의 모습을 보며 느낀 점이 많았다."
+          ]
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "유일한",
+          "main_sentence_blank_answers": [
+            "힘든 상황에서도 독립을 위해 애쓰고"
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "root",
+          "answer": "유일한",
+          "syllables": 3
+        },
+        {
+          "slot": "col_2_기업가",
+          "answer": "기부",
+          "syllables": 2
+        },
+        {
+          "slot": "col_3_교육 사업가",
+          "answer": "학교",
+          "syllables": 2
+        }
+      ],
+      "one_sentence_answer": {
+        "prefix": "독립운동가, 기업가, 교육 사업가였던 유일한의 이야기를 읽고,",
+        "blank_answer": "유일한의 훌륭한 점을 본받아 내가 가진 것을 나누는 사람이 되어야겠다고 생각했다.",
+        "full_sentence": "독립운동가, 기업가, 교육 사업가였던 유일한의 이야기를 읽고, 유일한의 훌륭한 점을 본받아 내가 가진 것을 나누는 사람이 되어야겠다고 생각했다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 감상문으로 위인전의 줄거리와 위인전을 읽은 뒤의 느낀 점을 다루고 있습니다. 따라서 이 글의 전체 핵심은 ‘유일한’입니다.",
+        "전체 중심 문장": "이 글의 중심 내용은 유일한에 관한 책을 읽고 난 후의 느낀 점입니다. 그러므로 4문단의 첫 번째 문장이 전체 중심 문장입니다.",
+        "내용 간추리기": "독립운동가, 기업가, 교육 사업가로 나눠 유일한의 활동 내용을 표로 간추릴 수 있습니다. 자신이 번 돈을 사회에 기부했다는 내용과 학교를 세워 교육을 위해 힘썼다는 내용을 3문단에서 찾을 수 있습니다.",
+        "한 문장 정리하기": "이 글은 위인전을 읽고 난 뒤에 쓴 감상문입니다. 따라서 빈 곳에는 위인전을 읽고 난 뒤의 느낀 점이 간략하게 정리되어야 합니다. 예시 정답 외에도 4문단에 제시된 글쓴이의 느낀 점을 조금 더 구체적으로 쓴 경우에도 정답으로 인정합니다."
+      }
+    },
+    "W03D05": {
+      "answer_id": "ANSWER_W03D05",
+      "lesson_id": "W03D05",
+      "source_answer_pdf_page": 68,
+      "source_answer_printed_page": 108,
+      "passage_title": "역사 왜곡, 더 이상은 안 됩니다!",
+      "passage_printed_pages": [
+        78,
+        79
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "역사",
+          "main_sentence_blank_answers": [
+            "사실",
+            "기록"
+          ]
+        },
+        {
+          "row": "2",
+          "keyword_answer": "역사 왜곡",
+          "main_sentence_blank_answers": [
+            "과장된"
+          ]
+        },
+        {
+          "row": "3",
+          "keyword_answer": "중국",
+          "main_sentence_blank_answers": [
+            "일본과 중국입니다."
+          ]
+        },
+        {
+          "row": "4",
+          "keyword_answer": "역사 왜곡 바로잡기",
+          "main_sentence_blank_answers": [
+            "우리",
+            "역사"
+          ]
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "역사 왜곡",
+          "main_sentence_blank_answers": [
+            "왜곡된 역사를 바로잡아야 합니다."
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "root_1",
+          "answer": "역사",
+          "syllables": 2
+        },
+        {
+          "slot": "root_2",
+          "answer": "왜곡",
+          "syllables": 2
+        },
+        {
+          "slot": "sub_1_country",
+          "answer": "일본",
+          "syllables": 2
+        },
+        {
+          "slot": "sub_1_detail",
+          "answer": "침략",
+          "syllables": 2
+        },
+        {
+          "slot": "sub_2_country",
+          "answer": "중국",
+          "syllables": 2
+        },
+        {
+          "slot": "sub_2_detail",
+          "answer": "동북",
+          "syllables": 2
+        }
+      ],
+      "one_sentence_answer": {
+        "prefix": "일본과 중국의 역사 왜곡을 막기 위해서는",
+        "blank_answer": "우리의 역사를 바로 알아야 하고, 왜곡된 역사를 바로잡아야 합니다.",
+        "full_sentence": "일본과 중국의 역사 왜곡을 막기 위해서는 우리의 역사를 바로 알아야 하고, 왜곡된 역사를 바로잡아야 합니다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 역사 왜곡의 의미와 역사 왜곡을 막기 위해 노력해야 한다는 내용을 담은 논설문입니다. 따라서 이 글의 전체 핵심은 ‘역사 왜곡’입니다.",
+        "전체 중심 문장": "이 글은 논설문이므로 글쓴이의 주장을 대표하는 4문단의 두 번째 문장이 전체 중심 문장입니다.",
+        "내용 간추리기": "이 글의 내용을 역사를 왜곡하는 나라와 역사 왜곡을 막는 방법으로 간추릴 수 있습니다. 3문단에서 역사를 왜곡하는 나라에 대해 이야기하고 있습니다. 또한 4문단에서 역사 왜곡을 막기 위해 우리가 대처해야 할 방법을 제시하고 있습니다.",
+        "한 문장 정리하기": "빈 곳에는 일본과 중국의 역사 왜곡을 막기 위해서 우리가 어떻게 해야 하는지에 대한 내용이 들어가야 합니다. 예시 정답 외에도 4문단에 제시된 ‘우리의 역사를 바로 알고, 역사를 왜곡하는 나라의 역사도 공부해 무엇이 왜곡인지 알아야 한다.’는 내용처럼, 역사를 막기 위한 노력에 대해 정리되었을 경우, 정답으로 처리합니다."
+      }
+    },
+    "W04D01": {
+      "answer_id": "ANSWER_W04D01",
+      "lesson_id": "W04D01",
+      "source_answer_pdf_page": 69,
+      "source_answer_printed_page": 109,
+      "passage_title": "인디언의 온도계, 귀뚜라미",
+      "passage_printed_pages": [
+        82,
+        83
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "귀뚜라미 울음소리",
+          "main_sentence_blank_answers": [
+            "가을",
+            "울음소리"
+          ]
+        },
+        {
+          "row": "2",
+          "keyword_answer": "귀뚜라미",
+          "main_sentence_blank_answers": [
+            "주변의 기온을 확인했다고 해요."
+          ]
+        },
+        {
+          "row": "3",
+          "keyword_answer": "아모스 돌베어의 연구",
+          "main_sentence_blank_answers": []
+        },
+        {
+          "row": "4",
+          "keyword_answer": "귀뚜라미 울음소리",
+          "main_sentence_blank_answers": [
+            "기온"
+          ]
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "울음소리",
+          "main_sentence_blank_answers": [
+            "인디언들은 귀뚜라미의 울음소리를 온도계로 삼아 주변의 기온을 확인했다고 해요."
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "root",
+          "answer": "온도계",
+          "syllables": 3
+        },
+        {
+          "slot": "branch_1_condition",
+          "answer": "온도",
+          "syllables": 2
+        },
+        {
+          "slot": "branch_2_condition",
+          "answer": "낮다",
+          "syllables": 2
+        }
+      ],
+      "one_sentence_answer": {
+        "blanks": [
+          {
+            "order": 1,
+            "answer": "온도에 따라 울음소리가 달라지는데, 옛날 인디언들은 귀뚜라미의 울음소리로 주변의 기온을 확인했다."
+          }
+        ],
+        "full_sentence": "귀뚜라미는 온도에 따라 울음소리가 달라지는데, 옛날 인디언들은 귀뚜라미의 울음소리로 주변의 기온을 확인했다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 인디언의 온도계 구실을 했던 귀뚜라미의 울음소리에 대해 다루고 있습니다. 따라서 이 글의 전체 핵심은 ‘귀뚜라미 울음소리’입니다.",
+        "전체 중심 문장": "이 글의 중심 내용은 귀뚜라미 울음소리에 따라 주변의 기온을 확인할 수 있고, 인디언들은 귀뚜라미의 울음소리를 온도계로 삼았다는 내용이므로, 전체 중심 문장은 2문단의 마지막 문장입니다.",
+        "내용 간추리기": "온도계 구실을 하는 귀뚜라미에 대한 내용으로 간추릴 수 있습니다. 2문단에 온도가 높아지거나 낮아질 때 귀뚜라미의 울음소리가 어떻게 달라지는지에 대한 내용이 나타나 있습니다.",
+        "한 문장 정리하기": "빈 곳에 온도에 따라 울음소리가 달라진다는 내용과 옛날 인디언들이 귀뚜라미의 울음소리로 주변의 기온을 확인했다는 두 가지 내용이 들어갔을 경우 정답으로 처리합니다. 귀뚜라미를 온도계로 삼았다는 내용도 정답입니다."
+      }
+    },
+    "W04D02": {
+      "answer_id": "ANSWER_W04D02",
+      "lesson_id": "W04D02",
+      "source_answer_pdf_page": 69,
+      "source_answer_printed_page": 109,
+      "passage_title": "기행문과 견문록",
+      "passage_printed_pages": [
+        84,
+        85
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "기행문과 견문록",
+          "main_sentence_blank_answers": [
+            "여행지",
+            "차이점"
+          ]
+        },
+        {
+          "row": "2",
+          "keyword_answer": "기행문",
+          "main_sentence_blank_answers": [
+            "자유롭게"
+          ]
+        },
+        {
+          "row": "3",
+          "keyword_answer": "견문록",
+          "main_sentence_blank_answers": [
+            "지식을 기록한 글이에요."
+          ]
+        },
+        {
+          "row": "4",
+          "keyword_answer": "차이점",
+          "main_sentence_blank_answers": [
+            "목적에도 차이가 있어요."
+          ]
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "기행문과 견문록",
+          "main_sentence_blank_answers": [
+            "여행지에서 보고 들은 것을 쓴 글로"
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "left_header",
+          "answer": "기행문",
+          "syllables": 3
+        },
+        {
+          "slot": "left_bullet_3",
+          "answer": "기록",
+          "syllables": 2
+        },
+        {
+          "slot": "right_header",
+          "answer": "견문록",
+          "syllables": 3
+        },
+        {
+          "slot": "right_bullet_3",
+          "answer": "정보",
+          "syllables": 2
+        }
+      ],
+      "one_sentence_answer": {
+        "blanks": [
+          {
+            "order": 1,
+            "answer": "여행지에서 보고, 듣고, 느끼고, 겪은 것을 기록하기 위해 쓴 글이고, 견문록은 여행지에서 얻은 정보와 지식을 전달하기 위해 쓴 글이다."
+          }
+        ],
+        "full_sentence": "기행문은 여행지에서 보고, 듣고, 느끼고, 겪은 것을 기록하기 위해 쓴 글이고, 견문록은 여행지에서 얻은 정보와 지식을 전달하기 위해 쓴 글이다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 기행문과 견문록을 비교한 설명문입니다. 따라서 전체 핵심은 ‘기행문과 견문록’입니다.",
+        "전체 중심 문장": "이 글의 중심 내용은 기행문과 견문록의 공통점과 차이점을 다루는 것이므로 1문단의 마지막 문장이 전체 중심 문장입니다.",
+        "내용 간추리기": "비교하는 대상인 기행문과 견문록의 공통점과 차이점으로 이 글의 내용을 간추릴 수 있습니다. 기행문은 기록을 남기기 위해 쓰고, 견문록은 정보를 알리기 위해 쓴다는 두 글의 차이점이 4문단에 드러나 있습니다.",
+        "한 문장 정리하기": "빈 곳에는 기행문과 견문록이 어떤 글인지 한 문장으로 정리하여 두 글의 차이점을 드러낼 수 있습니다. 예시 정답 외에 내용 간추리기에서 제시된 기행문과 견문록의 특징을 포함해 차이점과 공통점을 함께 정리했을 경우에도 정답으로 인정합니다."
+      }
+    },
+    "W04D03": {
+      "answer_id": "ANSWER_W04D03",
+      "lesson_id": "W04D03",
+      "source_answer_pdf_page": 70,
+      "source_answer_printed_page": 110,
+      "passage_title": "독일까, 약일까? 곰팡이의 두 얼굴",
+      "passage_printed_pages": [
+        86,
+        87
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "곰팡이",
+          "main_sentence_blank_answers": [
+            "균"
+          ]
+        },
+        {
+          "row": "2",
+          "keyword_answer": "독",
+          "main_sentence_blank_answers": [
+            "질병"
+          ]
+        },
+        {
+          "row": "3",
+          "keyword_answer": "약",
+          "main_sentence_blank_answers": [
+            "우리에게 약이 되는 곰팡이도"
+          ]
+        },
+        {
+          "row": "4",
+          "keyword_answer": "곰팡이",
+          "main_sentence_blank_answers": [
+            "독이 되는 곰팡이로부터 스스로를 지키고,"
+          ]
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "곰팡이",
+          "main_sentence_blank_answers": [
+            "약이 되는 곰팡이는 잘 이용할 수 있어야 한답니다."
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "left_bullet_1",
+          "answer": "음식",
+          "syllables": 2
+        },
+        {
+          "slot": "left_bullet_2",
+          "answer": "질병",
+          "syllables": 2
+        },
+        {
+          "slot": "right_bullet_2",
+          "answer": "재료",
+          "syllables": 2
+        }
+      ],
+      "one_sentence_answer": {
+        "blanks": [
+          {
+            "order": 1,
+            "answer": "우리 주변 어디에나 생길 수 있는데, 독이 되는 곰팡이로부터 스스로를 지킬 수 있어야 하고, 약이 되는 곰팡이는 잘 이용할 수 있어야 한다."
+          }
+        ],
+        "full_sentence": "곰팡이는 우리 주변 어디에나 생길 수 있는데, 독이 되는 곰팡이로부터 스스로를 지킬 수 있어야 하고, 약이 되는 곰팡이는 잘 이용할 수 있어야 한다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 우리 주변 어디에나 있는 곰팡이에 대해 이야기하며, 독이 되거나 약이 되는 곰팡이에 대해 설명하고 있습니다. 따라서 전체 핵심은 ‘곰팡이’입니다.",
+        "전체 중심 문장": "이 글의 중심 내용은 때로는 독, 때로는 약이 되는 곰팡이이므로 이 글의 전체 중심 문장은 4문단의 마지막 문장입니다.",
+        "내용 간추리기": "독이 되는 곰팡이의 특징과 약이 되는 곰팡이의 특징으로 이 글의 내용을 간추릴 수 있습니다. 독이 되는 곰팡이에 대한 내용은 2문단에서, 약이 되는 곰팡이에 대한 내용은 3문단에서 찾을 수 있습니다.",
+        "한 문장 정리하기": "빈 곳에는 독이 되거나 약이 되는 곰팡이가 있다는 내용이 들어갈 경우 정답으로 처리합니다. 또한 독이 되는 곰팡이의 특징과 사례, 약이 되는 곰팡이의 특징과 사례를 적은 경우에도 모두 정답으로 인정합니다."
+      }
+    },
+    "W04D04": {
+      "answer_id": "ANSWER_W04D04",
+      "lesson_id": "W04D04",
+      "source_answer_pdf_page": 70,
+      "source_answer_printed_page": 110,
+      "passage_title": "평등한 권리를 주장한 넬슨 만델라",
+      "passage_printed_pages": [
+        88,
+        89
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "아파르트헤이트 (인종 차별 정책)",
+          "main_sentence_blank_answers": [
+            "흑인 차별 정책이었어요."
+          ]
+        },
+        {
+          "row": "2",
+          "keyword_answer": "넬슨 만델라의 투쟁",
+          "main_sentence_blank_answers": [
+            "평화 시위",
+            "폭력 투쟁"
+          ]
+        },
+        {
+          "row": "3",
+          "keyword_answer": "넬슨 만델라의 업적",
+          "main_sentence_blank_answers": [
+            "당연히 인종 차별 정책을 없애고,"
+          ]
+        },
+        {
+          "row": "4",
+          "keyword_answer": "넬슨 만델라의 주장",
+          "main_sentence_blank_answers": [
+            "세계",
+            "평등한 권리"
+          ]
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "넬슨 만델라",
+          "main_sentence_blank_answers": [
+            "평등한 권리를 가질 때까지 계속 나아가야 합니다."
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "branch_1_1960년",
+          "answer": "비폭력 운동",
+          "syllables": 5
+        },
+        {
+          "slot": "branch_2_1993년",
+          "answer": "노벨 평화상",
+          "syllables": 5
+        },
+        {
+          "slot": "branch_3_1994년",
+          "answer": "흑인",
+          "syllables": 2
+        }
+      ],
+      "one_sentence_answer": {
+        "blanks": [
+          {
+            "order": 1,
+            "answer": "모든 이들의 평등한 권리를 주장했는데, 폭력 투쟁으로 감옥에 다녀온 이후, 1993년에 노벨 평화상을 수상했으며, 1994년 남아프리카 최초의 흑인 대통령이 되었다."
+          }
+        ],
+        "full_sentence": "넬슨 만델라는 모든 이들의 평등한 권리를 주장했는데, 폭력 투쟁으로 감옥에 다녀온 이후, 1993년에 노벨 평화상을 수상했으며, 1994년 남아프리카 최초의 흑인 대통령이 되었다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 인터뷰 방식의 대화문을 통해 넬슨 만델라가 걸어온 길을 드러내고 있습니다. 따라서 전체 핵심은 ‘넬슨 만델라’입니다.",
+        "전체 중심 문장": "이 글의 중심 내용은 전 세계의 모든 이들이 평등한 권리를 가질 때까지 계속 나아가야 한다는 넬슨 만델라의 의견이므로, 전체 중심 문장은 4문단의 다섯 번째 문장입니다.",
+        "내용 간추리기": "넬슨 만델라의 업적을 시간의 흐름에 따라 간추릴 수 있습니다. 비폭력 운동에서 폭력 투쟁으로 돌아선 내용은 2문단에서, 노벨 평화상 수상과 흑인 최초의 대통령이 되었다는 내용은 3문단에서 찾을 수 있습니다.",
+        "한 문장 정리하기": "빈 곳에는 넬슨 만델라가 주장한 내용과 넬슨 만델라에게 일어났던 주요 사건들이 정리되어야 합니다. 특히 넬슨 만델라가 모든 이들의 평등한 권리를 주장했다는 내용은 들어가는 것이 좋으며, 반드시 연도를 적지 않아도 넬슨 만델라에게 일어났던 일들이 순서대로 간추려졌을 경우 정답으로 처리합니다."
+      }
+    },
+    "W04D05": {
+      "answer_id": "ANSWER_W04D05",
+      "lesson_id": "W04D05",
+      "source_answer_pdf_page": 71,
+      "source_answer_printed_page": 111,
+      "passage_title": "다가오는 독도의 날",
+      "passage_printed_pages": [
+        90,
+        91
+      ],
+      "core_content_answers": [
+        {
+          "row": "1",
+          "keyword_answer": "독도의 날",
+          "main_sentence_blank_answers": [
+            "독도의 날",
+            "독도",
+            "우리 땅"
+          ]
+        },
+        {
+          "row": "2",
+          "keyword_answer": "독도가 우리 영토인 이유",
+          "main_sentence_blank_answers": [
+            "군대",
+            "경찰"
+          ]
+        },
+        {
+          "row": "3",
+          "keyword_answer": "영토",
+          "main_sentence_blank_answers": [
+            "증거"
+          ]
+        },
+        {
+          "row": "4",
+          "keyword_answer": "독도가 우리 영토인 이유",
+          "main_sentence_blank_answers": [
+            "독도는 국제법적으로도"
+          ]
+        },
+        {
+          "row": "전체",
+          "keyword_answer": "우리 영토인 독도",
+          "main_sentence_blank_answers": [
+            "독도가 왜 우리 땅인지 조목조목 따져 보자."
+          ]
+        }
+      ],
+      "summary_organizer_answers": [
+        {
+          "slot": "row_1_detail",
+          "answer": "우리나라",
+          "syllables": 4
+        },
+        {
+          "slot": "row_2_category",
+          "answer": "역사",
+          "syllables": 2
+        },
+        {
+          "slot": "row_2_detail_1",
+          "answer": "안용복",
+          "syllables": 3
+        }
+      ],
+      "one_sentence_answer": {
+        "blanks": [
+          {
+            "order": 1,
+            "answer": "틀림없는 우리 영토인 이유는 일본보다 우리나라에 더 가까이 있고, 군대가 아닌 경찰이 지키며, 역사적, 국제법적 증거가 수없이 많기 때문이다."
+          }
+        ],
+        "full_sentence": "독도가 틀림없는 우리 영토인 이유는 일본보다 우리나라에 더 가까이 있고, 군대가 아닌 경찰이 지키며, 역사적, 국제법적 증거가 수없이 많기 때문이다."
+      },
+      "help_text": {
+        "전체 핵심": "이 글은 다양한 증거들을 제시해 틀림없는 우리 영토인 독도에 대해 이야기하고 있습니다. 따라서 이 글의 전체 핵심은 ‘우리 영토인 독도’입니다.",
+        "전체 중심 문장": "이 글의 중심 내용은 독도가 우리 영토인 이유를 알아보는 것이므로 전체 중심 문장은 1문단의 마지막 문장입니다.",
+        "내용 간추리기": "독도가 우리 영토인 이유를 세 가지 증거로 분류하여 간추릴 수 있습니다. 지리적 증거의 내용은 2문단, 역사적 증거의 내용은 3문단, 국제법적 증거의 내용은 4문단에서 찾을 수 있습니다.",
+        "한 문장 정리하기": "내용 간추리기의 내용을 바탕으로 이 글을 한 문장으로 정리할 수 있습니다. 즉, 독도가 틀림없는 우리 영토(땅)인 이유에 대해 세 가지의 증거를 들어 정리했을 경우 정답으로 처리합니다. 단순히 ‘독도가 우리 영토인 이유는 증거가 많기 때문이다.’라고 적기보다 구체적인 세 가지 이유가 드러나도록 적는 것이 좋습니다."
+      }
+    }
+  },
+  "weekly_break_answers": {
+    "W01": {
+      "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+      "break_id": "W01_BREAK",
+      "week": 1,
+      "section_label": "쉬어가기",
+      "activity_title": "틀린 말을 찾아라!",
+      "activity_type": "spelling_correction_scenes",
+      "instructions": "각각의 말풍선에서 맞춤법이 틀린 말을 찾아 ○표 하고, □ 안에 바르게 고쳐 쓰세요.",
+      "pages": {
+        "activity": 56,
+        "activity_pdf": 16,
+        "answer": 102,
+        "answer_pdf": 62
+      },
+      "scenes": [
+        {
+          "scene_number": 1,
+          "scene_id": "W01_BREAK_S1",
+          "setting": "담장 앞 길에서 두 아이가 대화하는 장면",
+          "items": [
+            {
+              "item_id": "W01_BREAK_S1_L",
+              "position": "left",
+              "speaker": "여자아이",
+              "is_example": true,
+              "speech_text": "너 무슨 일 있어? 머리도 부스스하고, 윗옷도 꺼꾸로 입은 것 같은데?",
+              "wrong_word": "꺼꾸로",
+              "correct_word": "거꾸로"
+            },
+            {
+              "item_id": "W01_BREAK_S1_R",
+              "position": "right",
+              "speaker": "남자아이",
+              "is_example": false,
+              "speech_text": "몸이 으슬으슬해서 왼종일 침대에 누워 있다 정신없이 나와서 그런가 봐.",
+              "wrong_word": "왼종일",
+              "correct_word": "온종일"
+            }
+          ]
+        },
+        {
+          "scene_number": 2,
+          "scene_id": "W01_BREAK_S2",
+          "setting": "부엌 싱크대 앞에서 아이와 엄마가 대화하는 장면",
+          "items": [
+            {
+              "item_id": "W01_BREAK_S2_L",
+              "position": "left",
+              "speaker": "아이",
+              "is_example": false,
+              "speech_text": "엄마, 서랍에서 새 수세미 꺼내 왔어요. 설겆이가 많네요. 제가 도와드릴까요?",
+              "wrong_word": "설겆이",
+              "correct_word": "설거지"
+            },
+            {
+              "item_id": "W01_BREAK_S2_R",
+              "position": "right",
+              "speaker": "엄마",
+              "is_example": false,
+              "speech_text": "고맙지만, 네 침대 위에 수북히 쌓인 옷을 정리해 주면 좋겠구나.",
+              "wrong_word": "수북히",
+              "correct_word": "수북이"
+            }
+          ]
+        },
+        {
+          "scene_number": 3,
+          "scene_id": "W01_BREAK_S3",
+          "setting": "식탁에서 아이와 아빠가 저녁 식사를 하며 대화하는 장면",
+          "items": [
+            {
+              "item_id": "W01_BREAK_S3_L",
+              "position": "left",
+              "speaker": "아이",
+              "is_example": false,
+              "speech_text": "역시 엄마가 해 주신 떡복이랑 된장찌개가 최고예요!",
+              "wrong_word": "떡복이",
+              "correct_word": "떡볶이"
+            },
+            {
+              "item_id": "W01_BREAK_S3_R",
+              "position": "right",
+              "speaker": "아빠",
+              "is_example": false,
+              "speech_text": "그렇지? 아빠는 집에서 저녁 먹으려고 퇴근 후 불이나케 온단다.",
+              "wrong_word": "불이나케",
+              "correct_word": "부리나케"
+            }
+          ]
+        }
+      ],
+      "answers": [
+        {
+          "item_id": "W01_BREAK_S1_L",
+          "wrong_word": "꺼꾸로",
+          "correct_word": "거꾸로",
+          "is_example": true
+        },
+        {
+          "item_id": "W01_BREAK_S1_R",
+          "wrong_word": "왼종일",
+          "correct_word": "온종일",
+          "is_example": false
+        },
+        {
+          "item_id": "W01_BREAK_S2_L",
+          "wrong_word": "설겆이",
+          "correct_word": "설거지",
+          "is_example": false
+        },
+        {
+          "item_id": "W01_BREAK_S2_R",
+          "wrong_word": "수북히",
+          "correct_word": "수북이",
+          "is_example": false
+        },
+        {
+          "item_id": "W01_BREAK_S3_L",
+          "wrong_word": "떡복이",
+          "correct_word": "떡볶이",
+          "is_example": false
+        },
+        {
+          "item_id": "W01_BREAK_S3_R",
+          "wrong_word": "불이나케",
+          "correct_word": "부리나케",
+          "is_example": false
+        }
+      ],
+      "source_verification": {
+        "text_verified": true,
+        "layout_verified": true,
+        "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_16_62",
+        "notes": [
+          "쉬어가기 56쪽(PDF 16쪽) 및 정답과 해설 102쪽(PDF 62쪽) 시각 검수 완료."
+        ]
+      }
+    },
+    "W02": {
+      "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+      "activity_id": "W02_BREAK",
+      "week": 2,
+      "section_label": "쉬어가기",
+      "activity_title": "뜻이 다양해, 다의어 퀴즈!",
+      "instructions": "세 문장의 빈 곳에 공통으로 들어갈 알맞은 말을 □ 안에 쓰세요.",
+      "pages": {
+        "activity": 68,
+        "activity_pdf": 28,
+        "answer": 105,
+        "answer_pdf": 65
+      },
+      "items": [
+        {
+          "item_number": 1,
+          "illustration_description": "축구 경기에서 상대편이 골을 넣어 골키퍼가 막지 못하고 수비수들이 놀라는 장면",
+          "questions": [
+            "상대편에게 한 골을 ________.",
+            "음식을 골고루 ________.",
+            "운동을 하기로 마음을 ________."
+          ],
+          "answer": "먹는다/먹었다",
+          "accepted_answers": [
+            "먹는다",
+            "먹었다",
+            "먹다"
+          ]
+        },
+        {
+          "item_number": 2,
+          "illustration_description": "화창한 햇볕 아래 빨랫줄에 빨래가 널려 있고 아이가 '날씨가 아주 화창하네!'라고 말하는 장면",
+          "questions": [
+            "날씨가 맑아 빨래가 잘 ________.",
+            "입술이 바짝바짝 ________.",
+            "달리기를 했더니 목이 ________."
+          ],
+          "answer": "마른다/말랐다",
+          "accepted_answers": [
+            "마른다",
+            "말랐다",
+            "마르다"
+          ]
+        },
+        {
+          "item_number": 3,
+          "illustration_description": "시장에서 상인이 '3천원이요.'라고 하자 손님이 '2천원에 해 주세요.'라고 흥정하는 장면",
+          "questions": [
+            "시장에서 물건 값을 ________.",
+            "사과의 껍질을 ________.",
+            "정원의 잔디를 ________."
+          ],
+          "answer": "깎는다/깎았다",
+          "accepted_answers": [
+            "깎는다",
+            "깎았다",
+            "깎다"
+          ]
+        }
+      ],
+      "help_text": "정답은 현재형, 과거형 모두 가능하므로, 두 가지 중 한 가지로 썼을 경우에도 정답으로 처리합니다. 또한 ‘먹다’, ‘마르다’, ‘깎다’의 기본형도 가능합니다.",
+      "source_verification": {
+        "text_verified": true,
+        "layout_verified": true,
+        "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_28_65",
+        "notes": [
+          "정답과 해설 105쪽(PDF 65쪽)과 전 문항 대조 완료."
+        ]
+      }
+    },
+    "W03": {
+      "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+      "break_id": "W03_BREAK",
+      "week": 3,
+      "pages": {
+        "activity": 80,
+        "activity_pdf": 40,
+        "answer": 108,
+        "answer_pdf": 68
+      },
+      "activity_title": "떠오르는 낱말을 찾아라!",
+      "activity_type": "image_association_word_choice",
+      "instructions": "세 개의 그림을 보고, 떠오르는 하나의 낱말을 보기에서 찾아 ○표 하세요.",
+      "items": [
+        {
+          "item_number": 1,
+          "image_clues": [
+            "눈 내리는 겨울 풍경(나무와 눈 쌓인 길)",
+            "흰색 물감 튜브",
+            "빨간 목도리를 두른 사람"
+          ],
+          "choices": [
+            "루돌프",
+            "눈사람",
+            "썰매"
+          ],
+          "answer": "눈사람"
+        },
+        {
+          "item_number": 2,
+          "image_clues": [
+            "제주도(한라산, 귤, 해녀가 그려진 섬)",
+            "현무암(구멍이 뚫린 검은 돌)",
+            "모자를 쓴 할아버지"
+          ],
+          "choices": [
+            "해녀",
+            "화산",
+            "돌하르방"
+          ],
+          "answer": "돌하르방"
+        },
+        {
+          "item_number": 3,
+          "image_clues": [
+            "팥알",
+            "붕어(물고기)",
+            "눈 내리는 겨울 집"
+          ],
+          "choices": [
+            "붕어빵",
+            "팥빙수",
+            "군고구마"
+          ],
+          "answer": "붕어빵"
+        },
+        {
+          "item_number": 4,
+          "image_clues": [
+            "숫자 10 초가 꽂힌 생일 케이크",
+            "바다(파도와 돛단배)",
+            "김이 모락모락 나는 국 그릇"
+          ],
+          "choices": [
+            "촛불",
+            "미역국",
+            "파도"
+          ],
+          "answer": "미역국"
+        }
+      ],
+      "source_verification": {
+        "text_verified": true,
+        "layout_verified": true,
+        "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_40_68",
+        "notes": [
+          "3주차 쉬어가기 80쪽(PDF 40쪽) 및 정답과 해설 108쪽(PDF 68쪽) 대조 완료."
+        ]
+      }
+    },
+    "W04": {
+      "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+      "break_id": "W04_BREAK",
+      "week": 4,
+      "pages": {
+        "activity": 92,
+        "activity_pdf": 52,
+        "answer": 111,
+        "answer_pdf": 71
+      },
+      "activity_title": "가로 세로 낱말 퍼즐",
+      "activity_type": "crossword_with_initial_consonant_hints",
+      "instructions": "가로 퍼즐과 세로 퍼즐을 읽고, 낱말 퍼즐을 완성하세요. 정답의 힌트는 초성에서 얻을 수 있어요.",
+      "clues": {
+        "across": [
+          {
+            "number": 1,
+            "clue": "살아 있는 화석, 앵무조개와 비슷함",
+            "initial_consonant_hint": "ㅇㅁㄴㅇㅌ",
+            "start_row": 2,
+            "start_col": 0,
+            "length": 5,
+            "answer": "암모나이트"
+          },
+          {
+            "number": 2,
+            "clue": "조개처럼 생긴 잎이 있는 벌레잡이 식물",
+            "initial_consonant_hint": "ㅍㄹㅈㅇ",
+            "start_row": 4,
+            "start_col": 0,
+            "length": 4,
+            "answer": "파리지옥"
+          },
+          {
+            "number": 3,
+            "clue": "그리스 신화에 나오는 최고의 신",
+            "initial_consonant_hint": "ㅈㅇㅅ",
+            "start_row": 5,
+            "start_col": 4,
+            "length": 3,
+            "answer": "제우스"
+          },
+          {
+            "number": 4,
+            "clue": "‘언제나 한결같이 꼭 그렇게’라는 뜻의 순우리말",
+            "initial_consonant_hint": "ㄸㅂㄱ",
+            "start_row": 7,
+            "start_col": 2,
+            "length": 3,
+            "answer": "또바기"
+          },
+          {
+            "number": 5,
+            "clue": "우리나라 최초의 소방 기관",
+            "initial_consonant_hint": "ㄱㅎㄷㄱ",
+            "start_row": 2,
+            "start_col": 6,
+            "length": 4,
+            "answer": "금화도감"
+          },
+          {
+            "number": 6,
+            "clue": "조선 시대에 소설을 읽어 주던 사람",
+            "initial_consonant_hint": "ㅈㄱㅅ",
+            "start_row": 5,
+            "start_col": 8,
+            "length": 3,
+            "answer": "전기수"
+          }
+        ],
+        "down": [
+          {
+            "number": 1,
+            "clue": "‘빈틈없이 아주 여무진 사람’이라는 뜻의 순우리말",
+            "initial_consonant_hint": "ㅁㄷㄹ",
+            "start_row": 2,
+            "start_col": 1,
+            "length": 3,
+            "answer": "모도리"
+          },
+          {
+            "number": 2,
+            "clue": "사실과 다르게 해석하거나 그릇되게 함",
+            "initial_consonant_hint": "ㅇㄱ",
+            "start_row": 0,
+            "start_col": 10,
+            "length": 2,
+            "answer": "왜곡"
+          },
+          {
+            "number": 3,
+            "clue": "스키장 같은 곳에서 인공적으로 눈을 만드는 기계",
+            "initial_consonant_hint": "ㅈㅅㄱ",
+            "start_row": 5,
+            "start_col": 4,
+            "length": 3,
+            "answer": "제설기"
+          },
+          {
+            "number": 4,
+            "clue": "주로 요리할 때 쓰는 짠맛이 나는 흰색의 물질",
+            "initial_consonant_hint": "ㅅㄱ",
+            "start_row": 1,
+            "start_col": 6,
+            "length": 2,
+            "answer": "소금"
+          },
+          {
+            "number": 5,
+            "clue": "마그마가 땅속 깊은 곳에서 천천히 식어 굳어진 암석",
+            "initial_consonant_hint": "ㅎㄱㅇ",
+            "start_row": 2,
+            "start_col": 7,
+            "length": 3,
+            "answer": "화강암"
+          },
+          {
+            "number": 6,
+            "clue": "이 식물에서 설탕을 얻을 수 있음",
+            "initial_consonant_hint": "ㅅㅌㅅㅅ",
+            "start_row": 3,
+            "start_col": 10,
+            "length": 4,
+            "answer": "사탕수수"
+          }
+        ]
+      },
+      "grid": {
+        "rows": 8,
+        "cols": 11,
+        "hint_matrix": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "ㅇ"
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "ㅅ",
+            null,
+            null,
+            null,
+            "ㄱ"
+          ],
+          [
+            "ㅇ",
+            "ㅁ",
+            "ㄴ",
+            "ㅇ",
+            "ㅌ",
+            null,
+            "ㄱ",
+            "ㅎ",
+            "ㄷ",
+            "ㄱ",
+            null
+          ],
+          [
+            null,
+            "ㄷ",
+            null,
+            null,
+            null,
+            null,
+            null,
+            "ㄱ",
+            null,
+            null,
+            "ㅅ"
+          ],
+          [
+            "ㅍ",
+            "ㄹ",
+            "ㅈ",
+            "ㅇ",
+            null,
+            null,
+            null,
+            "ㅇ",
+            null,
+            null,
+            "ㅌ"
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            "ㅈ",
+            "ㅇ",
+            "ㅅ",
+            null,
+            "ㅈ",
+            "ㄱ",
+            "ㅅ"
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            "ㅅ",
+            null,
+            null,
+            null,
+            null,
+            null,
+            "ㅅ"
+          ],
+          [
+            null,
+            null,
+            "ㄸ",
+            "ㅂ",
+            "ㄱ",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "answer_matrix": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "왜"
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "소",
+            null,
+            null,
+            null,
+            "곡"
+          ],
+          [
+            "암",
+            "모",
+            "나",
+            "이",
+            "트",
+            null,
+            "금",
+            "화",
+            "도",
+            "감",
+            null
+          ],
+          [
+            null,
+            "도",
+            null,
+            null,
+            null,
+            null,
+            null,
+            "강",
+            null,
+            null,
+            "사"
+          ],
+          [
+            "파",
+            "리",
+            "지",
+            "옥",
+            null,
+            null,
+            null,
+            "암",
+            null,
+            null,
+            "탕"
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            "제",
+            "우",
+            "스",
+            null,
+            "전",
+            "기",
+            "수"
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            "설",
+            null,
+            null,
+            null,
+            null,
+            null,
+            "수"
+          ],
+          [
+            null,
+            null,
+            "또",
+            "바",
+            "기",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ]
+      },
+      "source_verification": {
+        "text_verified": true,
+        "layout_verified": true,
+        "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_52_71",
+        "notes": [
+          "책 92쪽(PDF 52쪽) 및 정답과 해설 111쪽(PDF 71쪽) 직접 시각 확인 및 대조 완료."
+        ]
+      }
+    }
+  }
+}

@@ -1,14 +1,24 @@
 {
   "page_id": "PAGE_007",
-  "scan_index": 7,
-  "printed_page_number": null,
+  "page_number": 7,
+  "printed_page": "vii",
   "unit_id": "FRONT_MATTER",
-  "day_number": null,
-  "page_type": "front_matter",
-  "page_purpose": "Korean translation of 'How to Study the Dialogues' (학습방법 - 대화 학습에 관하여).",
-  "is_blank": false,
-  "running_header": null,
-  "running_footer": null,
+  "section_id": "SEC_FRONT",
+  "page_type": "table_of_contents",
+  "pedagogical_purpose": "Master curriculum table of contents mapping 14 units, Writer's Handbook, and Index.",
+  "layout_id": "TPL_FRONT_MATTER",
+  "source_image": "assets/original_pages/page_007.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.01
+  },
   "reading_order": [
     "BLOCK_001",
     "BLOCK_002",
@@ -19,307 +29,479 @@
     "BLOCK_007",
     "BLOCK_008",
     "BLOCK_009",
-    "BLOCK_010"
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024"
   ],
   "text_blocks": [
     {
       "block_id": "BLOCK_001",
-      "section_id": "SEC_001",
-      "component_type": "section_header",
-      "content_type": "heading",
-      "speaker": null,
-      "original_text": "학습방법",
-      "normalized_text": "학습방법",
-      "position_pct": {
-        "x": 69,
-        "y": 6,
-        "w": 17,
-        "h": 4
-      },
-      "style_id": "STYLE_SECTION_HEADER",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FRONT_MATTER__SECTION_HEADER_01",
-      "position_mm": {
-        "x": 125.6,
-        "y": 15.4,
-        "width": 30.9,
-        "height": 10.3,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unit 14",
+      "normalized_text": "Unit 14",
+      "position": {
+        "x": 24.88,
+        "y": 21.66,
+        "width": 16.76,
+        "height": 3.72,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_002",
-      "section_id": "SEC_001",
-      "component_type": "section_subtitle",
-      "content_type": "heading",
-      "speaker": null,
-      "original_text": "대화 학습에 관하여",
-      "normalized_text": "대화 학습에 관하여",
-      "position_pct": {
-        "x": 10,
-        "y": 14,
-        "w": 17,
-        "h": 2
-      },
-      "style_id": "STYLE_SECTION_SUBTITLE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FRONT_MATTER__SECTION_SUBTITLE_01",
-      "position_mm": {
-        "x": 18.2,
-        "y": 36.0,
-        "width": 30.9,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Present Progressive",
+      "normalized_text": "The Present Progressive",
+      "position": {
+        "x": 46.04,
+        "y": 21.66,
+        "width": 50.78,
+        "height": 5.08,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_003",
-      "section_id": "SEC_001",
-      "component_type": "korean_instruction_item",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "A 책을 덮고 CD를 들으세요. 소리를 들음으로 회화를 자연스럽게 배웁니\n다. 대화에 집중하십시오.",
-      "normalized_text": "A 책을 덮고 CD를 들으세요. 소리를 들음으로 회화를 자연스럽게 배웁니다. 대화에 집중하십시오.",
-      "position_pct": {
-        "x": 10,
-        "y": 18,
-        "w": 75,
-        "h": 5
-      },
-      "style_id": "STYLE_KOREAN_BODY",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FRONT_MATTER__KOREAN_INSTRUCTION_ITEM_01",
-      "position_mm": {
-        "x": 18.2,
-        "y": 46.3,
-        "width": 136.5,
-        "height": 12.9,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "212",
+      "normalized_text": "212",
+      "position": {
+        "x": 174.86,
+        "y": 23.53,
+        "width": 6.26,
+        "height": 2.88,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_004",
-      "section_id": "SEC_001",
-      "component_type": "korean_instruction_item",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "B 책을 계속 덮고 CD를 따라 반복하십시오. 물론 부분적으로 이해하지\n못하는 문장이 있을 것입니다. 그래도 회화의 속도에 익숙해지도록 하\n는 것이 중요합니다.",
-      "normalized_text": "B 책을 계속 덮고 CD를 따라 반복하십시오. 물론 부분적으로 이해하지 못하는 문장이 있을 것입니다. 그래도 회화의 속도에 익숙해지도록 하는 것이 중요합니다.",
-      "position_pct": {
-        "x": 11,
-        "y": 26,
-        "w": 75,
-        "h": 7
-      },
-      "style_id": "STYLE_KOREAN_BODY",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FRONT_MATTER__KOREAN_INSTRUCTION_ITEM_02",
-      "position_mm": {
-        "x": 20.0,
-        "y": 66.8,
-        "width": 136.5,
-        "height": 18.0,
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "Grammar for Writing",
+      "normalized_text": "Grammar for Writing",
+      "position": {
+        "x": 46.21,
+        "y": 26.91,
+        "width": 30.81,
+        "height": 3.89,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_005",
-      "section_id": "SEC_001",
-      "component_type": "korean_instruction_item",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "C 책을 덮고 CD를 한 번 더 들으십시오. 이번엔 이해가 더 잘 될 것이\n고, 몇 가지 단어와 구문도 기억날 것입니다.",
-      "normalized_text": "C 책을 덮고 CD를 한 번 더 들으십시오. 이번엔 이해가 더 잘 될 것이고, 몇 가지 단어와 구문도 기억날 것입니다.",
-      "position_pct": {
-        "x": 11,
-        "y": 36,
-        "w": 75,
-        "h": 5
-      },
-      "style_id": "STYLE_KOREAN_BODY",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FRONT_MATTER__KOREAN_INSTRUCTION_ITEM_03",
-      "position_mm": {
-        "x": 20.0,
-        "y": 92.5,
-        "width": 136.5,
-        "height": 12.9,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "214",
+      "normalized_text": "214",
+      "position": {
+        "x": 176.05,
+        "y": 28.1,
+        "width": 5.25,
+        "height": 2.54,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_006",
-      "section_id": "SEC_001",
-      "component_type": "korean_instruction_item",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "D 책을 펴십시오. 대화 삽화를 보고, 대화 문장을 읽지 마십시오. 삽화를\n보면서 CD를 듣는것은 대화 이해에 유익합니다. 삽화를 떠올리며 들으\n면 대화를 더 잘 이해하게 됩니다.",
-      "normalized_text": "D 책을 펴십시오. 대화 삽화를 보고, 대화 문장을 읽지 마십시오. 삽화를 보면서 CD를 듣는것은 대화 이해에 유익합니다. 삽화를 떠올리며 들으면 대화를 더 잘 이해하게 됩니다.",
-      "position_pct": {
-        "x": 11,
-        "y": 44,
-        "w": 75,
-        "h": 7
-      },
-      "style_id": "STYLE_KOREAN_BODY",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FRONT_MATTER__KOREAN_INSTRUCTION_ITEM_04",
-      "position_mm": {
-        "x": 20.0,
-        "y": 113.1,
-        "width": 136.5,
-        "height": 18.0,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lhe Present Progressive",
+      "normalized_text": "lhe Present Progressive",
+      "position": {
+        "x": 58.57,
+        "y": 31.65,
+        "width": 33.18,
+        "height": 3.89,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_007",
-      "section_id": "SEC_001",
-      "component_type": "korean_instruction_item",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "E 작은 소리로 문장을 읽고, 필요하다면, 부록에 나와 있는 한글 번역을\n읽으며 의미를 확인해 보십시오.",
-      "normalized_text": "E 작은 소리로 문장을 읽고, 필요하다면, 부록에 나와 있는 한글 번역을 읽으며 의미를 확인해 보십시오.",
-      "position_pct": {
-        "x": 11,
-        "y": 54,
-        "w": 75,
-        "h": 5
-      },
-      "style_id": "STYLE_KOREAN_BODY",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FRONT_MATTER__KOREAN_INSTRUCTION_ITEM_05",
-      "position_mm": {
-        "x": 20.0,
-        "y": 138.8,
-        "width": 136.5,
-        "height": 12.9,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "214",
+      "normalized_text": "214",
+      "position": {
+        "x": 175.88,
+        "y": 32.67,
+        "width": 5.42,
+        "height": 2.54,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_008",
-      "section_id": "SEC_001",
-      "component_type": "korean_instruction_item",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "F CD를 들으며, 대화를 읽고 반복하십시오.",
-      "normalized_text": "F CD를 들으며, 대화를 읽고 반복하십시오.",
-      "position_pct": {
-        "x": 12,
-        "y": 62,
-        "w": 43,
-        "h": 3
-      },
-      "style_id": "STYLE_KOREAN_BODY",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FRONT_MATTER__KOREAN_INSTRUCTION_ITEM_06",
-      "position_mm": {
-        "x": 21.8,
-        "y": 159.3,
-        "width": 78.3,
-        "height": 7.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SpelIing the -ing Form",
+      "normalized_text": "SpelIing the -ing Form",
+      "position": {
+        "x": 58.74,
+        "y": 36.22,
+        "width": 32.16,
+        "height": 3.89,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_009",
-      "section_id": "SEC_001",
-      "component_type": "korean_instruction_item",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "G 책을 덮으십시오. CD를 들으며 대화를 실습해 보십시오. 리듬과,\n억양, 발음을 모방해 보는 것이 필요합니다.",
-      "normalized_text": "G 책을 덮으십시오. CD를 들으며 대화를 실습해 보십시오. 리듬과, 억양, 발음을 모방해 보는 것이 필요합니다.",
-      "position_pct": {
-        "x": 12,
-        "y": 68,
-        "w": 74,
-        "h": 5
-      },
-      "style_id": "STYLE_KOREAN_BODY",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FRONT_MATTER__KOREAN_INSTRUCTION_ITEM_07",
-      "position_mm": {
-        "x": 21.8,
-        "y": 174.8,
-        "width": 134.7,
-        "height": 12.9,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "216",
+      "normalized_text": "216",
+      "position": {
+        "x": 175.88,
+        "y": 37.24,
+        "width": 5.25,
+        "height": 2.71,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_010",
-      "section_id": "SEC_001",
-      "component_type": "korean_instruction_item",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "H 대화를 외워서 파트너와 역할극을 해보십시오.",
-      "normalized_text": "H 대화를 외워서 파트너와 역할극을 해보십시오.",
-      "position_pct": {
-        "x": 12,
-        "y": 76,
-        "w": 47,
-        "h": 3
-      },
-      "style_id": "STYLE_KOREAN_BODY",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FRONT_MATTER__KOREAN_INSTRUCTION_ITEM_08",
-      "position_mm": {
-        "x": 21.8,
-        "y": 195.3,
-        "width": 85.5,
-        "height": 7.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Present Time Phrases",
+      "normalized_text": "Present Time Phrases",
+      "position": {
+        "x": 58.57,
+        "y": 40.96,
+        "width": 30.47,
+        "height": 2.88,
         "unit": "mm"
-      }
-    }
-  ],
-  "visual_elements": [
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
     {
-      "element_id": "VIS_001",
-      "type": "graphic",
-      "description": "Large light-teal tinted background rectangle framing the Korean study instructions and circular teal letter badges A through H.",
-      "position_pct": {
-        "x": 1,
-        "y": 11,
-        "w": 90,
-        "h": 81
-      },
-      "has_embedded_text": true,
-      "embedded_text": "A B C D E F G H",
-      "asset_id": "VIS_P007_01",
-      "position_mm": {
-        "x": 1.8,
-        "y": 28.3,
-        "width": 163.8,
-        "height": 208.2,
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "217",
+      "normalized_text": "217",
+      "position": {
+        "x": 175.88,
+        "y": 41.81,
+        "width": 5.42,
+        "height": 2.71,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Building Better VocabuIary and SpelIing",
+      "normalized_text": "Building Better VocabuIary and SpelIing",
+      "position": {
+        "x": 46.04,
+        "y": 45.36,
+        "width": 56.88,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "219",
+      "normalized_text": "219",
+      "position": {
+        "x": 175.88,
+        "y": 46.54,
+        "width": 5.25,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Words with the Sound of in Boy",
+      "normalized_text": "Words with the Sound of in Boy",
+      "position": {
+        "x": 58.4,
+        "y": 50.1,
+        "width": 49.09,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "219",
+      "normalized_text": "219",
+      "position": {
+        "x": 175.88,
+        "y": 51.11,
+        "width": 5.25,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "Building Better Sentences with VocabuIary",
+      "normalized_text": "Building Better Sentences with VocabuIary",
+      "position": {
+        "x": 45.87,
+        "y": 54.5,
+        "width": 60.77,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "222",
+      "normalized_text": "222",
+      "position": {
+        "x": 175.88,
+        "y": 55.68,
+        "width": 5.25,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing",
+      "normalized_text": "Writing",
+      "position": {
+        "x": 45.7,
+        "y": 59.24,
+        "width": 11.51,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "224",
+      "normalized_text": "224",
+      "position": {
+        "x": 175.71,
+        "y": 60.25,
+        "width": 5.59,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "W『iter's Handbook",
+      "normalized_text": "W『iter's Handbook",
+      "position": {
+        "x": 24.38,
+        "y": 69.39,
+        "width": 34.7,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "226",
+      "normalized_text": "226",
+      "position": {
+        "x": 174.69,
+        "y": 70.58,
+        "width": 6.43,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lndex",
+      "normalized_text": "lndex",
+      "position": {
+        "x": 24.38,
+        "y": 75.49,
+        "width": 10.16,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "242",
+      "normalized_text": "242",
+      "position": {
+        "x": 174.69,
+        "y": 76.67,
+        "width": 6.26,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "vii",
+      "normalized_text": "vii",
+      "position": {
+        "x": 195.17,
+        "y": 271.65,
+        "width": 3.55,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
     }
   ],
-  "handwritten_annotations": [],
-  "layout_notes": "Korean counterpart to page 6, right-aligned display header '학습방법' above a tinted rectangular panel containing '대화 학습에 관하여' and lettered steps A-H.",
-  "extraction_method": "gemini_direct_vision",
-  "raw_page_type": "front_matter",
-  "layout_id": "LAYOUT_FRONT_MATTER",
-  "source_asset": {
-    "asset_id": "ASSET_PAGE_007",
-    "image_path": "assets/original_pages/page_007.png",
-    "scan_width_pt": 707.0,
-    "scan_height_pt": 1000.0,
-    "scan_width_mm": 249.41,
-    "scan_height_mm": 352.78,
-    "rendered_px": [
-      1061,
-      1500
-    ],
-    "orientation": "portrait",
-    "canonical_trim_mm": {
-      "width": 182.0,
-      "height": 257.0
-    }
-  },
-  "canonical_reading_order_index": 7,
-  "is_duplicate_scan": false,
-  "duplicate_of_scan_index": null,
-  "is_swapped_scan": false
+  "image_regions": []
 }

@@ -1,14 +1,24 @@
 {
   "page_id": "PAGE_031",
-  "scan_index": 31,
-  "printed_page_number": 31,
-  "unit_id": "UNIT_001",
-  "day_number": 2,
-  "page_type": "drill",
-  "page_purpose": "Substitution drill practicing 'I like + noun/gerund' statements",
-  "is_blank": false,
-  "running_header": "DAY · 2",
-  "running_footer": "UNIT · 1 | 31",
+  "page_number": 31,
+  "printed_page": 19,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 2.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_031.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.096
+  },
   "reading_order": [
     "BLOCK_001",
     "BLOCK_002",
@@ -33,678 +43,705 @@
     "BLOCK_021",
     "BLOCK_022",
     "BLOCK_023",
-    "BLOCK_024"
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036"
   ],
   "text_blocks": [
     {
       "block_id": "BLOCK_001",
-      "section_id": "SEC_001",
-      "component_type": "running_header",
-      "content_type": "navigation",
-      "speaker": null,
-      "original_text": "DAY · 2",
-      "normalized_text": "DAY · 2",
-      "position_pct": {
-        "x": 79,
-        "y": 5,
-        "w": 10,
-        "h": 2
-      },
-      "style_id": "STYLE_RUNNING_HEADER",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__RUNNING_HEADER_01",
-      "position_mm": {
-        "x": 143.8,
-        "y": 12.9,
-        "width": 18.2,
-        "height": 5.1,
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 2 Writing sentences With be",
+      "normalized_text": "ACTIVITY 2 Writing sentences With be",
+      "position": {
+        "x": 23.87,
+        "y": 23.7,
+        "width": 89.21,
+        "height": 5.42,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_002",
-      "section_id": "SEC_002",
-      "component_type": "drill_model",
-      "content_type": "example_sentences",
-      "speaker": null,
-      "original_text": "I like music.\nI like singing.\nI like eating.",
-      "normalized_text": "I like music.\nI like singing.\nI like eating.",
-      "position_pct": {
-        "x": 8,
-        "y": 13,
-        "w": 80,
-        "h": 9
-      },
-      "style_id": "STYLE_DRILL_MODEL",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_MODEL_01",
-      "position_mm": {
-        "x": 14.6,
-        "y": 33.4,
-        "width": 145.6,
-        "height": 23.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write sentences to tell where these people are from. FoIlow the example.",
+      "normalized_text": "Write sentences to tell where these people are from. FoIlow the example.",
+      "position": {
+        "x": 23.7,
+        "y": 31.82,
+        "width": 117.65,
+        "height": 4.4,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_003",
-      "section_id": "SEC_002",
-      "component_type": "instruction",
-      "content_type": "instruction",
-      "speaker": null,
-      "original_text": "Continue",
-      "normalized_text": "Continue",
-      "position_pct": {
-        "x": 14,
-        "y": 23,
-        "w": 12,
-        "h": 2
-      },
-      "style_id": "STYLE_INSTRUCTION",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__INSTRUCTION_01",
-      "position_mm": {
-        "x": 25.5,
-        "y": 59.1,
-        "width": 21.8,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Luisa—ItaIy",
+      "normalized_text": "Luisa—ItaIy",
+      "position": {
+        "x": 27.76,
+        "y": 65.84,
+        "width": 17.94,
+        "height": 3.55,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_004",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "1. sports",
-      "normalized_text": "1. sports",
-      "position_pct": {
-        "x": 11,
-        "y": 26,
-        "w": 15,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_01",
-      "position_mm": {
-        "x": 20.0,
-        "y": 66.8,
-        "width": 27.3,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Wei—China",
+      "normalized_text": "Wei—China",
+      "position": {
+        "x": 65.68,
+        "y": 65.67,
+        "width": 18.28,
+        "height": 2.88,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_005",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "I like sports.",
-      "normalized_text": "I like sports.",
-      "position_pct": {
-        "x": 52,
-        "y": 26,
-        "w": 18,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_01",
-      "position_mm": {
-        "x": 94.6,
-        "y": 66.8,
-        "width": 32.8,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Marco—Brazil",
+      "normalized_text": "Marco—Brazil",
+      "position": {
+        "x": 100.89,
+        "y": 65.5,
+        "width": 21.16,
+        "height": 2.88,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_006",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "2. tennis",
-      "normalized_text": "2. tennis",
-      "position_pct": {
-        "x": 11,
-        "y": 31,
-        "w": 15,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_02",
-      "position_mm": {
-        "x": 20.0,
-        "y": 79.7,
-        "width": 27.3,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Toshio—Japan",
+      "normalized_text": "Toshio—Japan",
+      "position": {
+        "x": 147.78,
+        "y": 65.33,
+        "width": 20.99,
+        "height": 3.55,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_007",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "I like tennis.",
-      "normalized_text": "I like tennis.",
-      "position_pct": {
-        "x": 52,
-        "y": 31,
-        "w": 18,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_02",
-      "position_mm": {
-        "x": 94.6,
-        "y": 79.7,
-        "width": 32.8,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Atsuro—Japan",
+      "normalized_text": "Atsuro—Japan",
+      "position": {
+        "x": 28.27,
+        "y": 95.29,
+        "width": 21.33,
+        "height": 3.72,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_008",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "3. golf",
-      "normalized_text": "3. golf",
-      "position_pct": {
-        "x": 11,
-        "y": 35,
-        "w": 13,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_03",
-      "position_mm": {
-        "x": 20.0,
-        "y": 89.9,
-        "width": 23.7,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Va1entina—Italy",
+      "normalized_text": "Va1entina—Italy",
+      "position": {
+        "x": 66.02,
+        "y": 95.29,
+        "width": 23.36,
+        "height": 3.55,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_009",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "I like golf.",
-      "normalized_text": "I like golf.",
-      "position_pct": {
-        "x": 52,
-        "y": 35,
-        "w": 16,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_03",
-      "position_mm": {
-        "x": 94.6,
-        "y": 89.9,
-        "width": 29.1,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Fa1sa1—Saudi Arabia",
+      "normalized_text": "Fa1sa1—Saudi Arabia",
+      "position": {
+        "x": 101.06,
+        "y": 94.95,
+        "width": 30.13,
+        "height": 2.88,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_010",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "4. watching movies",
-      "normalized_text": "4. watching movies",
-      "position_pct": {
-        "x": 11,
-        "y": 40,
-        "w": 25,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_04",
-      "position_mm": {
-        "x": 20.0,
-        "y": 102.8,
-        "width": 45.5,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Maria—Guatem ala",
+      "normalized_text": "Maria—Guatem ala",
+      "position": {
+        "x": 148.28,
+        "y": 94.78,
+        "width": 27.59,
+        "height": 2.71,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_011",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "I like watching movies.",
-      "normalized_text": "I like watching movies.",
-      "position_pct": {
-        "x": 52,
-        "y": 40,
-        "w": 27,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_04",
-      "position_mm": {
-        "x": 94.6,
-        "y": 102.8,
-        "width": 49.1,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Luisa is from ltaly.",
+      "normalized_text": "Luisa is from ltaly.",
+      "position": {
+        "x": 46.04,
+        "y": 104.94,
+        "width": 29.28,
+        "height": 3.89,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_012",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "5. English",
-      "normalized_text": "5. English",
-      "position_pct": {
-        "x": 11,
-        "y": 45,
-        "w": 16,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_05",
-      "position_mm": {
-        "x": 20.0,
-        "y": 115.7,
-        "width": 29.1,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. (Luisa)",
+      "normalized_text": "1. (Luisa)",
+      "position": {
+        "x": 26.07,
+        "y": 106.29,
+        "width": 16.76,
+        "height": 3.89,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_013",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "I like English.",
-      "normalized_text": "I like English.",
-      "position_pct": {
-        "x": 52,
-        "y": 45,
-        "w": 19,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_05",
-      "position_mm": {
-        "x": 94.6,
-        "y": 115.7,
-        "width": 34.6,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. (Wei)",
+      "normalized_text": "2. (Wei)",
+      "position": {
+        "x": 25.9,
+        "y": 116.78,
+        "width": 14.9,
+        "height": 3.89,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_014",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "6. reading",
-      "normalized_text": "6. reading",
-      "position_pct": {
-        "x": 11,
-        "y": 50,
-        "w": 16,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_06",
-      "position_mm": {
-        "x": 20.0,
-        "y": 128.5,
-        "width": 29.1,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. (Marco)",
+      "normalized_text": "3. (Marco)",
+      "position": {
+        "x": 26.07,
+        "y": 127.28,
+        "width": 18.62,
+        "height": 3.89,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_015",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "I like reading.",
-      "normalized_text": "I like reading.",
-      "position_pct": {
-        "x": 52,
-        "y": 50,
-        "w": 19,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_06",
-      "position_mm": {
-        "x": 94.6,
-        "y": 128.5,
-        "width": 34.6,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. (Toshio)",
+      "normalized_text": "4. (Toshio)",
+      "position": {
+        "x": 25.9,
+        "y": 137.6,
+        "width": 18.96,
+        "height": 3.89,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_016",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "7. watching TV",
-      "normalized_text": "7. watching TV",
-      "position_pct": {
-        "x": 11,
-        "y": 54,
-        "w": 21,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_07",
-      "position_mm": {
-        "x": 20.0,
-        "y": 138.8,
-        "width": 38.2,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. (Toshio and Atsuro)",
+      "normalized_text": "5. (Toshio and Atsuro)",
+      "position": {
+        "x": 26.07,
+        "y": 148.1,
+        "width": 38.43,
+        "height": 3.89,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_017",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "I like watching TV.",
-      "normalized_text": "I like watching TV.",
-      "position_pct": {
-        "x": 52,
-        "y": 54,
-        "w": 23,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_07",
-      "position_mm": {
-        "x": 94.6,
-        "y": 138.8,
-        "width": 41.9,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. (Luisa and Valentina)",
+      "normalized_text": "6. (Luisa and Valentina)",
+      "position": {
+        "x": 26.24,
+        "y": 158.42,
+        "width": 40.29,
+        "height": 3.89,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_018",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "8. painting",
-      "normalized_text": "8. painting",
-      "position_pct": {
-        "x": 11,
-        "y": 59,
-        "w": 16,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_08",
-      "position_mm": {
-        "x": 20.0,
-        "y": 151.6,
-        "width": 29.1,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. (Faisal)",
+      "normalized_text": "7. (Faisal)",
+      "position": {
+        "x": 26.24,
+        "y": 168.92,
+        "width": 17.27,
+        "height": 3.89,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_019",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "I like painting.",
-      "normalized_text": "I like painting.",
-      "position_pct": {
-        "x": 52,
-        "y": 59,
-        "w": 19,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_08",
-      "position_mm": {
-        "x": 94.6,
-        "y": 151.6,
-        "width": 34.6,
-        "height": 5.1,
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. (Maria)",
+      "normalized_text": "8. (Maria)",
+      "position": {
+        "x": 26.24,
+        "y": 179.41,
+        "width": 17.77,
+        "height": 3.89,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_020",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "9. playing the guitar",
-      "normalized_text": "9. playing the guitar",
-      "position_pct": {
-        "x": 11,
-        "y": 64,
-        "w": 27,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_09",
-      "position_mm": {
-        "x": 20.0,
-        "y": 164.5,
-        "width": 49.1,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Verb Be: Negative",
+      "normalized_text": "The Verb Be: Negative",
+      "position": {
+        "x": 24.54,
+        "y": 194.13,
+        "width": 58.74,
+        "height": 5.59,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_021",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "I like playing the guitar.",
-      "normalized_text": "I like playing the guitar.",
-      "position_pct": {
-        "x": 52,
-        "y": 64,
-        "w": 28,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_09",
-      "position_mm": {
-        "x": 94.6,
-        "y": 164.5,
-        "width": 51.0,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Add not after am, is, or are tO make 1 negative.",
+      "normalized_text": "Add not after am, is, or are tO make 1 negative.",
+      "position": {
+        "x": 24.54,
+        "y": 202.26,
+        "width": 74.99,
+        "height": 4.06,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_022",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "10. hiking",
-      "normalized_text": "10. hiking",
-      "position_pct": {
-        "x": 9,
-        "y": 69,
-        "w": 16,
-        "h": 2
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_10",
-      "position_mm": {
-        "x": 16.4,
-        "y": 177.3,
-        "width": 29.1,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SUBJECT",
+      "normalized_text": "SUBJECT",
+      "position": {
+        "x": 27.93,
+        "y": 213.6,
+        "width": 14.9,
+        "height": 2.71,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_023",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "I like hiking.",
-      "normalized_text": "I like hiking.",
-      "position_pct": {
-        "x": 52,
-        "y": 69,
-        "w": 18,
-        "h": 2
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_10",
-      "position_mm": {
-        "x": 94.6,
-        "y": 177.3,
-        "width": 32.8,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "BE + NOT",
+      "normalized_text": "BE + NOT",
+      "position": {
+        "x": 80.41,
+        "y": 213.43,
+        "width": 15.4,
+        "height": 2.54,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_024",
-      "section_id": "SEC_003",
-      "component_type": "footer",
-      "content_type": "navigation",
-      "speaker": null,
-      "original_text": "UNIT · 1  31",
-      "normalized_text": "UNIT · 1 | 31",
-      "position_pct": {
-        "x": 77,
-        "y": 91,
-        "w": 15,
-        "h": 3
-      },
-      "style_id": "STYLE_FOOTER_PAGE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__FOOTER_01",
-      "position_mm": {
-        "x": 140.1,
-        "y": 233.9,
-        "width": 27.3,
-        "height": 7.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "OTHER INFORMATION",
+      "normalized_text": "OTHER INFORMATION",
+      "position": {
+        "x": 132.71,
+        "y": 213.09,
+        "width": 34.7,
+        "height": 2.71,
         "unit": "mm"
-      }
-    }
-  ],
-  "visual_elements": [
-    {
-      "element_id": "VIS_001",
-      "type": "icon",
-      "description": "Teal circle icon containing a right-pointing arrow inside the top-left of the drill model box",
-      "position_pct": {
-        "x": 10,
-        "y": 14,
-        "w": 3,
-        "h": 2
       },
-      "has_embedded_text": false,
-      "embedded_text": "",
-      "asset_id": "VIS_P031_01",
-      "position_mm": {
-        "x": 18.2,
-        "y": 36.0,
-        "width": 5.5,
-        "height": 5.1,
-        "unit": "mm"
-      }
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
-      "element_id": "VIS_002",
-      "type": "icon",
-      "description": "Outlined right-pointing arrow icon before 'Continue'",
-      "position_pct": {
-        "x": 10,
-        "y": 23,
-        "w": 3,
-        "h": 2
-      },
-      "has_embedded_text": false,
-      "embedded_text": "",
-      "asset_id": "VIS_P031_02",
-      "position_mm": {
-        "x": 18.2,
-        "y": 59.1,
-        "width": 5.5,
-        "height": 5.1,
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "am not",
+      "normalized_text": "am not",
+      "position": {
+        "x": 80.41,
+        "y": 220.03,
+        "width": 10.66,
+        "height": 2.37,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a teacher.",
+      "normalized_text": "a teacher.",
+      "position": {
+        "x": 132.71,
+        "y": 219.69,
+        "width": 13.2,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "He",
+      "normalized_text": "He",
+      "position": {
+        "x": 28.1,
+        "y": 225.95,
+        "width": 3.89,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "She",
+      "normalized_text": "She",
+      "position": {
+        "x": 28.1,
+        "y": 230.52,
+        "width": 5.25,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "iS not",
+      "normalized_text": "iS not",
+      "position": {
+        "x": 80.57,
+        "y": 230.35,
+        "width": 8.29,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "from Canada.",
+      "normalized_text": "from Canada.",
+      "position": {
+        "x": 132.71,
+        "y": 230.02,
+        "width": 18.62,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "You",
+      "normalized_text": "You",
+      "position": {
+        "x": 27.93,
+        "y": 240.51,
+        "width": 5.08,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "We",
+      "normalized_text": "We",
+      "position": {
+        "x": 27.93,
+        "y": 245.08,
+        "width": 4.4,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "busy•",
+      "normalized_text": "busy•",
+      "position": {
+        "x": 133.05,
+        "y": 244.57,
+        "width": 6.6,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "They",
+      "normalized_text": "They",
+      "position": {
+        "x": 27.93,
+        "y": 249.65,
+        "width": 6.77,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The contraction for is not is #72 2; the contraction for are not is aren't. DO not use these",
+      "normalized_text": "The contraction for is not is #72 2; the contraction for are not is aren't. DO not use these",
+      "position": {
+        "x": 24.71,
+        "y": 258.62,
+        "width": 139.31,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "contractions in formal writing.",
+      "normalized_text": "contractions in formal writing.",
+      "position": {
+        "x": 24.88,
+        "y": 264.2,
+        "width": 49.77,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     }
   ],
-  "handwritten_annotations": [],
-  "layout_notes": "Recto page continuing Day 2 substitution drills. Rounded rectangular drill model box at top followed by 'Continue' instruction and two-column numbered cue/response pairs (1-10).",
-  "extraction_method": "gemini_direct_vision",
-  "raw_page_type": "drill",
-  "layout_id": "LAYOUT_DRILL",
-  "source_asset": {
-    "asset_id": "ASSET_PAGE_031",
-    "image_path": "assets/original_pages/page_031.png",
-    "scan_width_pt": 671.0,
-    "scan_height_pt": 1000.0,
-    "scan_width_mm": 236.71,
-    "scan_height_mm": 352.78,
-    "rendered_px": [
-      1007,
-      1500
-    ],
-    "orientation": "portrait",
-    "canonical_trim_mm": {
-      "width": 182.0,
-      "height": 257.0
-    }
-  },
-  "canonical_reading_order_index": 30,
-  "is_duplicate_scan": false,
-  "duplicate_of_scan_index": null,
-  "is_swapped_scan": false
+  "image_regions": []
 }

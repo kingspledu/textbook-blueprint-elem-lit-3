@@ -1,42 +1,29 @@
 {
-  "trim_size": {
-    "standard": "JIS B5",
-    "width_mm": 182.0,
-    "height_mm": 257.0,
-    "aspect_ratio": 0.7082
-  },
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_001",
+  "page_size_mm": { "width": 210.0, "height": 297.0 },
   "margins_mm": {
-    "top": 18,
-    "bottom": 18,
-    "inner_gutter": 20,
-    "outer": 16
-  },
-  "content_area_mm": {
-    "width": 146,
-    "height": 221
+    "top": 20.0,
+    "bottom": 18.0,
+    "left_even": 25.0,
+    "right_even": 25.0,
+    "left_odd": 25.0,
+    "right_odd": 25.0
   },
   "columns": {
-    "default": 1,
-    "vocab_table": {
-      "cols": 2,
-      "col1_width_pct": 32,
-      "col2_width_pct": 68,
-      "gap_mm": 6
-    },
-    "dialogue_box": {
-      "cols": 2,
-      "speaker_col_mm": 24,
-      "utterance_col_mm": 110,
-      "border_radius_mm": 4,
-      "padding_mm": 8
-    },
-    "drill_grid": {
-      "cols": 2,
-      "gap_mm": 8
-    }
+    "single_column_width_mm": 160.0,
+    "two_column_gutter_mm": 8.0,
+    "two_column_width_mm": 76.0,
+    "three_column_gutter_mm": 6.0,
+    "three_column_width_mm": 49.33
   },
-  "folio_placement": {
-    "even_verso": "bottom-left: [Circle Page#] UNIT · N",
-    "odd_recto": "bottom-right: UNIT · N [Circle Page#]"
+  "baseline_grid_mm": 4.2,
+  "zones_mm": {
+    "top_bar": { "x": 0.0, "y": 8.0, "width": 210.0, "height": 4.5 },
+    "section_header": { "x": 25.0, "y": 19.0, "width": 160.0, "height": 14.0 },
+    "main_body": { "x": 25.0, "y": 36.0, "width": 160.0, "height": 238.0 },
+    "bottom_photo_band": { "x": 0.0, "y": 152.0, "width": 210.0, "height": 135.0 },
+    "opener_overlay_band": { "x": 0.0, "y": 232.0, "width": 210.0, "height": 55.0 },
+    "footer": { "x": 25.0, "y": 282.0, "width": 160.0, "height": 8.0 }
   }
 }

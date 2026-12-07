@@ -1,0 +1,180 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "lesson_id": "W04D02",
+  "week": 4,
+  "day": 2,
+  "title": {
+    "body_title": "기행문과 견문록",
+    "toc_title": "기행문과 견문록",
+    "title_mismatch": false
+  },
+  "genre": "설명문",
+  "subject": "국어",
+  "grade_term": "5-2",
+  "pages": {
+    "passage": 84,
+    "worksheet": 85,
+    "passage_pdf": 44,
+    "worksheet_pdf": 45
+  },
+  "passage_structure": {
+    "is_learning_guide_variant": false,
+    "paragraph_count": 4,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "도입(기행문과 견문록의 공통점과 차이점 예고)",
+        "verified_text": "그동안 다녔던 여행 중 가장 기억에 남는 것을 떠올려 보세요. 여행지에서 즐거웠던 느낌이나 보고 들은 것들이 생생하게 떠오르나요? 사람들은 여행에 대한 기억을 남기기 위해 글을 써서 기록해 두기도 해요. 여행지에서 보고 들은 것을 쓴 글로 기행문과 견문록이 있는데, 이 둘은 차이점이 있어요."
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "설명 1(기행문의 뜻과 특징)",
+        "verified_text": "기행문은 여행하면서 보고, 듣고, 느끼고, 겪은 것을 자유롭게 쓴 글이에요. 일기, 편지, 생활문, 감상문 등 다양한 형식으로 자유롭게 쓰지요. 여행하며 보거나 들은 것들이 그대로 드러나 있을 뿐 아니라, 여행하며 느꼈던 점이나 의견, 생각이 담겨 있어요. 그래서 기행문에는 사실과 느낌이 구분되어 쓰여 있어요."
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "설명 2(견문록의 뜻과 특징)",
+        "verified_text": "견문록은 여행하면서 보고 들은 지식을 기록한 글이에요. 여행에서 느낀 점보다 정보나 지식, 보거나 들어서 깨달은 지식이 담겨 있지요. 정보와 지식을 전달하는 데 글의 목적이 있기 때문에 견문록은 *객관적이고 상대방이 잘 이해할 수 있도록 쓰여 있어요."
+      },
+      {
+        "paragraph_number": 4,
+        "label": "4문단",
+        "role": "비교(기행문과 견문록의 쓰는 목적 차이 및 견문록의 예)",
+        "verified_text": "얼핏 보면 비슷한 글처럼 보이지만, 기행문과 견문록은 글을 쓰는 목적에도 차이가 있어요. 기행문은 대부분 자신이 여행을 하며 보고, 듣고, 느낀 것을 기록으로 남기기 위해 써요. 반면 견문록은 주로 세상에 잘 알려지지 않은 곳을 다녀간 사람이 그곳에 대한 정보를 알리기 위해 쓰는 경우가 많아요. 중국을 비롯해 *동방의 새로운 나라들을 소개한 *「동방견문록」, 조선이라는 나라를 알린 *「하멜 표류기」 등이 그 예이지요."
+      }
+    ],
+    "image_slots": [],
+    "glossary_slots": [
+      {
+        "term": "객관적",
+        "definition": "직접 관계가 없는 입장에서 사물을 보거나 생각하는 것."
+      },
+      {
+        "term": "동방",
+        "definition": "동쪽에 있는 나라."
+      },
+      {
+        "term": "동방견문록",
+        "definition": "이탈리아의 여행가 마르코 폴로가 동방을 여행한 체험을 기록한 여행기."
+      },
+      {
+        "term": "하멜 표류기",
+        "definition": "네덜란드의 선원이었던 하멜이 조선의 지리, 문화, 군사, 정치 등을 자세히 기록해 서양 사람들에게 조선을 소개한 책."
+      }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "기행문과 견문록",
+        "keyword_is_blank": false,
+        "keyword_answer": "기행문과 견문록",
+        "main_sentence_template": "(        )에서 보고 들은 것을 쓴 글로 기행문과 견문록이 있는데, 이 둘은 (        )이 있어요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_1_1", "answer": "여행지" },
+          { "blank_id": "B_CORE_1_2", "answer": "차이점" }
+        ],
+        "main_sentence_full": "여행지에서 보고 들은 것을 쓴 글로 기행문과 견문록이 있는데, 이 둘은 차이점이 있어요."
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "(        )",
+        "keyword_is_blank": true,
+        "keyword_answer": "기행문",
+        "main_sentence_template": "기행문은 여행하면서 보고, 듣고, 느끼고, 겪은 것을 ____________ 쓴 글이에요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_2_1", "answer": "자유롭게" }
+        ],
+        "main_sentence_full": "기행문은 여행하면서 보고, 듣고, 느끼고, 겪은 것을 자유롭게 쓴 글이에요."
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "(        )",
+        "keyword_is_blank": true,
+        "keyword_answer": "견문록",
+        "main_sentence_template": "견문록은 여행하면서 보고 들은 ________________________",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_3_1", "answer": "지식을 기록한 글이에요." }
+        ],
+        "main_sentence_full": "견문록은 여행하면서 보고 들은 지식을 기록한 글이에요."
+      },
+      {
+        "paragraph_number": 4,
+        "keyword_display": "기행문과 견문록의\n(        )",
+        "keyword_is_blank": true,
+        "keyword_answer": "차이점",
+        "keyword_full": "기행문과 견문록의 차이점",
+        "main_sentence_template": "얼핏 보면 비슷한 글처럼 보이지만, 기행문과 견문록은 글을 쓰는 ________________________",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_4_1", "answer": "목적에도 차이가 있어요." }
+        ],
+        "main_sentence_full": "얼핏 보면 비슷한 글처럼 보이지만, 기행문과 견문록은 글을 쓰는 목적에도 차이가 있어요."
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "기행문과 견문록",
+      "keyword_is_blank": false,
+      "keyword_answer": "기행문과 견문록",
+      "main_sentence_prefix": "",
+      "main_sentence_suffix": "기행문과 견문록이 있는데, 이 둘은 차이점이 있어요.",
+      "main_sentence_blank_lines": 1,
+      "main_sentence_blank_answer": "여행지에서 보고 들은 것을 쓴 글로",
+      "main_sentence_full": "여행지에서 보고 들은 것을 쓴 글로 기행문과 견문록이 있는데, 이 둘은 차이점이 있어요."
+    },
+    "summary_organizer": {
+      "type": "venn_comparison",
+      "left": {
+        "node_id": "N_LEFT",
+        "header_blank": { "syllable_count": 3, "answer": "기행문" },
+        "bullets": [
+          { "segments": [{ "type": "text", "value": "여행하면서 보고, 듣고, 느끼고, 겪은 것을 자유롭게 쓴 글." }] },
+          { "segments": [{ "type": "text", "value": "사실과 느낌이 구분되어 쓰여 있음." }] },
+          {
+            "segments": [
+              { "type": "syllable_blank", "syllable_count": 2, "answer": "기록" },
+              { "type": "text", "value": "을 남기기 위해 씀." }
+            ]
+          }
+        ]
+      },
+      "center_common": {
+        "node_id": "N_COMMON",
+        "text": "여행에서 보고 들은 것을 쓴 글."
+      },
+      "right": {
+        "node_id": "N_RIGHT",
+        "header_blank": { "syllable_count": 3, "answer": "견문록" },
+        "bullets": [
+          { "segments": [{ "type": "text", "value": "여행하면서 보고 들은 지식을 기록한 글." }] },
+          { "segments": [{ "type": "text", "value": "객관적이고 상대방이 잘 이해할 수 있도록 쓰여 있음." }] },
+          {
+            "segments": [
+              { "type": "syllable_blank", "syllable_count": 2, "answer": "정보" },
+              { "type": "text", "value": "를 알리기 위해 씀." }
+            ]
+          }
+        ]
+      }
+    },
+    "one_sentence_summary": {
+      "type": "line_completion",
+      "prefix": "기행문은 ",
+      "blank_lines": 2,
+      "blank_answer": "여행지에서 보고, 듣고, 느끼고, 겪은 것을 기록하기 위해 쓴 글이고, 견문록은 여행지에서 얻은 정보와 지식을 전달하기 위해 쓴 글이다.",
+      "answer": "기행문은 여행지에서 보고, 듣고, 느끼고, 겪은 것을 기록하기 위해 쓴 글이고, 견문록은 여행지에서 얻은 정보와 지식을 전달하기 위해 쓴 글이다."
+    }
+  },
+  "answer_key_ref": "ANSWER_W04D02",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_44_45_69",
+    "notes": [
+      "책 84~85쪽(PDF 44~45쪽) 및 정답과 해설 109쪽(PDF 69쪽) 직접 시각 확인 및 대조 완료."
+    ]
+  }
+}

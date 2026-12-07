@@ -1,0 +1,687 @@
+{
+  "page_id": "PAGE_211",
+  "page_number": 211,
+  "printed_page": 199,
+  "unit_id": "UNIT_013",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 13.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_211.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.058
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. My coworkers are never late, so we were able t0 begin the meeting 011 time. (3)",
+      "normalized_text": "7. My coworkers are never late, so we were able t0 begin the meeting 011 time. (3)",
+      "position": {
+        "x": 29.12,
+        "y": 21.16,
+        "width": 131.86,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. ln the meeting, our boss told us some incredibly good news. (2)",
+      "normalized_text": "8. ln the meeting, our boss told us some incredibly good news. (2)",
+      "position": {
+        "x": 28.95,
+        "y": 31.65,
+        "width": 107.49,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. We will receive a special bonus in our next check for working well last month. (3)",
+      "normalized_text": "9. We will receive a special bonus in our next check for working well last month. (3)",
+      "position": {
+        "x": 28.78,
+        "y": 41.97,
+        "width": 136.27,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. After the news, everyone was extremely happy and really talkative. (3)",
+      "normalized_text": "10. After the news, everyone was extremely happy and really talkative. (3)",
+      "position": {
+        "x": 27.25,
+        "y": 52.47,
+        "width": 119.0,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Adverbs of PIace and Time",
+      "normalized_text": "Adverbs of PIace and Time",
+      "position": {
+        "x": 26.75,
+        "y": 67.19,
+        "width": 69.74,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Adverbs ofplace answer the question Where?",
+      "normalized_text": "Adverbs ofplace answer the question Where?",
+      "position": {
+        "x": 26.41,
+        "y": 75.32,
+        "width": 73.63,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My new apartment is here, but my Old apartment was near the lake.",
+      "normalized_text": "My new apartment is here, but my Old apartment was near the lake.",
+      "position": {
+        "x": 34.02,
+        "y": 83.78,
+        "width": 109.52,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Adverbs oftime answer the question When?",
+      "normalized_text": "Adverbs oftime answer the question When?",
+      "position": {
+        "x": 26.24,
+        "y": 92.58,
+        "width": 71.94,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Joe and I watched a movie last night. lt ended at 10 p.m.",
+      "normalized_text": "Joe and I watched a movie last night. lt ended at 10 p.m.",
+      "position": {
+        "x": 33.52,
+        "y": 101.21,
+        "width": 92.76,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The most c01111nen location for an adverb Of place or time iS near the end Of a sentence.",
+      "normalized_text": "The most c01111nen location for an adverb Of place or time iS near the end Of a sentence.",
+      "position": {
+        "x": 26.24,
+        "y": 109.85,
+        "width": 141.51,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "place",
+      "normalized_text": "place",
+      "position": {
+        "x": 85.48,
+        "y": 118.82,
+        "width": 7.96,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Queen EIizabeth Ⅱ was born in London. She was born in 1926.",
+      "normalized_text": "Queen EIizabeth Ⅱ was born in London. She was born in 1926.",
+      "position": {
+        "x": 33.35,
+        "y": 123.22,
+        "width": 101.56,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "If a sentence has both an adverb ofplace and an adverb of time, the adverb of place usually",
+      "normalized_text": "If a sentence has both an adverb ofplace and an adverb of time, the adverb of place usually",
+      "position": {
+        "x": 26.07,
+        "y": 132.02,
+        "width": 146.59,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "comes before the adverb oftime. (As you learned with prepositional phrases ofplace and time in",
+      "normalized_text": "comes before the adverb oftime. (As you learned with prepositional phrases ofplace and time in",
+      "position": {
+        "x": 26.07,
+        "y": 137.26,
+        "width": 155.9,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unit 9, one way t0 remember this is thatp comes before t in the alphabet:place before time.)",
+      "normalized_text": "Unit 9, one way t0 remember this is thatp comes before t in the alphabet:place before time.)",
+      "position": {
+        "x": 25.9,
+        "y": 142.34,
+        "width": 150.15,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "place",
+      "normalized_text": "place",
+      "position": {
+        "x": 84.47,
+        "y": 151.31,
+        "width": 7.96,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Queen EIizabeth Ⅱ was born in London in 1926.",
+      "normalized_text": "Queen EIizabeth Ⅱ was born in London in 1926.",
+      "position": {
+        "x": 33.01,
+        "y": 155.54,
+        "width": 78.04,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "You can also begin a sentence with an adverb of place or time. You usually need a comma after",
+      "normalized_text": "You can also begin a sentence with an adverb of place or time. You usually need a comma after",
+      "position": {
+        "x": 25.39,
+        "y": 164.51,
+        "width": 152.85,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "these adverbs to separate them from the subject ofthe sentence. One-word adverbs, such as here",
+      "normalized_text": "these adverbs to separate them from the subject ofthe sentence. One-word adverbs, such as here",
+      "position": {
+        "x": 25.73,
+        "y": 169.59,
+        "width": 155.22,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and yesterday, are exceptions. You do not need to use a comma after them when they begin a",
+      "normalized_text": "and yesterday, are exceptions. You do not need to use a comma after them when they begin a",
+      "position": {
+        "x": 25.56,
+        "y": 174.67,
+        "width": 148.79,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentence.",
+      "normalized_text": "sentence.",
+      "position": {
+        "x": 25.56,
+        "y": 180.59,
+        "width": 14.56,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln France, people put sugar on their popcorn.",
+      "normalized_text": "ln France, people put sugar on their popcorn.",
+      "position": {
+        "x": 32.67,
+        "y": 188.38,
+        "width": 73.13,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Here you can see a map Of China.",
+      "normalized_text": "Here you can see a map Of China.",
+      "position": {
+        "x": 32.67,
+        "y": 193.46,
+        "width": 54.84,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln 1926, Queen Elizabeth Ⅱ was born in London.",
+      "normalized_text": "ln 1926, Queen Elizabeth Ⅱ was born in London.",
+      "position": {
+        "x": 32.5,
+        "y": 198.53,
+        "width": 77.7,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Yesterday we went tO the bank and the post office.",
+      "normalized_text": "Yesterday we went tO the bank and the post office.",
+      "position": {
+        "x": 32.33,
+        "y": 203.61,
+        "width": 82.94,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 2 Writing sentences with adverbs Of place and time",
+      "normalized_text": "ACTIVITY 2 Writing sentences with adverbs Of place and time",
+      "position": {
+        "x": 24.88,
+        "y": 216.14,
+        "width": 145.24,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unscramble the words and phrases to write a sentence with an adverb ofplace and an adverb of",
+      "normalized_text": "Unscramble the words and phrases to write a sentence with an adverb ofplace and an adverb of",
+      "position": {
+        "x": 24.88,
+        "y": 224.09,
+        "width": 155.9,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "time. Then rewrite the sentence with the last adverb at the beginning. Use correct capital letters",
+      "normalized_text": "time. Then rewrite the sentence with the last adverb at the beginning. Use correct capital letters",
+      "position": {
+        "x": 24.88,
+        "y": 228.83,
+        "width": 156.24,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and punctuation.",
+      "normalized_text": "and punctuation.",
+      "position": {
+        "x": 24.88,
+        "y": 233.74,
+        "width": 27.93,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. classrooms / my brother and sister / at 8 a.m. / are / their / in",
+      "normalized_text": "1. classrooms / my brother and sister / at 8 a.m. / are / their / in",
+      "position": {
+        "x": 26.58,
+        "y": 244.74,
+        "width": 104.61,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My brother and 3i3ter are in their class|℃이뀌5 at 6 a.rn.",
+      "normalized_text": "My brother and 3i3ter are in their class|℃이뀌5 at 6 a.rn.",
+      "position": {
+        "x": 32.16,
+        "y": 251.17,
+        "width": 90.9,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "At 6 a.m., my brother 계가거 sister are in their cl扇55℃0t115.",
+      "normalized_text": "At 6 a.m., my brother 계가거 sister are in their cl扇55℃0t115.",
+      "position": {
+        "x": 31.82,
+        "y": 258.96,
+        "width": 93.1,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "199",
+      "normalized_text": "199",
+      "position": {
+        "x": 196.87,
+        "y": 275.21,
+        "width": 5.08,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

@@ -1,14 +1,24 @@
 {
   "page_id": "PAGE_013",
-  "scan_index": 13,
-  "printed_page_number": null,
-  "unit_id": "CONTENTS",
-  "day_number": null,
-  "page_type": "table_of_contents",
-  "page_purpose": "Table of contents listing lessons and page numbers for Unit 5 (Days 21 to 25).",
-  "is_blank": false,
-  "running_header": null,
-  "running_footer": null,
+  "page_number": 13,
+  "printed_page": "xiii",
+  "unit_id": "FRONT_MATTER",
+  "section_id": "SEC_FRONT",
+  "page_type": "preface_overview",
+  "pedagogical_purpose": "Series pedagogy overview and instructional guide for teachers and learners.",
+  "layout_id": "TPL_FRONT_MATTER",
+  "source_image": "assets/original_pages/page_013.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.065
+  },
   "reading_order": [
     "BLOCK_001",
     "BLOCK_002",
@@ -25,435 +35,613 @@
     "BLOCK_013",
     "BLOCK_014",
     "BLOCK_015",
-    "BLOCK_016"
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031"
   ],
   "text_blocks": [
     {
       "block_id": "BLOCK_001",
-      "section_id": "SEC_001",
-      "component_type": "unit_heading",
+      "component_type": "subsection_title",
       "content_type": "heading",
-      "speaker": null,
-      "original_text": "UNIT · 5",
-      "normalized_text": "UNIT 5",
-      "position_pct": {
-        "x": 21,
-        "y": 11,
-        "w": 14,
-        "h": 2
-      },
-      "style_id": "STYLE_SECTION_HEADER",
-      "confidence": "medium",
-      "slot_id": "LAYOUT_TOC__UNIT_HEADING_01",
-      "position_mm": {
-        "x": 38.2,
-        "y": 28.3,
-        "width": 25.5,
-        "height": 5.1,
+      "original_text": "FROM THE AUTHORS",
+      "normalized_text": "FROM THE AUTHORS",
+      "position": {
+        "x": 25.56,
+        "y": 27.42,
+        "width": 76.17,
+        "height": 5.92,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_002",
-      "section_id": "SEC_002",
-      "component_type": "page_ref",
-      "content_type": "page_number",
-      "speaker": null,
-      "original_text": "192",
-      "normalized_text": "192",
-      "position_pct": {
-        "x": 82,
-        "y": 11,
-        "w": 5,
-        "h": 2
-      },
-      "style_id": "STYLE_TOC_ENTRY",
-      "confidence": "medium",
-      "slot_id": "LAYOUT_TOC__PAGE_REF_01",
-      "position_mm": {
-        "x": 149.2,
-        "y": 28.3,
-        "width": 9.1,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Great Writing began in 1998 when three ofus were teaching writing and frequently found",
+      "normalized_text": "Great Writing began in 1998 when three ofus were teaching writing and frequently found",
+      "position": {
+        "x": 25.56,
+        "y": 41.13,
+        "width": 150.99,
+        "height": 5.08,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_003",
-      "section_id": "SEC_002",
-      "component_type": "day_banner",
-      "content_type": "heading",
-      "speaker": null,
-      "original_text": "DAY · 21",
-      "normalized_text": "DAY 21",
-      "position_pct": {
-        "x": 21,
-        "y": 14,
-        "w": 14,
-        "h": 2
-      },
-      "style_id": "STYLE_DAY_BADGE",
-      "confidence": "medium",
-      "slot_id": "LAYOUT_TOC__DAY_BANNER_01",
-      "position_mm": {
-        "x": 38.2,
-        "y": 36.0,
-        "width": 25.5,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ourselves complaining about the lack of materials for English language learners. A 10t of",
+      "normalized_text": "ourselves complaining about the lack of materials for English language learners. A 10t of",
+      "position": {
+        "x": 25.22,
+        "y": 46.38,
+        "width": 148.96,
+        "height": 5.08,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_004",
-      "section_id": "SEC_002",
-      "component_type": "toc_list",
-      "content_type": "list_item",
-      "speaker": null,
-      "original_text": "1. DIALOGUE. How Was the Movie?\n2. Q & A DRILL. Contrary Adjectives\n3. SUBSTITUTION. Past Tense of Be\n4. CONVERSATION. Cell Phones",
-      "normalized_text": "1. DIALOGUE. How Was the Movie?\n2. Q & A DRILL. Contrary Adjectives\n3. SUBSTITUTION. Past Tense of Be\n4. CONVERSATION. Cell Phones",
-      "position_pct": {
-        "x": 23,
-        "y": 17,
-        "w": 40,
-        "h": 9
-      },
-      "style_id": "STYLE_TOC_ENTRY",
-      "confidence": "medium",
-      "slot_id": "LAYOUT_TOC__TOC_LIST_01",
-      "position_mm": {
-        "x": 41.9,
-        "y": 43.7,
-        "width": 72.8,
-        "height": 23.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "books talked about writing but did not ask the students to write until the end of a chapter.",
+      "normalized_text": "books talked about writing but did not ask the students to write until the end of a chapter.",
+      "position": {
+        "x": 25.05,
+        "y": 51.62,
+        "width": 152.01,
+        "height": 5.25,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_005",
-      "section_id": "SEC_003",
-      "component_type": "page_ref",
-      "content_type": "page_number",
-      "speaker": null,
-      "original_text": "202",
-      "normalized_text": "202",
-      "position_pct": {
-        "x": 82,
-        "y": 27,
-        "w": 5,
-        "h": 2
-      },
-      "style_id": "STYLE_TOC_ENTRY",
-      "confidence": "high",
-      "slot_id": "LAYOUT_TOC__PAGE_REF_02",
-      "position_mm": {
-        "x": 149.2,
-        "y": 69.4,
-        "width": 9.1,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln essence, the material seemed tO be more Ofa lecture followed by \"Now you write an",
+      "normalized_text": "ln essence, the material seemed tO be more Ofa lecture followed by \"Now you write an",
+      "position": {
+        "x": 25.05,
+        "y": 57.04,
+        "width": 145.24,
+        "height": 5.08,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_006",
-      "section_id": "SEC_003",
-      "component_type": "day_banner",
-      "content_type": "heading",
-      "speaker": null,
-      "original_text": "DAY · 22",
-      "normalized_text": "DAY 22",
-      "position_pct": {
-        "x": 22,
-        "y": 30,
-        "w": 14,
-        "h": 2
-      },
-      "style_id": "STYLE_DAY_BADGE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_TOC__DAY_BANNER_02",
-      "position_mm": {
-        "x": 40.0,
-        "y": 77.1,
-        "width": 25.5,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "essay.\" Students were reading a 10t but writing little. What was missing was useful sequenced",
+      "normalized_text": "essay.\" Students were reading a 10t but writing little. What was missing was useful sequenced",
+      "position": {
+        "x": 25.05,
+        "y": 62.29,
+        "width": 155.9,
+        "height": 5.25,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_007",
-      "section_id": "SEC_003",
-      "component_type": "toc_list",
-      "content_type": "list_item",
-      "speaker": null,
-      "original_text": "1. Q & A DRILL. Contrary Adjectives\n2. REPETITION. Introduction to Chart 3: Past Tense\n3. CHART DRILL. Chart 3: Past Tense - Questions\n4. CHART DRILL. Chart 3: Past Tense - Negatives\n5. CONVERSATION. Shopping",
-      "normalized_text": "1. Q & A DRILL. Contrary Adjectives\n2. REPETITION. Introduction to Chart 3: Past Tense\n3. CHART DRILL. Chart 3: Past Tense - Questions\n4. CHART DRILL. Chart 3: Past Tense - Negatives\n5. CONVERSATION. Shopping",
-      "position_pct": {
-        "x": 24,
-        "y": 32,
-        "w": 51,
-        "h": 11
-      },
-      "style_id": "STYLE_TOC_ENTRY",
-      "confidence": "high",
-      "slot_id": "LAYOUT_TOC__TOC_LIST_02",
-      "position_mm": {
-        "x": 43.7,
-        "y": 82.2,
-        "width": 92.8,
-        "height": 28.3,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "instruction for developing ESL writers by getting them t0 write.",
+      "normalized_text": "instruction for developing ESL writers by getting them t0 write.",
+      "position": {
+        "x": 25.05,
+        "y": 67.53,
+        "width": 108.5,
+        "height": 4.91,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_008",
-      "section_id": "SEC_004",
-      "component_type": "page_ref",
-      "content_type": "page_number",
-      "speaker": null,
-      "original_text": "212",
-      "normalized_text": "212",
-      "position_pct": {
-        "x": 82,
-        "y": 45,
-        "w": 5,
-        "h": 2
-      },
-      "style_id": "STYLE_TOC_ENTRY",
-      "confidence": "high",
-      "slot_id": "LAYOUT_TOC__PAGE_REF_03",
-      "position_mm": {
-        "x": 149.2,
-        "y": 115.7,
-        "width": 9.1,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Each Of us had folders with our OM대1 original tried—and-true activities, SO we set out tO",
+      "normalized_text": "Each Of us had folders with our OM대1 original tried—and-true activities, SO we set out tO",
+      "position": {
+        "x": 25.05,
+        "y": 77.86,
+        "width": 144.73,
+        "height": 4.74,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_009",
-      "section_id": "SEC_004",
-      "component_type": "day_banner",
-      "content_type": "heading",
-      "speaker": null,
-      "original_text": "DAY · 23",
-      "normalized_text": "DAY 23",
-      "position_pct": {
-        "x": 23,
-        "y": 47,
-        "w": 14,
-        "h": 2
-      },
-      "style_id": "STYLE_DAY_BADGE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_TOC__DAY_BANNER_03",
-      "position_mm": {
-        "x": 41.9,
-        "y": 120.8,
-        "width": 25.5,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "combine our materials into a coherent book that would help teachers and students alike.",
+      "normalized_text": "combine our materials into a coherent book that would help teachers and students alike.",
+      "position": {
+        "x": 24.88,
+        "y": 83.1,
+        "width": 148.45,
+        "height": 5.08,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_010",
-      "section_id": "SEC_004",
-      "component_type": "toc_list",
-      "content_type": "list_item",
-      "speaker": null,
-      "original_text": "1. INDIVIDUAL RESPONSE DRILL. Pronouns in Answers to\nQuestions\n2. TRANSFORMATION. Present Progressive to Simple Past Tense\n3. CHART DRILL. Chart 1: What Did They Do?\n4. CHART DRILL. Chart 2: Where Did You Put My Things?\n5. CONVERSATION. Movies",
-      "normalized_text": "1. INDIVIDUAL RESPONSE DRILL. Pronouns in Answers to Questions\n2. TRANSFORMATION. Present Progressive to Simple Past Tense\n3. CHART DRILL. Chart 1: What Did They Do?\n4. CHART DRILL. Chart 2: Where Did You Put My Things?\n5. CONVERSATION. Movies",
-      "position_pct": {
-        "x": 24,
-        "y": 49,
-        "w": 66,
-        "h": 13
-      },
-      "style_id": "STYLE_TOC_ENTRY",
-      "confidence": "high",
-      "slot_id": "LAYOUT_TOC__TOC_LIST_03",
-      "position_mm": {
-        "x": 43.7,
-        "y": 125.9,
-        "width": 120.1,
-        "height": 33.4,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "111e result was Great Paragraphs and Great Essays, the original books ofthe Great Writing",
+      "normalized_text": "111e result was Great Paragraphs and Great Essays, the original books ofthe Great Writing",
+      "position": {
+        "x": 24.71,
+        "y": 88.35,
+        "width": 150.15,
+        "height": 5.42,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_011",
-      "section_id": "SEC_005",
-      "component_type": "page_ref",
-      "content_type": "page_number",
-      "speaker": null,
-      "original_text": "224",
-      "normalized_text": "224",
-      "position_pct": {
-        "x": 83,
-        "y": 65,
-        "w": 5,
-        "h": 2
-      },
-      "style_id": "STYLE_TOC_ENTRY",
-      "confidence": "high",
-      "slot_id": "LAYOUT_TOC__PAGE_REF_04",
-      "position_mm": {
-        "x": 151.1,
-        "y": 167.1,
-        "width": 9.1,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "series. Much tO our surprise, the bOOkS were very successful. Teachers around the world",
+      "normalized_text": "series. Much tO our surprise, the bOOkS were very successful. Teachers around the world",
+      "position": {
+        "x": 24.88,
+        "y": 93.77,
+        "width": 146.59,
+        "height": 4.91,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_012",
-      "section_id": "SEC_005",
-      "component_type": "day_banner",
-      "content_type": "heading",
-      "speaker": null,
-      "original_text": "DAY · 24",
-      "normalized_text": "DAY 24",
-      "position_pct": {
-        "x": 23,
-        "y": 66,
-        "w": 14,
-        "h": 2
-      },
-      "style_id": "STYLE_DAY_BADGE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_TOC__DAY_BANNER_04",
-      "position_mm": {
-        "x": 41.9,
-        "y": 169.6,
-        "width": 25.5,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "reached out tO us and offered encouragement and ideas. mmrough the past four editions we",
+      "normalized_text": "reached out tO us and offered encouragement and ideas. mmrough the past four editions we",
+      "position": {
+        "x": 24.71,
+        "y": 99.01,
+        "width": 151.84,
+        "height": 5.25,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_013",
-      "section_id": "SEC_005",
-      "component_type": "toc_list",
-      "content_type": "list_item",
-      "speaker": null,
-      "original_text": "1. CHART DRILL. Chart 1: The Past Tense\n2. Q & A DRILL. Who, What, Where and When\n3. RESPONSE DRILL. Where Were You?\n4. CONVERSATION. Music",
-      "normalized_text": "1. CHART DRILL. Chart 1: The Past Tense\n2. Q & A DRILL. Who, What, Where and When\n3. RESPONSE DRILL. Where Were You?\n4. CONVERSATION. Music",
-      "position_pct": {
-        "x": 25,
-        "y": 69,
-        "w": 46,
-        "h": 9
-      },
-      "style_id": "STYLE_TOC_ENTRY",
-      "confidence": "high",
-      "slot_id": "LAYOUT_TOC__TOC_LIST_04",
-      "position_mm": {
-        "x": 45.5,
-        "y": 177.3,
-        "width": 83.7,
-        "height": 23.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "have listened to those ideas, improved upon the books, and added four more levels.",
+      "normalized_text": "have listened to those ideas, improved upon the books, and added four more levels.",
+      "position": {
+        "x": 24.71,
+        "y": 104.43,
+        "width": 139.48,
+        "height": 4.74,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_014",
-      "section_id": "SEC_006",
-      "component_type": "page_ref",
-      "content_type": "page_number",
-      "speaker": null,
-      "original_text": "235",
-      "normalized_text": "235",
-      "position_pct": {
-        "x": 82,
-        "y": 80,
-        "w": 5,
-        "h": 2
-      },
-      "style_id": "STYLE_TOC_ENTRY",
-      "confidence": "high",
-      "slot_id": "LAYOUT_TOC__PAGE_REF_05",
-      "position_mm": {
-        "x": 149.2,
-        "y": 205.6,
-        "width": 9.1,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "We are proud t0 present this 5th edition ofthe Great Writing series with the same",
+      "normalized_text": "We are proud t0 present this 5th edition ofthe Great Writing series with the same",
+      "position": {
+        "x": 24.54,
+        "y": 114.75,
+        "width": 138.47,
+        "height": 5.08,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_015",
-      "section_id": "SEC_006",
-      "component_type": "day_banner",
-      "content_type": "heading",
-      "speaker": null,
-      "original_text": "DAY · 25",
-      "normalized_text": "DAY 25",
-      "position_pct": {
-        "x": 23,
-        "y": 81,
-        "w": 14,
-        "h": 2
-      },
-      "style_id": "STYLE_DAY_BADGE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_TOC__DAY_BANNER_05",
-      "position_mm": {
-        "x": 41.9,
-        "y": 208.2,
-        "width": 25.5,
-        "height": 5.1,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tried-and-true focus 훼1 writing and grammar, but with an added emphasis 011 developing",
+      "normalized_text": "tried-and-true focus 훼1 writing and grammar, but with an added emphasis 011 developing",
+      "position": {
+        "x": 24.71,
+        "y": 120.0,
+        "width": 150.82,
+        "height": 5.25,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_016",
-      "section_id": "SEC_006",
-      "component_type": "toc_list",
-      "content_type": "list_item",
-      "speaker": null,
-      "original_text": "● REVIEW DAY\n1. THIS WEEK'S ESSENTIAL EXPRESSIONS\n2. THIS WEEK'S KEY WORDS\n3. Q & A: INTERVIEW\n4. STOPWATCH",
-      "normalized_text": "REVIEW DAY\n1. THIS WEEK'S ESSENTIAL EXPRESSIONS\n2. THIS WEEK'S KEY WORDS\n3. Q & A: INTERVIEW\n4. STOPWATCH",
-      "position_pct": {
-        "x": 25,
-        "y": 83,
-        "w": 46,
-        "h": 10
-      },
-      "style_id": "STYLE_TOC_ENTRY",
-      "confidence": "high",
-      "slot_id": "LAYOUT_TOC__TOC_LIST_05",
-      "position_mm": {
-        "x": 45.5,
-        "y": 213.3,
-        "width": 83.7,
-        "height": 25.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "accurate sentences and expanding level—appropriate academic vocabulary.",
+      "normalized_text": "accurate sentences and expanding level—appropriate academic vocabulary.",
+      "position": {
+        "x": 24.71,
+        "y": 125.59,
+        "width": 122.89,
+        "height": 4.91,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "We thank those 1ⅵ10 have been involved in the development of this series 이℃r the years.",
+      "normalized_text": "We thank those 1ⅵ10 have been involved in the development of this series 이℃r the years.",
+      "position": {
+        "x": 24.38,
+        "y": 135.57,
+        "width": 149.47,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln particular for the 5th edition, we would like to thank Laura Le Dréan, Lxecutive Editor;",
+      "normalized_text": "ln particular for the 5th edition, we would like to thank Laura Le Dréan, Lxecutive Editor;",
+      "position": {
+        "x": 24.54,
+        "y": 140.82,
+        "width": 154.21,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the developmental editors for this edition: Lis1 Bove, Eve Yu, Yeny Kim,Jennifer Monaghan,",
+      "normalized_text": "the developmental editors for this edition: Lis1 Bove, Eve Yu, Yeny Kim,Jennifer Monaghan,",
+      "position": {
+        "x": 24.54,
+        "y": 146.24,
+        "width": 156.75,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and Tom Jefferies. We will be forever grateful to two people who shaped our original books:",
+      "normalized_text": "and Tom Jefferies. We will be forever grateful to two people who shaped our original books:",
+      "position": {
+        "x": 24.54,
+        "y": 151.48,
+        "width": 154.55,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Susan Maguire and Kathy Sands-Boehmer. Without a11 of these professionals, our books",
+      "normalized_text": "Susan Maguire and Kathy Sands-Boehmer. Without a11 of these professionals, our books",
+      "position": {
+        "x": 24.54,
+        "y": 156.73,
+        "width": 149.98,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1四uld most definitely 1”t be the great works they are right 1℃w,.",
+      "normalized_text": "1四uld most definitely 1”t be the great works they are right 1℃w,.",
+      "position": {
+        "x": 24.21,
+        "y": 162.14,
+        "width": 108.67,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "As always, we 100k forward to hearing your feedback and ideas as you use these materials",
+      "normalized_text": "As always, we 100k forward to hearing your feedback and ideas as you use these materials",
+      "position": {
+        "x": 24.21,
+        "y": 172.3,
+        "width": 150.48,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "With your students.",
+      "normalized_text": "With your students.",
+      "position": {
+        "x": 24.21,
+        "y": 177.72,
+        "width": 32.5,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sincerely,",
+      "normalized_text": "Sincerely,",
+      "position": {
+        "x": 24.38,
+        "y": 187.87,
+        "width": 15.91,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Keith Folse",
+      "normalized_text": "Keith Folse",
+      "position": {
+        "x": 24.04,
+        "y": 196.84,
+        "width": 18.79,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "212ri/ Muchmore- Vokoun",
+      "normalized_text": "212ri/ Muchmore- Vokoun",
+      "position": {
+        "x": 23.7,
+        "y": 203.27,
+        "width": 42.15,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Elena Vestri",
+      "normalized_text": "Elena Vestri",
+      "position": {
+        "x": 23.87,
+        "y": 209.71,
+        "width": 20.48,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "David Clabeaux",
+      "normalized_text": "David Clabeaux",
+      "position": {
+        "x": 23.87,
+        "y": 215.97,
+        "width": 27.93,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Tison Pugh",
+      "normalized_text": "Tison Pugh",
+      "position": {
+        "x": 24.21,
+        "y": 222.4,
+        "width": 19.13,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "xiii",
+      "normalized_text": "xiii",
+      "position": {
+        "x": 195.0,
+        "y": 273.18,
+        "width": 4.57,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
     }
   ],
-  "visual_elements": [],
-  "handwritten_annotations": [],
-  "layout_notes": "Table of Contents for Unit 5 (Days 21-25). Unit 4 TOC is missing before this scan, and page_014.png is a duplicate/re-scan of this same page. Upper-left area (Day 21) is slightly blurry/skewed; scanner fingers visible at bottom edge.",
-  "extraction_method": "gemini_direct_vision",
-  "raw_page_type": "table_of_contents",
-  "layout_id": "LAYOUT_TOC",
-  "source_asset": {
-    "asset_id": "ASSET_PAGE_013",
-    "image_path": "assets/original_pages/page_013.png",
-    "scan_width_pt": 684.0,
-    "scan_height_pt": 1000.0,
-    "scan_width_mm": 241.3,
-    "scan_height_mm": 352.78,
-    "rendered_px": [
-      1026,
-      1500
-    ],
-    "orientation": "portrait",
-    "canonical_trim_mm": {
-      "width": 182.0,
-      "height": 257.0
-    }
-  },
-  "canonical_reading_order_index": 13,
-  "is_duplicate_scan": false,
-  "duplicate_of_scan_index": null,
-  "is_swapped_scan": false
+  "image_regions": []
 }

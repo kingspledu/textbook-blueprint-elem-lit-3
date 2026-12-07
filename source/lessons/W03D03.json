@@ -1,0 +1,173 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "lesson_id": "W03D03",
+  "week": 3,
+  "day": 3,
+  "title": {
+    "body_title": "반짝반짝, 별과 행성의 구별",
+    "toc_title": "반짝반짝, 별과 행성의 구별",
+    "title_mismatch": false
+  },
+  "genre": "설명문",
+  "subject": "과학",
+  "grade_term": "4-2",
+  "pages": {
+    "passage": 74,
+    "worksheet": 75,
+    "passage_pdf": 34,
+    "worksheet_pdf": 35
+  },
+  "passage_structure": {
+    "is_learning_guide_variant": false,
+    "paragraph_count": 3,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "도입 및 질문 제시(행성이 반짝이는 이유)",
+        "verified_text": "밤하늘을 올려다보면 반짝이는 수많은 별들을 볼 수 있어요. 그런데 이렇게 빛나는 것처럼 보이는 것은 모두 별일까요? 하늘에는 별이 아닌데도 반짝이는 것처럼 보이는 금성, 화성, 목성과 같은 행성도 있어요. 별도 아닌 행성이 어떻게 반짝이는 것처럼 보이는 걸까요?"
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "개념 설명(별과 행성의 뜻, 행성이 빛나는 이유)",
+        "verified_text": "‘별’은 태양처럼 스스로 빛을 내는 *천체를 말해요. 반면 ‘행성’은 스스로 빛을 내지 못하고, 중심 별의 주위를 도는 천체를 말하지요. 태양계에는 수성, 금성, 지구, 화성, 목성, 토성, 천왕성, 해왕성의 8개의 행성이 있어요. 별과 달리 스스로 빛을 내지 못하는 이 행성들은 태양 주위를 돌며 태양 빛을 *반사하기 때문에 별처럼 보이는 것이지요."
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "구별 방법(위치 변화를 통한 별과 행성의 구별)",
+        "verified_text": "여러 날 동안 같은 *위치에서 밤하늘을 *관측하면 별자리 사이를 왔다 갔다 하며 위치가 변하는 행성을 볼 수 있어요. 태양 주위를 도는 행성은 별보다 지구 가까이에 있기 때문에 지구에서 보았을 때 위치가 변하는 것이 관찰되는 것이지요. 하지만 행성과 달리 별은 여러 날 동안 움직이지 않는 것처럼 보여요. 그렇다고 실제로 별이 움직이지 않는 것은 아니에요. 별은 행성에 비해 지구에서 아주 멀리 떨어져 있기 때문에 위치가 변하지 않는 것처럼 보이는 것이지요. 이처럼, 밤하늘에 반짝이는 별과 행성은 여러 날 동안 관측하여 나타나는 위치의 변화로 구별할 수 있어요."
+      }
+    ],
+    "image_slots": [
+      {
+        "slot_id": "IMG_W03D03_01",
+        "asset_id": "SRC_P074_NIGHT_SKY",
+        "caption": "▲ 밤하늘에서 빛나는 별과 행성",
+        "bbox": { "x": 0.366, "y": 0.600, "width": 0.354, "height": 0.158, "coordinate_system": "normalized_page" }
+      }
+    ],
+    "glossary_slots": [
+      { "term": "천체", "definition": "우주를 형성하고 있는 태양·행성·위성·달·혜성·소행성 등을 통틀어 말함." },
+      { "term": "반사", "definition": "정한 방향으로 나아가던 움직임이 다른 물체의 표면에 부딪쳐서 나아가던 방향을 반대로 바꾸는 현상." },
+      { "term": "위치", "definition": "일정한 곳에 자리를 차지함. 또는 그 자리." },
+      { "term": "관측", "definition": "자연 현상이나 천체, 기상의 상태, 변화 등을 관찰하는 일." }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "별과 행성",
+        "keyword_is_blank": false,
+        "keyword_answer": "별과 행성",
+        "main_sentence_template": "별도 아닌 (        )이 어떻게 반짝이는 것처럼 보이는 걸까요?",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_1_1", "answer": "행성" }],
+        "main_sentence_full": "별도 아닌 행성이 어떻게 반짝이는 것처럼 보이는 걸까요?"
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "행성",
+        "keyword_is_blank": false,
+        "keyword_answer": "행성",
+        "main_sentence_template": "별과 달리 스스로 (        )을 내지 못하는 이 행성들은 태양 주위를 돌며 ________",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_2_1", "answer": "빛" },
+          { "blank_id": "B_CORE_2_2", "answer": "태양 빛을 반사하기 때문에 별처럼 보이는 것이지요." }
+        ],
+        "main_sentence_full": "별과 달리 스스로 빛을 내지 못하는 이 행성들은 태양 주위를 돌며 태양 빛을 반사하기 때문에 별처럼 보이는 것이지요."
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "별과 행성",
+        "keyword_is_blank": false,
+        "keyword_answer": "별과 행성",
+        "main_sentence_template": "이처럼, 밤하늘에 반짝이는 (        )은 여러 날 동안 (        )하여 나타나는 위치의 (        )로 구별할 수 있어요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_3_1", "answer": "별과 행성" },
+          { "blank_id": "B_CORE_3_2", "answer": "관측" },
+          { "blank_id": "B_CORE_3_3", "answer": "변화" }
+        ],
+        "main_sentence_full": "이처럼, 밤하늘에 반짝이는 별과 행성은 여러 날 동안 관측하여 나타나는 위치의 변화로 구별할 수 있어요."
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "별과 행성",
+      "keyword_is_blank": false,
+      "keyword_answer": "별과 행성",
+      "main_sentence_prefix": "이처럼, 밤하늘에 반짝이는 별과 행성은 여러 날 동안 관측하여",
+      "main_sentence_blank_lines": 2,
+      "main_sentence_blank_answer": "나타나는 위치의 변화로 구별할 수 있어요.",
+      "main_sentence_full": "이처럼, 밤하늘에 반짝이는 별과 행성은 여러 날 동안 관측하여 나타나는 위치의 변화로 구별할 수 있어요."
+    },
+    "summary_organizer": {
+      "type": "venn_diagram",
+      "left_group": {
+        "group_id": "GRP_LEFT",
+        "label": "별",
+        "items": [
+          {
+            "segments": [{ "type": "text", "value": "스스로 빛을 낸다." }]
+          },
+          {
+            "segments": [
+              { "type": "syllable_blank", "syllable_count": 2, "answer": "행성" },
+              { "type": "text", "value": "보다 지구에서 멀리 떨어져 있다." }
+            ]
+          },
+          {
+            "segments": [{ "type": "text", "value": "위치가 변하지 않는 것처럼 보인다." }]
+          }
+        ]
+      },
+      "common_overlap": {
+        "group_id": "GRP_COMMON",
+        "items": [
+          {
+            "segments": [{ "type": "text", "value": "천체" }]
+          }
+        ]
+      },
+      "right_group": {
+        "group_id": "GRP_RIGHT",
+        "label": "행성",
+        "items": [
+          {
+            "segments": [{ "type": "text", "value": "스스로 빛을 내지 못한다." }]
+          },
+          {
+            "segments": [
+              { "type": "syllable_blank", "syllable_count": 1, "answer": "별" },
+              { "type": "text", "value": "보다 지구 가까이에 있다." }
+            ]
+          },
+          {
+            "segments": [
+              { "type": "text", "value": "위치가 " },
+              { "type": "syllable_blank", "syllable_count": 3, "answer": "변하는" },
+              { "type": "text", "value": " 것을 관찰할 수 있다." }
+            ]
+          }
+        ]
+      }
+    },
+    "one_sentence_summary": {
+      "type": "free_write_with_prefix",
+      "prefix": "별과 행성은 밤하늘에서 모두 반짝이지만,",
+      "blank_lines": 3,
+      "blank_answer": "별은 스스로 빛을 내고 행성은 스스로 빛을 내지 못하며, 여러 날 동안 관측하여 나타나는 위치의 변화로 구별할 수 있다.",
+      "answer": "별과 행성은 밤하늘에서 모두 반짝이지만, 별은 스스로 빛을 내고 행성은 스스로 빛을 내지 못하며, 여러 날 동안 관측하여 나타나는 위치의 변화로 구별할 수 있다."
+    }
+  },
+  "answer_key_ref": "ANSWER_W03D03",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_34_35_67",
+    "notes": [
+      "3주차 3일차 설명문(과학 4-2), 3문단 구성. 내용 간추리기는 벤 다이어그램(공통점·차이점 비교) 형식.",
+      "정답과 해설 107쪽(PDF 67쪽)과 전 문항 대조 완료."
+    ]
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "lesson_id": "W02D02",
+  "week": 2,
+  "day": 2,
+  "title": {
+    "body_title": "신기한 빛, 엑스선의 사용",
+    "toc_title": "신기한 빛, 엑스선의 사용",
+    "title_mismatch": false
+  },
+  "genre": "설명문",
+  "subject": "과학",
+  "grade_term": "5-1",
+  "pages": {
+    "passage": 60,
+    "worksheet": 61,
+    "passage_pdf": 20,
+    "worksheet_pdf": 21
+  },
+  "passage_structure": {
+    "paragraph_count": 3,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "엑스선의 의미와 발견",
+        "verified_text": "어딘가 아프거나 다쳤을 때 병원에 가서 엑스레이를 찍어 본 적 있나요? 우리가 흔히 말하는 엑스레이는 ‘엑스선’을 다르게 부르는 말이에요. 엑스선은 사람의 눈으로 볼 수 없는 물체의 속까지 훤히 들여다볼 수 있게 해 주는 빛으로, 1895년 독일의 *뢴트겐이라는 사람이 처음으로 발견했어요. 뢴트겐은 알 수 없는 선이라는 뜻으로 엑스(X)선이라는 이름을 붙였지요."
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "엑스선의 투과성과 의료 활용",
+        "verified_text": "엑스선을 이용해 몸속을 볼 수 있는 것은 엑스선의 특징인 *투과성 때문이에요. 엑스선은 우리의 피부를 통과할 수 있지만, 뼈는 통과하지 못해요. 그래서 엑스선으로 몸을 찍으면, 금이 가거나 부러진 뼈의 상태를 알 수 있어요. 뿐만 아니라 *결핵이나 *폐렴 같은 질병에 걸렸는지도 알아낼 수 있지요."
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "우리 주변에서의 다양한 엑스선 사용",
+        "verified_text": "투과성을 가진 엑스선은 우리 주변의 다양한 곳에서 사용되고 있어요. 우리 몸의 아픈 곳을 알아낼 뿐만 아니라, 기계나 건물 안쪽에 문제가 생긴 부분을 찾을 때에도 엑스선이 사용돼요. 또 공항에서는 가방 속에 위험한 물건들이 있는지 엑스선을 이용해 검사하지요. 마치 마술처럼 속을 훤히 들여다볼 수 있는 엑스선, 정말 신기한 빛이지요?"
+      }
+    ],
+    "image_slots": [
+      {
+        "slot_id": "IMG_W02D02_01",
+        "asset_id": "SRC_P060_XRAY_BODY",
+        "caption": "▲ 몸속을 찍은 엑스선 사진"
+      },
+      {
+        "slot_id": "IMG_W02D02_02",
+        "asset_id": "SRC_P060_XRAY_AIRPORT",
+        "caption": "▲ 공항에서 가방을 검사하는 엑스선 사진"
+      }
+    ],
+    "glossary_slots": [
+      { "term": "뢴트겐", "definition": "독일의 물리학자로, 엑스선을 발견해 1901년에 최초의 노벨 물리학상을 받음." },
+      { "term": "투과성", "definition": "빛의 줄기인 광선이 물질의 안쪽 부분을 통과하는 성질." },
+      { "term": "결핵", "definition": "결핵균에 감염되어 일어나는 전염병." },
+      { "term": "폐렴", "definition": "폐에 생기는 염증." }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "엑스선의 발견",
+        "keyword_is_blank": false,
+        "keyword_answer": "엑스선의 발견",
+        "main_sentence_template": "엑스선은 사람의 눈으로 볼 수 없는 (        )의 속까지 훤히 들여다볼 수 있게 해 주는 (        )으로, 1895년 독일의 뢴트겐이라는 사람이 처음으로 발견했어요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_1_1", "answer": "물체" },
+          { "blank_id": "B_CORE_1_2", "answer": "빛" }
+        ],
+        "main_sentence_full": "엑스선은 사람의 눈으로 볼 수 없는 물체의 속까지 훤히 들여다볼 수 있게 해 주는 빛으로, 1895년 독일의 뢴트겐이라는 사람이 처음으로 발견했어요."
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "엑스선의 투과성",
+        "keyword_is_blank": false,
+        "keyword_answer": "엑스선의 투과성",
+        "main_sentence_template": "엑스선을 이용해 몸속을 볼 수 있는 것은 엑스선의 특징인 (        ) 때문이에요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_2_1", "answer": "투과성" }
+        ],
+        "main_sentence_full": "엑스선을 이용해 몸속을 볼 수 있는 것은 엑스선의 특징인 투과성 때문이에요."
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "(        )의 사용",
+        "keyword_is_blank": true,
+        "keyword_answer": "엑스선",
+        "keyword_full": "엑스선의 사용",
+        "main_sentence_template": "투과성을 가진 엑스선은 우리 (        )의 다양한 곳에서 (        )되고 있어요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_3_1", "answer": "주변" },
+          { "blank_id": "B_CORE_3_2", "answer": "사용" }
+        ],
+        "main_sentence_full": "투과성을 가진 엑스선은 우리 주변의 다양한 곳에서 사용되고 있어요."
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "엑스선의 사용",
+      "keyword_is_blank": false,
+      "keyword_answer": "엑스선의 사용",
+      "main_sentence_blank_lines": 1,
+      "main_sentence_suffix": "우리 주변의 다양한 곳에서 사용되고 있어요.",
+      "main_sentence_blank_answer": "투과성을 가진 엑스선은",
+      "main_sentence_full": "투과성을 가진 엑스선은 우리 주변의 다양한 곳에서 사용되고 있어요."
+    },
+    "summary_organizer": {
+      "type": "topic_category_list",
+      "title": "엑스선",
+      "categories": [
+        {
+          "category_id": "CAT_1",
+          "label": "의미",
+          "items": [
+            {
+              "segments": [
+                { "type": "text", "value": "사람의 눈으로 볼 수 없는 물체의 속을 훤히 들여다볼 수 있는 빛" }
+              ]
+            }
+          ]
+        },
+        {
+          "category_id": "CAT_2",
+          "label": "발견",
+          "items": [
+            {
+              "segments": [
+                { "type": "text", "value": "1895년 독일의 " },
+                { "type": "syllable_blank", "syllable_count": 3, "answer": "뢴트겐" },
+                { "type": "text", "value": "이라는 사람이 발견" }
+              ]
+            }
+          ]
+        },
+        {
+          "category_id": "CAT_3",
+          "label": "사용",
+          "items": [
+            {
+              "segments": [
+                { "type": "text", "value": "• 우리 몸의 " },
+                { "type": "syllable_blank", "syllable_count": 2, "answer": "아픈" },
+                { "type": "text", "value": " " },
+                { "type": "syllable_blank", "syllable_count": 1, "answer": "곳" },
+                { "type": "text", "value": "을 알아낸다." }
+              ]
+            },
+            {
+              "segments": [
+                { "type": "text", "value": "• 기계나 " },
+                { "type": "syllable_blank", "syllable_count": 2, "answer": "건물" },
+                { "type": "text", "value": " 안쪽에 문제가 생긴 부분을 찾아낸다." }
+              ]
+            },
+            {
+              "segments": [
+                { "type": "text", "value": "• 공항에서 가방 속에 위험한 물건들이 있는지 " },
+                { "type": "syllable_blank", "syllable_count": 2, "answer": "검사" },
+                { "type": "text", "value": "한다." }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "one_sentence_summary": {
+      "segments": [
+        { "type": "line_blank", "answer": "엑스선" },
+        { "type": "text", "value": "은 사람의 " },
+        { "type": "line_blank", "answer": "눈" },
+        { "type": "text", "value": "으로 볼 수 없는 물체의 속까지 훤히 들여다볼 수\n있게 해 주는 " },
+        { "type": "line_blank", "answer": "빛" },
+        { "type": "text", "value": "으로, 우리 주변의 " },
+        { "type": "line_blank", "answer": "다양한" },
+        { "type": "text", "value": " 곳에서 사용되고 있다." }
+      ],
+      "answer": "엑스선은 사람의 눈으로 볼 수 없는 물체의 속까지 훤히 들여다볼 수 있게 해 주는 빛으로, 우리 주변의 다양한 곳에서 사용되고 있다."
+    }
+  },
+  "answer_key_ref": "ANSWER_W02D02",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_20_21_63",
+    "notes": [
+      "전체 중심 문장 칸은 빈줄이 앞부분에 위치하고 뒷부분 문장이 제시된 형태.",
+      "내용 간추리기 '사용' 항목의 첫 번째 빈칸은 2음절('아픈')과 1음절('곳') 사이에 띄어쓰기 간격이 존재함.",
+      "정답과 해설 103쪽(PDF 63쪽)과 전 문항 대조 완료."
+    ]
+  }
+}

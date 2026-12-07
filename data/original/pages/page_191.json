@@ -1,0 +1,157 @@
+{
+  "page_id": "PAGE_191",
+  "page_number": 191,
+  "printed_page": 179,
+  "unit_id": "UNIT_012",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_right",
+  "pedagogical_purpose": "Unit 12 right opener with continuation photo, caption, and Freewrite prompt.",
+  "layout_id": "TPL_UNIT_OPENER_RIGHT",
+  "source_image": "assets/original_pages/page_191.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.847
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "倻礪-",
+      "normalized_text": "倻礪-",
+      "position": {
+        "x": 28.95,
+        "y": 30.47,
+        "width": 61.79,
+        "height": 19.8,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "~결너薯",
+      "normalized_text": "~결너薯",
+      "position": {
+        "x": 43.84,
+        "y": 118.48,
+        "width": 147.61,
+        "height": 63.98,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "A teenager at WO『k at a movie",
+      "normalized_text": "A teenager at WO『k at a movie",
+      "position": {
+        "x": 17.77,
+        "y": 177.04,
+        "width": 51.12,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "theater in Canada.",
+      "normalized_text": "theater in Canada.",
+      "position": {
+        "x": 17.77,
+        "y": 181.44,
+        "width": 31.15,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "opener_label",
+      "content_type": "label",
+      "original_text": "FREEWRITE | Write about common jobs for young adults.",
+      "normalized_text": "FREEWRITE | Write about common jobs for young adults.",
+      "position": {
+        "x": 24.38,
+        "y": 242.03,
+        "width": 106.64,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "179",
+      "normalized_text": "179",
+      "position": {
+        "x": 197.2,
+        "y": 275.04,
+        "width": 4.91,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_191_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.9,
+      "height_mm": 297.04,
+      "coverage_ratio": 0.847
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "page_id": "PAGE_161",
+  "page_number": 161,
+  "printed_page": 149,
+  "unit_id": "UNIT_010",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 10.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_161.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.045
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 4 Writing compound sentences with but",
+      "normalized_text": "ACTIVITY 4 Writing compound sentences with but",
+      "position": {
+        "x": 25.73,
+        "y": 22.34,
+        "width": 117.81,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Combine the two simple sentences with but to make a compound sentence. F0110`v the example.",
+      "normalized_text": "Combine the two simple sentences with but to make a compound sentence. F0110`v the example.",
+      "position": {
+        "x": 25.73,
+        "y": 30.3,
+        "width": 155.73,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. English has 26 letters. OnIy 5 letters are vowels.",
+      "normalized_text": "1. English has 26 letters. OnIy 5 letters are vowels.",
+      "position": {
+        "x": 27.42,
+        "y": 38.76,
+        "width": 82.61,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "EngIish h自5 26 letters, but only 5 letters are vowels.",
+      "normalized_text": "EngIish h自5 26 letters, but only 5 letters are vowels.",
+      "position": {
+        "x": 34.02,
+        "y": 44.85,
+        "width": 86.5,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. I love cheese. My brother is allergic to cheese.",
+      "normalized_text": "2. I love cheese. My brother is allergic to cheese.",
+      "position": {
+        "x": 27.08,
+        "y": 54.16,
+        "width": 79.22,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Marcos's family is from Mexico. He does 1渺t speak Spanish.",
+      "normalized_text": "3. Marcos's family is from Mexico. He does 1渺t speak Spanish.",
+      "position": {
+        "x": 26.91,
+        "y": 69.56,
+        "width": 102.75,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Shanghai is the largest city in China. Beijing is the capital.",
+      "normalized_text": "4. Shanghai is the largest city in China. Beijing is the capital.",
+      "position": {
+        "x": 26.75,
+        "y": 84.97,
+        "width": 100.21,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Ju1y has 31 days.June has 30 days.",
+      "normalized_text": "5. Ju1y has 31 days.June has 30 days.",
+      "position": {
+        "x": 26.75,
+        "y": 100.37,
+        "width": 60.6,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. Wei is from China. He lives in the United States.",
+      "normalized_text": "6. Wei is from China. He lives in the United States.",
+      "position": {
+        "x": 26.58,
+        "y": 115.77,
+        "width": 85.31,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. Bolivia does 1渺t have a seacoast. Chile has a very 101평 one.",
+      "normalized_text": "7. Bolivia does 1渺t have a seacoast. Chile has a very 101평 one.",
+      "position": {
+        "x": 26.41,
+        "y": 131.17,
+        "width": 100.55,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. I have a desktop computer. I never use it.",
+      "normalized_text": "8. I have a desktop computer. I never use it.",
+      "position": {
+        "x": 26.24,
+        "y": 146.57,
+        "width": 71.6,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 5 Writing compound sentences With SO",
+      "normalized_text": "ACTIVITY 5 Writing compound sentences With SO",
+      "position": {
+        "x": 24.38,
+        "y": 164.51,
+        "width": 116.12,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Combine the two simple sentences with $0 tO make a compound sentence. Follow the example.",
+      "normalized_text": "Combine the two simple sentences with $0 tO make a compound sentence. Follow the example.",
+      "position": {
+        "x": 24.38,
+        "y": 172.47,
+        "width": 154.21,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Luke has a car. He does not take a bus to scho이.",
+      "normalized_text": "1. Luke has a car. He does not take a bus to scho이.",
+      "position": {
+        "x": 26.24,
+        "y": 180.76,
+        "width": 83.96,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Luke has a car, 50 十16 겭005 口Ot take a b니5 tO school.",
+      "normalized_text": "Luke has a car, 50 十16 겭005 口Ot take a b니5 tO school.",
+      "position": {
+        "x": 32.67,
+        "y": 186.86,
+        "width": 83.45,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Each shirt is $50. T뾰0 shirts are $100.",
+      "normalized_text": "2. Each shirt is $50. T뾰0 shirts are $100.",
+      "position": {
+        "x": 25.73,
+        "y": 196.16,
+        "width": 67.54,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. lt is rainy today. You need an umbrella.",
+      "normalized_text": "3. lt is rainy today. You need an umbrella.",
+      "position": {
+        "x": 25.56,
+        "y": 211.57,
+        "width": 68.56,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. My computer is broken. I cannot check my email.",
+      "normalized_text": "4. My computer is broken. I cannot check my email.",
+      "position": {
+        "x": 25.39,
+        "y": 226.97,
+        "width": 86.33,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. The weather in FIorida is very hot inJuly. That is not a good time to visit the state.",
+      "normalized_text": "5. The weather in FIorida is very hot inJuly. That is not a good time to visit the state.",
+      "position": {
+        "x": 25.39,
+        "y": 242.2,
+        "width": 140.33,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. The weather in T酊011t0 in January is cold. You need a heavy coat.",
+      "normalized_text": "6. The weather in T酊011t0 in January is cold. You need a heavy coat.",
+      "position": {
+        "x": 25.22,
+        "y": 257.6,
+        "width": 112.06,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "149",
+      "normalized_text": "149",
+      "position": {
+        "x": 195.68,
+        "y": 275.71,
+        "width": 5.08,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

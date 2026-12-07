@@ -1,0 +1,437 @@
+{
+  "page_id": "PAGE_155",
+  "page_number": 155,
+  "printed_page": 143,
+  "unit_id": "UNIT_009",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_production",
+  "pedagogical_purpose": "Independent paragraph writing, peer editing, additional topics, and test prep for Unit 9.",
+  "layout_id": "TPL_WRITING_PRODUCTION",
+  "source_image": "assets/original_pages/page_155.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.294
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 22 Guided writing",
+      "normalized_text": "ACTIVITY 22 Guided writing",
+      "position": {
+        "x": 26.58,
+        "y": 23.7,
+        "width": 65.34,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write the paragraph from Activity 21 again, but make the changes listed below.",
+      "normalized_text": "Write the paragraph from Activity 21 again, but make the changes listed below.",
+      "position": {
+        "x": 26.41,
+        "y": 31.99,
+        "width": 129.33,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentences 1 and 10: Change Paris to Venice.",
+      "normalized_text": "Sentences 1 and 10: Change Paris to Venice.",
+      "position": {
+        "x": 26.75,
+        "y": 40.28,
+        "width": 75.16,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 3:",
+      "normalized_text": "Sentence 3:",
+      "position": {
+        "x": 26.75,
+        "y": 45.53,
+        "width": 18.62,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change warm to hot.",
+      "normalized_text": "Change warm to hot.",
+      "position": {
+        "x": 65.0,
+        "y": 45.36,
+        "width": 33.69,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 6:",
+      "normalized_text": "Sentence 6:",
+      "position": {
+        "x": 26.75,
+        "y": 50.61,
+        "width": 18.62,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change EiffeI Tower to RiaIto Bridge.",
+      "normalized_text": "Change EiffeI Tower to RiaIto Bridge.",
+      "position": {
+        "x": 65.0,
+        "y": 50.44,
+        "width": 59.58,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 8:",
+      "normalized_text": "Sentence 8:",
+      "position": {
+        "x": 26.75,
+        "y": 55.85,
+        "width": 18.62,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change the Louvre tO Murano lsland. Change paintings t0 glass•",
+      "normalized_text": "Change the Louvre tO Murano lsland. Change paintings t0 glass•",
+      "position": {
+        "x": 65.0,
+        "y": 55.68,
+        "width": 115.61,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 9:",
+      "normalized_text": "Sentence 9:",
+      "position": {
+        "x": 26.75,
+        "y": 60.93,
+        "width": 18.62,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change Seine River to canals.",
+      "normalized_text": "Change Seine River to canals.",
+      "position": {
+        "x": 65.0,
+        "y": 60.76,
+        "width": 46.89,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Rialto Bridge in Venice, ltaly",
+      "normalized_text": "The Rialto Bridge in Venice, ltaly",
+      "position": {
+        "x": 51.97,
+        "y": 148.77,
+        "width": 55.18,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1",
+      "normalized_text": "1",
+      "position": {
+        "x": 177.57,
+        "y": 158.25,
+        "width": 1.18,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "그까 171h",
+      "normalized_text": "그까 171h",
+      "position": {
+        "x": 191.96,
+        "y": 177.38,
+        "width": 12.53,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 23 Writing sentences or a paragraph",
+      "normalized_text": "ACTIVITY 23 Writing sentences or a paragraph",
+      "position": {
+        "x": 26.41,
+        "y": 245.08,
+        "width": 109.86,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write eight tO twelve sentences on a separate piece ofpaper. Write about another city that",
+      "normalized_text": "Write eight tO twelve sentences on a separate piece ofpaper. Write about another city that",
+      "position": {
+        "x": 26.24,
+        "y": 253.2,
+        "width": 147.44,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "millions oftourists visit each year. do they usually go there? What do they go there to",
+      "normalized_text": "millions oftourists visit each year. do they usually go there? What do they go there to",
+      "position": {
+        "x": 26.41,
+        "y": 257.94,
+        "width": 150.32,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "see? Use prepositions of place and time. For help, you can follow the examples in Activity 21",
+      "normalized_text": "see? Use prepositions of place and time. For help, you can follow the examples in Activity 21",
+      "position": {
+        "x": 26.41,
+        "y": 262.68,
+        "width": 150.15,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and Activity 22. For more information about writing a paragraph, see the Writer's Handbook.",
+      "normalized_text": "and Activity 22. For more information about writing a paragraph, see the Writer's Handbook.",
+      "position": {
+        "x": 26.41,
+        "y": 267.42,
+        "width": 150.82,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "143",
+      "normalized_text": "143",
+      "position": {
+        "x": 198.73,
+        "y": 276.05,
+        "width": 4.91,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_155_01",
+      "type": "photo_or_illustration",
+      "x_mm": 26.41,
+      "y_mm": 145.05,
+      "width_mm": 183.49,
+      "height_mm": 89.87,
+      "coverage_ratio": 0.264
+    }
+  ]
+}

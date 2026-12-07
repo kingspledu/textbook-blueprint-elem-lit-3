@@ -1,0 +1,28 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "sampling_note": "스캔 PDF 150 DPI PNG 이미지에서 중앙값 샘플링 후 스캔 노이즈를 보정한 기준 HEX 값. 실제 인쇄 CMYK는 실물 대조 필요.",
+  "tokens": {
+    "COLOR_WEEK_BLUE": { "sampled_hex": "#8AB0E3", "normalized_hex": "#7FA9E0", "usage": "주간 안내 배경" },
+    "COLOR_DAY_BLUE": { "sampled_hex": "#8EB1DD", "normalized_hex": "#6E9CD0", "usage": "일차 리본, 문단 라벨, 지문 길잡이 테두리" },
+    "COLOR_META_TAG_BLUE": { "sampled_hex": "#B3C7ED", "normalized_hex": "#8EB2E5", "usage": "글의 종류·교과 연계 태그 알약" },
+    "COLOR_PARAGRAPH_LABEL_BLUE": { "sampled_hex": "#CADAEE", "normalized_hex": "#87AFE0", "usage": "1문단~4문단 둥근 라벨" },
+    "COLOR_PASSAGE_GUIDE_BG": { "sampled_hex": "#F5FFFF", "normalized_hex": "#F2FAFF", "usage": "46쪽 학습 길잡이 지문 배경" },
+    "COLOR_GUIDE_BADGE_YELLOW": { "sampled_hex": "#F5D97E", "normalized_hex": "#F6DB7D", "usage": "46쪽 학습 길잡이 배지" },
+    "COLOR_SECTION_SKY": { "sampled_hex": "#C6E7F8", "normalized_hex": "#BDE4F7", "usage": "노트 정리 섹션 제목(중심 내용 찾기/내용 간추리기/한 문장 정리하기)" },
+    "COLOR_SECTION_SKY_ACCENT": { "sampled_hex": "#7CB8E0", "normalized_hex": "#74B4DF", "usage": "노트 정리 섹션 제목 좌측 막대" },
+    "COLOR_DATE_YELLOW": { "sampled_hex": "#F5EC9D", "normalized_hex": "#F4EC9F", "usage": "노트 정리 상단 공부한 날 알약" },
+    "COLOR_TABLE_GREEN": { "sampled_hex": "#F3FFDC", "normalized_hex": "#ECF8CE", "usage": "중심 내용 찾기 표 헤더" },
+    "COLOR_TABLE_BORDER_GREEN": { "sampled_hex": "#B8D98A", "normalized_hex": "#B6D888", "usage": "중심 내용 찾기 표 구분선" },
+    "COLOR_ORGANIZER_GREEN": { "sampled_hex": "#E2F2CA", "normalized_hex": "#DCF0BE", "usage": "내용 간추리기 도식 노드" },
+    "COLOR_ORGANIZER_BG": { "sampled_hex": "#F7FBEA", "normalized_hex": "#F7FBE9", "usage": "내용 간추리기 설명 박스 배경" },
+    "COLOR_SUMMARY_YELLOW": { "sampled_hex": "#FFF2CF", "normalized_hex": "#FDF1CE", "usage": "한 문장 정리하기 배경" },
+    "COLOR_WEEK_TAB_LAVENDER": { "sampled_hex": "#CFD1F7", "normalized_hex": "#C9CCF4", "usage": "노트 정리 우측 1주 탭" },
+    "COLOR_GLOSSARY_CREAM": { "sampled_hex": "#FFFEF9", "normalized_hex": "#FCFBF2", "usage": "낱말 풀이 영역 배경" },
+    "COLOR_GLOSSARY_LABEL": { "sampled_hex": "#C5B28C", "normalized_hex": "#C2AE87", "usage": "낱말 풀이 라벨 배지" },
+    "COLOR_GLOSSARY_TERM": { "sampled_hex": "#B24C3C", "normalized_hex": "#B34B3B", "usage": "낱말 풀이 표제어" },
+    "COLOR_BREAK_PINK": { "sampled_hex": "#F6A8C0", "normalized_hex": "#F5A3BC", "usage": "쉬어가기 상단 배지" },
+    "COLOR_BREAK_CREAM": { "sampled_hex": "#FFFBE7", "normalized_hex": "#FFFBE7", "usage": "쉬어가기 배경" },
+    "COLOR_ANSWER_ORANGE": { "sampled_hex": "#EE8A52", "normalized_hex": "#ED874E", "usage": "정답과 해설 헤더 및 정답 표기" },
+    "COLOR_BODY_GRAY": { "sampled_hex": "#333333", "normalized_hex": "#2E2E2E", "usage": "본문 텍스트" }
+  }
+}

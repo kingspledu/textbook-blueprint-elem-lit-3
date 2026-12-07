@@ -1,0 +1,38 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "annotations": [
+    {
+      "annotation_id": "ANN_P046_001",
+      "pdf_page_index": 6,
+      "printed_page_number": 46,
+      "annotation_type": "yellow_highlighter_and_underline",
+      "bbox": { "x": 0.168, "y": 0.184, "width": 0.703, "height": 0.270, "coordinate_system": "normalized_page" },
+      "description": "1~4문단 중심 문장 위 노란 형광펜 강조 표시 및 1문단 '살아 있는 화석' 붉은 밑줄·'전체 핵심'·'전체 중심 문장' 붉은 라벨",
+      "is_part_of_printed_design": "likely_printed_study_guide_needs_confirmation",
+      "include_in_reproduction": false,
+      "verification_status": "needs_review"
+    },
+    {
+      "annotation_id": "ANN_P046_002",
+      "pdf_page_index": 6,
+      "printed_page_number": 46,
+      "annotation_type": "green_keyword_oval",
+      "bbox": { "x": 0.228, "y": 0.125, "width": 0.625, "height": 0.330, "coordinate_system": "normalized_page" },
+      "description": "각 문단 핵심 낱말('살아 있는 화석', '투구게', '앵무조개', '바다나리')에 쳐진 청록/녹색 타원 표시",
+      "is_part_of_printed_design": "likely_printed_study_guide_needs_confirmation",
+      "include_in_reproduction": false,
+      "verification_status": "needs_review"
+    },
+    {
+      "annotation_id": "ANN_P046_003",
+      "pdf_page_index": 6,
+      "printed_page_number": 46,
+      "annotation_type": "learning_guide_frame_and_badge",
+      "bbox": { "x": 0.008, "y": 0.060, "width": 0.896, "height": 0.690, "coordinate_system": "normalized_page" },
+      "description": "1일차(46쪽) 전용 '학습 길잡이' 노란 배지 및 지문 전체를 감싸는 연하늘색 배경+파란 테두리. 2일차(48쪽) 이후 일반 지문 페이지에는 존재하지 않음.",
+      "is_part_of_printed_design": "yes_first_day_only",
+      "include_in_reproduction": true,
+      "verification_status": "ai_visually_verified"
+    }
+  ]
+}

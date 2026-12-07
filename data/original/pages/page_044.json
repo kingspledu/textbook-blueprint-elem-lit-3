@@ -1,14 +1,24 @@
 {
   "page_id": "PAGE_044",
-  "scan_index": 44,
-  "printed_page_number": 44,
-  "unit_id": "UNIT_001",
-  "day_number": 3,
-  "page_type": "functional_questions",
-  "page_purpose": "Functional Question 4 practice focusing on time questions using 'When' and 'What time' (items 16-20).",
-  "is_blank": false,
-  "running_header": "DAY · 3",
-  "running_footer": "44 UNIT · 1",
+  "page_number": 44,
+  "printed_page": 32,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_intro",
+  "pedagogical_purpose": "Introduce Unit 3 core grammar rule (Simple Present Affirmative, -s Form, Irregular, Negative) with structured table and feature photo.",
+  "layout_id": "TPL_GRAMMAR_INTRO",
+  "source_image": "assets/original_pages/page_044.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.415
+  },
   "reading_order": [
     "BLOCK_001",
     "BLOCK_002",
@@ -17,257 +27,829 @@
     "BLOCK_005",
     "BLOCK_006",
     "BLOCK_007",
-    "BLOCK_008"
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039",
+    "BLOCK_040"
   ],
   "text_blocks": [
     {
       "block_id": "BLOCK_001",
-      "section_id": "SEC_001",
-      "component_type": "running_header",
-      "content_type": "header",
-      "speaker": null,
-      "original_text": "DAY · 3",
-      "normalized_text": "DAY · 3",
-      "position_pct": {
-        "x": 11,
-        "y": 5,
-        "w": 10,
-        "h": 2
-      },
-      "style_id": "STYLE_RUNNING_HEADER",
-      "confidence": "medium",
-      "slot_id": "LAYOUT_FUNCTIONAL_Q__RUNNING_HEADER_01",
-      "position_mm": {
-        "x": 20.0,
-        "y": 12.9,
-        "width": 18.2,
-        "height": 5.1,
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "GRAMMAR FOR WRITING",
+      "normalized_text": "GRAMMAR FOR WRITING",
+      "position": {
+        "x": 29.79,
+        "y": 23.36,
+        "width": 90.22,
+        "height": 5.59,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_002",
-      "section_id": "SEC_001",
-      "component_type": "section_header",
-      "content_type": "heading",
-      "speaker": null,
-      "original_text": "Functional Question 4 : Time (Specific-Time)",
-      "normalized_text": "Functional Question 4: Time (Specific-Time)",
-      "position_pct": {
-        "x": 18,
-        "y": 14,
-        "w": 71,
-        "h": 5
-      },
-      "style_id": "STYLE_SECTION_HEADER",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FUNCTIONAL_Q__SECTION_HEADER_01",
-      "position_mm": {
-        "x": 32.8,
-        "y": 36.0,
-        "width": 129.2,
-        "height": 12.9,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1",
+      "normalized_text": "1",
+      "position": {
+        "x": 9.65,
+        "y": 47.05,
+        "width": 1.86,
+        "height": 4.4,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_003",
-      "section_id": "SEC_001",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_item",
-      "speaker": null,
-      "original_text": "16. When do you get up?\na) I usually get up at 6:30 a.m.\nb) Normally, I get up around seven o'clock in the morning.",
-      "normalized_text": "16. When do you get up?\na) I usually get up at 6:30 a.m.\nb) Normally, I get up around seven o'clock in the morning.",
-      "position_pct": {
-        "x": 19,
-        "y": 20,
-        "w": 66,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FUNCTIONAL_Q__CONVERSATION_PROMPT_01",
-      "position_mm": {
-        "x": 34.6,
-        "y": 51.4,
-        "width": 120.1,
-        "height": 20.6,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "7",
+      "normalized_text": "7",
+      "position": {
+        "x": 188.06,
+        "y": 67.19,
+        "width": 3.05,
+        "height": 2.71,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_004",
-      "section_id": "SEC_001",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_item",
-      "speaker": null,
-      "original_text": "17. What time is your class?\na) It starts at 8 p.m.\nb) My class begins at 7 a.m.",
-      "normalized_text": "17. What time is your class?\na) It starts at 8 p.m.\nb) My class begins at 7 a.m.",
-      "position_pct": {
-        "x": 19,
-        "y": 32,
-        "w": 39,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FUNCTIONAL_Q__CONVERSATION_PROMPT_02",
-      "position_mm": {
-        "x": 34.6,
-        "y": 82.2,
-        "width": 71.0,
-        "height": 20.6,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": ".十",
+      "normalized_text": ".十",
+      "position": {
+        "x": 184.85,
+        "y": 92.75,
+        "width": 3.05,
+        "height": 2.2,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_005",
-      "section_id": "SEC_001",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_item",
-      "speaker": null,
-      "original_text": "18. When are you going to go home?\na) I'm going to go home after class is finished.\nb) I'm not sure. Maybe later this afternoon.",
-      "normalized_text": "18. When are you going to go home?\na) I'm going to go home after class is finished.\nb) I'm not sure. Maybe later this afternoon.",
-      "position_pct": {
-        "x": 19,
-        "y": 44,
-        "w": 56,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FUNCTIONAL_Q__CONVERSATION_PROMPT_03",
-      "position_mm": {
-        "x": 34.6,
-        "y": 113.1,
-        "width": 101.9,
-        "height": 20.6,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TO",
+      "normalized_text": "TO",
+      "position": {
+        "x": 96.15,
+        "y": 121.86,
+        "width": 3.22,
+        "height": 2.37,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_006",
-      "section_id": "SEC_001",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_item",
-      "speaker": null,
-      "original_text": "19. What time do you usually go to bed?\na) I usually go to bed at 11 p.m.\nb) I usually go to bed after midnight.",
-      "normalized_text": "19. What time do you usually go to bed?\na) I usually go to bed at 11 p.m.\nb) I usually go to bed after midnight.",
-      "position_pct": {
-        "x": 20,
-        "y": 56,
-        "w": 46,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FUNCTIONAL_Q__CONVERSATION_PROMPT_04",
-      "position_mm": {
-        "x": 36.4,
-        "y": 143.9,
-        "width": 83.7,
-        "height": 20.6,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "People use their cell phones for",
+      "normalized_text": "People use their cell phones for",
+      "position": {
+        "x": 21.5,
+        "y": 128.12,
+        "width": 54.0,
+        "height": 3.39,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_007",
-      "section_id": "SEC_001",
-      "component_type": "conversation_prompt",
-      "content_type": "qa_item",
-      "speaker": null,
-      "original_text": "20. When did you meet your best friend?\na) I met my best friend in high school.\nb) We met when we were in elementary school.",
-      "normalized_text": "20. When did you meet your best friend?\na) I met my best friend in high school.\nb) We met when we were in elementary school.",
-      "position_pct": {
-        "x": 20,
-        "y": 68,
-        "w": 55,
-        "h": 8
-      },
-      "style_id": "STYLE_CONVERSATION_PROMPT",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FUNCTIONAL_Q__CONVERSATION_PROMPT_05",
-      "position_mm": {
-        "x": 36.4,
-        "y": 174.8,
-        "width": 100.1,
-        "height": 20.6,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "many things. This girl uses hers",
+      "normalized_text": "many things. This girl uses hers",
+      "position": {
+        "x": 21.5,
+        "y": 132.53,
+        "width": 53.15,
+        "height": 3.39,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_008",
-      "section_id": "SEC_001",
-      "component_type": "footer_page",
-      "content_type": "footer",
-      "speaker": null,
-      "original_text": "44 UNIT · 1",
-      "normalized_text": "44 UNIT · 1",
-      "position_pct": {
-        "x": 10,
-        "y": 89,
-        "w": 16,
-        "h": 3
-      },
-      "style_id": "STYLE_FOOTER_PAGE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_FUNCTIONAL_Q__FOOTER_PAGE_01",
-      "position_mm": {
-        "x": 18.2,
-        "y": 228.7,
-        "width": 29.1,
-        "height": 7.7,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO take a picture.",
+      "normalized_text": "tO take a picture.",
+      "position": {
+        "x": 21.16,
+        "y": 137.1,
+        "width": 28.78,
+        "height": 3.22,
         "unit": "mm"
-      }
-    }
-  ],
-  "visual_elements": [
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
     {
-      "element_id": "VIS_001",
-      "type": "icon",
-      "description": "Teal circular arrow bullet icon preceding the Functional Question 4 heading.",
-      "position_pct": {
-        "x": 18,
-        "y": 17,
-        "w": 3,
-        "h": 2
-      },
-      "has_embedded_text": false,
-      "embedded_text": "",
-      "asset_id": "VIS_P044_01",
-      "position_mm": {
-        "x": 32.8,
-        "y": 43.7,
-        "width": 5.5,
-        "height": 5.1,
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The SimpIe Present Affirmative",
+      "normalized_text": "The SimpIe Present Affirmative",
+      "position": {
+        "x": 29.96,
+        "y": 151.48,
+        "width": 79.9,
+        "height": 5.75,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The simple present form ofverbs is used for actions that happen many times or are always true.",
+      "normalized_text": "The simple present form ofverbs is used for actions that happen many times or are always true.",
+      "position": {
+        "x": 29.79,
+        "y": 159.44,
+        "width": 155.9,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln the simple present, most verbs have two forms: the base form (live, eat, work) and the -s form",
+      "normalized_text": "ln the simple present, most verbs have two forms: the base form (live, eat, work) and the -s form",
+      "position": {
+        "x": 29.79,
+        "y": 164.35,
+        "width": 156.75,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(lives, eats, works). These verbs are regular. For most regular verbs, add to make the form.",
+      "normalized_text": "(lives, eats, works). These verbs are regular. For most regular verbs, add to make the form.",
+      "position": {
+        "x": 29.96,
+        "y": 169.59,
+        "width": 151.16,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "VERB FORM",
+      "normalized_text": "VERB FORM",
+      "position": {
+        "x": 85.48,
+        "y": 181.27,
+        "width": 19.13,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "EXAMPLES",
+      "normalized_text": "EXAMPLES",
+      "position": {
+        "x": 137.96,
+        "y": 181.1,
+        "width": 17.44,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SUBJECT",
+      "normalized_text": "SUBJECT",
+      "position": {
+        "x": 33.35,
+        "y": 181.44,
+        "width": 14.73,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "come from",
+      "normalized_text": "come from",
+      "position": {
+        "x": 137.79,
+        "y": 189.23,
+        "width": 15.57,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "You",
+      "normalized_text": "You",
+      "position": {
+        "x": 33.01,
+        "y": 191.93,
+        "width": 5.08,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "base form",
+      "normalized_text": "base form",
+      "position": {
+        "x": 85.65,
+        "y": 193.96,
+        "width": 13.54,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "make COffee in morning.",
+      "normalized_text": "make COffee in morning.",
+      "position": {
+        "x": 137.96,
+        "y": 193.8,
+        "width": 39.44,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "We",
+      "normalized_text": "We",
+      "position": {
+        "x": 33.18,
+        "y": 196.5,
+        "width": 4.23,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "work a lot.",
+      "normalized_text": "work a lot.",
+      "position": {
+        "x": 137.79,
+        "y": 198.37,
+        "width": 14.9,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "They",
+      "normalized_text": "They",
+      "position": {
+        "x": 33.01,
+        "y": 201.07,
+        "width": 6.77,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "He",
+      "normalized_text": "He",
+      "position": {
+        "x": 33.35,
+        "y": 206.49,
+        "width": 3.89,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "comes from Mexico.",
+      "normalized_text": "comes from Mexico.",
+      "position": {
+        "x": 137.96,
+        "y": 205.98,
+        "width": 28.78,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "She",
+      "normalized_text": "She",
+      "position": {
+        "x": 33.18,
+        "y": 211.06,
+        "width": 5.42,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "-S form",
+      "normalized_text": "-S form",
+      "position": {
+        "x": 85.65,
+        "y": 210.72,
+        "width": 9.82,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "makes a lOt Of noise.",
+      "normalized_text": "makes a lOt Of noise.",
+      "position": {
+        "x": 137.96,
+        "y": 210.55,
+        "width": 29.62,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "works hard.",
+      "normalized_text": "works hard.",
+      "position": {
+        "x": 137.96,
+        "y": 215.29,
+        "width": 16.76,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "There are also many irregular verbs in English, such as be. Remember from Unit 1 that be has",
+      "normalized_text": "There are also many irregular verbs in English, such as be. Remember from Unit 1 that be has",
+      "position": {
+        "x": 29.79,
+        "y": 224.77,
+        "width": 151.67,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "three forms in the simple present. Here iS a list Of common regular and irregular verbs.*",
+      "normalized_text": "three forms in the simple present. Here iS a list Of common regular and irregular verbs.*",
+      "position": {
+        "x": 29.96,
+        "y": 229.85,
+        "width": 142.02,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "VERB",
+      "normalized_text": "VERB",
+      "position": {
+        "x": 33.35,
+        "y": 241.69,
+        "width": 8.63,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "EXAMPLE",
+      "normalized_text": "EXAMPLE",
+      "position": {
+        "x": 85.82,
+        "y": 241.52,
+        "width": 15.23,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I am from the United States.",
+      "normalized_text": "I am from the United States.",
+      "position": {
+        "x": 85.82,
+        "y": 247.62,
+        "width": 39.44,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "am (be)",
+      "normalized_text": "am (be)",
+      "position": {
+        "x": 33.18,
+        "y": 247.79,
+        "width": 11.17,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "are (be)",
+      "normalized_text": "are (be)",
+      "position": {
+        "x": 33.18,
+        "y": 254.05,
+        "width": 11.34,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "YOl_lr answers are excellent.",
+      "normalized_text": "YOl_lr answers are excellent.",
+      "position": {
+        "x": 85.65,
+        "y": 254.05,
+        "width": 38.43,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "come",
+      "normalized_text": "come",
+      "position": {
+        "x": 33.18,
+        "y": 261.33,
+        "width": 8.46,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_037",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "never Come home late.",
+      "normalized_text": "never Come home late.",
+      "position": {
+        "x": 91.24,
+        "y": 260.31,
+        "width": 32.33,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_038",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "32",
+      "normalized_text": "32",
+      "position": {
+        "x": 9.82,
+        "y": 275.88,
+        "width": 3.39,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_040",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 3 • The Simple Present",
+      "normalized_text": "UNIT 3 • The Simple Present",
+      "position": {
+        "x": 17.44,
+        "y": 275.54,
+        "width": 40.12,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
     }
   ],
-  "handwritten_annotations": [],
-  "layout_notes": "Single-column Functional Question layout with items 16-20 and two sample answers (a, b) per question with underlined key time phrases. Slight counter-clockwise scan skew; fingers visible at bottom edge.",
-  "extraction_method": "gemini_direct_vision",
-  "raw_page_type": "functional_questions",
-  "layout_id": "LAYOUT_FUNCTIONAL_Q",
-  "source_asset": {
-    "asset_id": "ASSET_PAGE_044",
-    "image_path": "assets/original_pages/page_044.png",
-    "scan_width_pt": 603.0,
-    "scan_height_pt": 1000.0,
-    "scan_width_mm": 212.72,
-    "scan_height_mm": 352.78,
-    "rendered_px": [
-      905,
-      1500
-    ],
-    "orientation": "portrait",
-    "canonical_trim_mm": {
-      "width": 182.0,
-      "height": 257.0
+  "image_regions": [
+    {
+      "region_id": "IMG_044_03",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 38.08,
+      "width_mm": 209.9,
+      "height_mm": 108.15,
+      "coverage_ratio": 0.364
+    },
+    {
+      "region_id": "IMG_044_02",
+      "type": "photo_or_illustration",
+      "x_mm": 29.79,
+      "y_mm": 178.9,
+      "width_mm": 157.09,
+      "height_mm": 40.62,
+      "coverage_ratio": 0.102
+    },
+    {
+      "region_id": "IMG_044_01",
+      "type": "photo_or_illustration",
+      "x_mm": 29.96,
+      "y_mm": 239.16,
+      "width_mm": 157.43,
+      "height_mm": 22.68,
+      "coverage_ratio": 0.057
     }
-  },
-  "canonical_reading_order_index": 42,
-  "is_duplicate_scan": false,
-  "duplicate_of_scan_index": null,
-  "is_swapped_scan": false
+  ]
 }

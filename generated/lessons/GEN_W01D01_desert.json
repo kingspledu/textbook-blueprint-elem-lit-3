@@ -1,0 +1,163 @@
+{
+  "book_id": "NEW_EDITION_TEST_01",
+  "lesson_id": "W01D01",
+  "week": 1,
+  "day": 1,
+  "title": {
+    "body_title": "사막에서 살아남는 동물들",
+    "toc_title": "사막에서 살아남는 동물들",
+    "title_mismatch": false
+  },
+  "genre": "설명문",
+  "subject": "과학",
+  "grade_term": "4-1",
+  "pages": {
+    "passage": 46,
+    "worksheet": 47
+  },
+  "passage_structure": {
+    "is_learning_guide_variant": false,
+    "paragraph_count": 4,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "개념 제시(사막 동물의 적응)",
+        "verified_text": "비가 거의 내리지 않는 뜨거운 사막에도 여러 동물이 살고 있다는 사실, 알고 있나요? 사막은 낮에는 매우 덥고 물이 부족해 생물이 살아가기 어려운 환경이에요. 하지만 몸의 구조와 생활 방식을 사막에 알맞게 바꾼 동물들을 ‘사막 적응 동물’이라고 해요."
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "사례 1(낙타의 특징)",
+        "verified_text": "사막의 배라고 불리는 낙타는 뜨거운 모래 위를 오래 걸을 수 있어요. 등에 있는 *혹에 지방을 저장해 두고 필요할 때 에너지로 쓰며, 긴 속눈썹으로 모래바람을 막아 주지요."
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "사례 2(사막여우의 특징)",
+        "verified_text": "또 다른 사막 동물은 큰 귀를 가진 사막여우예요. 넓고 얇은 귀를 통해 몸속의 *체열을 밖으로 내보내어 더위를 식히지요. 발바닥에 난 두꺼운 털은 뜨거운 모래로부터 발을 보호해 주어요."
+      },
+      {
+        "paragraph_number": 4,
+        "label": "4문단",
+        "role": "사례 3(사막도마뱀의 특징)",
+        "verified_text": "모래 속에 숨어 지내는 사막도마뱀도 사막에 잘 적응한 동물이에요. 낮에는 *모래굴 속에 들어가 더위를 피하고, 선선한 밤에 나와 먹이를 구한답니다."
+      }
+    ],
+    "image_slots": [
+      {
+        "slot_id": "IMG_GEN_W01D01_01",
+        "asset_id": null,
+        "caption": "▲ 사막여우",
+        "placeholder_prompt": "[신규 삽화 슬롯: 큰 귀를 가진 사막여우 사진/삽화 (비율 1.56:1)]"
+      }
+    ],
+    "glossary_slots": [
+      { "term": "혹", "definition": "낙타의 등에 불룩하게 솟아올라 지방을 저장하는 부분." },
+      { "term": "체열", "definition": "사람이나 동물의 몸에서 생겨나는 열." },
+      { "term": "모래굴", "definition": "동물이 더위나 적을 피해 모래를 파고 만든 굴." }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "사막 적응 동물",
+        "keyword_is_blank": false,
+        "keyword_answer": "사막 적응 동물",
+        "main_sentence_template": "하지만 몸의 구조와 생활 방식을 사막에 알맞게 바꾼 동물들을 (        )이라고 해요.",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_1_1", "answer": "‘사막 적응 동물’" }],
+        "main_sentence_full": "하지만 몸의 구조와 생활 방식을 사막에 알맞게 바꾼 동물들을 ‘사막 적응 동물’이라고 해요."
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "(        )",
+        "keyword_is_blank": true,
+        "keyword_answer": "낙타",
+        "main_sentence_template": "사막의 배라고 불리는 낙타는 뜨거운 모래 위를 오래 걸을 수 있어요.",
+        "main_sentence_blanks": [],
+        "main_sentence_full": "사막의 배라고 불리는 낙타는 뜨거운 모래 위를 오래 걸을 수 있어요."
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "사막여우",
+        "keyword_is_blank": false,
+        "keyword_answer": "사막여우",
+        "main_sentence_template": "또 다른 사막 동물은 큰 귀를 가진 (        )예요.",
+        "main_sentence_blanks": [{ "blank_id": "B_CORE_3_1", "answer": "사막여우" }],
+        "main_sentence_full": "또 다른 사막 동물은 큰 귀를 가진 사막여우예요."
+      },
+      {
+        "paragraph_number": 4,
+        "keyword_display": "(        )",
+        "keyword_is_blank": true,
+        "keyword_answer": "사막도마뱀",
+        "main_sentence_template": "모래 속에 숨어 지내는 사막도마뱀도 사막에 잘 적응한 동물이에요.",
+        "main_sentence_blanks": [],
+        "main_sentence_full": "모래 속에 숨어 지내는 사막도마뱀도 사막에 잘 적응한 동물이에요."
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "사막 적응 동물",
+      "keyword_is_blank": false,
+      "keyword_answer": "사막 적응 동물",
+      "main_sentence_prefix": "하지만 몸의 구조와 생활 방식을 사막에 알맞게 바꾼 동물들을",
+      "main_sentence_blank_lines": 2,
+      "main_sentence_blank_answer": "‘사막 적응 동물’이라고 해요.",
+      "main_sentence_full": "하지만 몸의 구조와 생활 방식을 사막에 알맞게 바꾼 동물들을 ‘사막 적응 동물’이라고 해요."
+    },
+    "summary_organizer": {
+      "type": "classification_tree",
+      "root_node": {
+        "node_id": "N_ROOT",
+        "prefix_lines": ["사막에", "적응한"],
+        "syllable_blank": { "syllable_count": 2, "answer": "동물" }
+      },
+      "branches": [
+        {
+          "branch_id": "BR_1",
+          "label": "낙타",
+          "segments": [
+            { "type": "text", "value": "등의 혹에 " },
+            { "type": "syllable_blank", "syllable_count": 2, "answer": "지방" },
+            { "type": "text", "value": "을 저장한다." }
+          ]
+        },
+        {
+          "branch_id": "BR_2",
+          "label": "사막여우",
+          "segments": [
+            { "type": "text", "value": "넓고 얇은 귀로 몸속의 " },
+            { "type": "syllable_blank", "syllable_count": 2, "answer": "체열" },
+            { "type": "text", "value": "을\n밖으로 내보낸다." }
+          ]
+        },
+        {
+          "branch_id": "BR_3",
+          "label": "사막도마뱀",
+          "segments": [
+            { "type": "text", "value": "낮에는 " },
+            { "type": "syllable_blank", "syllable_count": 3, "answer": "모래굴" },
+            { "type": "text", "value": " 속에 숨는다." }
+          ]
+        }
+      ]
+    },
+    "one_sentence_summary": {
+      "segments": [
+        { "type": "text", "value": "사막 환경에 알맞게 " },
+        { "type": "syllable_blank", "syllable_count": 2, "answer": "적응" },
+        { "type": "text", "value": "하며 살아가는 동물로는 낙타, " },
+        { "type": "syllable_blank", "syllable_count": 4, "answer": "사막여우" },
+        { "type": "text", "value": ",\n사막도마뱀이 있다." }
+      ],
+      "answer": "사막 환경에 알맞게 적응하며 살아가는 동물로는 낙타, 사막여우, 사막도마뱀이 있다."
+    }
+  },
+  "answer_key_ref": "ANSWER_GEN_W01D01",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "notes": ["Phase 7 신규 콘텐츠 슬롯 교체 검증용 샘플(원본 source/와 완전 분리)"]
+  }
+}

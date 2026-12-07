@@ -1,0 +1,606 @@
+{
+  "page_id": "PAGE_108",
+  "page_number": 108,
+  "printed_page": 96,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 7.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_108.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.222
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Common Mistakes",
+      "normalized_text": "Common Mistakes",
+      "position": {
+        "x": 28.78,
+        "y": 23.53,
+        "width": 41.98,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "MISTAKE",
+      "normalized_text": "MISTAKE",
+      "position": {
+        "x": 31.99,
+        "y": 31.99,
+        "width": 14.39,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PROBLEM",
+      "normalized_text": "PROBLEM",
+      "position": {
+        "x": 87.35,
+        "y": 32.16,
+        "width": 15.4,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "CORRECT",
+      "normalized_text": "CORRECT",
+      "position": {
+        "x": 132.88,
+        "y": 32.33,
+        "width": 15.57,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Miaml, and Orlando are ln Florida.",
+      "normalized_text": "Miaml, and Orlando are ln Florida.",
+      "position": {
+        "x": 31.82,
+        "y": 37.91,
+        "width": 46.21,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "COmma With tWO words",
+      "normalized_text": "COmma With tWO words",
+      "position": {
+        "x": 87.01,
+        "y": 38.08,
+        "width": 31.65,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Miami and Orlando are in Florida.",
+      "normalized_text": "Miami and Orlando are in Florida.",
+      "position": {
+        "x": 132.88,
+        "y": 38.08,
+        "width": 48.24,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The salad has leftuce tomatoes",
+      "normalized_text": "The salad has leftuce tomatoes",
+      "position": {
+        "x": 31.65,
+        "y": 44.01,
+        "width": 43.33,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "commas missing in a liSt",
+      "normalized_text": "commas missing in a liSt",
+      "position": {
+        "x": 87.01,
+        "y": 44.18,
+        "width": 33.69,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The salad has leftuce, tomatoes,",
+      "normalized_text": "The salad has leftuce, tomatoes,",
+      "position": {
+        "x": 132.71,
+        "y": 44.18,
+        "width": 44.86,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "olives and green onions.",
+      "normalized_text": "olives and green onions.",
+      "position": {
+        "x": 31.82,
+        "y": 48.58,
+        "width": 33.35,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Olives, and green onions.",
+      "normalized_text": "Olives, and green onions.",
+      "position": {
+        "x": 132.71,
+        "y": 48.75,
+        "width": 34.02,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 3 Combining the subjects Of sentences",
+      "normalized_text": "ACTIVITY 3 Combining the subjects Of sentences",
+      "position": {
+        "x": 28.44,
+        "y": 64.15,
+        "width": 115.95,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Combine the subjects ofthe sentences with and tO make one sentence. You `ⅵ11 need tO change",
+      "normalized_text": "Combine the subjects ofthe sentences with and tO make one sentence. You `ⅵ11 need tO change",
+      "position": {
+        "x": 28.61,
+        "y": 72.44,
+        "width": 154.21,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the form of some nouns and verbs.",
+      "normalized_text": "the form of some nouns and verbs.",
+      "position": {
+        "x": 28.44,
+        "y": 77.18,
+        "width": 56.37,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. France is in Europe. England is in Europe.",
+      "normalized_text": "1. France is in Europe. England is in Europe.",
+      "position": {
+        "x": 30.3,
+        "y": 88.35,
+        "width": 74.31,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. BasketbaII is a sport. Football is a sport•",
+      "normalized_text": "2. BasketbaII is a sport. Football is a sport•",
+      "position": {
+        "x": 30.13,
+        "y": 106.46,
+        "width": 69.4,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "3• Apples are delicious. Bananas are delicious.",
+      "normalized_text": "3• Apples are delicious. Bananas are delicious.",
+      "position": {
+        "x": 30.13,
+        "y": 124.74,
+        "width": 75.16,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Go is a simple verb. Eat is a simple verb. Take is a simple verb.",
+      "normalized_text": "4. Go is a simple verb. Eat is a simple verb. Take is a simple verb.",
+      "position": {
+        "x": 29.96,
+        "y": 143.02,
+        "width": 105.12,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. The word homework has eight letters. The wordpossible has eight letters.",
+      "normalized_text": "5. The word homework has eight letters. The wordpossible has eight letters.",
+      "position": {
+        "x": 29.96,
+        "y": 161.13,
+        "width": 122.39,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. Yellow is a pretty color. Green is a pretty color. BIue is pretty c010L",
+      "normalized_text": "6. Yellow is a pretty color. Green is a pretty color. BIue is pretty c010L",
+      "position": {
+        "x": 29.96,
+        "y": 179.41,
+        "width": 116.12,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. lsabella is a high sd1001 student. Sophia is a high scho이 student.",
+      "normalized_text": "7. lsabella is a high sd1001 student. Sophia is a high scho이 student.",
+      "position": {
+        "x": 29.96,
+        "y": 197.35,
+        "width": 110.54,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. lstanbul is a city in Turkey. Ankara is a city in Turkey. lzmir is a city in Turkey",
+      "normalized_text": "8. lstanbul is a city in Turkey. Ankara is a city in Turkey. lzmir is a city in Turkey",
+      "position": {
+        "x": 29.79,
+        "y": 215.46,
+        "width": 132.54,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "~•• 구 :亡』t ,\"lstanbul, Tu『key",
+      "normalized_text": "~•• 구 :亡』t ,\"lstanbul, Tu『key",
+      "position": {
+        "x": 129.16,
+        "y": 238.31,
+        "width": 54.17,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "국투력후~하추•`e",
+      "normalized_text": "국투력후~하추•`e",
+      "position": {
+        "x": 104.78,
+        "y": 242.2,
+        "width": 80.07,
+        "height": 11.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "4",
+      "normalized_text": "4",
+      "position": {
+        "x": 159.46,
+        "y": 270.97,
+        "width": 1.18,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "96",
+      "normalized_text": "96",
+      "position": {
+        "x": 7.96,
+        "y": 275.71,
+        "width": 3.39,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "IT7•",
+      "normalized_text": "IT7•",
+      "position": {
+        "x": 20.31,
+        "y": 275.54,
+        "width": 7.28,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_108_02",
+      "type": "photo_or_illustration",
+      "x_mm": 28.44,
+      "y_mm": 23.7,
+      "width_mm": 156.41,
+      "height_mm": 29.62,
+      "coverage_ratio": 0.074
+    },
+    {
+      "region_id": "IMG_108_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 234.92,
+      "width_mm": 209.9,
+      "height_mm": 52.3,
+      "coverage_ratio": 0.176
+    }
+  ]
+}

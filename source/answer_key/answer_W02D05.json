@@ -1,0 +1,34 @@
+{
+  "answer_id": "ANSWER_W02D05",
+  "lesson_id": "W02D05",
+  "source_answer_pdf_page": 65,
+  "source_answer_printed_page": 105,
+  "passage_title": "바다를 살려야 해!",
+  "passage_printed_pages": [66, 67],
+  "core_content_answers": [
+    { "row": "1", "keyword_answer": "기름 유출 사고", "main_sentence_blank_answers": ["기름"] },
+    { "row": "2", "keyword_answer": "유출", "main_sentence_blank_answers": ["생물", "피해"] },
+    { "row": "3", "keyword_answer": "기름 제거 방법", "main_sentence_blank_answers": ["유출", "제거"] },
+    { "row": "전체", "keyword_answer": "기름 유출 사고", "main_sentence_blank_answers": ["바다가 빨리 깨끗해졌으면 좋겠다고 생각했다."] }
+  ],
+  "summary_organizer_answers": [
+    { "slot": "step_1_1", "answer": "독성", "syllables": 2 },
+    { "slot": "step_1_2", "answer": "햇빛", "syllables": 2 },
+    { "slot": "step_1_3", "answer": "산소", "syllables": 2 },
+    { "slot": "step_3_1", "answer": "어민", "syllables": 2 }
+  ],
+  "one_sentence_answer": {
+    "blanks": [
+      { "order": 1, "answer": "유출", "syllables": 2 },
+      { "order": 2, "answer": "피해", "syllables": 2 },
+      { "order": 3, "answer": "바다", "syllables": 2 }
+    ],
+    "full_sentence": "기름이 유출되면 바다 생물과 어민들, 우리 모두가 피해를 입기 때문에 가능한 빨리 기름이 제거되어 바다가 깨끗해졌으면 좋겠다고 생각했다."
+  },
+  "help_text": {
+    "전체 핵심": "이 글은 대화문으로 기름 유출 사고에 대해 다루고 있습니다. 따라서 이 글의 전체 핵심은 ‘기름 유출 사고’입니다.",
+    "전체 중심 문장": "이 글의 중심 내용은 기름 유출 사고와 피해에 대한 글쓴이의 느낀 점이라고 할 수 있습니다. 따라서 3문단의 마지막 문장이 이 글의 전체 중심 문장입니다.",
+    "내용 간추리기": "기름 유출이 일으키는 피해의 과정을 간략하게 간추릴 수 있습니다. 독성이 있는 기름은 햇빛과 산소를 막아 바다 생물들을 죽게 만들고, 더 나아가 어민, 우리 모두에게 피해를 입힌다고 하였습니다.",
+    "한 문장 정리하기": "글쓴이는 기름 유출 사고 소식을 접하며, 바다 생물과 우리 모두에게 피해를 주는 기름이 빨리 제거되었으면 좋겠다는 이야기로 마무리하고 있습니다. 따라서 글쓴이의 느낀 점을 바탕으로 이 글의 내용을 한 문장으로 정리할 수 있으며, 빈 곳에는 순서대로 ‘유출’, ‘피해’, ‘바다’가 들어가야 합니다."
+  }
+}

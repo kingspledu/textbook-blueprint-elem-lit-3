@@ -1,0 +1,306 @@
+{
+  "page_id": "PAGE_168",
+  "page_number": 168,
+  "printed_page": 156,
+  "unit_id": "UNIT_010",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_activity",
+  "pedagogical_purpose": "Guided sentence writing using Unit 10 vocabulary.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_168.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.302
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 15 Finding and correcting mistakes",
+      "normalized_text": "ACTIVITY 15 Finding and correcting mistakes",
+      "position": {
+        "x": 28.78,
+        "y": 21.66,
+        "width": 105.8,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Circle the mistake(s) in each sentence. The number in parentheses ( ) is the number ofmistakes",
+      "normalized_text": "Circle the mistake(s) in each sentence. The number in parentheses ( ) is the number ofmistakes",
+      "position": {
+        "x": 28.95,
+        "y": 29.79,
+        "width": 155.56,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that sentence. write the sentences correcdy.",
+      "normalized_text": "that sentence. write the sentences correcdy.",
+      "position": {
+        "x": 33.18,
+        "y": 34.87,
+        "width": 80.07,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. ChiIdren's Day is a holiday very special in Japan. (1)",
+      "normalized_text": "1. ChiIdren's Day is a holiday very special in Japan. (1)",
+      "position": {
+        "x": 30.81,
+        "y": 45.87,
+        "width": 88.53,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Pe叩le in Japan celebrate ChiIdren's Day 이1 the fifth day offifth month, the date is easy t0",
+      "normalized_text": "2. Pe叩le in Japan celebrate ChiIdren's Day 이1 the fifth day offifth month, the date is easy t0",
+      "position": {
+        "x": 30.47,
+        "y": 61.27,
+        "width": 152.18,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "remember. (2)",
+      "normalized_text": "remember. (2)",
+      "position": {
+        "x": 35.89,
+        "y": 66.35,
+        "width": 22.51,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. On this day,you sees many colorful cloth fish flying in the air. (1)",
+      "normalized_text": "3. On this day,you sees many colorful cloth fish flying in the air. (1)",
+      "position": {
+        "x": 30.47,
+        "y": 81.92,
+        "width": 110.87,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. *Ⅵ1리1 the wind blow, the fish 100k like they are swimming in very fast river. (2)",
+      "normalized_text": "4. *Ⅵ1리1 the wind blow, the fish 100k like they are swimming in very fast river. (2)",
+      "position": {
+        "x": 30.3,
+        "y": 97.32,
+        "width": 133.9,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Strong fish can reach their home and they can be happy, and successful. (2)",
+      "normalized_text": "5. Strong fish can reach their home and they can be happy, and successful. (2)",
+      "position": {
+        "x": 30.3,
+        "y": 112.72,
+        "width": 126.45,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "6• Japanese parents want their children to be strong like a £1市. (1)",
+      "normalized_text": "6• Japanese parents want their children to be strong like a £1市. (1)",
+      "position": {
+        "x": 30.3,
+        "y": 128.12,
+        "width": 107.49,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Little boys play unde『 COIO『ful",
+      "normalized_text": "Little boys play unde『 COIO『ful",
+      "position": {
+        "x": 92.76,
+        "y": 152.67,
+        "width": 50.11,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "cloth fish in 』apan.",
+      "normalized_text": "cloth fish in 』apan.",
+      "position": {
+        "x": 92.59,
+        "y": 157.07,
+        "width": 31.65,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "`다화i",
+      "normalized_text": "`다화i",
+      "position": {
+        "x": 89.38,
+        "y": 230.86,
+        "width": 48.24,
+        "height": 23.36,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_168_02",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 148.94,
+      "width_mm": 209.9,
+      "height_mm": 136.59,
+      "coverage_ratio": 0.46
+    },
+    {
+      "region_id": "IMG_168_01",
+      "type": "photo_or_illustration",
+      "x_mm": 175.03,
+      "y_mm": 178.56,
+      "width_mm": 34.87,
+      "height_mm": 35.37,
+      "coverage_ratio": 0.02
+    }
+  ]
+}

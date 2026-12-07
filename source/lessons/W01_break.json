@@ -1,0 +1,108 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "break_id": "W01_BREAK",
+  "week": 1,
+  "section_label": "쉬어가기",
+  "activity_title": "틀린 말을 찾아라!",
+  "activity_type": "spelling_correction_scenes",
+  "instructions": "각각의 말풍선에서 맞춤법이 틀린 말을 찾아 ○표 하고, □ 안에 바르게 고쳐 쓰세요.",
+  "pages": {
+    "activity": 56,
+    "activity_pdf": 16,
+    "answer": 102,
+    "answer_pdf": 62
+  },
+  "scenes": [
+    {
+      "scene_number": 1,
+      "scene_id": "W01_BREAK_S1",
+      "setting": "담장 앞 길에서 두 아이가 대화하는 장면",
+      "items": [
+        {
+          "item_id": "W01_BREAK_S1_L",
+          "position": "left",
+          "speaker": "여자아이",
+          "is_example": true,
+          "speech_text": "너 무슨 일 있어? 머리도 부스스하고, 윗옷도 꺼꾸로 입은 것 같은데?",
+          "wrong_word": "꺼꾸로",
+          "correct_word": "거꾸로"
+        },
+        {
+          "item_id": "W01_BREAK_S1_R",
+          "position": "right",
+          "speaker": "남자아이",
+          "is_example": false,
+          "speech_text": "몸이 으슬으슬해서 왼종일 침대에 누워 있다 정신없이 나와서 그런가 봐.",
+          "wrong_word": "왼종일",
+          "correct_word": "온종일"
+        }
+      ]
+    },
+    {
+      "scene_number": 2,
+      "scene_id": "W01_BREAK_S2",
+      "setting": "부엌 싱크대 앞에서 아이와 엄마가 대화하는 장면",
+      "items": [
+        {
+          "item_id": "W01_BREAK_S2_L",
+          "position": "left",
+          "speaker": "아이",
+          "is_example": false,
+          "speech_text": "엄마, 서랍에서 새 수세미 꺼내 왔어요. 설겆이가 많네요. 제가 도와드릴까요?",
+          "wrong_word": "설겆이",
+          "correct_word": "설거지"
+        },
+        {
+          "item_id": "W01_BREAK_S2_R",
+          "position": "right",
+          "speaker": "엄마",
+          "is_example": false,
+          "speech_text": "고맙지만, 네 침대 위에 수북히 쌓인 옷을 정리해 주면 좋겠구나.",
+          "wrong_word": "수북히",
+          "correct_word": "수북이"
+        }
+      ]
+    },
+    {
+      "scene_number": 3,
+      "scene_id": "W01_BREAK_S3",
+      "setting": "식탁에서 아이와 아빠가 저녁 식사를 하며 대화하는 장면",
+      "items": [
+        {
+          "item_id": "W01_BREAK_S3_L",
+          "position": "left",
+          "speaker": "아이",
+          "is_example": false,
+          "speech_text": "역시 엄마가 해 주신 떡복이랑 된장찌개가 최고예요!",
+          "wrong_word": "떡복이",
+          "correct_word": "떡볶이"
+        },
+        {
+          "item_id": "W01_BREAK_S3_R",
+          "position": "right",
+          "speaker": "아빠",
+          "is_example": false,
+          "speech_text": "그렇지? 아빠는 집에서 저녁 먹으려고 퇴근 후 불이나케 온단다.",
+          "wrong_word": "불이나케",
+          "correct_word": "부리나케"
+        }
+      ]
+    }
+  ],
+  "answers": [
+    { "item_id": "W01_BREAK_S1_L", "wrong_word": "꺼꾸로", "correct_word": "거꾸로", "is_example": true },
+    { "item_id": "W01_BREAK_S1_R", "wrong_word": "왼종일", "correct_word": "온종일", "is_example": false },
+    { "item_id": "W01_BREAK_S2_L", "wrong_word": "설겆이", "correct_word": "설거지", "is_example": false },
+    { "item_id": "W01_BREAK_S2_R", "wrong_word": "수북히", "correct_word": "수북이", "is_example": false },
+    { "item_id": "W01_BREAK_S3_L", "wrong_word": "떡복이", "correct_word": "떡볶이", "is_example": false },
+    { "item_id": "W01_BREAK_S3_R", "wrong_word": "불이나케", "correct_word": "부리나케", "is_example": false }
+  ],
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_16_62",
+    "notes": [
+      "쉬어가기 56쪽(PDF 16쪽) 및 정답과 해설 102쪽(PDF 62쪽) 시각 검수 완료."
+    ]
+  }
+}

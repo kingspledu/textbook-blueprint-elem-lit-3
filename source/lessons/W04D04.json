@@ -1,0 +1,190 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "lesson_id": "W04D04",
+  "week": 4,
+  "day": 4,
+  "title": {
+    "body_title": "평등한 권리를 주장한 넬슨 만델라",
+    "toc_title": "평등한 권리를 주장한 넬슨 만델라",
+    "title_mismatch": false
+  },
+  "genre": "대화문",
+  "subject": "사회",
+  "grade_term": "5-1",
+  "pages": {
+    "passage": 88,
+    "worksheet": 89,
+    "passage_pdf": 48,
+    "worksheet_pdf": 49
+  },
+  "passage_structure": {
+    "is_learning_guide_variant": false,
+    "paragraph_count": 4,
+    "paragraphs": [
+      {
+        "paragraph_number": 1,
+        "label": "1문단",
+        "role": "인터뷰 1(아파르트헤이트의 뜻과 내용)",
+        "verified_text": "[기자] 인터뷰에 응해 주셔서 감사합니다. 먼저 1950년대 남아프리카 공화국의 아파르트헤이트(인종 차별 *정책)에 대해 설명해 주시겠어요?\n[넬슨 만델라] ‘아파르트헤이트’는 한마디로 흑인과 백인을 강제로 나누어 놓는 흑인 차별 정책이었어요. 흑인들은 백인들이 사는 곳에서 살 수 없을 뿐더러 백인들이 이용하는 병원이나 학교 같은 공공시설, 버스나 열차 같은 대중교통도 함께 이용할 수 없었어요. 또 흑인은 백인과 결혼도 할 수 없었죠."
+      },
+      {
+        "paragraph_number": 2,
+        "label": "2문단",
+        "role": "인터뷰 2(폭력 투쟁으로 돌아선 계기)",
+        "verified_text": "[기자] *아프리카 민족 회의를 중심으로 흑인 차별 정책에 반대하며 *비폭력 운동을 벌이셨죠. 그런데 갑자기 폭력 *투쟁을 시작하게 되신 계기가 있나요?\n[넬슨 만델라] 1960년 3월의 어느 날이었어요. 마을에서 평화 *시위를 벌이던 수많은 흑인 시민들이 백인 경찰들이 쏜 총에 맞아 죽었는데, 이 사건을 계기로 폭력 투쟁으로 돌아서게 되었지요."
+      },
+      {
+        "paragraph_number": 3,
+        "label": "3문단",
+        "role": "인터뷰 3(노벨 평화상 수상, 최초의 흑인 대통령 및 업적)",
+        "verified_text": "[기자] 그 후로 수십 년을 감옥에서 보내고 나오셨어요. 그리고 1993년에는 *노벨 평화상을 수상하고, 1994년에는 남아프리카 공화국 최초의 흑인 대통령이 되셨습니다. 대통령이 되신 뒤 주로 어떤 일에 힘쓰셨나요?\n[넬슨 만델라] 당연히 인종 차별 정책을 없애고, 흑인과 백인 사이의 싸움을 멈추는 일이었어요. 평생 그것을 위해 노력해 왔으니까요."
+      },
+      {
+        "paragraph_number": 4,
+        "label": "4문단",
+        "role": "인터뷰 4(평등한 권리에 대한 주장과 마무리)",
+        "verified_text": "[기자] 12월 10일, 세계 인권의 날을 맞아 한 말씀 해 주시겠어요?\n[넬슨 만델라] 아직 세계의 모든 이들은 평등하지 않습니다. 갈 길이 많이 남아 있지요. 하지만 포기하면 안 됩니다. 전 세계의 모든 이들이 평등한 권리를 가질 때까지 계속 나아가야 합니다.\n[기자] 감사합니다. 지금까지 넬슨 만델라와의 인터뷰였습니다."
+      }
+    ],
+    "image_slots": [],
+    "glossary_slots": [
+      {
+        "term": "정책",
+        "definition": "정치적 목적을 이루기 위한 방책."
+      },
+      {
+        "term": "아프리카 민족 회의",
+        "definition": "인종 차별을 반대하고 아프리카인의 권리를 주장하기 위해 만들어진 민족 회의."
+      },
+      {
+        "term": "비폭력 운동",
+        "definition": "옳지 않은 일에 대해 폭력을 사용하지 않고 평화로운 방법으로 맞서는 일."
+      },
+      {
+        "term": "투쟁",
+        "definition": "어떤 대상을 이겨 내기 위한 싸움."
+      },
+      {
+        "term": "시위",
+        "definition": "많은 사람이 자신의 주장을 드러내며 모이거나 행진을 하는 일."
+      },
+      {
+        "term": "노벨 평화상",
+        "definition": "매년 세계에서 인류 평화에 가장 공헌을 남긴 사람이나 단체를 선정하여 주는 상."
+      }
+    ]
+  },
+  "learning_data": {
+    "paragraph_analysis": [
+      {
+        "paragraph_number": 1,
+        "keyword_display": "아파르트헤이트\n(인종 차별 정책)",
+        "keyword_is_blank": false,
+        "keyword_answer": "아파르트헤이트 (인종 차별 정책)",
+        "main_sentence_template": "‘아파르트헤이트’는 한마디로 흑인과 백인을 강제로 나누어 놓는 ________________________",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_1_1", "answer": "흑인 차별 정책이었어요." }
+        ],
+        "main_sentence_full": "‘아파르트헤이트’는 한마디로 흑인과 백인을 강제로 나누어 놓는 흑인 차별 정책이었어요."
+      },
+      {
+        "paragraph_number": 2,
+        "keyword_display": "넬슨 만델라의 투쟁",
+        "keyword_is_blank": false,
+        "keyword_answer": "넬슨 만델라의 투쟁",
+        "main_sentence_template": "마을에서 (        )를 벌이던 수많은 흑인 시민들이 백인 경찰들이 쏜 총에 맞아 죽었는데, 이 사건을 계기로 (        )으로 돌아서게 되었지요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_2_1", "answer": "평화 시위" },
+          { "blank_id": "B_CORE_2_2", "answer": "폭력 투쟁" }
+        ],
+        "main_sentence_full": "마을에서 평화 시위를 벌이던 수많은 흑인 시민들이 백인 경찰들이 쏜 총에 맞아 죽었는데, 이 사건을 계기로 폭력 투쟁으로 돌아서게 되었지요."
+      },
+      {
+        "paragraph_number": 3,
+        "keyword_display": "넬슨 만델라의 업적",
+        "keyword_is_blank": false,
+        "keyword_answer": "넬슨 만델라의 업적",
+        "main_sentence_template": "________________________ 흑인과 백인 사이의 싸움을 멈추는 일이었어요.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_3_1", "answer": "당연히 인종 차별 정책을 없애고," }
+        ],
+        "main_sentence_full": "당연히 인종 차별 정책을 없애고, 흑인과 백인 사이의 싸움을 멈추는 일이었어요."
+      },
+      {
+        "paragraph_number": 4,
+        "keyword_display": "넬슨 만델라의 주장",
+        "keyword_is_blank": false,
+        "keyword_answer": "넬슨 만델라의 주장",
+        "main_sentence_template": "전 (        )의 모든 이들이 (        )를 가질 때까지 계속 나아가야 합니다.",
+        "main_sentence_blanks": [
+          { "blank_id": "B_CORE_4_1", "answer": "세계" },
+          { "blank_id": "B_CORE_4_2", "answer": "평등한 권리" }
+        ],
+        "main_sentence_full": "전 세계의 모든 이들이 평등한 권리를 가질 때까지 계속 나아가야 합니다."
+      }
+    ],
+    "overall_core_content": {
+      "keyword_display": "(        )",
+      "keyword_is_blank": true,
+      "keyword_answer": "넬슨 만델라",
+      "main_sentence_prefix": "전 세계의 모든 이들이",
+      "main_sentence_blank_lines": 2,
+      "main_sentence_blank_answer": "평등한 권리를 가질 때까지 계속 나아가야 합니다.",
+      "main_sentence_full": "전 세계의 모든 이들이 평등한 권리를 가질 때까지 계속 나아가야 합니다."
+    },
+    "summary_organizer": {
+      "type": "chronological_timeline_tree",
+      "root_node": {
+        "node_id": "N_ROOT",
+        "label": "넬슨\n만델라"
+      },
+      "branches": [
+        {
+          "branch_id": "BR_1",
+          "label": "1960년",
+          "segments": [
+            { "type": "syllable_blank", "syllable_count": 3, "answer": "비폭력" },
+            { "type": "text", "value": " " },
+            { "type": "syllable_blank", "syllable_count": 2, "answer": "운동" },
+            { "type": "text", "value": "에서 폭력 투쟁으로 돌아섬." }
+          ]
+        },
+        {
+          "branch_id": "BR_2",
+          "label": "1993년",
+          "segments": [
+            { "type": "syllable_blank", "syllable_count": 2, "answer": "노벨" },
+            { "type": "text", "value": " " },
+            { "type": "syllable_blank", "syllable_count": 3, "answer": "평화상" },
+            { "type": "text", "value": "을 수상함." }
+          ]
+        },
+        {
+          "branch_id": "BR_3",
+          "label": "1994년",
+          "segments": [
+            { "type": "text", "value": "남아프리카 공화국 최초의 " },
+            { "type": "syllable_blank", "syllable_count": 2, "answer": "흑인" },
+            { "type": "text", "value": " 대통령이 됨." }
+          ]
+        }
+      ]
+    },
+    "one_sentence_summary": {
+      "type": "line_completion",
+      "prefix": "넬슨 만델라는 ",
+      "blank_lines": 3,
+      "blank_answer": "모든 이들의 평등한 권리를 주장했는데, 폭력 투쟁으로 감옥에 다녀온 이후, 1993년에 노벨 평화상을 수상했으며, 1994년 남아프리카 최초의 흑인 대통령이 되었다.",
+      "answer": "넬슨 만델라는 모든 이들의 평등한 권리를 주장했는데, 폭력 투쟁으로 감옥에 다녀온 이후, 1993년에 노벨 평화상을 수상했으며, 1994년 남아프리카 최초의 흑인 대통령이 되었다."
+    }
+  },
+  "answer_key_ref": "ANSWER_W04D04",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_48_49_70",
+    "notes": [
+      "책 88~89쪽(PDF 48~49쪽) 및 정답과 해설 110쪽(PDF 70쪽) 직접 시각 확인 및 대조 완료."
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "page_canvas_pt": {
+    "width_pt": 566.4,
+    "height_pt": 835.4,
+    "approx_width_mm": 199.8,
+    "approx_height_mm": 294.7,
+    "aspect_ratio": 0.678
+  },
+  "reading_passage_geometry": {
+    "content_left_ratio": 0.135,
+    "content_right_ratio": 0.903,
+    "passage_text_left_ratio": 0.168,
+    "passage_text_width_ratio": 0.703,
+    "glossary_top_ratio": 0.855,
+    "folio_bottom_ratio": 0.952
+  },
+  "note_worksheet_geometry": {
+    "notebook_frame_left_ratio": 0.080,
+    "notebook_frame_right_ratio": 0.869,
+    "notebook_frame_top_ratio": 0.090,
+    "notebook_frame_bottom_ratio": 0.922,
+    "inner_left_ratio": 0.118,
+    "inner_width_ratio": 0.716,
+    "core_table_col_widths_ratio": [0.065, 0.305, 0.630],
+    "syllable_box_size_pt": { "width": 26, "height": 26 }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "answer_id": "ANSWER_W04D03",
+  "lesson_id": "W04D03",
+  "source_answer_pdf_page": 70,
+  "source_answer_printed_page": 110,
+  "passage_title": "독일까, 약일까? 곰팡이의 두 얼굴",
+  "passage_printed_pages": [86, 87],
+  "core_content_answers": [
+    { "row": "1", "keyword_answer": "곰팡이", "main_sentence_blank_answers": ["균"] },
+    { "row": "2", "keyword_answer": "독", "main_sentence_blank_answers": ["질병"] },
+    { "row": "3", "keyword_answer": "약", "main_sentence_blank_answers": ["우리에게 약이 되는 곰팡이도"] },
+    { "row": "4", "keyword_answer": "곰팡이", "main_sentence_blank_answers": ["독이 되는 곰팡이로부터 스스로를 지키고,"] },
+    { "row": "전체", "keyword_answer": "곰팡이", "main_sentence_blank_answers": ["약이 되는 곰팡이는 잘 이용할 수 있어야 한답니다."] }
+  ],
+  "summary_organizer_answers": [
+    { "slot": "left_bullet_1", "answer": "음식", "syllables": 2 },
+    { "slot": "left_bullet_2", "answer": "질병", "syllables": 2 },
+    { "slot": "right_bullet_2", "answer": "재료", "syllables": 2 }
+  ],
+  "one_sentence_answer": {
+    "blanks": [
+      { "order": 1, "answer": "우리 주변 어디에나 생길 수 있는데, 독이 되는 곰팡이로부터 스스로를 지킬 수 있어야 하고, 약이 되는 곰팡이는 잘 이용할 수 있어야 한다." }
+    ],
+    "full_sentence": "곰팡이는 우리 주변 어디에나 생길 수 있는데, 독이 되는 곰팡이로부터 스스로를 지킬 수 있어야 하고, 약이 되는 곰팡이는 잘 이용할 수 있어야 한다."
+  },
+  "help_text": {
+    "전체 핵심": "이 글은 우리 주변 어디에나 있는 곰팡이에 대해 이야기하며, 독이 되거나 약이 되는 곰팡이에 대해 설명하고 있습니다. 따라서 전체 핵심은 ‘곰팡이’입니다.",
+    "전체 중심 문장": "이 글의 중심 내용은 때로는 독, 때로는 약이 되는 곰팡이이므로 이 글의 전체 중심 문장은 4문단의 마지막 문장입니다.",
+    "내용 간추리기": "독이 되는 곰팡이의 특징과 약이 되는 곰팡이의 특징으로 이 글의 내용을 간추릴 수 있습니다. 독이 되는 곰팡이에 대한 내용은 2문단에서, 약이 되는 곰팡이에 대한 내용은 3문단에서 찾을 수 있습니다.",
+    "한 문장 정리하기": "빈 곳에는 독이 되거나 약이 되는 곰팡이가 있다는 내용이 들어갈 경우 정답으로 처리합니다. 또한 독이 되는 곰팡이의 특징과 사례, 약이 되는 곰팡이의 특징과 사례를 적은 경우에도 모두 정답으로 인정합니다."
+  }
+}

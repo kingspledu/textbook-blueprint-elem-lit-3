@@ -1,0 +1,42 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "page_id": "PRINTED_047",
+  "pdf_page_index": 7,
+  "printed_page_number": 47,
+  "page_type": "NOTE_SUMMARY_WORKSHEET",
+  "week_id": "W01",
+  "lesson_id": "W01D01",
+  "template_id": "TPL_NOTE_SUMMARY",
+  "page_size": {
+    "width_pt": 566.4,
+    "height_pt": 835.4,
+    "source": "scanned_pdf_canvas"
+  },
+  "sections": [
+    { "section_id": "SEC_WORKSHEET_HEADER", "component_type": "header", "reading_order": 1, "data_ref": "worksheet_common_header" },
+    { "section_id": "SEC_CORE_CONTENT", "component_type": "core_content_table", "reading_order": 2, "data_ref": "W01D01.learning_data.paragraph_analysis" },
+    { "section_id": "SEC_SUMMARY_ORGANIZER", "component_type": "summary_organizer", "reading_order": 3, "data_ref": "W01D01.learning_data.summary_organizer" },
+    { "section_id": "SEC_ONE_SENTENCE", "component_type": "one_sentence_summary", "reading_order": 4, "data_ref": "W01D01.learning_data.one_sentence_summary" },
+    { "section_id": "SEC_FOLIO", "component_type": "folio", "reading_order": 5, "data_ref": "printed_page_number" }
+  ],
+  "layout": {
+    "coordinate_system": "normalized_page",
+    "blocks": [
+      { "block_id": "B047_HEADER", "component_id": "C_WORKSHEET_HEADER", "reading_order": 1, "bbox": { "x": 0.080, "y": 0.052, "width": 0.440, "height": 0.028, "coordinate_system": "normalized_page" }, "style_id": "STYLE_WORKSHEET_HEADER", "original_text": "노트에 글의 내용을 정리하고 한 문장으로 요약해 봐!", "verified_text": "노트에 글의 내용을 정리하고 한 문장으로 요약해 봐!", "verification_status": "ai_visually_verified" },
+      { "block_id": "B047_DATE", "component_id": "C_DATE_FIELD", "reading_order": 2, "bbox": { "x": 0.580, "y": 0.045, "width": 0.288, "height": 0.036, "coordinate_system": "normalized_page" }, "style_id": "STYLE_DATE_FIELD", "original_text": "공부한 날 월 일", "verified_text": "공부한 날 월 일", "verification_status": "ai_visually_verified" },
+      { "block_id": "B047_WEEK_TAB", "component_id": "C_WEEK_BADGE", "reading_order": 3, "bbox": { "x": 0.922, "y": 0.155, "width": 0.068, "height": 0.053, "coordinate_system": "normalized_page" }, "style_id": "STYLE_WEEK_BADGE", "original_text": "1주", "verified_text": "1주", "verification_status": "ai_visually_verified" },
+      { "block_id": "B047_CORE_TABLE", "component_id": "C_CORE_CONTENT_TABLE", "reading_order": 4, "bbox": { "x": 0.118, "y": 0.153, "width": 0.716, "height": 0.362, "coordinate_system": "normalized_page" }, "style_id": "STYLE_CORE_TABLE", "original_text": null, "verified_text": "중심 내용 찾기 표 (4문단 + 전체)", "verification_status": "ai_visually_verified" },
+      { "block_id": "B047_ORGANIZER", "component_id": "C_SUMMARY_ORGANIZER", "reading_order": 5, "bbox": { "x": 0.118, "y": 0.553, "width": 0.716, "height": 0.194, "coordinate_system": "normalized_page" }, "style_id": "STYLE_ORGANIZER", "original_text": null, "verified_text": "내용 간추리기 분류도 (바닷속 살아 있는 화석 -> 투구게, 앵무조개, 바다나리)", "verification_status": "ai_visually_verified" },
+      { "block_id": "B047_ONE_SENTENCE", "component_id": "C_ONE_SENTENCE_BOX", "reading_order": 6, "bbox": { "x": 0.118, "y": 0.794, "width": 0.718, "height": 0.100, "coordinate_system": "normalized_page" }, "style_id": "STYLE_ONE_SENTENCE", "original_text": null, "verified_text": "화석 속 [모습]과 거의 같은 형태로 지금까지 살고 있는 바닷속의 살아 있는 화석으로 투구게, [앵무조개], 바다나리가 있다.", "verification_status": "ai_visually_verified" },
+      { "block_id": "B047_FOLIO", "component_id": "C_PAGE_NUMBER", "reading_order": 7, "bbox": { "x": 0.873, "y": 0.952, "width": 0.030, "height": 0.016, "coordinate_system": "normalized_page" }, "style_id": "STYLE_PAGE_NUMBER", "original_text": "47", "verified_text": "47", "verification_status": "ai_visually_verified" }
+    ]
+  },
+  "source_image": {
+    "asset_id": "SRC_PDF_PAGE_007",
+    "file_path": "assets/original_page_images/page_pdf_007.png"
+  },
+  "verification": {
+    "ocr_status": "direct_vision_extracted",
+    "visual_review_status": "ai_visually_verified"
+  }
+}

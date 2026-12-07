@@ -1,0 +1,257 @@
+{
+  "page_id": "PAGE_227",
+  "page_number": 227,
+  "printed_page": 215,
+  "unit_id": "UNIT_014",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 14.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_227.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.289
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 1 ldentifying the present progressive",
+      "normalized_text": "ACTIVITY 1 ldentifying the present progressive",
+      "position": {
+        "x": 27.76,
+        "y": 21.66,
+        "width": 109.01,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Read the information about a man on 쳔1 airplane. UnderIine the eight examples ofpresent",
+      "normalized_text": "Read the information about a man on 쳔1 airplane. UnderIine the eight examples ofpresent",
+      "position": {
+        "x": 27.76,
+        "y": 29.62,
+        "width": 147.61,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Then in the chart belowwrite the subject, form ofbe (not), and the verb + ing used",
+      "normalized_text": "Then in the chart belowwrite the subject, form ofbe (not), and the verb + ing used",
+      "position": {
+        "x": 47.74,
+        "y": 34.53,
+        "width": 133.22,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Jacob is a passenger on FIight 873. He is flying to CaIifornia. He is going there",
+      "normalized_text": "Jacob is a passenger on FIight 873. He is flying to CaIifornia. He is going there",
+      "position": {
+        "x": 42.49,
+        "y": 53.82,
+        "width": 127.97,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "because his company is doing business there. Right now,Jacob is not talking to anyone. He",
+      "normalized_text": "because his company is doing business there. Right now,Jacob is not talking to anyone. He",
+      "position": {
+        "x": 35.72,
+        "y": 61.61,
+        "width": 146.42,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "is 1叡)t eating anything. He is not drinking anything• Jacob is looking at his phone. He is",
+      "normalized_text": "is 1叡)t eating anything. He is not drinking anything• Jacob is looking at his phone. He is",
+      "position": {
+        "x": 35.72,
+        "y": 69.56,
+        "width": 141.01,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "listening t0 his favorite music. He is a very happy passenger right 1尠w.",
+      "normalized_text": "listening t0 his favorite music. He is a very happy passenger right 1尠w.",
+      "position": {
+        "x": 35.38,
+        "y": 77.18,
+        "width": 113.58,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SUBJECT",
+      "normalized_text": "SUBJECT",
+      "position": {
+        "x": 45.2,
+        "y": 197.35,
+        "width": 16.08,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "FORM OF BE (NOT)",
+      "normalized_text": "FORM OF BE (NOT)",
+      "position": {
+        "x": 89.88,
+        "y": 198.03,
+        "width": 33.52,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "VERB + ING",
+      "normalized_text": "VERB + ING",
+      "position": {
+        "x": 146.42,
+        "y": 198.87,
+        "width": 20.99,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "215",
+      "normalized_text": "215",
+      "position": {
+        "x": 196.19,
+        "y": 276.22,
+        "width": 5.08,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_227_01",
+      "type": "photo_or_illustration",
+      "x_mm": 25.73,
+      "y_mm": 88.01,
+      "width_mm": 181.97,
+      "height_mm": 101.72,
+      "coverage_ratio": 0.297
+    }
+  ]
+}

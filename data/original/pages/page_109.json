@@ -1,0 +1,347 @@
+{
+  "page_id": "PAGE_109",
+  "page_number": 109,
+  "printed_page": 97,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 7.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_109.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.04
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 4 Combining the objects Of sentences",
+      "normalized_text": "ACTIVITY 4 Combining the objects Of sentences",
+      "position": {
+        "x": 25.73,
+        "y": 25.05,
+        "width": 113.08,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Combine the objects Ofthe sentences with and tO make one sentence.",
+      "normalized_text": "Combine the objects Ofthe sentences with and tO make one sentence.",
+      "position": {
+        "x": 25.9,
+        "y": 33.17,
+        "width": 112.74,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Lee speaks Chinese. Lee speaks Korean• Lee speaks English.",
+      "normalized_text": "1. Lee speaks Chinese. Lee speaks Korean• Lee speaks English.",
+      "position": {
+        "x": 27.76,
+        "y": 44.18,
+        "width": 103.26,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. eat scrambled eggs for breakfast. eat toast for breakfast. I eat fruit for breakfast.",
+      "normalized_text": "2. eat scrambled eggs for breakfast. eat toast for breakfast. I eat fruit for breakfast.",
+      "position": {
+        "x": 27.59,
+        "y": 62.29,
+        "width": 137.79,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. My children play football. 쏘vly children play video games•",
+      "normalized_text": "3. My children play football. 쏘vly children play video games•",
+      "position": {
+        "x": 27.76,
+        "y": 80.9,
+        "width": 97.84,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Susan has cat. Susan has five 푀dfish. Susan has a parrot•",
+      "normalized_text": "4. Susan has cat. Susan has five 푀dfish. Susan has a parrot•",
+      "position": {
+        "x": 27.76,
+        "y": 99.18,
+        "width": 101.06,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. My brother cooks pasta well. My brother cooks steak well.",
+      "normalized_text": "5. My brother cooks pasta well. My brother cooks steak well.",
+      "position": {
+        "x": 27.93,
+        "y": 117.29,
+        "width": 99.7,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. Joy likes math.Joy likes science. Joy likes English.Joy likes 1ⅱsto다.",
+      "normalized_text": "6. Joy likes math.Joy likes science. Joy likes English.Joy likes 1ⅱsto다.",
+      "position": {
+        "x": 28.1,
+        "y": 135.4,
+        "width": 112.91,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 5 Combining the verbs Of sentences",
+      "normalized_text": "ACTIVITY 5 Combining the verbs Of sentences",
+      "position": {
+        "x": 26.58,
+        "y": 156.22,
+        "width": 109.01,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Combine the verbs ofthe sentences with and tO make one sentence. You can leave out some",
+      "normalized_text": "Combine the verbs ofthe sentences with and tO make one sentence. You can leave out some",
+      "position": {
+        "x": 26.75,
+        "y": 164.01,
+        "width": 149.13,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "words, but make sure a11 the original ideas are in your sentence.",
+      "normalized_text": "words, but make sure a11 the original ideas are in your sentence.",
+      "position": {
+        "x": 26.58,
+        "y": 169.25,
+        "width": 102.92,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Frank lives in New York. Frank works in New York.",
+      "normalized_text": "1. Frank lives in New York. Frank works in New York.",
+      "position": {
+        "x": 28.61,
+        "y": 180.26,
+        "width": 89.04,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Ducks swim. Ducks fly.",
+      "normalized_text": "2. Ducks swim. Ducks fly.",
+      "position": {
+        "x": 28.44,
+        "y": 198.53,
+        "width": 43.84,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Maria buys the food. Maria cooks the food.",
+      "normalized_text": "3. Maria buys the food. Maria cooks the food.",
+      "position": {
+        "x": 28.61,
+        "y": 216.48,
+        "width": 76.0,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Erica listens tO music on the train. Erica reads the newspaper 011 the train.",
+      "normalized_text": "4. Erica listens tO music on the train. Erica reads the newspaper 011 the train.",
+      "position": {
+        "x": 28.61,
+        "y": 234.42,
+        "width": 126.11,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. lwake up before 7 a.m. 1 take a shower before 7 a.m. 1 get dressed before 7 a.m.",
+      "normalized_text": "5. lwake up before 7 a.m. 1 take a shower before 7 a.m. 1 get dressed before 7 a.m.",
+      "position": {
+        "x": 28.78,
+        "y": 252.53,
+        "width": 135.08,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

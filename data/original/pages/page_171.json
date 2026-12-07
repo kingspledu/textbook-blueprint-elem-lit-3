@@ -1,0 +1,627 @@
+{
+  "page_id": "PAGE_171",
+  "page_number": 171,
+  "printed_page": 159,
+  "unit_id": "UNIT_010",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_production",
+  "pedagogical_purpose": "Independent paragraph writing, peer editing, additional topics, and test prep for Unit 10.",
+  "layout_id": "TPL_WRITING_PRODUCTION",
+  "source_image": "assets/original_pages/page_171.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.045
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 18 | Guided writing",
+      "normalized_text": "ACTIVITY 18 | Guided writing",
+      "position": {
+        "x": 26.91,
+        "y": 21.16,
+        "width": 65.17,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write the paragraph from Activity 17 again, but make the changes listed below.",
+      "normalized_text": "Write the paragraph from Activity 17 again, but make the changes listed below.",
+      "position": {
+        "x": 26.91,
+        "y": 30.13,
+        "width": 129.16,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Title:",
+      "normalized_text": "Title:",
+      "position": {
+        "x": 26.75,
+        "y": 40.11,
+        "width": 9.14,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change Brother's to Sister's.",
+      "normalized_text": "Change Brother's to Sister's.",
+      "position": {
+        "x": 61.79,
+        "y": 40.28,
+        "width": 43.16,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 1:",
+      "normalized_text": "Sentence 1:",
+      "position": {
+        "x": 27.08,
+        "y": 48.24,
+        "width": 18.62,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change brother to sister. Make the same change in sentence 10.",
+      "normalized_text": "Change brother to sister. Make the same change in sentence 10.",
+      "position": {
+        "x": 61.79,
+        "y": 48.24,
+        "width": 101.4,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 2:",
+      "normalized_text": "Sentence 2:",
+      "position": {
+        "x": 27.08,
+        "y": 56.19,
+        "width": 18.62,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change he to she and camping to skiing•",
+      "normalized_text": "Change he to she and camping to skiing•",
+      "position": {
+        "x": 62.12,
+        "y": 56.19,
+        "width": 62.8,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 3:",
+      "normalized_text": "Sentence 3:",
+      "position": {
+        "x": 27.08,
+        "y": 64.15,
+        "width": 18.45,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Use the correct subject pronoun and possessive adjective.",
+      "normalized_text": "Use the correct subject pronoun and possessive adjective.",
+      "position": {
+        "x": 61.45,
+        "y": 64.15,
+        "width": 91.41,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 4:",
+      "normalized_text": "Sentence 4:",
+      "position": {
+        "x": 26.91,
+        "y": 72.1,
+        "width": 18.62,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change park or aforest tO mountain.",
+      "normalized_text": "Change park or aforest tO mountain.",
+      "position": {
+        "x": 61.62,
+        "y": 72.1,
+        "width": 57.21,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 5:",
+      "normalized_text": "Sentence 5:",
+      "position": {
+        "x": 26.91,
+        "y": 80.06,
+        "width": 18.62,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change parks andforests to mountains.",
+      "normalized_text": "Change parks andforests to mountains.",
+      "position": {
+        "x": 61.62,
+        "y": 80.06,
+        "width": 60.94,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 6:",
+      "normalized_text": "Sentence 6:",
+      "position": {
+        "x": 26.91,
+        "y": 88.01,
+        "width": 18.62,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change hike andfish to ski.",
+      "normalized_text": "Change hike andfish to ski.",
+      "position": {
+        "x": 61.62,
+        "y": 88.01,
+        "width": 43.33,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentences 7 and 8:",
+      "normalized_text": "Sentences 7 and 8:",
+      "position": {
+        "x": 26.91,
+        "y": 95.97,
+        "width": 30.13,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Combine these sentences. Change at the stars to drink hot chocolate.",
+      "normalized_text": "Combine these sentences. Change at the stars to drink hot chocolate.",
+      "position": {
+        "x": 61.45,
+        "y": 95.97,
+        "width": 113.58,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change (같 night t0 in the afternoon. Change tell ghost stories tO sit by warm",
+      "normalized_text": "Change (같 night t0 in the afternoon. Change tell ghost stories tO sit by warm",
+      "position": {
+        "x": 61.45,
+        "y": 101.21,
+        "width": 120.52,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tre.",
+      "normalized_text": "tre.",
+      "position": {
+        "x": 62.97,
+        "y": 107.65,
+        "width": 4.57,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 9:",
+      "normalized_text": "Sentence 9:",
+      "position": {
+        "x": 26.75,
+        "y": 114.25,
+        "width": 18.62,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change 5/酩2 together in a big tent to drive home at the end ofthe day.",
+      "normalized_text": "Change 5/酩2 together in a big tent to drive home at the end ofthe day.",
+      "position": {
+        "x": 61.45,
+        "y": 114.25,
+        "width": 107.49,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 10:",
+      "normalized_text": "Sentence 10:",
+      "position": {
+        "x": 26.75,
+        "y": 122.2,
+        "width": 20.65,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change camping t0 skiing. Use the correct possessive adjective.",
+      "normalized_text": "Change camping t0 skiing. Use the correct possessive adjective.",
+      "position": {
+        "x": 61.45,
+        "y": 122.2,
+        "width": 100.21,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 19 Writing sentences or a paragraph",
+      "normalized_text": "ACTIVITY 19 Writing sentences or a paragraph",
+      "position": {
+        "x": 25.9,
+        "y": 226.97,
+        "width": 110.03,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write six tO twelve sentences on a separate piece Of paper. Write about a hObby that someone",
+      "normalized_text": "Write six tO twelve sentences on a separate piece Of paper. Write about a hObby that someone",
+      "position": {
+        "x": 25.9,
+        "y": 235.26,
+        "width": 152.01,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in your family has. Use at least 이le compound sentence with and, but, or so. For help, y이1 can",
+      "normalized_text": "in your family has. Use at least 이le compound sentence with and, but, or so. For help, y이1 can",
+      "position": {
+        "x": 26.07,
+        "y": 239.83,
+        "width": 151.67,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "f0110`»,T the examples in Activity 17 and Activity 18. For more information about writing a",
+      "normalized_text": "f0110`»,T the examples in Activity 17 and Activity 18. For more information about writing a",
+      "position": {
+        "x": 26.07,
+        "y": 244.74,
+        "width": 146.08,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "paragraph, see the Writer's Handbook.",
+      "normalized_text": "paragraph, see the Writer's Handbook.",
+      "position": {
+        "x": 25.9,
+        "y": 249.48,
+        "width": 60.77,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "159",
+      "normalized_text": "159",
+      "position": {
+        "x": 198.39,
+        "y": 274.7,
+        "width": 5.08,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

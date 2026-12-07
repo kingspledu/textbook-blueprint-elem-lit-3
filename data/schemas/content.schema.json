@@ -1,107 +1,36 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "NewTextbookContentPackage",
+  "$id": "https://textbook-blueprint.local/schemas/content.schema.json",
+  "title": "New Textbook Content Slot Payload Schema",
+  "description": "Validates generated replacement content bound to a fixed textbook template.",
   "type": "object",
-  "required": [
-    "theme",
-    "unit_number",
-    "day_opener",
-    "dialogue",
-    "drill"
-  ],
+  "required": ["project_id", "target_book_id", "theme", "units"],
   "properties": {
-    "theme": {
-      "type": "string"
-    },
-    "unit_number": {
-      "type": "integer",
-      "minimum": 1
-    },
-    "day_opener": {
-      "type": "object",
-      "required": [
-        "day_number",
-        "word_of_life",
-        "essential_expressions",
-        "key_words"
-      ],
-      "properties": {
-        "day_number": {
-          "type": "integer"
-        },
-        "word_of_life": {
-          "type": "object",
-          "required": [
-            "quote",
-            "source"
-          ]
-        },
-        "essential_expressions": {
-          "type": "array",
-          "minItems": 2,
-          "maxItems": 5,
-          "items": {
-            "type": "string"
-          }
-        },
-        "key_words": {
-          "type": "array",
-          "minItems": 10,
-          "maxItems": 10,
-          "items": {
-            "type": "object",
-            "required": [
-              "word",
-              "example"
-            ]
-          }
-        }
-      }
-    },
-    "dialogue": {
-      "type": "object",
-      "required": [
-        "title",
-        "setting",
-        "turns"
-      ],
-      "properties": {
-        "title": {
-          "type": "string"
-        },
-        "setting": {
-          "type": "string"
-        },
-        "turns": {
-          "type": "array",
-          "minItems": 10,
-          "maxItems": 14,
-          "items": {
-            "type": "object",
-            "required": [
-              "speaker",
-              "text"
-            ]
-          }
-        }
-      }
-    },
-    "drill": {
-      "type": "object",
-      "required": [
-        "title",
-        "subtitle",
-        "instruction",
-        "model",
-        "cues"
-      ],
-      "properties": {
-        "cues": {
-          "type": "array",
-          "minItems": 6,
-          "maxItems": 20,
-          "items": {
-            "type": "string"
+    "project_id": { "type": "string" },
+    "target_book_id": { "type": "string" },
+    "theme": { "type": "string" },
+    "cefr_level": { "type": "string" },
+    "units": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["unit_id", "new_title", "new_theme", "pages"],
+        "properties": {
+          "unit_id": { "type": "string" },
+          "new_title": { "type": "string" },
+          "new_theme": { "type": "string" },
+          "pages": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["page_id", "layout_id", "slots"],
+              "properties": {
+                "page_id": { "type": "string" },
+                "layout_id": { "type": "string" },
+                "slots": { "type": "object" }
+              }
+            }
           }
         }
       }

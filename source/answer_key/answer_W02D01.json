@@ -1,0 +1,32 @@
+{
+  "answer_id": "ANSWER_W02D01",
+  "lesson_id": "W02D01",
+  "source_answer_pdf_page": 63,
+  "source_answer_printed_page": 103,
+  "passage_title": "세계가 인정한 한글의 우수성",
+  "passage_printed_pages": [58, 59],
+  "core_content_answers": [
+    { "row": "1", "keyword_answer": "한글", "main_sentence_blank_answers": ["사람", "시기"] },
+    { "row": "2", "keyword_answer": "한글의 우수성", "main_sentence_blank_answers": ["세계"] },
+    { "row": "3", "keyword_answer": "세계적으로 인정받는 한글", "main_sentence_blank_answers": ["가치", "인정받고"] },
+    { "row": "전체", "keyword_answer": "한글", "main_sentence_blank_answers": ["우수한 문자로 평가받고 있다."] }
+  ],
+  "summary_organizer_answers": [
+    { "slot": "step_1", "answer": "신문", "syllables": 2 },
+    { "slot": "step_3", "answer": "훈민정음", "syllables": 4 }
+  ],
+  "one_sentence_answer": {
+    "blanks": [
+      { "order": 1, "answer": "한글", "syllables": 2 },
+      { "order": 2, "answer": "세계", "syllables": 2 },
+      { "order": 3, "answer": "가치", "syllables": 2 }
+    ],
+    "full_sentence": "우수한 문자로 평가받는 한글은 1889년에 미국의 신문을 통해 세계에 처음 알려진 이후 지금까지 중요한 가치를 인정받고 있다."
+  },
+  "help_text": {
+    "전체 핵심": "이 글은 기사문으로 세계적으로 인정받는 한글의 우수성에 대해 이야기하고 있습니다. 따라서 이 글의 전체 핵심은 ‘한글의 우수성’입니다.",
+    "전체 중심 문장": "이 글의 중심 내용은 세계 곳곳에서 우수한 문자로 평가받는 한글의 우수성입니다. 따라서 한글의 우수성에 대한 내용들을 모두 포함하는 1문단의 마지막 문장이 이 글의 전체 중심 문장입니다.",
+    "내용 간추리기": "세계적으로 인정받은 한글의 우수성에 대한 내용을 시간의 흐름에 따라 간추릴 수 있습니다. 한글의 우수성에 대한 자세한 내용은 2~3문단에 제시되어 있습니다. 따라서 빈칸에는 각각 ‘신문’, ‘훈민정음’이 들어가야 합니다.",
+    "한 문장 정리하기": "글의 핵심과 중심 문장을 연결하여 한 문장으로 정리할 수 있습니다. 따라서 빈 곳에는 순서대로 ‘한글’, ‘세계’, ‘가치’가 들어가야 합니다."
+  }
+}

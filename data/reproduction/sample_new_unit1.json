@@ -1,0 +1,172 @@
+{
+  "project_id": "REPRO_TEST_001",
+  "target_book_id": "BOOK_001",
+  "theme": "Global Science, Nature & Everyday Discovery",
+  "cefr_level": "A1-A2",
+  "generated_without_pdf": true,
+  "units": [
+    {
+      "unit_id": "UNIT_001",
+      "new_title": "Sentences",
+      "new_theme": "Space & Young Explorers",
+      "pages": [
+        {
+          "page_id": "PAGE_014",
+          "printed_page": 2,
+          "layout_id": "TPL_UNIT_OPENER_LEFT",
+          "slots": {
+            "unit_number": 1,
+            "unit_title": "Sentences",
+            "photo_prompt": "Young astronomers setting up a brass telescope under a twilight mountain sky",
+            "objectives": [
+              "Recognize word order in a sentence",
+              "Spell common words with the sound of a in planet",
+              "Write about you and your science club"
+            ]
+          }
+        },
+        {
+          "page_id": "PAGE_015",
+          "printed_page": 3,
+          "layout_id": "TPL_UNIT_OPENER_RIGHT",
+          "slots": {
+            "photo_caption": "The Orion Youth Astronomy Club",
+            "freewrite_prompt": "Write five sentences about the students in the photo."
+          }
+        },
+        {
+          "page_id": "PAGE_016",
+          "printed_page": 4,
+          "layout_id": "TPL_GRAMMAR_INTRO",
+          "slots": {
+            "section_title": "GRAMMAR FOR WRITING",
+            "subsection_title": "What Is a Sentence?",
+            "intro_text": "A sentence is a group of words that",
+            "bullet_points": [
+              "has a complete idea",
+              "has a subject—the person or thing that does or is something",
+              "has a verb—the word that tells what the subject does or is"
+            ],
+            "closing_intro": "The subject is usually near the beginning of a sentence. The verb is usually in the middle of a sentence after the subject.",
+            "table_headers": ["SENTENCE", "SUBJECT", "VERB"],
+            "table_rows": [
+              ["I study stars and planets.", "I", "study"],
+              ["My team builds robots.", "My team", "builds"],
+              ["That rocket is fast.", "That rocket", "is"]
+            ],
+            "punctuation_note": "All sentences begin with a capital letter (S not s). A statement ends with a period (.). A question ends with a question mark (?). Periods and question marks are types of punctuation.",
+            "examples": [
+              "My favorite planet is Mars. (statement)",
+              "What is your favorite planet? (question)"
+            ],
+            "photo_caption": "Dr. Maya Lin is a planetary scientist. She studies ice on distant moons.",
+            "running_footer": "4   UNIT 1 • Sentences"
+          }
+        },
+        {
+          "page_id": "PAGE_021",
+          "printed_page": 9,
+          "layout_id": "TPL_VOCAB_GRID",
+          "slots": {
+            "section_title": "BUILDING BETTER VOCABULARY AND SPELLING",
+            "sound_focus": "Words with the Sound of a in Cat*",
+            "activity_number": 6,
+            "activity_title": "Which words do you know?",
+            "directions": "Read the words with the sound of a in cat. Follow the directions.",
+            "steps": [
+              "Notice the spelling patterns.",
+              "Check (✓) the words you know.",
+              "Look up new words in a dictionary.",
+              "Write the meanings in your notebook."
+            ],
+            "anchor_word": "planet",
+            "word_groups": [
+              {
+                "group": "GROUP 1: Words spelled with a",
+                "words": [
+                  {"word": "action", "aw": false}, {"word": "active", "aw": true}, {"word": "add", "aw": false},
+                  {"word": "after", "aw": false}, {"word": "analyze", "aw": true}, {"word": "angle", "aw": false},
+                  {"word": "animal", "aw": false}, {"word": "answer", "aw": false}, {"word": "atlas", "aw": false},
+                  {"word": "atom", "aw": false}, {"word": "back", "aw": false}, {"word": "balance", "aw": false},
+                  {"word": "band", "aw": false}, {"word": "battery", "aw": false}, {"word": "black", "aw": false},
+                  {"word": "camera", "aw": false}, {"word": "camp", "aw": false}, {"word": "can", "aw": false},
+                  {"word": "capsule", "aw": false}, {"word": "class", "aw": false}, {"word": "craft", "aw": false},
+                  {"word": "data", "aw": true}, {"word": "fact", "aw": false}, {"word": "fast", "aw": false},
+                  {"word": "galaxy", "aw": false}, {"word": "gas", "aw": false}, {"word": "glass", "aw": false},
+                  {"word": "gravity", "aw": false}, {"word": "hand", "aw": false}, {"word": "lab", "aw": false},
+                  {"word": "land", "aw": false}, {"word": "map", "aw": false}, {"word": "mass", "aw": false},
+                  {"word": "planet", "aw": false}, {"word": "scan", "aw": false}, {"word": "travel", "aw": false}
+                ]
+              },
+              {
+                "group": "GROUP 2: Words spelled with au",
+                "words": [
+                  {"word": "aunt", "aw": false}, {"word": "laugh", "aw": false}
+                ]
+              }
+            ],
+            "footnote": "*List adapted from: Academic Phonics Blueprint © 2026"
+          }
+        },
+        {
+          "page_id": "PAGE_024",
+          "printed_page": 12,
+          "layout_id": "TPL_SENTENCES_WORKSHOP",
+          "slots": {
+            "section_title": "BUILDING BETTER SENTENCES WITH VOCABULARY",
+            "activity_1_number": 12,
+            "activity_1_title": "Scrambled sentences",
+            "activity_1_directions": "Unscramble the words and phrases to write correct sentences. Use correct capital letters and punctuation.",
+            "scrambled_items": [
+              "my name / leo / is",
+              "a young scientist / i / am",
+              "i / astronomy / study",
+              "is very / bright / that galaxy",
+              "i like / my science lab / very much"
+            ],
+            "activity_2_number": 13,
+            "activity_2_title": "Finding and correcting mistakes",
+            "activity_2_directions": "Circle the mistake(s) in each sentence. The number in parentheses ( ) is the number of mistakes in that sentence. Then write the sentences correctly.",
+            "error_model": {
+              "wrong": "Mi favorite planet Mars. (2)",
+              "correct": "My favorite planet is Mars."
+            },
+            "error_items": [
+              "I stud space at school (2)",
+              "i also read about the moon (2)",
+              "the moon is very bright. (1)",
+              "a camera with Glass lenses is useful. (2)",
+              "I like science a lot (1)"
+            ],
+            "running_footer": "12   UNIT 1 • Sentences"
+          }
+        },
+        {
+          "page_id": "PAGE_026",
+          "printed_page": 14,
+          "layout_id": "TPL_WRITING_CLOZE",
+          "slots": {
+            "section_title": "WRITING",
+            "activity_number": 15,
+            "activity_title": "Completing a paragraph",
+            "directions": "Complete the paragraph with words from the box. Circle the letters that need to be capital letters. Add a period at the end of each sentence. Then copy the sentences on a separate piece of paper.",
+            "word_bank": ["and", "club", "I", "maps", "name", "planets", "study", "two"],
+            "paragraph_title": "My Science Club",
+            "cloze_segments": [
+              {"num": 1, "before": "my", "after": "is minji park"},
+              {"num": 2, "before": "", "after": "love space science"},
+              {"num": 3, "before": "i belong to a science", "after": "at school"},
+              {"num": 4, "before": "we", "after": "the night sky every Friday"},
+              {"num": 5, "before": "our lab has", "after": "large telescopes"},
+              {"num": 6, "before": "we draw star", "after": "in our notebooks"},
+              {"num": 7, "before": "we watch bright", "after": "moons"},
+              {"num": 8, "before": "mars and saturn are my favorite", "after": ""}
+            ],
+            "photo_caption": "Students mapping constellations at an observatory",
+            "running_footer": "14   UNIT 1 • Sentences"
+          }
+        }
+      ]
+    }
+  ]
+}

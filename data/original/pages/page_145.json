@@ -1,0 +1,687 @@
+{
+  "page_id": "PAGE_145",
+  "page_number": 145,
+  "printed_page": 133,
+  "unit_id": "UNIT_009",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 9.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_145.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.069
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Using Prepositional Phrases of PIace and Time Together",
+      "normalized_text": "Using Prepositional Phrases of PIace and Time Together",
+      "position": {
+        "x": 27.42,
+        "y": 23.02,
+        "width": 145.24,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "When a sentence has both a prepositional phrase of place and a prepositional phrase oftime,",
+      "normalized_text": "When a sentence has both a prepositional phrase of place and a prepositional phrase oftime,",
+      "position": {
+        "x": 26.91,
+        "y": 31.14,
+        "width": 149.64,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "you usually put the prepositional phrase ofplace first. (One way t0 remember this is thatp",
+      "normalized_text": "you usually put the prepositional phrase ofplace first. (One way t0 remember this is thatp",
+      "position": {
+        "x": 26.91,
+        "y": 36.22,
+        "width": 145.41,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "comes before t in the alphabet:place before time.)",
+      "normalized_text": "comes before t in the alphabet:place before time.)",
+      "position": {
+        "x": 26.91,
+        "y": 41.3,
+        "width": 80.41,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PREPOSITIONAL PHRASES OF",
+      "normalized_text": "PREPOSITIONAL PHRASES OF",
+      "position": {
+        "x": 30.3,
+        "y": 50.1,
+        "width": 48.58,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PREPOSITIONAL PHRASES OF",
+      "normalized_text": "PREPOSITIONAL PHRASES OF",
+      "position": {
+        "x": 108.34,
+        "y": 50.78,
+        "width": 48.24,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PLACE OR TIME",
+      "normalized_text": "PLACE OR TIME",
+      "position": {
+        "x": 30.3,
+        "y": 54.67,
+        "width": 24.88,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PLACE AND TIME",
+      "normalized_text": "PLACE AND TIME",
+      "position": {
+        "x": 108.34,
+        "y": 55.35,
+        "width": 26.75,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 90 tO my office. (place)",
+      "normalized_text": "1 90 tO my office. (place)",
+      "position": {
+        "x": 30.13,
+        "y": 59.92,
+        "width": 34.87,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "place",
+      "normalized_text": "place",
+      "position": {
+        "x": 117.81,
+        "y": 60.59,
+        "width": 8.29,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tlttle",
+      "normalized_text": "tlttle",
+      "position": {
+        "x": 135.08,
+        "y": 61.1,
+        "width": 7.62,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 90 at 7 a.m. (time)",
+      "normalized_text": "1 90 at 7 a.m. (time)",
+      "position": {
+        "x": 30.13,
+        "y": 64.49,
+        "width": 27.76,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "| 90 tO my office at 7 a.m.",
+      "normalized_text": "| 90 tO my office at 7 a.m.",
+      "position": {
+        "x": 108.34,
+        "y": 65.16,
+        "width": 37.07,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "He studies at 8 0'clock. (time)",
+      "normalized_text": "He studies at 8 0'clock. (time)",
+      "position": {
+        "x": 30.13,
+        "y": 70.75,
+        "width": 42.49,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "place",
+      "normalized_text": "place",
+      "position": {
+        "x": 128.48,
+        "y": 71.26,
+        "width": 8.29,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "He studies in the library. (place)",
+      "normalized_text": "He studies in the library. (place)",
+      "position": {
+        "x": 30.13,
+        "y": 75.32,
+        "width": 45.7,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "He studies in the librarv at 8 0'clock.",
+      "normalized_text": "He studies in the librarv at 8 0'clock.",
+      "position": {
+        "x": 108.34,
+        "y": 75.83,
+        "width": 52.98,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 8 Scrambled sentences",
+      "normalized_text": "ACTIVITY 8 Scrambled sentences",
+      "position": {
+        "x": 26.58,
+        "y": 89.2,
+        "width": 79.22,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unscramble the words to write sentences. Use correct capital letters and punctuation.",
+      "normalized_text": "Unscramble the words to write sentences. Use correct capital letters and punctuation.",
+      "position": {
+        "x": 26.58,
+        "y": 97.32,
+        "width": 135.42,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. we to went in 1이* 1999",
+      "normalized_text": "1. we to went in 1이* 1999",
+      "position": {
+        "x": 28.44,
+        "y": 108.66,
+        "width": 48.75,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. supermarket saturday vegetables at mother 飜1 my buys the mornings",
+      "normalized_text": "2. supermarket saturday vegetables at mother 飜1 my buys the mornings",
+      "position": {
+        "x": 28.1,
+        "y": 126.94,
+        "width": 116.46,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. the the melissa library in at afternoon i and study",
+      "normalized_text": "3. the the melissa library in at afternoon i and study",
+      "position": {
+        "x": 27.93,
+        "y": 145.05,
+        "width": 85.48,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. 1 students lunch in from eat noon tO the cafeteria p.m.",
+      "normalized_text": "4. 1 students lunch in from eat noon tO the cafeteria p.m.",
+      "position": {
+        "x": 27.76,
+        "y": 163.33,
+        "width": 93.95,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. want t0 i new study english in york in 2020",
+      "normalized_text": "5. want t0 i new study english in york in 2020",
+      "position": {
+        "x": 27.76,
+        "y": 181.61,
+        "width": 75.67,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. in we tO move apartment november plan tO another",
+      "normalized_text": "6. in we tO move apartment november plan tO another",
+      "position": {
+        "x": 27.59,
+        "y": 199.72,
+        "width": 89.38,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Beginning a Sentence with a Prepositional Phrase",
+      "normalized_text": "Beginning a Sentence with a Prepositional Phrase",
+      "position": {
+        "x": 25.9,
+        "y": 222.06,
+        "width": 130.51,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "You can begin a sentence with a prepositional phrase. Use comma after a prepositional phrase",
+      "normalized_text": "You can begin a sentence with a prepositional phrase. Use comma after a prepositional phrase",
+      "position": {
+        "x": 25.56,
+        "y": 230.18,
+        "width": 154.38,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "at the beginning Of a sentence.",
+      "normalized_text": "at the beginning Of a sentence.",
+      "position": {
+        "x": 25.73,
+        "y": 235.26,
+        "width": 49.43,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln Japan, people drive on the left side of the road.",
+      "normalized_text": "ln Japan, people drive on the left side of the road.",
+      "position": {
+        "x": 32.84,
+        "y": 243.73,
+        "width": 80.41,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PeopIe drive 예 the left side Of the road in Japan.",
+      "normalized_text": "PeopIe drive 예 the left side Of the road in Japan.",
+      "position": {
+        "x": 32.84,
+        "y": 248.8,
+        "width": 79.56,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln ApriI, Japanese students start school.",
+      "normalized_text": "ln ApriI, Japanese students start school.",
+      "position": {
+        "x": 32.84,
+        "y": 254.05,
+        "width": 65.17,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Japanese students start schO이 in April.",
+      "normalized_text": "Japanese students start schO이 in April.",
+      "position": {
+        "x": 32.5,
+        "y": 259.13,
+        "width": 64.49,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "133",
+      "normalized_text": "133",
+      "position": {
+        "x": 197.71,
+        "y": 276.22,
+        "width": 5.08,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

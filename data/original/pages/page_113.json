@@ -1,0 +1,302 @@
+{
+  "page_id": "PAGE_113",
+  "page_number": 113,
+  "printed_page": 101,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_VOCAB",
+  "page_type": "vocabulary_activity",
+  "pedagogical_purpose": "Spelling pattern drills and vocabulary contextualization for Unit 7.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_113.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.188
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 9 Matching",
+      "normalized_text": "ACTIVITY 9 Matching",
+      "position": {
+        "x": 25.22,
+        "y": 24.54,
+        "width": 49.26,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "vocab_box_header",
+      "content_type": "label",
+      "original_text": "Match each picture with a word from the Words to Know list.",
+      "normalized_text": "Match each picture with a word from the Words to Know list.",
+      "position": {
+        "x": 25.22,
+        "y": 32.67,
+        "width": 100.21,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 10 Spelling words with the sound Of e in eat",
+      "normalized_text": "ACTIVITY 10 Spelling words with the sound Of e in eat",
+      "position": {
+        "x": 25.22,
+        "y": 196.67,
+        "width": 128.31,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Fi11 in the missing letters to spell words with the sound of e in eat. Then copy each word.",
+      "normalized_text": "Fi11 in the missing letters to spell words with the sound of e in eat. Then copy each word.",
+      "position": {
+        "x": 25.39,
+        "y": 204.8,
+        "width": 143.71,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ple",
+      "normalized_text": "ple",
+      "position": {
+        "x": 55.35,
+        "y": 215.29,
+        "width": 4.74,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. ninet",
+      "normalized_text": "6. ninet",
+      "position": {
+        "x": 107.15,
+        "y": 215.46,
+        "width": 13.37,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. ninet",
+      "normalized_text": "2. ninet",
+      "position": {
+        "x": 27.08,
+        "y": 224.6,
+        "width": 13.71,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. mon",
+      "normalized_text": "7. mon",
+      "position": {
+        "x": 107.15,
+        "y": 224.43,
+        "width": 12.36,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ZZa",
+      "normalized_text": "ZZa",
+      "position": {
+        "x": 55.35,
+        "y": 234.59,
+        "width": 5.25,
+        "height": 1.86,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. m",
+      "normalized_text": "10. m",
+      "position": {
+        "x": 105.29,
+        "y": 251.51,
+        "width": 10.16,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "101",
+      "normalized_text": "101",
+      "position": {
+        "x": 197.88,
+        "y": 276.56,
+        "width": 4.57,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_113_06",
+      "type": "photo_or_illustration",
+      "x_mm": 25.22,
+      "y_mm": 39.94,
+      "width_mm": 56.37,
+      "height_mm": 37.57,
+      "coverage_ratio": 0.034
+    },
+    {
+      "region_id": "IMG_113_05",
+      "type": "photo_or_illustration",
+      "x_mm": 103.6,
+      "y_mm": 43.5,
+      "width_mm": 35.89,
+      "height_mm": 33.68,
+      "coverage_ratio": 0.019
+    },
+    {
+      "region_id": "IMG_113_04",
+      "type": "photo_or_illustration",
+      "x_mm": 25.22,
+      "y_mm": 90.89,
+      "width_mm": 56.54,
+      "height_mm": 37.74,
+      "coverage_ratio": 0.034
+    },
+    {
+      "region_id": "IMG_113_03",
+      "type": "photo_or_illustration",
+      "x_mm": 103.77,
+      "y_mm": 91.23,
+      "width_mm": 56.88,
+      "height_mm": 37.24,
+      "coverage_ratio": 0.034
+    },
+    {
+      "region_id": "IMG_113_02",
+      "type": "photo_or_illustration",
+      "x_mm": 103.77,
+      "y_mm": 135.4,
+      "width_mm": 56.71,
+      "height_mm": 43.67,
+      "coverage_ratio": 0.04
+    },
+    {
+      "region_id": "IMG_113_01",
+      "type": "photo_or_illustration",
+      "x_mm": 37.07,
+      "y_mm": 143.02,
+      "width_mm": 32.67,
+      "height_mm": 34.36,
+      "coverage_ratio": 0.018
+    }
+  ]
+}

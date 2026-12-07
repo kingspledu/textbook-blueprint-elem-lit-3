@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://textbook-blueprint.local/schemas/asset.schema.json",
+  "title": "Textbook Asset Manifest Schema",
+  "type": "object",
+  "required": ["book_id", "assets"],
+  "properties": {
+    "book_id": { "type": "string" },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "asset_id",
+          "asset_layer",
+          "asset_type",
+          "file_path",
+          "usage_rights",
+          "verification_status"
+        ],
+        "properties": {
+          "asset_id": { "type": "string" },
+          "asset_layer": { "type": "string", "enum": ["source_assets", "generated_assets", "licensed_assets"] },
+          "source_pdf_page": { "type": ["integer", "null"] },
+          "printed_page_number": { "type": ["integer", "null"] },
+          "asset_type": { "type": "string" },
+          "file_path": { "type": "string" },
+          "width": { "type": ["integer", "null"] },
+          "height": { "type": ["integer", "null"] },
+          "aspect_ratio": { "type": ["number", "null"] },
+          "caption": { "type": ["string", "null"] },
+          "used_by_component": { "type": ["string", "null"] },
+          "usage_rights": { "type": "string" },
+          "verification_status": { "type": "string" }
+        }
+      }
+    }
+  }
+}

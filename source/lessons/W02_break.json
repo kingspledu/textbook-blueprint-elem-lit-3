@@ -1,0 +1,58 @@
+{
+  "book_id": "MGB_ELEM_LIT_ONE_SENTENCE_BASIC_3",
+  "activity_id": "W02_BREAK",
+  "week": 2,
+  "section_label": "쉬어가기",
+  "activity_title": "뜻이 다양해, 다의어 퀴즈!",
+  "instructions": "세 문장의 빈 곳에 공통으로 들어갈 알맞은 말을 □ 안에 쓰세요.",
+  "pages": {
+    "activity": 68,
+    "activity_pdf": 28,
+    "answer": 105,
+    "answer_pdf": 65
+  },
+  "items": [
+    {
+      "item_number": 1,
+      "illustration_description": "축구 경기에서 상대편이 골을 넣어 골키퍼가 막지 못하고 수비수들이 놀라는 장면",
+      "questions": [
+        "상대편에게 한 골을 ________.",
+        "음식을 골고루 ________.",
+        "운동을 하기로 마음을 ________."
+      ],
+      "answer": "먹는다/먹었다",
+      "accepted_answers": ["먹는다", "먹었다", "먹다"]
+    },
+    {
+      "item_number": 2,
+      "illustration_description": "화창한 햇볕 아래 빨랫줄에 빨래가 널려 있고 아이가 '날씨가 아주 화창하네!'라고 말하는 장면",
+      "questions": [
+        "날씨가 맑아 빨래가 잘 ________.",
+        "입술이 바짝바짝 ________.",
+        "달리기를 했더니 목이 ________."
+      ],
+      "answer": "마른다/말랐다",
+      "accepted_answers": ["마른다", "말랐다", "마르다"]
+    },
+    {
+      "item_number": 3,
+      "illustration_description": "시장에서 상인이 '3천원이요.'라고 하자 손님이 '2천원에 해 주세요.'라고 흥정하는 장면",
+      "questions": [
+        "시장에서 물건 값을 ________.",
+        "사과의 껍질을 ________.",
+        "정원의 잔디를 ________."
+      ],
+      "answer": "깎는다/깎았다",
+      "accepted_answers": ["깎는다", "깎았다", "깎다"]
+    }
+  ],
+  "help_text": "정답은 현재형, 과거형 모두 가능하므로, 두 가지 중 한 가지로 썼을 경우에도 정답으로 처리합니다. 또한 ‘먹다’, ‘마르다’, ‘깎다’의 기본형도 가능합니다.",
+  "source_verification": {
+    "text_verified": true,
+    "layout_verified": true,
+    "verification_method": "direct_visual_inspection_of_rendered_pdf_pages_28_65",
+    "notes": [
+      "정답과 해설 105쪽(PDF 65쪽)과 전 문항 대조 완료."
+    ]
+  }
+}

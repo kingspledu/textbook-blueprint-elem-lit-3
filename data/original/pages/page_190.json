@@ -1,0 +1,197 @@
+{
+  "page_id": "PAGE_190",
+  "page_number": 190,
+  "printed_page": 178,
+  "unit_id": "UNIT_012",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_left",
+  "pedagogical_purpose": "Unit 12 left opener with hero photo and 3 core learning objectives.",
+  "layout_id": "TPL_UNIT_OPENER_LEFT",
+  "source_image": "assets/original_pages/page_190.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.891
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "12",
+      "normalized_text": "12",
+      "position": {
+        "x": 27.93,
+        "y": 27.59,
+        "width": 14.39,
+        "height": 8.97,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "omplexsentences",
+      "normalized_text": "omplexsentences",
+      "position": {
+        "x": 58.74,
+        "y": 28.1,
+        "width": 84.81,
+        "height": 12.19,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "OB』ECTIVES",
+      "normalized_text": "OB』ECTIVES",
+      "position": {
+        "x": 27.76,
+        "y": 244.4,
+        "width": 29.12,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "• Recognize dependent and independent clauses",
+      "normalized_text": "• Recognize dependent and independent clauses",
+      "position": {
+        "x": 63.65,
+        "y": 244.74,
+        "width": 89.21,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "• Write complex sentences",
+      "normalized_text": "• Write complex sentences",
+      "position": {
+        "x": 63.65,
+        "y": 250.33,
+        "width": 48.41,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "• SpeII common words with the sound Of OO in wood",
+      "normalized_text": "• SpeII common words with the sound Of OO in wood",
+      "position": {
+        "x": 63.65,
+        "y": 255.91,
+        "width": 95.64,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "• Write about your first jOb",
+      "normalized_text": "• Write about your first jOb",
+      "position": {
+        "x": 63.48,
+        "y": 261.67,
+        "width": 47.57,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "178",
+      "normalized_text": "178",
+      "position": {
+        "x": 8.13,
+        "y": 277.07,
+        "width": 4.91,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_190_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.9,
+      "height_mm": 297.04,
+      "coverage_ratio": 0.891
+    }
+  ]
+}

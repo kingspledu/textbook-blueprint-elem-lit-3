@@ -1,0 +1,34 @@
+{
+  "answer_id": "ANSWER_W03D05",
+  "lesson_id": "W03D05",
+  "source_answer_pdf_page": 68,
+  "source_answer_printed_page": 108,
+  "passage_title": "역사 왜곡, 더 이상은 안 됩니다!",
+  "passage_printed_pages": [78, 79],
+  "core_content_answers": [
+    { "row": "1", "keyword_answer": "역사", "main_sentence_blank_answers": ["사실", "기록"] },
+    { "row": "2", "keyword_answer": "역사 왜곡", "main_sentence_blank_answers": ["과장된"] },
+    { "row": "3", "keyword_answer": "중국", "main_sentence_blank_answers": ["일본과 중국입니다."] },
+    { "row": "4", "keyword_answer": "역사 왜곡 바로잡기", "main_sentence_blank_answers": ["우리", "역사"] },
+    { "row": "전체", "keyword_answer": "역사 왜곡", "main_sentence_blank_answers": ["왜곡된 역사를 바로잡아야 합니다."] }
+  ],
+  "summary_organizer_answers": [
+    { "slot": "root_1", "answer": "역사", "syllables": 2 },
+    { "slot": "root_2", "answer": "왜곡", "syllables": 2 },
+    { "slot": "sub_1_country", "answer": "일본", "syllables": 2 },
+    { "slot": "sub_1_detail", "answer": "침략", "syllables": 2 },
+    { "slot": "sub_2_country", "answer": "중국", "syllables": 2 },
+    { "slot": "sub_2_detail", "answer": "동북", "syllables": 2 }
+  ],
+  "one_sentence_answer": {
+    "prefix": "일본과 중국의 역사 왜곡을 막기 위해서는",
+    "blank_answer": "우리의 역사를 바로 알아야 하고, 왜곡된 역사를 바로잡아야 합니다.",
+    "full_sentence": "일본과 중국의 역사 왜곡을 막기 위해서는 우리의 역사를 바로 알아야 하고, 왜곡된 역사를 바로잡아야 합니다."
+  },
+  "help_text": {
+    "전체 핵심": "이 글은 역사 왜곡의 의미와 역사 왜곡을 막기 위해 노력해야 한다는 내용을 담은 논설문입니다. 따라서 이 글의 전체 핵심은 ‘역사 왜곡’입니다.",
+    "전체 중심 문장": "이 글은 논설문이므로 글쓴이의 주장을 대표하는 4문단의 두 번째 문장이 전체 중심 문장입니다.",
+    "내용 간추리기": "이 글의 내용을 역사를 왜곡하는 나라와 역사 왜곡을 막는 방법으로 간추릴 수 있습니다. 3문단에서 역사를 왜곡하는 나라에 대해 이야기하고 있습니다. 또한 4문단에서 역사 왜곡을 막기 위해 우리가 대처해야 할 방법을 제시하고 있습니다.",
+    "한 문장 정리하기": "빈 곳에는 일본과 중국의 역사 왜곡을 막기 위해서 우리가 어떻게 해야 하는지에 대한 내용이 들어가야 합니다. 예시 정답 외에도 4문단에 제시된 ‘우리의 역사를 바로 알고, 역사를 왜곡하는 나라의 역사도 공부해 무엇이 왜곡인지 알아야 한다.’는 내용처럼, 역사를 막기 위한 노력에 대해 정리되었을 경우, 정답으로 처리합니다."
+  }
+}

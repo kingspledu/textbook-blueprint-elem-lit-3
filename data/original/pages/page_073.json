@@ -1,14 +1,24 @@
 {
   "page_id": "PAGE_073",
-  "scan_index": 73,
-  "printed_page_number": 73,
-  "unit_id": "UNIT_002",
-  "day_number": 7,
-  "page_type": "drill",
-  "page_purpose": "Continuation of Day 7 Response Drill (Nationalities), cue/response items 5-13",
-  "is_blank": false,
-  "running_header": "DAY · 7",
-  "running_footer": "UNIT · 2 | 73",
+  "page_number": 73,
+  "printed_page": 61,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_production",
+  "pedagogical_purpose": "Independent paragraph writing, peer editing, additional topics, and test prep for Unit 4.",
+  "layout_id": "TPL_WRITING_PRODUCTION",
+  "source_image": "assets/original_pages/page_073.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.034
+  },
   "reading_order": [
     "BLOCK_001",
     "BLOCK_002",
@@ -29,535 +39,429 @@
     "BLOCK_017",
     "BLOCK_018",
     "BLOCK_019",
-    "BLOCK_020"
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022"
   ],
   "text_blocks": [
     {
       "block_id": "BLOCK_001",
-      "section_id": "SEC_001",
-      "component_type": "running_header",
-      "content_type": "navigation",
-      "speaker": null,
-      "original_text": "DAY · 7",
-      "normalized_text": "DAY · 7",
-      "position_pct": {
-        "x": 80,
-        "y": 5,
-        "w": 10,
-        "h": 2
-      },
-      "style_id": "STYLE_RUNNING_HEADER",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__RUNNING_HEADER_01",
-      "position_mm": {
-        "x": 145.6,
-        "y": 12.9,
-        "width": 18.2,
-        "height": 5.1,
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 18 Guided writing",
+      "normalized_text": "ACTIVITY 18 Guided writing",
+      "position": {
+        "x": 24.71,
+        "y": 21.83,
+        "width": 65.0,
+        "height": 5.25,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_002",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "5. Ivan - Russia\n- Moscow",
-      "normalized_text": "5. Ivan - Russia - Moscow",
-      "position_pct": {
-        "x": 14,
-        "y": 9,
-        "w": 20,
-        "h": 4
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_01",
-      "position_mm": {
-        "x": 25.5,
-        "y": 23.1,
-        "width": 36.4,
-        "height": 10.3,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write the paragraph from Activity 17 again, but make the changes listed below.",
+      "normalized_text": "Write the paragraph from Activity 17 again, but make the changes listed below.",
+      "position": {
+        "x": 24.71,
+        "y": 29.79,
+        "width": 129.16,
+        "height": 4.74,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_003",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Is Ivan from Russia?\nYes, he's Russian. He's from\nMoscow.",
-      "normalized_text": "Is Ivan from Russia?\nYes, he's Russian. He's from Moscow.",
-      "position_pct": {
-        "x": 49,
-        "y": 10,
-        "w": 33,
-        "h": 6
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_01",
-      "position_mm": {
-        "x": 89.2,
-        "y": 25.7,
-        "width": 60.1,
-        "height": 15.4,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Title:",
+      "normalized_text": "Title:",
+      "position": {
+        "x": 24.71,
+        "y": 38.76,
+        "width": 8.97,
+        "height": 3.05,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_004",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "6. Leo - South Africa\n- Cape Town",
-      "normalized_text": "6. Leo - South Africa - Cape Town",
-      "position_pct": {
-        "x": 14,
-        "y": 19,
-        "w": 26,
-        "h": 4
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_02",
-      "position_mm": {
-        "x": 25.5,
-        "y": 48.8,
-        "width": 47.3,
-        "height": 10.3,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change Saudi Arabia tO the United States.",
+      "normalized_text": "Change Saudi Arabia tO the United States.",
+      "position": {
+        "x": 50.44,
+        "y": 38.59,
+        "width": 66.19,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_005",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Is Leo from South Africa?\nYes, he's South African. He's from\nCape Town.",
-      "normalized_text": "Is Leo from South Africa?\nYes, he's South African. He's from Cape Town.",
-      "position_pct": {
-        "x": 49,
-        "y": 19,
-        "w": 38,
-        "h": 7
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_02",
-      "position_mm": {
-        "x": 89.2,
-        "y": 48.8,
-        "width": 69.2,
-        "height": 18.0,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 1:",
+      "normalized_text": "Sentence 1:",
+      "position": {
+        "x": 25.05,
+        "y": 43.84,
+        "width": 18.62,
+        "height": 3.22,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_006",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "7. Young-soo - Korea\n- Seoul",
-      "normalized_text": "7. Young-soo - Korea - Seoul",
-      "position_pct": {
-        "x": 14,
-        "y": 29,
-        "w": 27,
-        "h": 4
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_03",
-      "position_mm": {
-        "x": 25.5,
-        "y": 74.5,
-        "width": 49.1,
-        "height": 10.3,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change Saudi Arabia to the United States. Make this same change tO sentences 3,",
+      "normalized_text": "Change Saudi Arabia to the United States. Make this same change tO sentences 3,",
+      "position": {
+        "x": 50.61,
+        "y": 43.33,
+        "width": 129.49,
+        "height": 4.57,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_007",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Is Young-soo from Korea?\nYes, he's Korean. He's from Seoul.",
-      "normalized_text": "Is Young-soo from Korea?\nYes, he's Korean. He's from Seoul.",
-      "position_pct": {
-        "x": 49,
-        "y": 29,
-        "w": 38,
-        "h": 5
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_03",
-      "position_mm": {
-        "x": 89.2,
-        "y": 74.5,
-        "width": 69.2,
-        "height": 12.9,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5, 6, and 8. Use a capital letter on the in sentences 1 and 8.",
+      "normalized_text": "5, 6, and 8. Use a capital letter on the in sentences 1 and 8.",
+      "position": {
+        "x": 50.44,
+        "y": 48.41,
+        "width": 93.44,
+        "height": 4.57,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_008",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "8. Gina - Italy\n- Rome",
-      "normalized_text": "8. Gina - Italy - Rome",
-      "position_pct": {
-        "x": 14,
-        "y": 37,
-        "w": 18,
-        "h": 4
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_04",
-      "position_mm": {
-        "x": 25.5,
-        "y": 95.1,
-        "width": 32.8,
-        "height": 10.3,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 2:",
+      "normalized_text": "Sentence 2:",
+      "position": {
+        "x": 25.05,
+        "y": 54.16,
+        "width": 18.62,
+        "height": 3.22,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_009",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Is Gina from Italy?\nYes, she's Italian. She's from Rome.",
-      "normalized_text": "Is Gina from Italy?\nYes, she's Italian. She's from Rome.",
-      "position_pct": {
-        "x": 49,
-        "y": 37,
-        "w": 39,
-        "h": 5
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_04",
-      "position_mm": {
-        "x": 89.2,
-        "y": 95.1,
-        "width": 71.0,
-        "height": 12.9,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change the MiddIe East to North America. Make this same change to sentence 8.",
+      "normalized_text": "Change the MiddIe East to North America. Make this same change to sentence 8.",
+      "position": {
+        "x": 50.61,
+        "y": 53.48,
+        "width": 128.99,
+        "height": 4.74,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_010",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "9. Teresa - Mexico\n- Mexico City",
-      "normalized_text": "9. Teresa - Mexico - Mexico City",
-      "position_pct": {
-        "x": 14,
-        "y": 45,
-        "w": 23,
-        "h": 4
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_05",
-      "position_mm": {
-        "x": 25.5,
-        "y": 115.7,
-        "width": 41.9,
-        "height": 10.3,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 3:",
+      "normalized_text": "Sentence 3:",
+      "position": {
+        "x": 25.22,
+        "y": 59.24,
+        "width": 18.45,
+        "height": 3.22,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_011",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Is Teresa from Mexico?\nYes, she's Mexican. She's from\nMexico City.",
-      "normalized_text": "Is Teresa from Mexico?\nYes, she's Mexican. She's from Mexico City.",
-      "position_pct": {
-        "x": 49,
-        "y": 45,
-        "w": 35,
-        "h": 6
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_05",
-      "position_mm": {
-        "x": 89.2,
-        "y": 115.7,
-        "width": 63.7,
-        "height": 15.4,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change Jeddah to Los Angeles and Riyadh to Washington, DC.",
+      "normalized_text": "Change Jeddah to Los Angeles and Riyadh to Washington, DC.",
+      "position": {
+        "x": 50.61,
+        "y": 58.9,
+        "width": 97.67,
+        "height": 4.4,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_012",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "10. Pedro - Brazil\n- Rio de Janeiro",
-      "normalized_text": "10. Pedro - Brazil - Rio de Janeiro",
-      "position_pct": {
-        "x": 13,
-        "y": 55,
-        "w": 23,
-        "h": 4
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_06",
-      "position_mm": {
-        "x": 23.7,
-        "y": 141.4,
-        "width": 41.9,
-        "height": 10.3,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 4:",
+      "normalized_text": "Sentence 4:",
+      "position": {
+        "x": 25.22,
+        "y": 64.49,
+        "width": 18.45,
+        "height": 3.05,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_013",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Is Pedro from Brazil?\nYes, he's Brazilian. He's from\nRio de Janeiro.",
-      "normalized_text": "Is Pedro from Brazil?\nYes, he's Brazilian. He's from Rio de Janeiro.",
-      "position_pct": {
-        "x": 49,
-        "y": 55,
-        "w": 33,
-        "h": 6
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_06",
-      "position_mm": {
-        "x": 89.2,
-        "y": 141.4,
-        "width": 60.1,
-        "height": 15.4,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ChangeJeddah to Los Angeles. Change Red Sea to Pacific Ocean.",
+      "normalized_text": "ChangeJeddah to Los Angeles. Change Red Sea to Pacific Ocean.",
+      "position": {
+        "x": 50.61,
+        "y": 63.98,
+        "width": 101.56,
+        "height": 4.4,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_014",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "11. Indira - India\n- New Delhi",
-      "normalized_text": "11. Indira - India - New Delhi",
-      "position_pct": {
-        "x": 13,
-        "y": 65,
-        "w": 20,
-        "h": 4
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_07",
-      "position_mm": {
-        "x": 23.7,
-        "y": 167.1,
-        "width": 36.4,
-        "height": 10.3,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 6:",
+      "normalized_text": "Sentence 6:",
+      "position": {
+        "x": 25.22,
+        "y": 69.56,
+        "width": 18.45,
+        "height": 3.22,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_015",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Is Indira from India?\nYes, she's Indian. She's from\nNew Delhi.",
-      "normalized_text": "Is Indira from India?\nYes, she's Indian. She's from New Delhi.",
-      "position_pct": {
-        "x": 49,
-        "y": 65,
-        "w": 32,
-        "h": 6
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_07",
-      "position_mm": {
-        "x": 89.2,
-        "y": 167.1,
-        "width": 58.2,
-        "height": 15.4,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change Riyadh to Washington, DC.",
+      "normalized_text": "Change Riyadh to Washington, DC.",
+      "position": {
+        "x": 50.61,
+        "y": 69.39,
+        "width": 56.37,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_016",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "12. Mingming - China\n- Beijing",
-      "normalized_text": "12. Mingming - China - Beijing",
-      "position_pct": {
-        "x": 13,
-        "y": 75,
-        "w": 27,
-        "h": 4
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_08",
-      "position_mm": {
-        "x": 23.7,
-        "y": 192.8,
-        "width": 49.1,
-        "height": 10.3,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change center tO east.",
+      "normalized_text": "Change center tO east.",
+      "position": {
+        "x": 50.61,
+        "y": 74.47,
+        "width": 34.36,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_017",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Is Mingming from China?\nYes, he's Chinese. He's from Beijing.",
-      "normalized_text": "Is Mingming from China?\nYes, he's Chinese. He's from Beijing.",
-      "position_pct": {
-        "x": 49,
-        "y": 75,
-        "w": 40,
-        "h": 5
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_08",
-      "position_mm": {
-        "x": 89.2,
-        "y": 192.8,
-        "width": 72.8,
-        "height": 12.9,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 7:",
+      "normalized_text": "Sentence 7:",
+      "position": {
+        "x": 25.22,
+        "y": 74.64,
+        "width": 18.62,
+        "height": 3.22,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_018",
-      "section_id": "SEC_002",
-      "component_type": "drill_cue",
-      "content_type": "cue",
-      "speaker": null,
-      "original_text": "13. Britt - Sweden\n- Stockholm",
-      "normalized_text": "13. Britt - Sweden - Stockholm",
-      "position_pct": {
-        "x": 13,
-        "y": 83,
-        "w": 23,
-        "h": 4
-      },
-      "style_id": "STYLE_DRILL_CUE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_CUE_09",
-      "position_mm": {
-        "x": 23.7,
-        "y": 213.3,
-        "width": 41.9,
-        "height": 10.3,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 8:",
+      "normalized_text": "Sentence 8:",
+      "position": {
+        "x": 25.22,
+        "y": 79.89,
+        "width": 18.62,
+        "height": 3.05,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_019",
-      "section_id": "SEC_002",
-      "component_type": "drill_response",
-      "content_type": "sentence",
-      "speaker": null,
-      "original_text": "Is Britt from Sweden?\nYes, she's Swedish. She's from\nStockholm.",
-      "normalized_text": "Is Britt from Sweden?\nYes, she's Swedish. She's from Stockholm.",
-      "position_pct": {
-        "x": 49,
-        "y": 83,
-        "w": 35,
-        "h": 6
-      },
-      "style_id": "STYLE_BODY_REGULAR",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__DRILL_RESPONSE_09",
-      "position_mm": {
-        "x": 89.2,
-        "y": 213.3,
-        "width": 63.7,
-        "height": 15.4,
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change 727M t0 people•",
+      "normalized_text": "Change 727M t0 people•",
+      "position": {
+        "x": 50.78,
+        "y": 79.72,
+        "width": 35.72,
+        "height": 4.23,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     },
     {
       "block_id": "BLOCK_020",
-      "section_id": "SEC_003",
-      "component_type": "footer",
-      "content_type": "navigation",
-      "speaker": null,
-      "original_text": "UNIT · 2  73",
-      "normalized_text": "UNIT · 2 | 73",
-      "position_pct": {
-        "x": 77,
-        "y": 91,
-        "w": 15,
-        "h": 3
-      },
-      "style_id": "STYLE_FOOTER_PAGE",
-      "confidence": "high",
-      "slot_id": "LAYOUT_DRILL__FOOTER_01",
-      "position_mm": {
-        "x": 140.1,
-        "y": 233.9,
-        "width": 27.3,
-        "height": 7.7,
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 19 Writing sentences",
+      "normalized_text": "ACTIVITY 19 Writing sentences",
+      "position": {
+        "x": 25.39,
+        "y": 154.7,
+        "width": 73.47,
+        "height": 5.25,
         "unit": "mm"
-      }
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write five tO ten sentences on a separate piece ofpaper. Write about tWO cities in the same",
+      "normalized_text": "Write five tO ten sentences on a separate piece ofpaper. Write about tWO cities in the same",
+      "position": {
+        "x": 25.39,
+        "y": 162.48,
+        "width": 147.1,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "country. For help, you can follow the examples in Activity 17 and Activity 18.",
+      "normalized_text": "country. For help, you can follow the examples in Activity 17 and Activity 18.",
+      "position": {
+        "x": 25.56,
+        "y": 167.39,
+        "width": 125.94,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
     }
   ],
-  "visual_elements": [],
-  "handwritten_annotations": [],
-  "layout_notes": "Clean recto page continuing Response Drill (Nationalities) in two columns (cues on left, Q&A responses on right) for items 5-13.",
-  "extraction_method": "gemini_direct_vision",
-  "raw_page_type": "drill",
-  "layout_id": "LAYOUT_DRILL",
-  "source_asset": {
-    "asset_id": "ASSET_PAGE_073",
-    "image_path": "assets/original_pages/page_073.png",
-    "scan_width_pt": 664.0,
-    "scan_height_pt": 1000.0,
-    "scan_width_mm": 234.24,
-    "scan_height_mm": 352.78,
-    "rendered_px": [
-      996,
-      1500
-    ],
-    "orientation": "portrait",
-    "canonical_trim_mm": {
-      "width": 182.0,
-      "height": 257.0
-    }
-  },
-  "canonical_reading_order_index": 71,
-  "is_duplicate_scan": false,
-  "duplicate_of_scan_index": null,
-  "is_swapped_scan": false
+  "image_regions": []
 }

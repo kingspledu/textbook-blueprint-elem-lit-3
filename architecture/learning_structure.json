@@ -1,0 +1,28 @@
+{
+  "learning_cycle": [
+    { "step": 1, "name": "지문 읽기", "page_type": "READING_PASSAGE" },
+    { "step": 2, "name": "문단별 핵심 낱말 및 중심 문장 파악", "page_type": "NOTE_SUMMARY_WORKSHEET", "section": "SEC_CORE_CONTENT" },
+    { "step": 3, "name": "글 전체의 중심 내용 확인", "page_type": "NOTE_SUMMARY_WORKSHEET", "section": "SEC_CORE_CONTENT" },
+    { "step": 4, "name": "내용 간추리기", "page_type": "NOTE_SUMMARY_WORKSHEET", "section": "SEC_SUMMARY_ORGANIZER" },
+    { "step": 5, "name": "핵심 정보를 시각적 구조로 정리", "page_type": "NOTE_SUMMARY_WORKSHEET", "section": "SEC_SUMMARY_ORGANIZER" },
+    { "step": 6, "name": "글 전체를 한 문장으로 정리", "page_type": "NOTE_SUMMARY_WORKSHEET", "section": "SEC_ONE_SENTENCE" }
+  ],
+  "organizer_types": [
+    "classification_tree",
+    "sequence_flow",
+    "comparison_matrix",
+    "cause_and_effect",
+    "problem_and_solution",
+    "concept_and_evidence",
+    "hierarchical_outline"
+  ],
+  "genre_structures": {
+    "설명문": ["개념 제시", "특징", "종류", "원인·결과", "사례"],
+    "기사문": ["사건·사실 소개", "핵심 정보", "배경", "의미"],
+    "논설문": ["문제 제기", "주장", "근거", "해결 또는 촉구"],
+    "감상문": ["대상 소개", "인상 깊은 내용", "느낌·생각"],
+    "기행문": ["여행 동기", "장소·경험의 순서", "관찰·느낌"],
+    "대화문": ["화자 구분", "발화 순서", "질문·답변", "결론"],
+    "생활문": ["생활 속 상황", "경험", "문제 인식", "생각"]
+  }
+}
