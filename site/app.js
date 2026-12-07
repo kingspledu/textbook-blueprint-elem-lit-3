@@ -663,9 +663,10 @@ function renderVisualPipeline(el) {
     </div>
 
     <div class="card" style="margin-bottom:16px;">
-      <h2>고정 실사 캐스트 8인 요약 (design/characters.json)</h2>
+      <h2>전체 8인 키 비교 라인업 (실사 35mm 스튜디오 생성 완료)</h2>
+      <a href="character-consistency.html"><img src="assets/characters/HEIGHT_LINEUP_8.jpg" style="width:100%;border-radius:8px;border:1px solid var(--border);margin-bottom:12px;" alt="8인 키 비교 라인업" /></a>
       <table class="data-table">
-        <thead><tr><th>ID</th><th>이름 / 역할</th><th>연령</th><th>신장</th><th>등장 구간</th></tr></thead>
+        <thead><tr><th>ID</th><th>이름 / 역할</th><th>연령</th><th>신장</th><th>시트 상태</th></tr></thead>
         <tbody>
           ${chars.map(c => `
             <tr>
@@ -673,11 +674,23 @@ function renderVisualPipeline(el) {
               <td><b>${esc(c.name_ko)}</b><div style="font-size:11.5px;color:var(--muted);">${esc(c.role)}</div></td>
               <td>${esc(c.age)}</td>
               <td><span class="pill pill-blue">${c.height_cm}cm</span></td>
-              <td style="font-size:11.5px;">${esc(c.source_pages.join(', '))}</td>
+              <td>${c.sheet_status==='generated' ? '<span class="pill-pass">16:9 시트 완료</span>' : '<span class="pill pill-warn">라인업 프리뷰</span>'}</td>
             </tr>
           `).join('')}
         </tbody>
       </table>
+    </div>
+
+    <div class="card" style="margin-bottom:16px;">
+      <h2>자동 4분할 크롭 완료된 실사 삽화 (16장면 · S001~S008, S013~S016, S025~S028)</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:10px;">
+        ${['S001','S002','S003','S004','S005','S006','S007','S008','S013','S014','S015','S016','S025','S026','S027','S028'].map(sid => `
+          <a href="assets/illustrations/${sid}.png" target="_blank" style="text-decoration:none;color:inherit;border:1px solid var(--border);border-radius:7px;overflow:hidden;background:#fff;">
+            <img loading="lazy" src="assets/illustrations/${sid}.png" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block;" alt="${sid}" />
+            <div style="padding:5px 8px;font-size:11px;font-weight:700;">${sid}.png</div>
+          </a>
+        `).join('')}
+      </div>
     </div>
 
     <div class="card">

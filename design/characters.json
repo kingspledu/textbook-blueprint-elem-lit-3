@@ -6,12 +6,15 @@
   },
   "style_lock": {
     "mode": "photorealistic_35mm_fixed",
+    "lineup_image": "assets/characters/HEIGHT_LINEUP_8.jpg",
     "base_style_prompt": "Photorealistic 35mm Kodak film studio photography, natural soft even studio lighting, neutral light gray seamless background (#D9DCE0), sharp focus, authentic modern South Korean educational textbook live-action casting, no text, no labels, no expression grid, no color swatches, no decorative frames, no watermarks.",
     "sheet_layout": "16:9 horizontal turnaround sheet — left 40% large chest-up front 3/4 portrait, top-middle clean side-profile bust, right side full-body front view and full-body back view head-to-toe including shoes on flat studio floor."
   },
   "characters": [
     {
       "character_id": "CHAR_STAFF",
+      "sheet_image": "assets/characters/CHAR_STAFF.jpg",
+      "sheet_status": "generated",
       "name_ko": "강민수 (매장 직원 · 전문가)",
       "name_en": "Minsu Kang",
       "group": "성인 · 사회",
@@ -25,6 +28,8 @@
     },
     {
       "character_id": "CHAR_DAD",
+      "sheet_image": "assets/characters/CHAR_DAD.jpg",
+      "sheet_status": "generated",
       "name_ko": "김현우 (민준 아빠)",
       "name_en": "Hyunwoo Kim",
       "group": "가족",
@@ -38,6 +43,8 @@
     },
     {
       "character_id": "CHAR_TEACHER",
+      "sheet_image": "assets/characters/CHAR_TEACHER.jpg",
+      "sheet_status": "generated",
       "name_ko": "한수진 (담임 선생님 · 진행자)",
       "name_en": "Soojin Han",
       "group": "학교 · 사회",
@@ -51,6 +58,8 @@
     },
     {
       "character_id": "CHAR_MOM",
+      "sheet_image": "assets/characters/CHAR_MOM.jpg",
+      "sheet_status": "generated",
       "name_ko": "김지은 (민준 엄마)",
       "name_en": "Jieun Kim",
       "group": "가족",
@@ -64,6 +73,8 @@
     },
     {
       "character_id": "CHAR_GRANDMA",
+      "sheet_image": "assets/characters/CHAR_GRANDMA.jpg",
+      "sheet_status": "generated",
       "name_ko": "최순자 (할머니)",
       "name_en": "Sunja Choi",
       "group": "가족",
@@ -77,6 +88,8 @@
     },
     {
       "character_id": "CHAR_MINJUN",
+      "sheet_image": "assets/characters/CHAR_MINJUN_preview.jpg",
+      "sheet_status": "lineup_preview_pending_turnaround_quota",
       "name_ko": "김민준 (대표 학습자 · 남)",
       "name_en": "Minjun Kim",
       "group": "초등 학습자",
@@ -90,6 +103,8 @@
     },
     {
       "character_id": "CHAR_SEOYEON",
+      "sheet_image": "assets/characters/CHAR_SEOYEON.jpg",
+      "sheet_status": "generated",
       "name_ko": "이서연 (또래 친구 · 여)",
       "name_en": "Seoyeon Lee",
       "group": "초등 학습자",
@@ -103,6 +118,8 @@
     },
     {
       "character_id": "CHAR_JIHO",
+      "sheet_image": "assets/characters/CHAR_JIHO.jpg",
+      "sheet_status": "generated",
       "name_ko": "박지호 (어린 체험 아동)",
       "name_en": "Jiho Park",
       "group": "초등 학습자",

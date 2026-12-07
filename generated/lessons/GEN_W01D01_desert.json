@@ -47,7 +47,7 @@
     "image_slots": [
       {
         "slot_id": "IMG_GEN_W01D01_01",
-        "asset_id": null,
+        "asset_id": "GEN_S026_FENNEC_FOX",
         "caption": "▲ 사막여우",
         "placeholder_prompt": "[신규 삽화 슬롯: 큰 귀를 가진 사막여우 사진/삽화 (비율 1.56:1)]"
       }

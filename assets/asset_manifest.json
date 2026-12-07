@@ -45,6 +45,21 @@
       "used_by_component": "C_IMAGE",
       "usage_rights": "original_book_copyright_replace_for_new_edition",
       "verification_status": "ai_visually_verified"
+    },
+    {
+      "asset_id": "GEN_S026_FENNEC_FOX",
+      "asset_layer": "generated_assets",
+      "source_pdf_page": null,
+      "printed_page_number": 46,
+      "asset_type": "photograph_generated_35mm",
+      "file_path": "assets/illustrations/S026.png",
+      "width": 588,
+      "height": 368,
+      "aspect_ratio": 1.598,
+      "caption": "▲ 사막여우",
+      "used_by_component": "C_IMAGE",
+      "usage_rights": "ai_generated_for_new_edition",
+      "verification_status": "ai_visually_verified"
     }
   ]
 }

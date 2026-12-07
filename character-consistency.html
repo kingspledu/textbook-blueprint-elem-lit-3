@@ -44,6 +44,11 @@
     .bar-name { font-size:11.5px; font-weight:700; margin-top:6px; text-align:center; }
     .bar-age { font-size:10.5px; color:var(--muted); }
     .rules-box { background:#fffbeb; border:1px solid #fcd34d; border-radius:10px; padding:14px 18px; font-size:12.5px; color:#92400e; margin-top:14px; }
+    .sheet-img { width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:8px; border:1px solid var(--border); cursor:zoom-in; background:#d9dce0; display:block; }
+    .lineup-img { width:100%; border-radius:8px; border:1px solid var(--border); cursor:zoom-in; margin-bottom:14px; display:block; }
+    .lightbox { position:fixed; inset:0; background:rgba(15,23,42,.88); display:none; align-items:center; justify-content:center; z-index:999; padding:24px; cursor:zoom-out; }
+    .lightbox.open { display:flex; }
+    .lightbox img { max-width:95vw; max-height:92vh; border-radius:8px; box-shadow:0 12px 40px rgba(0,0,0,.5); }
   </style>
 </head>
 <body>
@@ -79,6 +84,7 @@
       <button class="btn btn-primary" id="btnCopyLineup">16:9 전체 키 비교 라인업 프롬프트 복사</button>
     </div>
     <div class="lineup-card">
+      <img id="lineupImg" class="lineup-img" src="assets/characters/HEIGHT_LINEUP_8.jpg" alt="8인 전체 키 비교 라인업" onclick="window._openLightbox(this.src)" />
       <div class="bar-chart" id="heightChart"></div>
       <div class="rules-box">
         <b>시트 금지 요소 (일관성 붕괴 방지):</b> 배경은 반드시 중성 회색 스튜디오(#D9DCE0) + 균일한 조명 고정. 텍스트·이름 라벨·표정 그리드·색상표·장식 프레임·워터마크 삽입 금지.
@@ -91,6 +97,7 @@
     <div class="filter-bar" id="groupFilter"></div>
     <div class="char-grid" id="charGrid"></div>
   </main>
+  <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')"><img id="lightboxImg" src="" alt="확대 보기" /></div>
 
   <script>
     const esc = (s) => String(s ?? '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
@@ -143,10 +150,11 @@
           const p = buildTurnaroundPrompt(c, DATA.style_lock);
           return `
             <div class="char-card">
+              <img class="sheet-img" src="${esc(c.sheet_image)}" alt="${esc(c.name_ko)}" onclick="window._openLightbox('${esc(c.sheet_image)}')" />
               <div class="char-head">
                 <div>
                   <div class="char-name">${esc(c.name_ko)}</div>
-                  <div class="char-sub">${esc(c.name_en)} · ${esc(c.age)} · ${esc(c.group)}</div>
+                  <div class="char-sub">${esc(c.name_en)} · ${esc(c.age)} · ${esc(c.group)} ${c.sheet_status==='generated' ? '· ✅ 16:9 턴어라운드 완료' : '· ⏳ 라인업 프리뷰 (할당량 초기화 후 단독 시트 생성)'}</div>
                 </div>
                 <span class="pill">${c.height_cm} cm</span>
               </div>
@@ -167,6 +175,10 @@
       };
 
       window._setGroup = (g) => { activeGroup = g; renderFilters(); renderCards(); };
+      window._openLightbox = (src) => {
+        document.getElementById('lightboxImg').src = src;
+        document.getElementById('lightbox').classList.add('open');
+      };
       window._copyPrompt = (id) => {
         const c = chars.find(x => x.character_id === id);
         navigator.clipboard.writeText(buildTurnaroundPrompt(c, DATA.style_lock));
