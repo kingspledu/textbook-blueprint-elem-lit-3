@@ -601,6 +601,7 @@ function renderExport(el) {
     ['실사 고정 8인 캐릭터 바이블 JSON', 'design/characters.json'],
     ['2×2 삽화 생성 파이프라인(7시트·28장면) JSON', 'design/illustration_pipeline.json'],
     ['2×2 + 14% 워터마크 여백 Pillow 자동 크롭 스크립트', 'engine/crop_2x2_sheets.py'],
+    ['Aside Google Flow 6탭 순환·자동 우회 스크립트', 'engine/aside_flow_6tab_pipeline.js'],
   ];
   el.innerHTML = `
     <div class="card">
@@ -682,9 +683,12 @@ function renderVisualPipeline(el) {
     </div>
 
     <div class="card" style="margin-bottom:16px;">
-      <h2>자동 4분할 크롭 완료된 실사 삽화 (16장면 · S001~S008, S013~S016, S025~S028)</h2>
-      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:10px;">
-        ${['S001','S002','S003','S004','S005','S006','S007','S008','S013','S014','S015','S016','S025','S026','S027','S028'].map(sid => `
+      <h2>자동 4분할 크롭 완료된 실사 삽화 (28/28장면 100% 완료 · Aside Google Flow 6탭 순환 + 2×2 우측 14% 워터마크 격리)</h2>
+      <p style="font-size:12.5px;color:var(--muted);margin-bottom:10px;">
+        Aside에 열려 있는 Google Flow 6개 탭을 순환(1→2→…→6)하며 16:9 캔버스 좌측 86%(2×2) + 우측 14% 순백(#FFFFFF) 여백으로 생성하고, 제한 발생 시 10분 쿨다운 후 다음 정상 탭으로 자동 우회했습니다. 생성 완료 후 <code>engine/crop_2x2_sheets.py</code>로 우측 워터마크 여백을 자동 절단해 워터마크 침범 0%의 28장면으로 정제했습니다.
+      </p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;">
+        ${Array.from({length:28}, (_,i) => 'S' + String(i+1).padStart(3,'0')).map(sid => `
           <a href="assets/illustrations/${sid}.png" target="_blank" style="text-decoration:none;color:inherit;border:1px solid var(--border);border-radius:7px;overflow:hidden;background:#fff;">
             <img loading="lazy" src="assets/illustrations/${sid}.png" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block;" alt="${sid}" />
             <div style="padding:5px 8px;font-size:11px;font-weight:700;">${sid}.png</div>

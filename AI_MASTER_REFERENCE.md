@@ -24,7 +24,8 @@
 신규 교재용 삽화·인물 이미지는 아래 2개 메타 규격을 표준으로 사용한다.
 - **캐릭터 일관성 메타 (실사 고정)**: https://kingspledu.github.io/character-consistency-meta/
   - 본 교재 전용 페이지: `character-consistency.html` / 바이블 데이터: `design/characters.json` (8인 실사 캐스트, 16:9 단독 턴어라운드 시트 + cm 키 비교 라인업)
-- **삽화 생성 파이프라인 메타 (2×2 · 우측 14% 워터마크 여백)**: https://kingspledu.github.io/reading-illustration-pipeline-meta/
-  - 본 교재 28장면(7시트) 배치 명세: `design/illustration_pipeline.json`
-  - Pillow 4분할 자동 크롭 스크립트: `engine/crop_2x2_sheets.py`
+- **삽화 생성 파이프라인 메타 (2×2 · 우측 14% 워터마크 여백 · Aside 6탭 순환)**: https://kingspledu.github.io/reading-illustration-pipeline-meta/
+  - **Aside Google Flow 6탭 순환 & 자동 우회**: `engine/aside_flow_6tab_pipeline.js` — Aside에 열려 있는 Google Flow 6개 탭(1→2→…→6)을 2.5~4.2초 랜덤 지터로 순환하고, 최상단 타일(`[role="group"]` index 0)만 감시하며, Rate Limit/실패 시 해당 탭을 10분 쿨다운 후 다음 정상 탭에서 즉시 자동 재시도한다.
+  - **우측 14% 워터마크 격리 2×2 시트 & 자동 분할**: 16:9 캔버스 좌측 86%에 2×2 4패널, 우측 14%에 순백(`#FFFFFF`) 여백을 배치해 워터마크를 우측 여백에만 격리한 뒤 `engine/crop_2x2_sheets.py`로 자동 절단·4분할한다(워터마크 침범 0%).
+  - 본 교재 28장면(7시트) 배치 명세: `design/illustration_pipeline.json` (28/28장면 생성·크롭 완료)
 

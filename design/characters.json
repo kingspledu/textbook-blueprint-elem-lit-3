@@ -88,8 +88,8 @@
     },
     {
       "character_id": "CHAR_MINJUN",
-      "sheet_image": "assets/characters/CHAR_MINJUN_preview.jpg",
-      "sheet_status": "lineup_preview_pending_turnaround_quota",
+      "sheet_image": "assets/characters/CHAR_MINJUN.jpg",
+      "sheet_status": "generated",
       "name_ko": "김민준 (대표 학습자 · 남)",
       "name_en": "Minjun Kim",
       "group": "초등 학습자",
